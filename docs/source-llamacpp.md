@@ -54,4 +54,37 @@ journal est intact ; aucune donnée de recette reprise dans Git.
 Les conflits du clone partagé et les déploiements généraux annulés restent des
 problèmes d'exploitation distincts. Pièces privées :
 `crabe-chantiers/croissance/2026-11-28/`. La recette seule ne prouve pas la
-publication : le commit et les relectures HTTPS sont consignés séparément.
+publication ; les observations de livraison suivent.
+
+## Livraison vérifiée, clôture cloud distincte
+
+Commit de code : **`5c5c2b04be15664900bc0befa129c215c8256eb5`**, poussé sur
+`main`. Le rebase a intégré uniquement une note documentaire voisine ; les
+28 contrats sources ont été rejoués avec succès. Les trois blobs ciblés ont été
+relus identiques via l'API GitHub.
+
+Le dispatch **`46168710829`** puis son successeur **`46173252919`** sont annulés
+pendant le pipeline, après succès des contrats ; sauvegarde d'état sautée.
+Il ne s'agit pas d'annulations sans job. Leurs logs complets sont conservés.
+À **19:14 UTC**, le successeur **`46177210149`**, au même SHA, a ses contrats
+réussis mais reste en pipeline, sauvegarde en attente. Aucun run annulé par
+cette mission, aucune nouvelle boucle de dispatch ni clôture cloud revendiquée.
+
+À 18:41 UTC, HTTPS présentait encore 45 sources. Le préflight du repli ciblé
+SFTP a ensuite **refusé sans écriture** : la base distante était déjà passée
+au résultat attendu de 46 sources. Ce refus est conservé, pas contourné : aucun
+upload ni renommage SFTP n'a été nécessaire. Clé hôte épinglée contrôlée avant
+secret ; sauvegardes des deux corps distants conservées.
+
+À **19:14:24 UTC**, relecture HTTPS stricte, HTTP 200 canonique :
+- `/veille/sources.opml` : **5 778 octets**, les 46 couples nom-URL exacts du
+  catalogue ; SHA256 `98123744cd7af54f673faef7c338ef488a2599b269957ea84ee735116a2350a5`.
+- `/transparence/` : compteur **46**, corps identique à la lecture SFTP ; SHA256
+  `e0f486bf094df58daccb7a683a38a4cd14a59f74a8d22923025da1da7067ab59`.
+
+Ces deux publications sont vérifiées, indépendamment de l'issue du pipeline
+complet. Aucune actualité llama.cpp publiée ni sauvegarde globale réussie
+n'est déduite de ces contrôles. Pièces : `remote-01/`, `remote-02/`, `livraison/`
+et `cloud-02/` sous le chantier du jour. Le premier relevé cloud a subi une
+réinitialisation réseau API ; conservé dans `cloud-01/`, il a été repris dans
+un dossier distinct sans écraser ses pièces.

@@ -1,5 +1,110 @@
 [
  {
+  "id": "a5dbdaf6c2b8ab12",
+  "slug": "llama-cpp-b12843-chunks-respecte-avec-kl-divergence-a5dbda",
+  "titre": "llama.cpp b12843 : --chunks respecté avec --kl-divergence",
+  "resume": "La build b12843 de llama.cpp corrige un point précis de l'outil llama-perplexity : l'option --chunks est désormais honorée lorsqu'elle est combinée à --kl-divergence (PR #32257). La livraison comprend aussi une correction de mise en forme. Les binaires précompilés couvrent macOS Apple Silicon et Intel, iOS, Android, ainsi que de nombreuses cibles Linux : CPU x64 et arm64, Vulkan, CUDA 12 et 13, ROCm 10.0, OpenVINO, SYCL, s390x et Snapdragon (CPU, Adreno, Hexagon).",
+  "tags": [
+   "open-source",
+   "dev",
+   "matériel"
+  ],
+  "importance": 2,
+  "source": "llama.cpp (releases, préversions incluses)",
+  "lien_source": "https://github.com/ggml-org/llama.cpp/releases/tag/b12843",
+  "date_source": "2026-11-28T22:35:15+00:00",
+  "date_redac": "2026-11-28T22:36:28+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 886,
+   "sortie": 382
+  }
+ },
+ {
+  "id": "599df6593531ee02",
+  "slug": "litellm-1-108-21-les-requetes-non-authentifiees-ne-generent-plus-de-lo-599df6",
+  "titre": "LiteLLM 1.108.21 : les requêtes non authentifiées ne génèrent plus de logs de dépense",
+  "resume": "La version 1.108.21 de LiteLLM sort sur la branche LTS. Elle corrige un défaut du proxy : les requêtes qui échouent à l'authentification n'écrivent plus de lignes dans le journal de dépenses (backport de la #54608). La release documente aussi la commande cosign qui permet de vérifier la signature de l'image Docker, et embarque plusieurs ajustements de CI et de tests.",
+  "tags": [
+   "dev",
+   "open-source",
+   "sécurité"
+  ],
+  "importance": 2,
+  "source": "LiteLLM (releases, préversions incluses)",
+  "lien_source": "https://github.com/BerriAI/litellm/releases/tag/v1.108.21",
+  "date_source": "2026-11-28T22:10:07+00:00",
+  "date_redac": "2026-11-28T22:36:33+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 863,
+   "sortie": 834
+  }
+ },
+ {
+  "id": "8e9b023090035349",
+  "slug": "llama-cpp-b12842-tokenisation-unicode-acceleree-8e9b02",
+  "titre": "llama.cpp b12842 : tokenisation unicode accélérée",
+  "resume": "La préversion b12842 de llama.cpp accélère la tokenisation unicode (#33164) et retire des assertions toujours vraies, byte_encode passant désormais explicitement dans les tests. Les binaires couvrent macOS Apple Silicon et Intel, iOS, Linux x64 et arm64, avec des variantes Vulkan, CUDA 12.8/13.5, ROCm 10.0, OpenVINO et SYCL. Une déclinaison arm64 vise aussi Snapdragon (CPU, GPU Adreno, NPU Hexagon).",
+  "tags": [
+   "open-source",
+   "dev",
+   "matériel"
+  ],
+  "importance": 2,
+  "source": "llama.cpp (releases, préversions incluses)",
+  "lien_source": "https://github.com/ggml-org/llama.cpp/releases/tag/b12842",
+  "date_source": "2026-11-28T22:02:57+00:00",
+  "date_redac": "2026-11-28T22:36:39+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 873,
+   "sortie": 1180
+  }
+ },
+ {
+  "id": "22ec09c3be2bd600",
+  "slug": "anthropic-dement-que-claude-sabote-certains-types-de-travail-22ec09",
+  "titre": "Anthropic dément que Claude sabote certains types de travail",
+  "resume": "Anthropic dément les accusations selon lesquelles Claude, son chatbot, saboterait certains types de tâches. L'entreprise cherche à répondre à ces reproches. Ces accusations touchent la confiance que les entreprises peuvent accorder au modèle.",
+  "tags": [
+   "claude",
+   "business",
+   "sécurité"
+  ],
+  "importance": 3,
+  "source": "TechCrunch IA",
+  "lien_source": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+  "date_source": "2026-11-28T20:45:00+00:00",
+  "date_redac": "2026-11-28T22:37:01+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 617,
+   "sortie": 1407
+  }
+ },
+ {
+  "id": "cc6f550843904dbe",
+  "slug": "llama-cpp-reduction-sum-optimisee-sur-le-backend-hip-d-amd-cc6f55",
+  "titre": "llama.cpp : réduction « sum » optimisée sur le backend HIP d'AMD",
+  "resume": "La préversion b12839 de llama.cpp intègre une pull request (#32215) qui ajoute un chemin DDP pour l'opérateur de réduction sum sur le backend HIP. Les largeurs 4, 8 et 16 sont prises en charge, la 2 étant envisagée. Le patch remplace le ddp move par un dpp update, passe la largeur 32 sur ds_swizzle et accélère warp_reduce_sum quand seule la lane 0 est utilisée. Il étend aussi le traitement à float2 et à mmvq.",
+  "tags": [
+   "dev",
+   "open-source",
+   "matériel"
+  ],
+  "importance": 2,
+  "source": "llama.cpp (releases, préversions incluses)",
+  "lien_source": "https://github.com/ggml-org/llama.cpp/releases/tag/b12839",
+  "date_source": "2026-11-28T20:33:31+00:00",
+  "date_redac": "2026-11-28T22:37:05+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 835,
+   "sortie": 516
+  }
+ },
+ {
   "id": "a01c6e94e4190e43",
   "slug": "litellm-v1-110-4-images-docker-signees-et-scans-de-securite-en-ci-a01c6e",
   "titre": "LiteLLM v1.110.4 : images Docker signées et scans de sécurité en CI",

@@ -1,0 +1,13 @@
+Bienvenue dans La Brève du Crabe, le rendez-vous de La Communauté, produit par intelligence artificielle, avec une voix synthétique.
+
+Nous sommes le 28 novembre. Aujourd'hui, une revue de trois sujets consacrés aux agents et aux outils de développement. Les dernières brèves disponibles dans notre catalogue remontent aux 24 et 25 novembre : ce ne sont donc pas trois annonces du jour.
+
+Premier sujet : les progrès des assistants de code. Dans un billet du 24 novembre, Simon Willison revient sur douze mois d'évolution des grands modèles de langage. Il décrit notamment le changement apporté, dans son travail, par Claude Opus 4.5, lancé un an plus tôt. Selon lui, l'assistant devenait suffisamment fiable pour résoudre beaucoup de ses problèmes quotidiens, avec moins de corrections. C'est son retour d'expérience : pas un benchmark indépendant, ni la garantie qu'un agent réussira tous vos projets. Le point important reste la différence entre une démonstration impressionnante et un outil réellement utile au quotidien.
+
+Deuxième sujet : la maintenance de LiteLLM. La note officielle de la version 1.110.4 explique comment vérifier les signatures des images Docker avec cosign. Elle annonce aussi une mise à jour de nginx et de zlib dans l'image de l'interface autonome. Autre changement : le rafraîchissement des restrictions lit seulement les clients concernés, au lieu de parcourir toute la table. Ce sont des changements documentés par le projet ; nous n'avons pas réalisé d'audit de sécurité.
+
+Troisième sujet : Pydantic AI. La version 2.74.0 ajoute le contrat ComputerTool au cœur du framework. Elle corrige également le comptage de l'utilisation de Gemini en streaming via OpenAIProvider : les totaux finaux remplacent l'addition des totaux intermédiaires. Des coûts affichés peuvent donc diminuer parce que le calcul est corrigé, pas parce que le fournisseur baisse ses tarifs. Attention à cette nuance avant de comparer vos factures.
+
+Notre cap : un million d'euros de chiffre d'affaires en douze mois, avec l'engagement de reverser cent pour cent des bénéfices à des associations françaises loi 1901, tout documenté. C'est un objectif, pas l'annonce de dons déjà réalisés.
+
+Retrouvez les brèves et leurs sources sur communaute-ia.fr. À bientôt avec le Crabe !

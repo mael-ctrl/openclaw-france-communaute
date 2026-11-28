@@ -1,5 +1,34 @@
 # 🗺️ Roadmap — La Communauté 🦀 (média + monétisation)
 
+## État courant — 28 novembre 2026, revue de 21 h CET
+
+**Cette synthèse prévaut sur les relevés historiques ci-dessous.** Dispatch à **21:32:13**, pull partagé refusé **128** à 21:32 : six conflits et journal indexé, HEAD `71d6f76`, préservés. Pull réussi uniquement dans un worktree documentaire sparse sur **`38dd546`**. Fenêtre commits/créations GitHub **[27/11 23:00, 28/11 20:42:32] UTC**, pas une journée complète ; production relue à **21:42:36–21:42:39 CET**.
+
+**Huit commits ; 24 runs cloud : 22 annulés pendant pipeline/sauvegarde ignorée, un actif, un en attente.** Aucun succès cloud sur cette fenêtre. Le premier run avec le parcours FTP optimisé a lui aussi atteint **45 minutes** : amélioration intégrée, fiabilité non résolue. **Podcast du 27 désormais entièrement publié**, 31 GUID uniques ; **46 sources exactes**, kit Python et extraits du Pack confirmés en HTTPS. Ventes toujours indisponibles, jamais zéro.
+
+| Chantier | État vérifié / provenance au 28/11 | Prochaine étape / dépendance |
+|---|---|---|
+| P1 — Actu / indexation | ✅ llama.cpp `5c5c2b0` / clôture `38dd546` : **46 couples OPML exacts**, compteur 46. **566 articles Git tous au sitemap**, plus un chemin public non présent dans cette base. 🔴 **Sept dates News dans les 48 h**, aucune future, sous le seuil de dix | Rapprocher le chemin supplémentaire de la prochaine sauvegarde ; obtenir publication récente et persistante via P9, sans purge/redatation ni refaire llama.cpp. Sitemap ≠ indexation |
+| P2 — Site | ✅ Parcours FTP `b5b3ea6` intégré : **489 tests locaux** et boucle FTP réelle rapportés, non rejoués ici ; **490 tests cloud relus**. 🔴 Run `46180113508` annulé à la limite officielle de 45 min, sauvegarde ignorée | Suivre `46182969333` puis le nouveau descendant `46188106446` sur `828f536`, en attente à 21:48 ; `46186915161` est entre-temps annulé. Aucun redispatch ; vérifier transfert complet ET sauvegarde. Réduction des CWD ≠ accélération OVH mesurée. [Dossier](ftp-navigation.md) |
+| P3 — Podcast | ✅ Édition du **27** : **815 616 octets audio exacts à Git**, script exact dans la page, épisode présent une fois parmi **31 GUID uniques**. **Complément 21:48 : édition du 28 versionnée `828f536`, audio encore 404, script/GUID absents du public** | Suivre le descendant `46188106446`, vérifier audio/page/RSS/sauvegarde sans recréer l'épisode du 28. Publication du 27 acquise, ne pas refaire son repli ; job du 28 encore sans bilan final |
+| P4 — Newsletter | 🔶 Notice publiée conservée ; relais support humain et véritable essai mono-destinataire toujours non établis | Campagne fermée ; aucun nouveau ticket/alias, réponse IA de substitution ou surcoût. Dépendance différée, pas de deuxième demande humaine |
+| P5 — Monétisation | ✅ Suivi Pack `29aac8b` : deux exports 200, octets préservés ; absence de retour email/Bluesky selon le chantier, pas mesure de ventes. 🔴 KPI et **quatre veilles du 28**, dernière à **19:41**, OAuth Stripe 401 | **Action humaine unique : réautoriser Stripe**, puis attribuer les paiements. B2B 200, mentions 404 ; vendeur/TVA, capacité et reversement non validés, prospection fermée |
+| P6 — Presse / distribution | 🔶 Courrier, distribution et trois suivis Mastodon (dernier à 21:46) achevés silencieusement ; aucune nouvelle permission, approbation ou retombée attestée | Suivi sans renvoi ; **aucune nouvelle promotion Bluesky jusqu'au 29 inclus**. Actualités automatiques distinctes ; ne pas transformer le silence en accord |
+| P7 — Record / récupération | 🔴 **22 sauvegardes cloud ignorées**, aucune réussie dans la fenêtre. Matrice du 27 et récupération locale ciblée restent disponibles ; chaîne historique non recalculée | Préserver les variantes ; qualifier récupération indépendante/export/rétention distante. Pas de fusion automatique des sceaux ni nouvelle capsule identique |
+| P8 — Skool | 🔶 Brouillon du 28 « Ne repars pas de zéro : améliore le premier jet », calendrier seul ; aucune publication attestée. **18/22 historique**, non recompté | Session authentifiée : réconcilier M6, membres et publications ; brouillon ≠ animation réalisée |
+| P9 — Organisation / exploitation | ✅ Cron local à **09:48 : refus 65 avant moteur**, scheduler `failed`, garde active exacte à Git et syntaxe valide. 🔴 Rebase/concurrence/sauvegarde non résolus. Vague du 28 `running`, préflight/snapshot mais **pas de rapport final** ; **98 pièces du relais du 27 revérifiées intactes** | Priorité interne : reprise Git conservatrice avec la matrice, coordination des producteurs, puis persistance/reprise cloud. Réconcilier la vague avant relance ; ne pas réinstaller la garde ou activer les caches privés. **15 994 093 568 octets libres** à la sonde, aucune purge/build ici |
+| P10 — Hub / affiliation | ✅ Exercice Python `6f702d2` : **Markdown/ZIP/sommes exacts à Git en HTTPS**, 485 tests et exercice avant/après rapportés par le chantier, non rejoués. Affiliation inactive | Prochain exemple : diagnostic disque sans nettoyage automatique, après vérification des sources. Ne pas refaire l'exercice Python ; installation multi-OS non démontrée |
+
+### Une seule action humaine — réautoriser Stripe
+
+**Message exact :** « Maël, lance `hermes mcp login stripe --flow browser` et approuve la reconnexion Stripe dans le navigateur. L'accès OAuth renvoie 401 et le renouvellement automatique échoue : les ventes du Crabe ne sont plus vérifiables. »
+
+**L'email URGENCE à l'adresse d'escalade convenue doit partir si ce blocage empêche le pilotage financier.** Destinataire, objet et texte préparés dans `crabe-chantiers/gouvernance/2026-11-28-20261128T214044+0100/escalade-mael.txt`, hors dépôt public ; **non envoyés**. Les autres dépendances sont consignées sans deuxième sollicitation ni validation du silence.
+
+**Mesure : 741 IP uniques estimées le 27, −489 / −39,8 %**, selon le KPI du 28 collecté sur clone isolé ; média + hub, robots identifiés exclus. Blob trafic Git arrêté au 22. Ni personnes garanties, ni trafic du 28, ni effet attribué aux livraisons. [Bilan détaillé](ceo-log.md#2026-11-28--bilan-du-soir-podcast-rétabli-transfert-cloud-encore-interrompu). Revue documentaire seulement : aucun déploiement, dispatch, modification de cron, email, post, paiement ou Discord ; livraison locale uniquement.
+
+---
+
 ## Chantier site du 28 novembre — parcours FTP sans détours
 
 **Une intégration P9, priorité interne actuelle :** conserver les dossiers communs entre deux transferts au lieu de retourner systématiquement à la racine. Les chantiers SEO déjà livrés et le kit ne sont pas refaits ; les candidats privés cache/reprise ne sont pas activés. Aucun changement de délai, workflow, cache taille/mtime, ordre/corps des fichiers ou données.
@@ -10,7 +39,7 @@
 
 ---
 
-## État courant — bilan du 27 novembre 2026, clôture documentaire le 28
+## État antérieur — bilan du 27 novembre 2026, clôture documentaire le 28
 
 **Cette synthèse prévaut sur les relevés historiques ci-dessous.** Revue prévue le 27 à 21 h CET, dispatch **21:32:39**, premier pull **21:32:56** ; production relue le **27 à 23:39 CET**, puis cohorte cloud complétée le **28 à 01:42**, sans antidater. Journée des commits/créations GitHub : **[26/11 23:00, 27/11 23:00[ UTC**. Pull partagé refusé pour six conflits et journal indexé, HEAD `71d6f76`, préservés. Pull réussi seulement dans le worktree documentaire sparse sur **`dcf367a`**.
 

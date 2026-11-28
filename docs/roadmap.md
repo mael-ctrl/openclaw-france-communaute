@@ -35,7 +35,7 @@
 
 **489 tests Python réussis**, rouge/vert ciblé ; deux builds isolés, **5 340 fichiers identiques**, 743 sources préservées. Vrai FTP sur loopback : tous les fichiers et **245 484 627 octets** relus exactement avant/après, caches identiques, no-op vérifiés ; **23 935 → 7 985 CWD (−66,64 %)**, sans gain de temps OVH prétendu. Pipeline essai sans rédaction/FTP/social réussi, erreurs de cinq sources tierces conservées. [Recette, réemploi et limites](ftp-navigation.md).
 
-**Au commit initial : vérification cloud/HTTPS encore attendue.** Réduction des détours qualifiée, mais publication complète/sauvegarde/concurrence/reprise Git restent ouvertes. Clone partagé conflictuel préservé ; travail isolé, aucune modification de cron ou des anciens sceaux.
+**Complément de clôture : code `b5b3ea6` poussé et relu ; 490 tests Python locaux/cloud après rebase, deux nouveaux builds identiques.** Dispatch `46180113508` annulé à 45 min après **2 556 transferts**, sauvegarde ignorée ; successeur `46182969333` (494 contrats avec tests voisins) également annulé à 45 min après **2 026 transferts**, sauvegarde ignorée. Deux séries de **13 réponses HTTPS 200**, dont la dernière après interruption ; six exactes à la recette figée, aucune identité globale revendiquée. **Réduction des commandes acquise, publication complète et sauvegarde cloud toujours bloquées.** Aucun gain de vitesse garanti ni réparation de concurrence/reprise Git ; ne pas refaire ce correctif. Clone partagé conflictuel préservé, aucun cron ou ancien sceau modifié.
 
 ---
 

@@ -133,8 +133,13 @@ def worker(repo, racine, scenario, arguments):
             def __init__(self, *args, **kwargs):
                 appels.append('ftp')
                 self.envois = 0
+
+            def connect(self, *args):
                 if scenario == 'connexion':
                     raise OSError('421 échec FTP simulé')
+
+            def close(self):
+                pass
 
             def login(self, *args):
                 if scenario == 'auth':

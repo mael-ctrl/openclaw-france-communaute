@@ -1,5 +1,15 @@
 # 🗺️ Roadmap — La Communauté 🦀 (média + monétisation)
 
+## Chantier site du 29 novembre — fermeture FTP après erreur
+
+**Une intégration P9 : libération déterministe du canal FTP en cas de refus**, avant de propager l'erreur initiale, sans valider le cache. Défaut reproduit sur de vraies sockets ; cinq contrats loopback et neuf unitaires ajoutés. Les chantiers SEO déjà livrés ne sont pas refaits ; cache expérimental, reprise Git et coordination restent fermés/distincts. [Recette et limites](ftp-fermeture.md).
+
+**508 tests Python réussis**, deux cycles rouge/vert ; deux builds isolés : **5 387 fichiers identiques**, 751 sources préservées. Aucun changement de contenu, navigation, délai ou workflow. Pull partagé refusé, conflits préservés ; travail sur base distante propre `b1ab0f2`. Au commit initial : publication cloud et contrôle HTTPS encore à vérifier.
+
+**Requalification du bilan précédent :** run `46244467086` du 29 terminé avec contrats/pipeline/sauvegarde réussis, état `b1ab0f2`. Le transfert complet a donc repris avant ce correctif ; ne pas lui attribuer ce succès ni déclarer la fiabilité globale résolue. Les timeouts du 28 et la reprise Git restent consignés.
+
+---
+
 ## État courant — 28 novembre 2026, revue de 21 h CET
 
 **Cette synthèse prévaut sur les relevés historiques ci-dessous.** Dispatch à **21:32:13**, pull partagé refusé **128** à 21:32 : six conflits et journal indexé, HEAD `71d6f76`, préservés. Pull réussi uniquement dans un worktree documentaire sparse sur **`38dd546`**. Fenêtre commits/créations GitHub **[27/11 23:00, 28/11 20:42:32] UTC**, pas une journée complète ; production relue à **21:42:36–21:42:39 CET**.

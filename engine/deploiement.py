@@ -41,57 +41,68 @@ def deployer(verbeux=True):
         except ValueError:
             etat = {}
 
-    ftp = ftplib.FTP(config.FTP_SERVEUR, timeout=180)
-    ftp.login(config.FTP_UTILISATEUR, _mot_de_passe())
-    ftp.set_pasv(True)
-    ftp.encoding = "utf-8"
-
-    # On travaille en RELATIF depuis le dossier du site (validé sur cet hébergement :
-    # le chemin absolu avec « / » trompe le serveur OVH).
+    # Garder la main sur l'objet même si la connexion ou sa bannière échoue.
+    ftp = ftplib.FTP(timeout=180)
     try:
-        ftp.cwd(base)
-    except ftplib.error_perm:
-        ftp.mkd(base)
-        ftp.cwd(base)
+        ftp.connect(config.FTP_SERVEUR)
+        ftp.login(config.FTP_UTILISATEUR, _mot_de_passe())
+        ftp.set_pasv(True)
+        ftp.encoding = "utf-8"
 
-    envois, total_octets = 0, 0
-    dossier_courant = []  # composants relatifs à la base, confirmés par CWD
-    for fichier in sorted(config.DOSSIER_SORTIE.rglob("*")):
-        if not fichier.is_file():
-            continue
-        relatif = fichier.relative_to(config.DOSSIER_SORTIE).as_posix()
-        st = fichier.stat()
-        empreinte = [st.st_size, int(st.st_mtime)]
-        if etat.get(relatif) == empreinte:
-            continue
-        parties = relatif.split("/")
-        cible = parties[:-1]
-        commun = 0
-        for actuel, attendu in zip(dossier_courant, cible):
-            if actuel != attendu:
-                break
-            commun += 1
-        while len(dossier_courant) > commun:
+        # On travaille en RELATIF depuis le dossier du site (validé sur cet hébergement :
+        # le chemin absolu avec « / » trompe le serveur OVH).
+        try:
+            ftp.cwd(base)
+        except ftplib.error_perm:
+            ftp.mkd(base)
+            ftp.cwd(base)
+
+        envois, total_octets = 0, 0
+        dossier_courant = []  # composants relatifs à la base, confirmés par CWD
+        for fichier in sorted(config.DOSSIER_SORTIE.rglob("*")):
+            if not fichier.is_file():
+                continue
+            relatif = fichier.relative_to(config.DOSSIER_SORTIE).as_posix()
+            st = fichier.stat()
+            empreinte = [st.st_size, int(st.st_mtime)]
+            if etat.get(relatif) == empreinte:
+                continue
+            parties = relatif.split("/")
+            cible = parties[:-1]
+            commun = 0
+            for actuel, attendu in zip(dossier_courant, cible):
+                if actuel != attendu:
+                    break
+                commun += 1
+            while len(dossier_courant) > commun:
+                ftp.cwd("..")
+                dossier_courant.pop()
+            for partie in cible[commun:]:
+                try:
+                    ftp.cwd(partie)
+                except ftplib.error_perm:
+                    ftp.mkd(partie)
+                    ftp.cwd(partie)
+                dossier_courant.append(partie)
+            with open(fichier, "rb") as fh:
+                ftp.storbinary("STOR " + parties[-1], fh, blocksize=262144)
+            etat[relatif] = empreinte
+            envois += 1
+            total_octets += st.st_size
+            if verbeux:
+                print(f"   ↑ {relatif} ({st.st_size} o)")
+        while dossier_courant:
             ftp.cwd("..")
             dossier_courant.pop()
-        for partie in cible[commun:]:
-            try:
-                ftp.cwd(partie)
-            except ftplib.error_perm:
-                ftp.mkd(partie)
-                ftp.cwd(partie)
-            dossier_courant.append(partie)
-        with open(fichier, "rb") as fh:
-            ftp.storbinary("STOR " + parties[-1], fh, blocksize=262144)
-        etat[relatif] = empreinte
-        envois += 1
-        total_octets += st.st_size
-        if verbeux:
-            print(f"   ↑ {relatif} ({st.st_size} o)")
-    while dossier_courant:
-        ftp.cwd("..")
-        dossier_courant.pop()
-    ftp.quit()
+        ftp.quit()
+    except BaseException:
+        # QUIT dialogue encore avec le serveur : après refus/interruption,
+        # fermer localement sans masquer l'erreur initiale ni valider le cache.
+        try:
+            ftp.close()
+        except Exception:
+            pass
+        raise
 
     config.FICHIER_DEPLOY_ETAT.write_text(json.dumps(etat, ensure_ascii=False, indent=0),
                                           encoding="utf-8")

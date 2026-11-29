@@ -20,6 +20,12 @@ class ServeurFTP:
         self.envois = []
         self.refus = None
 
+    def connect(self, *args):
+        pass
+
+    def close(self):
+        pass
+
     def login(self, *args):
         pass
 

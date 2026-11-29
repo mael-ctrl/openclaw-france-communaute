@@ -1,0 +1,41 @@
+{
+ "slug": "openclaw-2026-11-12-chats-codex-et-messagerie-chiffree-c77928",
+ "titre": "OpenClaw 2026.11.12 : chats, Codex et messagerie chiffrée",
+ "chapo": "Trois publications d'OpenClaw en quelques jours : la 2026.11.12 remet de l'ordre dans les réponses des agents et la messagerie chiffrée, un correctif s'attaque à la reprise du Stop après appairage du dashboard, et la 2026.11.11 assume un changelog écrit pour les machines. Côté modèles, llama.cpp peaufine llama-perplexity.",
+ "html": "<h2 id=\"2026-11-12-remettre-les-reponses-dans-le\">2026.11.12 : remettre les réponses dans le bon ordre</h2>\n<p>La version 2026.11.12 d'OpenClaw est présentée comme une passe de fiabilité. Le premier point concerne l'ordonnancement des réponses : un message envoyé pendant qu'un agent travaille peut désormais obtenir sa réponse <strong>après</strong> celle de la requête suivante, au lieu de venir s'intercaler n'importe où dans le flux.</p>\n<p>Même logique du côté des workers Codex. Lorsqu'ils sont réutilisés, ils livrent leurs réponses sans qu'une notification tardive d'un tour antérieur vienne clôturer le nouveau tour en cours. Le correctif porte donc sur la trajectoire des messages, pas sur le contenu produit.</p>\n<p>La messagerie chiffrée n'est pas en reste. Matrix délivre le premier message chiffré après un redémarrage du Gateway, ce qui évite le trou de démarrage. Et WhatsApp continue de tourner s'il ne parvient pas à déchiffrer une pièce jointe : l'échec reste local, la conversation ne s'arrête pas.</p>\n<h2 id=\"stop-et-dashboard-valider-avant-de-demar\">Stop et dashboard : valider avant de démarrer</h2>\n<p>Un second correctif, distinct de la 2026.11.12, vise le scénario Stop dans le chat après appairage du dashboard. La règle ajoutée est explicite : le bootstrap du tableau de bord et les poignées de main de l'appareil doivent être validés <strong>avant</strong> que le scénario Stop ne démarre.</p>\n<p>Pendant que Stop restaure la réponse complète et la renvoie via l'historique Gateway, le nombre de connexions reste figé. La modification touche le chemin de récupération du chat et est co-signée par <em>daniel-lxs</em>.</p>\n<p>C'est le genre de rustine qui ne se raconte pas en démo, mais qui décide si une reprise de conversation aboutit ou reste bloquée à mi-chemin.</p>\n<h2 id=\"2026-11-11-un-changelog-redige-pour-les-\">2026.11.11 : un changelog rédigé pour les agents</h2>\n<p>La veille, OpenClaw publiait la 2026.11.11 avec <strong>134 commits</strong>, <strong>100 pull requests</strong> et <strong>40 contributeurs</strong>. La particularité de cette sortie n'est pas dans le volume mais dans le format : les notes de version et le changelog contiennent le même contenu, décliné en deux versions.</p>\n<ul>\n<li>les notes de version sont rédigées pour les humains ;</li>\n<li>le changelog est un Markdown brut destiné aux agents et aux outils IA.</li>\n</ul>\n<p>Le paquet est publié sur npm. Autrement dit, la documentation de release devient elle-même une interface lisible par machine, au même titre que le code qu'elle décrit.</p>\n<h2 id=\"llama-cpp-b12843-chunks-honoree-avec-kl-\">llama.cpp b12843 : --chunks honorée avec --kl-divergence</h2>\n<p>Du côté de llama.cpp, la build <strong>b12843</strong> corrige un point précis de l'outil llama-perplexity : l'option `--chunks` est désormais honorée lorsqu'elle est combinée à `--kl-divergence` (PR #32257). La livraison comprend aussi une correction de mise en forme.</p>\n<p>Les binaires précompilés couvrent macOS Apple Silicon et Intel, iOS, Android, ainsi qu'un large éventail de cibles Linux : CPU x64 et arm64, Vulkan, CUDA 12 et 13, ROCm 10.0, OpenVINO, SYCL, s390x et Snapdragon, avec les déclinaisons CPU, Adreno et Hexagon.</p>\n<h2>Et maintenant ?</h2>\n<p>Ces trois publications OpenClaw décrivent surtout un travail de finition : ordre des réponses, état des connexions, formats de documentation. À côté de ces correctifs, l'économie des données d'entraînement avance avec d'autres arbitrages. Invité d'AI Engineer CODE, Gabe Greenberg, fondateur de G2i, y décrypte avec swyx un marché où un laboratoire de pointe peut payer plus cher des données qu'il garde en exclusivité, ou obtenir une remise sur des données qu'un autre laboratoire pourra acheter aussi. La discussion porte aussi sur la manière dont de petites commandes pilotes se transforment ensuite en volumes plus importants.</p>",
+ "pivot": "c77928bb1feb5d50",
+ "tags": [
+  "openclaw",
+  "agents",
+  "open-source",
+  "dev"
+ ],
+ "sources": [
+  {
+   "nom": "OpenClaw (releases)",
+   "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.12"
+  },
+  {
+   "nom": "Latent Space",
+   "url": "https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/"
+  },
+  {
+   "nom": "OpenClaw (releases)",
+   "url": "https://github.com/openclaw/openclaw/releases/tag/release-publish%2F28be8a51ee15-1795922261"
+  },
+  {
+   "nom": "OpenClaw (releases)",
+   "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.11"
+  },
+  {
+   "nom": "llama.cpp (releases, préversions incluses)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12843"
+  }
+ ],
+ "date": "2026-11-29T07:47:06+00:00",
+ "gen": {
+  "modele": "deepseek-flash",
+  "entree": 1597,
+  "sortie": 2565
+ }
+}

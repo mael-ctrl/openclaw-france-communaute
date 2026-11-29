@@ -1,5 +1,134 @@
 [
  {
+  "id": "3c8f867a93d439fb",
+  "slug": "hermes-agent-publie-une-build-canary-v0-23-5-3c8f86",
+  "titre": "Hermes Agent publie une build canary v0.23.5",
+  "resume": "Hermes Agent a mis en ligne une version canary estampillée v0.23.5, datée du 29 novembre 2026 à 06h45 UTC, sur le dépôt GitHub NousResearch/hermes-agent. Le commit associé à cette publication est 1e2d7cec… Le canal canary correspond aux builds de test du projet, distinctes des versions stables.",
+  "tags": [
+   "hermes",
+   "agents",
+   "dev",
+   "open-source"
+  ],
+  "importance": 1,
+  "source": "Hermes Agent (releases)",
+  "lien_source": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261129T064533Z-v0.23.5",
+  "date_source": "2026-11-29T06:45:34+00:00",
+  "date_redac": "2026-11-29T07:46:32+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 635,
+   "sortie": 779
+  }
+ },
+ {
+  "id": "c77928bb1feb5d50",
+  "slug": "openclaw-2026-11-12-chats-en-direct-codex-et-messagerie-chiffree-c77928",
+  "titre": "OpenClaw 2026.11.12 : chats en direct, Codex et messagerie chiffrée",
+  "resume": "La version 2026.11.12 d'OpenClaw corrige plusieurs points de fiabilité. Un message envoyé pendant qu'un agent travaille peut désormais obtenir sa réponse après celle de la requête suivante. Les workers Codex réutilisés livrent leurs réponses sans qu'une notification tardive d'un tour antérieur vienne clôturer le nouveau. Côté messagerie chiffrée, Matrix délivre le premier message chiffré après un redémarrage du Gateway, et WhatsApp continue de tourner s'il ne parvient pas à déchiffrer une pièce jointe.",
+  "tags": [
+   "openclaw",
+   "agents",
+   "dev"
+  ],
+  "importance": 3,
+  "source": "OpenClaw (releases)",
+  "lien_source": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.12",
+  "date_source": "2026-11-29T05:53:09+00:00",
+  "date_redac": "2026-11-29T07:46:34+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 805,
+   "sortie": 177
+  }
+ },
+ {
+  "id": "d8664da1e0249549",
+  "slug": "openclaw-le-test-de-fumee-du-bootstrap-passe-par-un-agent-persistant-d8664d",
+  "titre": "OpenClaw : le test de fumée du bootstrap passe par un agent persistant",
+  "resume": "OpenClaw publie une révision dont la note porte sur un correctif du processus de publication : le test de fumée du bootstrap s'appuie désormais sur la création d'un agent persistant. La modification est co-signée par RomneyDa. L'extrait ne détaille aucun autre changement et ne précise pas les effets attendus côté utilisateurs.",
+  "tags": [
+   "openclaw",
+   "dev",
+   "agents",
+   "open-source"
+  ],
+  "importance": 1,
+  "source": "OpenClaw (releases)",
+  "lien_source": "https://github.com/openclaw/openclaw/releases/tag/release-publish%2F4a82a8600a48-1795929266",
+  "date_source": "2026-11-29T05:13:54+00:00",
+  "date_redac": "2026-11-29T07:46:39+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 638,
+   "sortie": 666
+  }
+ },
+ {
+  "id": "65f21740f519de2c",
+  "slug": "langflow-publie-la-preversion-nightly-v1-14-0-dev42-65f217",
+  "titre": "Langflow publie la préversion nightly v1.14.0.dev42",
+  "resume": "Langflow met en ligne la v1.14.0.dev42, une préversion nightly disponible sur le dépôt GitHub du projet. Le numéro de version indique une build de développement rattachée à la branche 1.14.0, distincte des versions stables. L'info concerne surtout celles et ceux qui suivent le projet au plus près du code.",
+  "tags": [
+   "open-source",
+   "dev",
+   "agents"
+  ],
+  "importance": 1,
+  "source": "Langflow (releases, préversions incluses)",
+  "lien_source": "https://github.com/langflow-ai/langflow/releases/tag/v1.14.0.dev42",
+  "date_source": "2026-11-29T04:57:05+00:00",
+  "date_redac": "2026-11-29T07:46:46+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 600,
+   "sortie": 1081
+  }
+ },
+ {
+  "id": "230296ae3cc042c5",
+  "slug": "openclaw-corrige-la-reprise-du-stop-dans-le-chat-apres-appairage-du-da-230296",
+  "titre": "OpenClaw corrige la reprise du Stop dans le chat après appairage du dashboard",
+  "resume": "Le correctif exige que le bootstrap du tableau de bord et les poignées de main de l'appareil soient validés avant le démarrage du scénario Stop. Pendant que Stop restaure la réponse complète et la renvoie via l'historique Gateway, le nombre de connexions reste figé. La modification porte sur le chemin de récupération du chat et est co-signée par daniel-lxs.",
+  "tags": [
+   "openclaw",
+   "dev",
+   "sécurité"
+  ],
+  "importance": 2,
+  "source": "OpenClaw (releases)",
+  "lien_source": "https://github.com/openclaw/openclaw/releases/tag/release-publish%2F28be8a51ee15-1795922261",
+  "date_source": "2026-11-29T02:45:05+00:00",
+  "date_redac": "2026-11-29T07:46:50+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 705,
+   "sortie": 733
+  }
+ },
+ {
+  "id": "a7fea5f62aff14e8",
+  "slug": "openclaw-2026-11-11-134-commits-et-un-changelog-pense-pour-les-agents--a7fea5",
+  "titre": "OpenClaw 2026.11.11 : 134 commits et un changelog pensé pour les agents IA",
+  "resume": "OpenClaw publie la version 2026.11.11, avec 134 commits, 100 pull requests et 40 contributeurs. Particularité de cette sortie : les notes de version et le changelog contiennent le même contenu, mais dans deux formats distincts — les premières sont rédigées pour les humains, le second est un Markdown brut destiné aux agents et aux outils IA. Le paquet est publié sur npm.",
+  "tags": [
+   "openclaw",
+   "open-source",
+   "agents",
+   "dev"
+  ],
+  "importance": 2,
+  "source": "OpenClaw (releases)",
+  "lien_source": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.11",
+  "date_source": "2026-11-29T02:09:21+00:00",
+  "date_redac": "2026-11-29T07:46:53+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 888,
+   "sortie": 430
+  }
+ },
+ {
   "id": "a5dbdaf6c2b8ab12",
   "slug": "llama-cpp-b12843-chunks-respecte-avec-kl-divergence-a5dbda",
   "titre": "llama.cpp b12843 : --chunks respecté avec --kl-divergence",

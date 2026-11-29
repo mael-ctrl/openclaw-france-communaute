@@ -105,6 +105,128 @@
   }
  },
  {
+  "id": "aab6f9eeaa278560",
+  "slug": "datasette-charts-pie-0-1a0-des-camemberts-pour-tester-de-nouveaux-grap-aab6f9",
+  "titre": "Datasette-charts-pie 0.1a0 : des camemberts pour tester de nouveaux graphiques",
+  "resume": "Simon Willison publie datasette-charts-pie 0.1a0, une extension qui ajoute les graphiques en camembert et en anneau à son outil de visualisation pour Datasette. Il les avait volontairement écartés de datasette-charts, avouant ne pas aimer ces formats. Le plugin lui sert surtout à tester la capacité d'ajouter de nouveaux types de graphiques. Des démos en direct dans Datasette Lite sont proposées pour le camembert, l'anneau, le sunburst et le rose.",
+  "tags": [
+   "dev",
+   "open-source"
+  ],
+  "importance": 2,
+  "source": "Simon Willison",
+  "lien_source": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+  "date_source": "2026-11-28T06:28:23+00:00",
+  "date_redac": "2026-11-28T23:44:51+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 678,
+   "sortie": 701
+  }
+ },
+ {
+  "id": "c1860f2b777aa0ce",
+  "slug": "comment-les-labos-d-ia-arbitrent-l-achat-de-donnees-d-entrainement-c1860f",
+  "titre": "Comment les labos d'IA arbitrent l'achat de données d'entraînement",
+  "resume": "Invité d'AI Engineer CODE, Gabe Greenberg, fondateur de G2i, décrypte avec swyx l'économie du marché des données d'entraînement. Un laboratoire de pointe peut payer plus cher des données qu'il garde en exclusivité, ou obtenir une remise sur des données qu'un autre labo pourra acheter aussi. La discussion porte également sur la manière dont de petites commandes pilotes se transforment ensuite en volumes plus importants.",
+  "tags": [
+   "business",
+   "dev"
+  ],
+  "importance": 3,
+  "source": "Latent Space",
+  "lien_source": "https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/",
+  "date_source": "2026-11-27T22:19:18+00:00",
+  "date_redac": "2026-11-28T23:44:55+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 646,
+   "sortie": 602
+  }
+ },
+ {
+  "id": "0dcd2b6aafdc0909",
+  "slug": "litellm-1-108-20-lts-correctifs-anthropic-et-facturation-des-flux-resp-0dcd2b",
+  "titre": "LiteLLM 1.108.20 LTS : correctifs Anthropic et facturation des flux Responses",
+  "resume": "LiteLLM publie la version 1.108.20 en canal LTS, avec 7 pull requests dont 3 correctifs et aucune action requise pour la mise à jour. Côté Anthropic, un message d'outil dont le tool_call_id n'était pas une chaîne atteignait le fournisseur au lieu de déclencher une erreur 400, régression apparue en 1.108.19. Côté Responses API, les flux annulés d'OpenAI et d'Azure ne facturaient rien ou une estimation au lieu de l'usage réel du fournisseur. Le tag lts pointe toujours vers la dernière LTS, et la vérification cosign est documentée pour les images litellm-database, litellm-non_root et docker.io/litellm/*.",
+  "tags": [
+   "open-source",
+   "dev",
+   "openai"
+  ],
+  "importance": 2,
+  "source": "LiteLLM (releases, préversions incluses)",
+  "lien_source": "https://github.com/BerriAI/litellm/releases/tag/v1.108.20",
+  "date_source": "2026-11-27T22:00:19+00:00",
+  "date_redac": "2026-11-28T23:44:58+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 841,
+   "sortie": 600
+  }
+ },
+ {
+  "id": "49f2b81824dc6fc1",
+  "slug": "openclaw-un-commit-de-test-sur-les-collisions-de-schema-49f2b8",
+  "titre": "OpenClaw : un commit de test sur les collisions de schéma",
+  "resume": "La publication OpenClaw référencée release-publish/1decc861a62c-1795804722 correspond à un commit de maintenance (chore) consacré aux tests. Elle renvoie à la pull request #206851, intitulée « colocate schema collision regression » : le test de régression sur les collisions de schéma y est co-localisé, c'est-à-dire regroupé avec le code concerné. Aucun autre détail fonctionnel n'accompagne cette publication.",
+  "tags": [
+   "openclaw",
+   "dev",
+   "open-source"
+  ],
+  "importance": 1,
+  "source": "OpenClaw (releases)",
+  "lien_source": "https://github.com/openclaw/openclaw/releases/tag/release-publish%2F1decc861a62c-1795804722",
+  "date_source": "2026-11-27T18:05:14+00:00",
+  "date_redac": "2026-11-28T23:45:02+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 616,
+   "sortie": 512
+  }
+ },
+ {
+  "id": "22f03273e39cca21",
+  "slug": "langflow-publie-la-preversion-nightly-v1-14-0-dev40-22f032",
+  "titre": "Langflow publie la préversion nightly v1.14.0.dev40",
+  "resume": "Langflow met en ligne la build nightly v1.14.0.dev40, publiée sur GitHub le 27 novembre 2026. Il s'agit d'une préversion de développement, estampillée dev40, et non d'une version stable : elle concerne celles et ceux qui suivent le projet au plus près et testent les changements avant leur publication officielle. Les notes de version se limitent à cette seule référence de build.",
+  "tags": [
+   "dev",
+   "open-source"
+  ],
+  "importance": 1,
+  "source": "Langflow (releases, préversions incluses)",
+  "lien_source": "https://github.com/langflow-ai/langflow/releases/tag/v1.14.0.dev40",
+  "date_source": "2026-11-27T17:06:59+00:00",
+  "date_redac": "2026-11-28T23:45:06+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 600,
+   "sortie": 699
+  }
+ },
+ {
+  "id": "3da8d9ffcab3dfd8",
+  "slug": "codex-la-preversion-0-174-0-alpha-9-publiee-sur-github-3da8d9",
+  "titre": "Codex : la préversion 0.174.0-alpha.9 publiée sur GitHub",
+  "resume": "OpenAI publie la version 0.174.0-alpha.9 de Codex, une préversion diffusée sur le dépôt GitHub du projet. L'extrait de publication ne détaille ni les changements ni les correctifs apportés : il s'agit uniquement d'une nouvelle itération alpha. Ces versions de test s'adressent aux utilisateurs qui suivent le rythme des publications du dépôt.",
+  "tags": [
+   "openai",
+   "dev"
+  ],
+  "importance": 1,
+  "source": "Codex (releases, préversions incluses)",
+  "lien_source": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.9",
+  "date_source": "2026-11-27T17:01:23+00:00",
+  "date_redac": "2026-11-28T23:45:10+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 602,
+   "sortie": 679
+  }
+ },
+ {
   "id": "a01c6e94e4190e43",
   "slug": "litellm-v1-110-4-images-docker-signees-et-scans-de-securite-en-ci-a01c6e",
   "titre": "LiteLLM v1.110.4 : images Docker signées et scans de sécurité en CI",

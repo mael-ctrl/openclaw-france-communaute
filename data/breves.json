@@ -1,5 +1,88 @@
 [
  {
+  "id": "47748a3d93b11cc9",
+  "slug": "claude-transforme-ses-artifacts-en-applications-de-bureau-pour-macos-e-47748a",
+  "titre": "Claude transforme ses artifacts en applications de bureau pour macOS et Windows",
+  "resume": "Anthropic permet désormais de transformer les « artifacts » de Claude en véritables applications de bureau pour macOS et Windows. La fonction est en cours de déploiement en bêta pour tous les utilisateurs du chatbot. L'idée : plutôt que de chercher un logiciel qui répond à ses besoins, on fabrique soi-même l'outil à partir de ce que le modèle a généré.",
+  "tags": [
+   "claude",
+   "dev"
+  ],
+  "importance": 3,
+  "source": "Journal du Geek",
+  "lien_source": "https://www.journaldugeek.com/2026/11/29/claude-vous-laisse-creer-vos-propres-applications-pour-mac-et-windows/",
+  "date_source": "2026-11-29T14:02:00+00:00",
+  "date_redac": "2026-11-29T14:27:18+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 671,
+   "sortie": 507
+  }
+ },
+ {
+  "id": "3c55fe0afae6f374",
+  "slug": "llama-cpp-webgpu-gere-l-echelle-de-poids-de-mul-mat-et-mul-mat-id-3c55fe",
+  "titre": "llama.cpp : WebGPU gère l'échelle de poids de MUL_MAT et MUL_MAT_ID",
+  "resume": "Le backend WebGPU de llama.cpp applique désormais l'échelle de poids des opérations MUL_MAT et MUL_MAT_ID, via un petit noyau épilogue, à la manière de Metal. Depuis #28898, ces opérations étaient rejetées par supports_op : les poids quantifiés (experts NVFP4, experts Q8_0 de Gemma 4) restaient en mémoire hôte et tournaient sur le CPU. Le noyau MUL_MAT_ID accumule aussi en f32 au lieu de f16.",
+  "tags": [
+   "open-source",
+   "dev",
+   "matériel"
+  ],
+  "importance": 2,
+  "source": "llama.cpp (releases, préversions incluses)",
+  "lien_source": "https://github.com/ggml-org/llama.cpp/releases/tag/b12845",
+  "date_source": "2026-11-29T13:34:31+00:00",
+  "date_redac": "2026-11-29T14:27:30+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 848,
+   "sortie": 922
+  }
+ },
+ {
+  "id": "462a3969009d7b99",
+  "slug": "le-televiseur-oled-65-pouces-philips-avec-ambilight-passe-a-1-119-462a39",
+  "titre": "Le téléviseur OLED 65 pouces Philips avec Ambilight passe à 1 119 €",
+  "resume": "Le Philips 65OLED801, un téléviseur 4K OLED de 65 pouces, embarque l'Ambilight, la technologie lumineuse qui permet à la marque de se démarquer de ses concurrents. Pour le Black Friday, ce modèle récent de 2026 est proposé à 1 119 euros au lieu de 1 899 euros par EasyLounge, soit 780 euros de moins.",
+  "tags": [
+   "matériel",
+   "business"
+  ],
+  "importance": 1,
+  "source": "Frandroid",
+  "lien_source": "https://www.frandroid.com/bons-plans/3202085_ce-tv-4k-oled-65-philips-avec-ambilight-est-780-euros-moins-cher-pour-le-black-friday",
+  "date_source": "2026-11-29T13:15:39+00:00",
+  "date_redac": "2026-11-29T14:27:33+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 695,
+   "sortie": 455
+  }
+ },
+ {
+  "id": "6c88dc07216cf6fc",
+  "slug": "firefox-consacre-un-quart-de-son-temps-de-dev-a-la-chasse-aux-failles-6c88dc",
+  "titre": "Firefox consacre un quart de son temps de dev à la chasse aux failles",
+  "resume": "Sept mois après que Mythos a déniché 271 failles dans Firefox, les modèles d'Anthropic et d'OpenAI continuent d'en déterrer par centaines. La chasse aux bugs mobilise désormais une part record du temps des développeurs du navigateur, soit un quart de leurs efforts. Le patron du projet s'en félicite.",
+  "tags": [
+   "sécurité",
+   "dev",
+   "openai",
+   "claude"
+  ],
+  "importance": 3,
+  "source": "01net",
+  "lien_source": "https://www.01net.com/actualites/firefox-consacre-un-quart-de-ses-efforts-aux-failles-sept-mois-apres-les-271-trouvees-par-mythos.html",
+  "date_source": "2026-11-29T13:06:51+00:00",
+  "date_redac": "2026-11-29T14:27:35+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 679,
+   "sortie": 383
+  }
+ },
+ {
   "id": "7a9e22c62ff1b0c6",
   "slug": "google-a-brevete-une-tele-ia-qui-diffuse-vos-propres-series-7a9e22",
   "titre": "Google a breveté une télé IA qui diffuse vos propres séries",

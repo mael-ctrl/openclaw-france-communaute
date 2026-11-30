@@ -1,0 +1,41 @@
+{
+ "slug": "rsa-2048-une-rumeur-sans-preuve-des-failles-bien-reelles-5224cf",
+ "titre": "RSA-2048 : une rumeur sans preuve, des failles bien réelles",
+ "chapo": "Une rumeur de craquage de RSA-2048 par un laboratoire d'IA a suffi à enflammer le milieu crypto, sans qu'aucune preuve ne soit publiée. Pendant ce temps, les failles réelles se comptent par centaines dans Firefox, et un piratage majeur tient à un seul compte GitHub.",
+ "html": "<h2 id=\"une-rumeur-aucune-preuve\">Une rumeur, aucune preuve</h2>\n<p>Le 29 novembre 2026, Elon Musk affirme avoir entendu dire « par quelques personnes » qu'un laboratoire d'IA aurait cassé RSA-2048. Il ne nomme aucun laboratoire et n'apporte aucune preuve à l'appui de cette affirmation. Voilà pour le socle factuel de l'histoire.</p>\n<p>En amont, une rumeur circulait déjà : un grand laboratoire d'IA aurait cassé RSA-2048, l'algorithme qui protège une bonne partie des échanges sur Internet. <strong>Aucune preuve n'a été publiée.</strong> C'est un point que les dépêches répètent, et il mérite d'être répété à son tour : une affirmation sans démonstration reste une affirmation.</p>\n<p>L'emballement n'est pas resté confiné aux fils de discussion. Il a conduit <strong>21 cryptographes de premier plan à se regrouper</strong> — signe que la rumeur, même sans preuve, a produit un effet concret sur une communauté qui a l'habitude de ne rien prendre pour argent comptant.</p>\n<h2 id=\"ce-que-rsa-2048-recouvre-vraiment\">Ce que RSA-2048 recouvre vraiment</h2>\n<p>RSA-2048 est un standard du chiffrement, utilisé notamment par <strong>les banques et les VPN</strong>. Autrement dit, la rumeur ne portait pas sur un objet exotique : elle touchait une brique que beaucoup d'acteurs utilisent au quotidien sans y penser.</p>\n<p>C'est précisément ce qui rend l'emballement compréhensible — et ce qui rend l'absence de preuve d'autant plus problématique. Dans les dépêches disponibles, rien n'étaye la thèse d'un craquage : pas de publication, pas de démonstration, pas de laboratoire identifié. Il n'y a donc pas lieu de conclure que RSA-2048 est tombé, ni de conclure qu'il ne le sera jamais. Il y a lieu de constater qu'à ce stade, <strong>la rumeur ne s'appuie sur rien de vérifiable</strong>.</p>\n<h2 id=\"les-failles-reelles-elles-ont-des-chiffr\">Les failles réelles, elles, ont des chiffres</h2>\n<p>Le contraste avec Firefox est frappant. Sept mois après que <strong>Mythos a déniché 271 failles</strong> dans le navigateur, les modèles d'Anthropic et d'OpenAI continuent d'en déterrer par centaines. La chasse aux bugs mobilise désormais <strong>un quart du temps des développeurs</strong> du navigateur, soit une part record de leurs efforts. Le patron du projet s'en félicite.</p>\n<p>Ici, pas de rumeur : un décompte, des modèles identifiés, une charge de travail mesurée et un responsable qui assume publiquement la stratégie. La différence n'est pas seulement méthodologique, elle est pratique — on sait qui a trouvé quoi, et on sait combien cela coûte en temps.</p>\n<p>Les deux histoires ne s'opposent pas et ne s'expliquent pas l'une l'autre. Elles montrent simplement que <strong>l'IA qui trouve des failles est une réalité documentée</strong>, tandis que l'IA qui casse un standard de chiffrement reste, en l'état des informations disponibles, une affirmation non étayée.</p>\n<h2 id=\"la-securite-tient-a-des-details-tres-pro\">La sécurité tient à des détails très prosaïques</h2>\n<p>Le reste de l'actualité cyber de la semaine va dans le même sens : les problèmes arrivent rarement par l'exploit spectaculaire. <strong>1Password a été piraté à partir du compte GitHub d'un seul employé.</strong> Un poste, un compte, et une brèche.</p>\n<p>Côté outils, Anthropic met en avant <strong>Claude Ship</strong>, qui confie à l'IA une partie de la validation du code avant sa mise en ligne. Côté réseau, le résolveur DNS gratuit <strong>Quad9 a préféré se retirer de France</strong> plutôt que d'obéir à un blocage judiciaire. Et du côté grand public, l'État de New York <strong>suspend pendant cinq ans</strong> la commercialisation des peluches, poupées et robots de fabricants qui y intègrent des chatbots IA, au motif que les garde-fous de ces produits laissent sérieusement à désirer. Les fabricants concernés devront se passer de ce marché.</p>\n<p>Trois registres différents — la chaîne de développement, l'infrastructure, le produit de consommation — et une même question : qui vérifie, et avec quoi.</p>\n<h2>Et maintenant ?</h2>\n<p>Une rumeur de craquage relayée sans preuve et une campagne de tests qui compte ses failles au centième près ne relèvent pas du même régime de parole. La première produit du bruit et mobilise 21 cryptographes ; la seconde produit des correctifs. Entre les deux, il y a une discipline : publier, démontrer, laisser vérifier. C'est ce qui distingue une annonce de sécurité d'une histoire racontée à la machine à café — et le semaine écoulée a fourni les deux exemples en même temps.</p>",
+ "pivot": "5224cfd4d4c00c10",
+ "tags": [
+  "sécurité",
+  "société",
+  "claude",
+  "openai"
+ ],
+ "sources": [
+  {
+   "nom": "Numerama",
+   "url": "https://www.numerama.com/cyberguerre/2387347-panique-autour-de-rsa-2048-elon-musk-relance-la-rumeur-dun-craquage-par-lia-que-rien-ne-confirme.html"
+  },
+  {
+   "nom": "Frandroid",
+   "url": "https://www.frandroid.com/culture-tech/securite-applications/3345921_une-ia-aurait-casse-le-chiffrement-rsa-2048-personne-na-encore-montre-la-moindre-preuve"
+  },
+  {
+   "nom": "Numerama",
+   "url": "https://www.numerama.com/cyberguerre/2386913-claude-ship-valide-le-code-a-la-place-de-vos-collegues-quad9-quitte-la-france-1password-se-fait-pirater-via-un-simple-compte-github-on-vous-raconte-la-semaine-cyberguerre.html"
+  },
+  {
+   "nom": "Journal du Geek",
+   "url": "https://www.journaldugeek.com/2026/11/29/new-york-ne-veut-plus-de-peluches-qui-carburent-a-lia/"
+  },
+  {
+   "nom": "01net",
+   "url": "https://www.01net.com/actualites/firefox-consacre-un-quart-de-ses-efforts-aux-failles-sept-mois-apres-les-271-trouvees-par-mythos.html"
+  }
+ ],
+ "date": "2026-11-30T10:27:53+00:00",
+ "gen": {
+  "modele": "deepseek-flash",
+  "entree": 1557,
+  "sortie": 2502
+ }
+}

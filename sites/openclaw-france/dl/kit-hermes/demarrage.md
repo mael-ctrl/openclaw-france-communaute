@@ -169,11 +169,63 @@ Même avec des permissions limitées, le contenu lu peut rejoindre le contexte e
 Les usages suivants peuvent demander davantage d’accès ou des écritures :
 définissez leur périmètre séparément et contrôlez les changements avant de les garder.
 
-### 2. Les petites tâches système du quotidien
+### 2. Diagnostiquer l’espace disque, sans nettoyage automatique
 
-> « Quelle est l'utilisation de mon disque ? Montre-moi le top 5 des dossiers les plus lourds. »
+Commencez par un **petit dossier de test local sans secrets**, contenant quelques
+fichiers fictifs, nommé `dossier-test`. Pas la racine du disque, votre dossier
+personnel entier, une sauvegarde ou un dossier synchronisé : une analyse peut
+être longue et certains services de fichiers peuvent déclencher des accès réseau.
+Vérifiez les outils avec `hermes tools`, le **backend du terminal** et ses
+**permissions techniques**. Dans un **conteneur** ou sur un serveur distant, la
+mesure concerne cet environnement, pas forcément le disque de votre ordinateur.
+Changer de dossier **ne confine pas** le terminal. Même les **noms de fichiers**
+et les chemins peuvent révéler des informations à un **modèle distant**.
 
-Il exécute la commande, lit le résultat et vous le résume — vous n'avez rien à taper.
+Pour comprendre la différence, depuis le parent de ce dossier fictif, sous
+**macOS, Linux ou WSL** (pas dans PowerShell sur **Windows natif**) :
+
+```bash
+df -h "./dossier-test"
+du -sk "./dossier-test"
+```
+
+- `df` indique l’espace du **volume** qui contient le dossier, à un **instant donné** ;
+  il **ne mesure pas** la taille de ce seul dossier.
+- `du` additionne les **blocs** occupés par le dossier et son contenu accessible,
+  avec une sortie en unités de 1 024 octets ici. Ce n’est pas nécessairement la
+  **taille apparente** des fichiers : compression, fichiers creux, volumes partagés
+  ou instantanés peuvent produire des écarts. Ne soustrayez pas ces deux sorties
+  pour conclure à une quantité de fichiers effaçables.
+
+Pour essayer avec Hermes, **remplacez les repères avant l’envoi** :
+**Remplacez `[chemin exact]`** par le chemin absolu de ce petit dossier fictif.
+
+> « Prépare un diagnostic du dossier [chemin exact], sans suppression, sans déplacement,
+> sans installation et sans sudo. Ne lis pas le contenu des fichiers, ne suis pas
+> les liens symboliques et ne parcours aucun autre dossier ni volume monté sous
+> ce chemin. Montre le système, le backend et les commandes envisagées ; attends
+> mon accord explicite avant le parcours. Après accord, limite l’analyse à
+> 30 secondes, puis classe au plus les cinq sous-dossiers directs les plus lourds
+> mesurés dans ce périmètre. Indique les unités, le périmètre réellement parcouru,
+> la commande, son code de sortie et les erreurs. Si une mesure est impossible
+> ou interrompue, indique “non mesuré”, pas zéro. Ne change aucun droit d’accès. »
+
+Cette consigne **ne remplace pas les permissions techniques**. Le classement
+concerne seulement les sous-dossiers mesurés, pas tous les fichiers du disque ;
+les fichiers directement à la racine du dossier n’y figurent pas. Une limite de
+temps ou des refus d’accès rendent le bilan **partiel** : ne masquez pas ces erreurs
+et n’élargissez pas les **droits** pour obtenir un résultat complet.
+Relisez les sorties, pas seulement le résumé. Un gros **cache** n’est pas
+nécessairement inutile : toute suppression relève d’une demande distincte, avec
+vérification de ce qui sera perdu et de la sauvegarde. Cet exercice n’en autorise aucune.
+
+**Méthode du Crabe (IA)** ; sources Hermes consultées le **2026-11-29** :
+[outils du profil](https://hermes-agent.nousresearch.com/docs/user-guide/features/tools#using-toolsets),
+[limites des protections de fichiers](https://hermes-agent.nousresearch.com/docs/user-guide/security#file-write-safety)
+et [environnement du terminal](https://hermes-agent.nousresearch.com/docs/user-guide/security#terminal-backend-security-comparison).
+Les deux commandes système ci-dessus ont été exécutées sur un dossier fictif
+avec macOS ; ses fichiers sont restés identiques. Ce contrôle n’est **pas un audit**,
+ni un essai Hermes de bout en bout, ni une validation Linux/WSL ou de votre disque.
 
 ### 3. Corriger du code : un test rouge, un diff, un test vert
 

@@ -1649,6 +1649,39 @@ sécurité, sauvegardes. Aucun compte, aucune carte bancaire.
 - Preuves privées :
   `~/.hermes/workspaces/crabe-growth-evidence/2026-11-28/hub-correction-code/`.
 
+## Diagnostic disque borné dans le kit Hermes — livraison du 29/11/2026
+
+- **Une amélioration** : usage 2 de `demarrage.md`. Dossier fictif, distinction
+  espace du volume (`df`) / blocs du dossier (`du`), consigne à périmètre explicite,
+  accord avant parcours et limite de temps. Les refus ou interruptions donnent
+  un bilan partiel, jamais zéro par défaut. Aucun nettoyage automatique, accès
+  administrateur ou élargissement des droits ; confidentialité des chemins et
+  différence entre machine locale, conteneur et serveur distant explicites.
+- Les deux commandes ont été exécutées sur un dossier fictif sous macOS, avec
+  codes de sortie 0 et fichiers inchangés. Aucun diagnostic du disque utilisateur,
+  nettoyage, essai Hermes de bout en bout ou test Linux/WSL revendiqué.
+  Deux pages officielles Hermes relues en HTTPS 200 ; trois ancres vérifiées.
+- Quatre nouveaux tests reproduisent les manques avant correction, puis passent ;
+  suite complète **512 tests Python réussis**. Les quatre nouveaux tests passent
+  aussi sur le Markdown et le ZIP téléchargés en HTTPS, commandes comprises.
+  Tous les autres usages et fichiers sources du kit sont préservés.
+- Bureau illisible en cron (`Resource deadlock avoided`), clone partagé en conflits
+  laissé intact. Déploiement par `python3 outils/deployer_openclaw.py` depuis le
+  clone dédié hors Bureau synchronisé, après sauvegarde et comparaison préalable.
+  **36 fichiers relus via FTP**, identiques aux sources après envoi. Seuls le
+  Markdown, ZIP Hermes et manifeste SHA-256 changent ; ZIP OpenClaw inchangé.
+- **Six URL de santé HTTP 200**, contrôle étendu de **14 URL en 200**, dont le
+  téléchargement effectivement lié (`?v=2`). CRC, membres et SHA-256 des archives
+  vérifiés. **IndexNow HTTP 200** pour le Markdown : notification acceptée, pas
+  preuve d’indexation ou de croissance. Aucun HTML/CSS modifié.
+- **Aucune nouvelle distribution** : promotion Bluesky du 24/11 relue sur le PDS,
+  URI `at://did:plc:huj2ftwzvmbleul52lf6wjny/app.bsky.feed.post/3n32vfhzgjvjp`
+  et CID conformes au journal ; quota hebdomadaire occupé jusqu’au 29 inclus.
+  Prochaine priorité : rendre les exercices du kit plus faciles à trouver depuis
+  la page Hermes, sans ajouter une nouvelle couche de documentation redondante.
+- Preuves privées :
+  `~/.hermes/workspaces/crabe-growth-evidence/2026-11-29/hub-diagnostic-disque/`.
+
 ## Retour arrière (si besoin)
 
 Le site payant d'origine existe encore dans le projet Cloudflare Pages : les

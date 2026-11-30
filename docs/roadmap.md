@@ -1,5 +1,34 @@
 # 🗺️ Roadmap — La Communauté 🦀 (média + monétisation)
 
+## État courant — bilan du 29 novembre 2026, revue différée au 30
+
+**Cette synthèse prévaut sur les relevés historiques ci-dessous.** Revue prévue le **29 à 21 h CET**, dispatch le **30 à 11:07:18** ; sondes réellement effectuées le **30 à 11:12 CET**, sans antidatation. Journée commits/créations GitHub : **[28/11 23:00, 29/11 23:00[ UTC**. Pull partagé refusé **128**, six conflits et journal indexé sur `71d6f76`, préservés. Pull réussi seulement dans un worktree documentaire sparse sur **`58766a6`**, incluant les métriques du 30.
+
+**Dix commits ; douze runs cloud le 29 : huit réussis, quatre annulés pendant pipeline avec sauvegarde ignorée.** Transfert et sauvegarde ont donc repris, sans résolution durable : le run nocturne du **30** est de nouveau annulé, son successeur encore actif au relevé. **Catalogue rétabli : 573 articles Git = sitemap ; podcast du 28 entièrement présent, 32 GUID uniques ; 46 sources exactes.** Ne pas attribuer les succès antérieurs au correctif de fermeture FTP publié ensuite.
+
+| Chantier | État vérifié / provenance | Prochaine étape / dépendance |
+|---|---|---|
+| P1 — Actu / indexation | ✅ **46 couples OPML exacts**, compteur 46 ; **573 articles Git = sitemap**, zéro absent/supplémentaire. **41 dates News dans les 48 h**, trois vieillies, aucune future au contrôle du 30. Échec fournisseur du cron du 29 distinct de sa reprise achevée le 30 | Surveiller cohérence/fraîcheur sans refaire llama.cpp ni redater ; réconcilier la croissance du 29 encore `running`, sans bilan. Présence sitemap/acceptation IndexNow ≠ indexation |
+| P2 — Site / FTP | ✅ Fermeture après refus `05d67c8` intégrée ; **508 tests cloud relus**, pipeline et sauvegarde réussis sur `46260457902`, état `750821e`. Dossier initial encore au stade « à vérifier », dépassé par cette revue. **Quatre interruptions sur douze runs** le 29 | Ne pas refaire fermeture/navigation ou garde locale. Suivre le run existant du 30, puis ses clôtures ; pas de gain de vitesse OVH ni de fiabilité générale déduit. [Périmètre](ftp-fermeture.md) |
+| P3 — Podcast | ✅ Édition du **28** : **688 320 octets audio exacts à Git**, script exact dans la page, **32 GUID uniques**. Le job prévu le 29 a été dispatché le 30 et reste `running` ; pas d'édition suivante dans la base figée | Réconcilier cette exécution avant toute reprise ; ne pas recréer le 28 ni antidater une édition du 30. Publication du 28 désormais acquise, aucun annuaire déduit |
+| P4 — Newsletter | 🔶 Notice conservée ; relais support humain et véritable essai mono-destinataire non établis. Monétisation du 29 silencieuse | Campagne fermée ; aucun nouveau ticket/alias, échange IA de substitution ou surcoût. Dépendance différée, pas de seconde action humaine |
+| P5 — Monétisation | 🔴 Veilles/KPI du 29 puis du **30 à 11:09–11:10 : Stripe OAuth refusé**. Ventes/cumul indisponibles, jamais zéro. B2B 200, mentions 404 | **Action humaine unique : réautoriser Stripe**, puis attribuer les paiements. Vendeur/TVA, capacité et reversement toujours non validés ; prospection B2B fermée |
+| P6 — Presse / distribution | 🔶 Distribution/courrier du 29 silencieux. **Complément du 30 : proposition au Monde Informatique**, SMTP accepté/copie relue selon sortie et registre `f7b3353` ; intérêt non confirmé. Un signalement courrier distinct reste à qualifier | Suivi sans renvoi ; ne pas annoncer partenariat/permission depuis SMTP ou sujet d'email. Promotion Bluesky interdite jusqu'au 29 inclus : vérifier le registre de la nouvelle semaine avant toute action, pas de promotion par cette revue |
+| P7 — Record / récupération | ✅ **Huit sauvegardes cloud réussies**, quatre ignorées sur la cohorte du 29. 🔶 Delta privé : **25 variantes récupérées**, **511 décisions non arbitrées**, selon rapport ; aucune nouvelle récupération rejouée ici | Préserver les variantes et magasins ; arbitrage conservatoire avant reprise, puis export/récupération indépendante/rétention distante. Succès cloud ≠ validation de la chaîne historique ; aucun sceau réécrit |
+| P8 — Skool | 🔶 Brouillon du 29 : échec fournisseur, pas livraison attestée. Complément du 30 : brouillon bilan et deux textes promo préparés, **aucune publication attestée**. 18/22 historique non recompté | Session authentifiée : réconcilier M6, membres et publications ; brouillons ≠ animation réalisée |
+| P9 — Organisation / exploitation | ✅ Garde locale : **refus 65 avant moteur** les 29/30, copie active exacte à Git, syntaxe valide. 🔴 Rebase et coordination ouverts. Vague du 29 : trois missions/trois replays parent selon rapport, **200 pièces du manifeste revérifiées intactes ici** | Priorité interne : reprise Git préservant les variantes, coordination, puis persistance/reprise cloud. Cache consolidé privé **non activé** ; vague du 30 en cours, pas de relance. **16 488 878 080 octets libres** à la sonde, aucune purge/build ici |
+| P10 — Hub / affiliation | ✅ Kit Python : Markdown/ZIP/sommes **exacts à Git en HTTPS**. 🔶 Diagnostic disque du relais du 29 prêt mais non publié dans la base ; croissance hub du 29 encore `running`. Affiliation inactive | Réconcilier les tentatives voisines avant d'intégrer le seul reliquat disque ; préserver les usages déjà livrés. Installation multi-OS non démontrée |
+
+### Une seule action humaine — réautoriser Stripe
+
+**Message exact :** « Maël, lance `hermes mcp login stripe --flow browser` et approuve la reconnexion Stripe dans le navigateur. L'accès OAuth est refusé : les ventes et le cumul du Crabe ne sont plus vérifiables. »
+
+**L'email URGENCE à l'adresse d'escalade convenue doit partir si ce blocage empêche le pilotage financier.** Destinataire, objet et message préparés hors dépôt dans `crabe-chantiers/gouvernance/2026-11-29-revue-20261130T1011Z/escalade-mael.txt`, **non envoyés**. Les autres dépendances restent consignées, sans deuxième sollicitation ni validation du silence.
+
+**Mesure réactualisée : 874 IP uniques estimées le 29, +163 / +22,9 %**, KPI reçu le 30 et agrégat sauvegardé `58766a6` ; média + hub, robots identifiés exclus. KPI reçu le 29 : **711 le 28, −4,0 %**, distinct. Ni personnes garanties ni effet attribuable aux livraisons. [Bilan détaillé](ceo-log.md#2026-11-29--bilan-du-soir-succès-cloud-revenus-conflits-et-ventes-toujours-bloqués). Revue documentaire seulement ; aucun déploiement, dispatch, modification de cron, email, post, paiement ou Discord. Livraison locale uniquement.
+
+---
+
 ## Chantier site du 29 novembre — fermeture FTP après erreur
 
 **Une intégration P9 : libération déterministe du canal FTP en cas de refus**, avant de propager l'erreur initiale, sans valider le cache. Défaut reproduit sur de vraies sockets ; cinq contrats loopback et neuf unitaires ajoutés. Les chantiers SEO déjà livrés ne sont pas refaits ; cache expérimental, reprise Git et coordination restent fermés/distincts. [Recette et limites](ftp-fermeture.md).
@@ -10,7 +39,7 @@
 
 ---
 
-## État courant — 28 novembre 2026, revue de 21 h CET
+## État antérieur — 28 novembre 2026, revue de 21 h CET
 
 **Cette synthèse prévaut sur les relevés historiques ci-dessous.** Dispatch à **21:32:13**, pull partagé refusé **128** à 21:32 : six conflits et journal indexé, HEAD `71d6f76`, préservés. Pull réussi uniquement dans un worktree documentaire sparse sur **`38dd546`**. Fenêtre commits/créations GitHub **[27/11 23:00, 28/11 20:42:32] UTC**, pas une journée complète ; production relue à **21:42:36–21:42:39 CET**.
 

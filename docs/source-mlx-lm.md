@@ -53,4 +53,43 @@ du journal est intact. Aucune donnée de recette reprise dans Git. Pièces
 privées : `crabe-chantiers/croissance/2026-11-29-haystack/` (le nom initial du
 chantier est conservé), `qualification-mlx-lm/`, `validation.json`, logs
 rouge/vert, suite et pipeline. Les contrôles locaux ne prouvent pas encore
-la publication ; sa vérification sera consignée séparément.
+la publication ; les observations distinctes de livraison suivent.
+
+## Livraison vérifiée le 30 novembre — clôture cloud distincte
+
+Commit de code **`b8100fa7eba4e20af61ff114380c9748f0e44211`**, poussé sur
+`main` ; les trois blobs ciblés ont été relus identiques via l'API GitHub.
+Après rebase sur les livraisons voisines (kit et podcast), les 29 contrats
+sources puis la suite complète de **513 tests** réussissent. Les nombres de
+recettes répétées ne s'additionnent pas.
+
+Le run antérieur `46399166622`, sur l'ancien catalogue, a été attendu jusqu'à
+sa réussite complète à 11:02:54 UTC avant toute écriture ciblée. Inventaire
+paginé des statuts actifs : seul `46400008938`, sur notre SHA et notre catalogue,
+reste actif au préflight. Aucun run annulé ou relancé en boucle par cette mission.
+
+Un premier préflight a refusé avant connexion SFTP sur détection d'un processus
+local de publication ; la sonde indépendante suivante n'a pas retrouvé ce
+processus. Refus conservé, garde inchangée, cause non établie. Nouveau préflight
+à 11:04:06 UTC : clé hôte épinglée vérifiée avant le secret, cibles sauvegardées,
+OPML exact au catalogue parent de 46 sources, SFTP et HTTPS identiques.
+
+Livraison SFTP ciblée des deux fichiers par `.part` et renommage, puis relecture
+exacte à 11:04:20 UTC. Seul le compteur de Transparence a changé ; ses autres
+chiffres et tous ses autres octets ont été préservés. Les règles racine,
+`veille/.htaccess` et le CORS Skool sont inchangés. La première lecture HTTPS
+renvoyait encore l'ancien OPML : échec conservé, **aucune seconde écriture**.
+
+À **11:05:10 UTC**, deux relectures appariées SFTP/HTTPS strictes vérifient :
+- `/veille/sources.opml` : HTTP 200 canonique, 5 915 octets, les 47 couples
+  nom-URL exacts ; SHA256
+  `30c61cbf046d09167a6e905be3d1f7125959d889b61ea47e54692ebe58911283`.
+- `/transparence/` : HTTP 200 canonique, compteur 47, 42 811 octets ; SHA256
+  `0197dfe3fb64d87bd219a7395369600b45d3d6dca9d537cb3957441f486e50f2`.
+
+Pièces privées : `livraison/`, `relecture-01/result.json`, `refusals.json`.
+La réussite ultérieure ne prouve pas la cause de la discordance initiale.
+À 11:05 UTC, le run `46400008938` a ses contrats réussis ; son pipeline est
+encore en cours et sa sauvegarde d'état en attente. Les deux cibles sont
+publiées, mais la clôture cloud globale n'est pas revendiquée. Aucune brève
+MLX LM publiée ni augmentation de trafic n'est déduite de ces observations.

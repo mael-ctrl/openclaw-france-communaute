@@ -1682,6 +1682,36 @@ sécurité, sauvegardes. Aucun compte, aucune carte bancaire.
 - Preuves privées :
   `~/.hermes/workspaces/crabe-growth-evidence/2026-11-29/hub-diagnostic-disque/`.
 
+## Exercices Hermes accessibles — mission du 30/11, livraison vérifiée le 01/12/2026
+
+- **Une amélioration** : accès depuis le haut de `/hermes/` à `#exercices`.
+  Trois choix renvoient au document existant `demarrage.md` : diagnostic disque
+  (usage 2), correction Python (3), recherche web (5), avec résultat à vérifier.
+  Numéros et format Markdown explicités, sans fausses ancres sur le fichier brut
+  ni duplication des recettes. Rappels des accès, coûts et données sans secrets.
+- Trois tests reproduisent les manques avant correction puis passent ; **101 tests
+  ciblés hub réussis**, ainsi que les trois nouveaux tests sur les réponses HTTPS.
+  **275 références HTML locales contrôlées, zéro erreur**. Chrome local puis public,
+  avec et sans JavaScript, aux largeurs **1440, 1024, 430, 390, 375, 360 et 320 px** :
+  accès clavier à la section puis au Markdown, styles et absence de débordement
+  vérifiés. Ce contrôle ne teste pas une installation ou un exercice avec Hermes.
+- Bureau inaccessible (`Resource deadlock avoided`) et clone partagé en conflits
+  préservés. Déploiement avec `python3 outils/deployer_openclaw.py` depuis le clone
+  dédié hors Bureau, après synchronisation, sauvegarde et comparaison de production.
+  **36 fichiers relus via FTP**, identiques aux sources ; seuls le HTML Hermes et
+  sa date dans le sitemap changent. Deux ZIP et manifeste SHA-256 inchangés octet
+  pour octet ; aucun script, recette, style ou moteur modifié.
+- Vérification finale le **01/12** : **six URL de santé HTTP 200**, contrôle élargi
+  de **15 URL en 200**, CRC et SHA-256 des ZIP conformes. **IndexNow HTTP 200** pour
+  `/hermes/` : notification acceptée, pas preuve d’indexation ou de croissance.
+  Date du sitemap ajustée au jour effectif de livraison, distinct du début de mission.
+- **Aucune distribution supplémentaire** : quota de la mission du 30/11 consommé
+  par la démarche LMI. Addendum du 01/12 relu : rebond confirmé, sans renvoi ni
+  promotion de rattrapage. Aucun post, contact ou formulaire ajouté par cette mission.
+  Prochaine priorité : vérifier le parcours de premier essai du kit OpenClaw.
+- Preuves privées :
+  `~/.hermes/workspaces/crabe-growth-evidence/2026-11-30/hub-exercices/`.
+
 ## Retour arrière (si besoin)
 
 Le site payant d'origine existe encore dans le projet Cloudflare Pages : les

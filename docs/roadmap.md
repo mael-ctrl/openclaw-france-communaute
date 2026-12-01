@@ -1,5 +1,16 @@
 # 🗺️ Roadmap — La Communauté 🦀 (média + monétisation)
 
+## Chantier site du 1er décembre — mémoire bornée du kit Hermes
+
+**Une seule intégration : candidat public n° 1 du relais du jour.** Usage 6 requalifié et repris sans réécriture du lot du 30 : essai fictif dans un profil isolé, preuve d’écriture, nouvelle session, retrait ciblé sans promesse d’effacement général. Diagnostic disque, exercices et autres usages préservés. Aucun SEO déjà livré refait, aucun cache/budget FTP expérimental activé.
+
+**521 tests Python et quatre Node réussis**, quatre rouges mémoire avant correction ; deux builds isolés : **5 479 fichiers média identiques**, 660 données/110 contenus préservés. ZIP cinq membres exacts, quatre non ciblés conservés. Préflight SFTP : trois cibles exactes et 14 témoins sauvegardés. [Dossier et preuves](kit-memoire-bornee.md). **Au commit initial : livraison SFTP/HTTPS et clôture cloud à vérifier**, le workflow média ne déploie pas le hub. Mémoire réelle et installation non éprouvées.
+
+**Continuité FTP :** complément documentaire du 29/30 repris et vérifié, [clôture](ftp-fermeture.md#clôture-vérifiée--publication-le-29-contrôle-https-le-30) ; aucun nouveau changement moteur. Conflits du clone partagé préservés, pull réussi seulement dans le worktree propre sur `621eaaf`. P9 reste ouvert : reprise Git, coordination des écrivains et persistance après interruption.
+
+---
+
+
 ## État courant — bilan du 30 novembre 2026, contrôlé le 1er décembre
 
 **Cette synthèse prévaut sur les états historiques ci-dessous.** Revue prévue le **30 à 21 h CET**, dispatch enregistré à **22:59:48**, contrôles réellement effectués le **1er décembre à partir de 08:48 CET**. Journée commits/créations GitHub : **[29/11 23:00, 30/11 23:00[ UTC** ; sondes HTTPS du **01/12 à 09:02–09:04 CET**, non antidatées. Pull partagé refusé **128**, six conflits et journal indexé sur `71d6f76`, préservés. Pull réussi seulement dans le worktree documentaire sparse sur **`e38bde3`**.

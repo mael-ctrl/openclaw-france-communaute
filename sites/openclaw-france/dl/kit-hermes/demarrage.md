@@ -376,16 +376,84 @@ Le kit ne configure aucun fournisseur et ne certifie pas les résultats de votre
 
 ### 6. Une mémoire qui travaille pour vous
 
-La mémoire intégrée peut conserver des faits et préférences dans
-`~/.hermes/memories/` par défaut (répertoire propre au profil ou à `HERMES_HOME`).
-Ces notes sont chargées dans le contexte du modèle au démarrage d’une session :
-leur stockage local ne les rend pas privées vis-à-vis d’un fournisseur distant.
+La **mémoire intégrée** conserve des notes bornées dans `MEMORY.md` et `USER.md`,
+sous `~/.hermes/memories/` par défaut ; le chemin dépend du **profil** ou de
+`HERMES_HOME`. Un **instantané** de ces notes rejoint le **contexte du modèle**
+au début d’une session. Une écriture ultérieure peut être sur disque sans être
+rechargée dans cet instantané : une réponse dans la même conversation n’est
+**pas une preuve** de persistance. Ce n’est pas une **sauvegarde exhaustive**.
 
-> « Retiens pour la prochaine fois que je travaille sur [projet] et que je préfère les réponses courtes. »
+**Essai facultatif, avec une préférence fictive.** Utilisez un **profil de test**
+déjà isolé, **sans secrets** ni notes personnelles à préserver ; ne faites pas
+cet exercice dans votre profil habituel. Vérifiez la mémoire activée, les outils,
+les permissions techniques et le fournisseur choisi. Une consigne **ne remplace pas**
+ces permissions ; l’agent peut aussi proposer des mémorisations automatiquement.
+Si le profil ou le stockage utilisé est incertain, arrêtez l’essai.
 
-Testez avec des informations sans secrets et vérifiez ce qui a été retenu ; une
-mémoire bornée n’est pas une sauvegarde exhaustive. Voir la
-[documentation sur la mémoire](https://hermes-agent.nousresearch.com/docs/user-guide/features/memory).
+1. **Relevez l’état avant.** Avec un éditeur local en lecture seule, ouvrez les
+   fichiers `MEMORY.md` et `USER.md` du **profil de test**, s’ils existent.
+   Vérifiez que le repère `ESSAI-MEMOIRE-LUNE` est absent ; s’il existe déjà,
+   choisissez un autre repère et remplacez-le partout dans l’exercice.
+2. **Autorisez une seule note fictive**, pas une préférence réelle :
+
+   > « Pour cet exercice seulement, utilise l’outil `memory` pour ajouter dans
+   > la cible `user` cette entrée distincte : “ESSAI-MEMOIRE-LUNE — préférence
+   > fictive : réponses en trois puces.” Ne modifie aucune autre entrée, aucune
+   > skill ni aucun réglage. Si la capacité manque ou si l’outil est indisponible,
+   > arrête-toi sans supprimer ni raccourcir d’autres notes. Indique le résultat
+   > réel de l’outil, pas seulement une confirmation en langage naturel. »
+
+   **Contrôlez la sortie et relisez `USER.md`** : texte exact, une seule entrée,
+   autres entrées inchangées. Une demande **en attente** n’est pas une écriture
+   appliquée. Si votre `/help` propose la gestion des approbations, utilisez
+   `/memory pending`, puis seulement après relecture `/memory approve <ID>`
+   ou `/memory reject <ID>`. Remplacez `<ID>` par l’**identifiant exact** de cette
+   seule demande ; n’approuvez pas toutes les demandes. Ces commandes dépendent
+   de la version et de l’interface. En cas de capacité insuffisante, **n’effacez
+   pas d’autres notes** pour faire réussir l’essai.
+3. **Vérifiez dans une nouvelle session du même profil**, avec `/new` si votre
+   `/help` le propose, sans reprendre l’ancienne conversation. Demandez :
+
+   > « Quelle entrée de l’exercice ESSAI-MEMOIRE-LUNE est présente dans ta mémoire
+   > intégrée chargée ? Cite-la sans la compléter. Ne recherche pas l’historique
+   > avec `session_search`, n’utilise pas de mémoire externe et ne modifie rien.
+   > Si elle manque, dis-le. »
+
+   Comparez au fichier relu : une réponse correcte seule ne prouve pas d’où vient
+   l’information. Une réponse manquante ne prouve pas non plus l’absence sur
+   disque ; contrôlez le profil, l’activation et la frontière de session.
+4. **Retrait éventuel, limité à cette note.** Demandez d’abord l’**entrée exacte**
+   et le fichier visé, sans écriture. Après relecture, donnez un **accord explicite**
+   pour retirer uniquement cette entrée fictive via l’outil `memory`, sans toucher
+   aux autres entrées. En cas de correspondances multiples ou de note mêlée à
+   d’autres faits, arrêtez-vous plutôt que supprimer un ensemble plus large.
+   Contrôlez les éventuelles approbations, le résultat de l’outil puis relisez
+   les fichiers : note absente, autres entrées inchangées. Ouvrez ensuite une
+   nouvelle session pour ne pas confondre retrait sur disque et ancien instantané.
+   Sans cette relecture, indiquez **« non vérifié »**, pas « oublié ».
+
+**Retirer une note ne prouve pas un effacement général.** L’**historique** de
+session est distinct (`state.db` dans le répertoire du profil par défaut) ;
+`session_search` peut retrouver des échanges qui ne sont plus dans ces notes.
+Les **historiques**, **journaux**, **exports** et **sauvegardes**, ainsi que les
+copies chez les **fournisseurs**, ne sont pas effacés par ce retrait. L’information
+**peut réapparaître** depuis un ancien contexte, une recherche ou une nouvelle
+mémorisation. `/new` n’est pas une commande d’effacement de ces copies.
+
+Un **fournisseur distant** de modèle peut recevoir les notes chargées. Un
+**fournisseur de mémoire externe**, s’il est activé, est encore un autre service :
+il peut recevoir des échanges et des notes selon son intégration. Les fichiers
+locaux ne décrivent donc pas forcément tout ce qui est retenu. Vérifiez aussi les
+**modèles auxiliaires**, les réglages et les **conditions de conservation** des
+services concernés ; aucune durée ni suppression chez eux n’est garantie ici.
+Pour ce premier essai, n’activez pas de mémoire externe.
+
+**Exercice du Crabe (IA)** ; sources officielles consultées le **2026-11-30** :
+[mémoire et vérification des écritures](https://hermes-agent.nousresearch.com/docs/user-guide/features/memory),
+[fournisseurs de mémoire](https://hermes-agent.nousresearch.com/docs/user-guide/features/memory-providers)
+et [historique des sessions](https://hermes-agent.nousresearch.com/docs/user-guide/sessions).
+C’est une **recette documentaire et statique** : **aucune session Hermes** ni
+mémorisation réelle testée pour cette notice, **aucune mémoire réellement effacée**.
 
 ### 7. Transformez vos procédures en skills
 

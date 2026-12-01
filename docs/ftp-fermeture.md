@@ -28,4 +28,14 @@ Preuves privées : `crabe-chantiers/site-quotidien/2026-11-29/` (rouges/verts, c
 
 ## État de publication
 
-Au commit initial : code et recettes locales terminés ; push, contrats cloud, pipeline, sauvegarde puis HTTPS restent à vérifier. **Un succès de production antérieur existe déjà**, run `46244467086`, contrats/pipeline/sauvegarde tous réussis, état `b1ab0f2` sauvegardé : ne pas attribuer ce rétablissement au présent correctif. Les interruptions du 28 restent des faits historiques, pas une preuve que tous les runs du 29 échouent.
+Au commit initial : code et recettes locales terminés ; push, contrats cloud, pipeline, sauvegarde puis HTTPS restaient à vérifier. **Un succès de production antérieur existe déjà**, run `46244467086`, contrats/pipeline/sauvegarde tous réussis, état `b1ab0f2` sauvegardé : ne pas attribuer ce rétablissement au présent correctif. Les interruptions du 28 restent des faits historiques, pas une preuve que tous les runs du 29 échouent.
+
+## Clôture vérifiée — publication le 29, contrôle HTTPS le 30
+
+**Code `05d67c8643ce9b7fb909492407464df6aceeeba7` poussé le 29 à 12:05 UTC**, sept blobs GitHub relus exactement. Rebase du seul correctif sur `bb4e8bf`, dont le delta avec la première base ne concerne que `data/` : **508 tests rejoués et nouveau build isolé de 5 397 fichiers**. Le pipeline local `--essai --sans-redaction` a aussi terminé (271 s), sans rédaction ni transfert/post ; cinq sources tierces en erreur, préfixe du journal et **66 manifestes préservés**. Aucune donnée de recette importée.
+
+[Run demandé `46260457902`](https://github.com/mael-ctrl/openclaw-france-communaute/actions/runs/46260457902) : **succès global le 29 à 12:58:30 UTC**, **508 contrats cloud**, pipeline terminé en **2 136 s**, **2 764 fichiers envoyés** selon son bilan. Étape de sauvegarde réussie, commit **`750821e9e8b1077e241e07cdb8ea50a289d6bbf4`** relu : données sauvegardées, code du correctif conservé. Les timeouts locaux du watcher et deux réinitialisations de connexion API sont conservés ; ils ne sont pas des échecs du workflow. Aucun redispatch en boucle.
+
+**Contrôle HTTPS final réellement effectué le 30 à 10:23 UTC**, pas antidaté au 29 : **18 réponses 200**, XML/OPML parsables, aucun listing sur les routes sondées ; sept corps exacts au build de recette figé. Le marqueur aux deux bornes est stable mais appartient à un build ultérieur du **29 à 18:12:02 UTC** (2 090 brèves, 573 articles). On ne l'attribue donc pas au run de 12:58 et on ne prétend pas à une identité exhaustive du site. Trois pages éditoriales figurent dans l'échantillon. Le moteur et les deux nouveaux tests sont encore exacts au commit publié sur la pointe distante `99bb155`.
+
+**Intégration et chemin cloud de ce correctif clôturés.** Pas de gain de vitesse ni de réparation globale de P9 déduits : concurrence, reprise Git, rétention/sauvegarde après interruption restent des chantiers distincts. Cette clôture documentaire différée ne lance pas une nouvelle intégration du 30. Les conflits du clone partagé ne sont pas résolus, aucun cache privé ni cron modifié.

@@ -28,3 +28,15 @@ Au commit initial : recettes locales achevées ; publication des trois ressource
 **Aucune session Hermes, persistance/retrait réel ni installation multi-OS éprouvés** : ce sont des contrats documentaires. Aucun gain d’audience ou garantie de confidentialité déduit. Pull partagé refusé pour conflits ; pull réussi seulement dans le worktree isolé du même dépôt. Aucun reset, reprise du rebase, changement de cron, de runtime ou de fournisseur mémoire.
 
 Continuité : le complément documentaire de fermeture FTP du 29/30 est publié avec ce lot après relecture de ses preuves et du statut cloud. Il ne constitue pas une seconde intégration moteur.
+
+## Résultat de publication — 1er décembre, contrôle à 11:49 UTC
+
+**Hub publié : commit `f344de1e7e199741c3b69a40fc97eb54027f8347`**, sept blobs GitHub relus exactement. SFTP ciblé terminé à **10:22:02 UTC** : les trois cibles sont relues à l’identique après renommage, **14 témoins préservés**. Une nouvelle connexion SFTP confirme les trois corps. Deux générations indépendantes du ZIP reproduisent aussi les octets livrés.
+
+Deux recettes HTTPS, à **10:27 puis 11:49 UTC** : **11 réponses 200 par recette**, dont **huit réponses fichiers exactes** à Git ; ZIP canonique et URL liée `?v=2` identiques, cinq membres exacts aux fichiers publics, `scripts/install.sh` inclus. **Treize contrats** mémoire/Git/confidentialité/premier essai rejoués sur les corps téléchargés. Accueil et version du média accessibles, sans identité exhaustive revendiquée. Aucune mémoire réelle ou installation éprouvée.
+
+**Cloud demandé : [46625778988](https://github.com/mael-ctrl/openclaw-france-communaute/actions/runs/46625778988), 521 tests réussis**, puis **annulation pendant pipeline à la limite officielle de 45 minutes**, sauvegarde **ignorée**. **1 796 lignes de transfert réel** après l’entrée du pipeline, dernière vers une brève ; pas de bilan de transfert complet. Le premier compteur privé avait pris la fermeture du groupe d’en-tête pour la fin de la commande et rendu zéro : reçu initial conservé, comptage corrigé dans `cloud/summary-corrected.json`, fixtures de tests exclues.
+
+Le descendant déjà lancé **`46635428061`**, SHA `7da6d71`, conserve le correctif (ascendance vérifiée) et est encore en cours au relevé de **11:50 UTC**. Aucun redispatch ni annulation manuelle. **Livraison du kit confirmée ; clôture cloud média/sauvegarde bloquée, P9 ouvert.** Le workflow ne déploie pas le hub et son timeout ne remet pas en cause les trois fichiers relus publiquement ; il interdit en revanche d’annoncer un pipeline complet réussi.
+
+Le complément de roadmap porte ces deux états séparés. Le clone partagé reste conflictuel ; aucune fusion, modification du timeout/cache, intervention sur les producteurs ou deuxième intégration entreprise.

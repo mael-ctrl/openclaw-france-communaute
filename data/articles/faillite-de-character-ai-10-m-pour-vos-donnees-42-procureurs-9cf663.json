@@ -1,0 +1,41 @@
+{
+ "slug": "faillite-de-character-ai-10-m-pour-vos-donnees-42-procureurs-9cf663",
+ "titre": "Faillite de Character.AI : 10 M$ pour vos données, 42 procureurs en travers",
+ "chapo": "Character.AI, longtemps valorisée plus d'un milliard de dollars, est en faillite et s'apprête à céder ses données utilisateurs pour 10 millions de dollars. Quarante-deux procureurs généraux d'État tentent de bloquer la vente, pendant qu'Amazon publie son premier modèle open-weight et qu'OpenAI appelle à encadrer la course à la superintelligence.",
+ "html": "<h2 id=\"un-corpus-humain-mis-en-solde\">Un corpus humain mis en solde</h2>\n<p>Character.AI fait partie des noms les plus cités de la vague des chatbots grand public, avec une valorisation qui a dépassé le milliard de dollars. L'entreprise est aujourd'hui en faillite, et la manière dont elle compte solder ses données utilisateurs déclenche une bataille judiciaire : elles seraient cédées pour <strong>10 millions de dollars</strong> à un acheteur anonyme.</p>\n<p>Quarante-deux procureurs généraux d'État tentent de bloquer l'opération. Leur argument tient en une phrase : l'acheteur ne serait aucunement tenu de respecter la politique de confidentialité du chatbot. Rien dans le montage ne garantit donc que les conversations accumulées par les utilisateurs restent soumises aux règles qu'ils ont acceptées au moment de s'inscrire.</p>\n<p>Ce qui se joue dépasse le cas d'espèce. Les données conversationnelles produites par des millions de personnes deviennent un actif comme un autre dans une procédure collective — un actif qu'on évalue, qu'on emballe et qu'on revend, sans que les intéressés aient leur mot à dire sur la destination.</p>\n<h2 id=\"rsa-2048-trois-jours-de-rumeur-zero-preu\">RSA 2048 : trois jours de rumeur, zéro preuve</h2>\n<p>Pendant plusieurs jours, une bonne partie du milieu IA a vécu au rythme d'une hypothèse : un modèle interne d'<strong>Anthropic</strong> aurait cassé le RSA 2048, standard de chiffrement essentiel aux plateformes internet, aux infrastructures financières et à la cryptomonnaie. Selon <em>The Verge</em>, des commentateurs de premier plan ont évoqué la fin du chiffrement tel qu'on le connaît. Numerama précise qu'aucune preuve n'a été publiée à l'appui de cette affirmation.</p>\n<p>L'emballement a eu deux effets mesurables : Elon Musk a relayé la rumeur, que rien ne confirme, et 21 cryptographes de premier plan se sont regroupés. Anthropic a depuis publié ses recherches sur le sujet.</p>\n<p>La séquence dit quelque chose du fonctionnement du débat public sur l'IA : une capacité supposée, jamais documentée, peut suffire à faire anticiper un effondrement de la confidentialité mondiale en quelques heures. Entre-temps, les modèles continuent d'être entraînés, déployés et utilisés sur des données qui, elles, sont bien réelles.</p>\n<h2 id=\"amazon-ergo-et-l-argument-de-la-provenan\">Amazon Ergo et l'argument de la provenance</h2>\n<p>Amazon publie <strong>Ergo</strong>, son premier modèle open-weight. Développé en interne par AWS, il est présenté comme un modèle américain, et non chinois — la provenance géographique est devenue un argument commercial à part entière.</p>\n<p>L'objectif affiché est ailleurs : protéger les entreprises qui ne veulent pas partager leurs prompts et leurs données avec les créateurs de modèles propriétaires. C'est une demande ancienne des directions techniques, qui voient dans chaque appel d'API une fuite potentielle de leur savoir-faire interne.</p>\n<p>Un modèle open-weight ne règle pas tout — il déplace la question de la confiance du fournisseur de modèle vers celui qui l'héberge et l'exploite. Mais le signal est clair : les hyperscalers considèrent désormais l'ouverture des poids comme un levier pour convaincre les grands comptes, pas comme une concession idéologique.</p>\n<h2 id=\"openai-veut-des-regles-communes-avant-d-\">OpenAI veut des règles communes avant d'aller plus loin</h2>\n<p>Dans un texte signé par <strong>Sam Altman</strong> et <strong>Greg Brockman</strong>, OpenAI propose des règles communes pour limiter l'avance que les IA pourraient prendre sur les humains. L'entreprise, qui a mis en pause l'entraînement de ses modèles les plus puissants en septembre, appelle les autres laboratoires à adopter les mêmes règles.</p>\n<p>Le geste est intéressant parce qu'il est collectif dans son intention et unilatéral dans son application : un laboratoire propose un cadre, sans mécanisme de contrainte associé. Rien n'indique, à la lecture des dépêches, qu'un autre acteur se soit engagé à suivre.</p>\n<p>Reste le déplacement du discours. La question posée n'est plus « quand atteindra-t-on la superintelligence ? » mais « comment s'assurer qu'on garde la main si on l'atteint ? » — ce qui, formulé par les principaux concernés, constitue en soi un constat sur l'état de leurs propres systèmes.</p>\n<h2>Et maintenant ?</h2>\n<p>Les quatre dépêches de la semaine tournent autour d'une même question, sans qu'aucune ne la pose frontalement : qui détient les clés ? Celles d'un corpus conversationnel revendu aux enchères, celles d'un algorithme de chiffrement dont on annonce la chute sans preuve, celles d'un modèle dont on refuse de partager les poids, celles d'un système dont on cherche à borner l'avance. À chaque fois, la réponse se construit loin des utilisateurs concernés.</p>",
+ "pivot": "9cf6631d807abbfd",
+ "tags": [
+  "sécurité",
+  "business",
+  "open-source",
+  "openai"
+ ],
+ "sources": [
+  {
+   "nom": "TechCrunch IA",
+   "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
+  },
+  {
+   "nom": "The Verge IA",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped"
+  },
+  {
+   "nom": "TechCrunch IA",
+   "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+  },
+  {
+   "nom": "Numerama",
+   "url": "https://www.numerama.com/tech/2388633-openai-prefererait-ne-jamais-creer-de-superintelligence-plutot-que-de-perdre-le-controle-et-veut-brider-ses-ia-avec-un-qi.html"
+  },
+  {
+   "nom": "Numerama",
+   "url": "https://www.numerama.com/cyberguerre/2387347-panique-autour-de-rsa-2048-elon-musk-relance-la-rumeur-dun-craquage-par-lia-que-rien-ne-confirme.html"
+  }
+ ],
+ "date": "2026-12-01T21:44:17+00:00",
+ "gen": {
+  "modele": "deepseek-flash",
+  "entree": 1532,
+  "sortie": 3363
+ }
+}

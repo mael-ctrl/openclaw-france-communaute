@@ -1,5 +1,130 @@
 [
  {
+  "id": "db705f6b2514cf36",
+  "slug": "spacex-veut-envoyer-19-milliards-de-dollars-de-puces-dans-l-espace-cha-db705f",
+  "titre": "SpaceX veut envoyer 19 milliards de dollars de puces dans l'espace chaque année",
+  "resume": "SpaceX prévoit de lancer chaque année pour 19 milliards de dollars de puces dans l'espace, selon TechCrunch. Le chiffre accompagne la présentation, par SpaceX et Nvidia, de la configuration des puces destinées à Starmind, la future constellation d'Elon Musk. Nvidia est donc associé à ce projet de calcul embarqué en orbite.",
+  "tags": [
+   "matériel",
+   "business"
+  ],
+  "importance": 3,
+  "source": "TechCrunch IA",
+  "lien_source": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+  "date_source": "2026-12-01T21:31:12+00:00",
+  "date_redac": "2026-12-01T21:43:11+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 619,
+   "sortie": 539
+  }
+ },
+ {
+  "id": "9cf6631d807abbfd",
+  "slug": "character-ai-en-faillite-veut-vendre-ses-donnees-utilisateurs-pour-10--9cf663",
+  "titre": "Character.AI en faillite veut vendre ses données utilisateurs pour 10 M$",
+  "resume": "Character.AI, autrefois valorisée plus d'un milliard de dollars, est en faillite et s'apprête à céder ses données utilisateurs pour 10 millions de dollars à un acheteur anonyme. Quarante-deux procureurs généraux d'État tentent de bloquer l'opération : selon eux, l'acheteur ne serait aucunement tenu de respecter la politique de confidentialité du chatbot.",
+  "tags": [
+   "société",
+   "sécurité",
+   "business"
+  ],
+  "importance": 4,
+  "source": "TechCrunch IA",
+  "lien_source": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+  "date_source": "2026-12-01T21:21:29+00:00",
+  "date_redac": "2026-12-01T21:43:14+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 656,
+   "sortie": 410
+  }
+ },
+ {
+  "id": "2e71a9bfa159bc44",
+  "slug": "llama-cpp-b12905-les-strides-de-destination-corriges-dans-le-noyau-cud-2e71a9",
+  "titre": "llama.cpp b12905 : les strides de destination corrigés dans le noyau CUDA unary",
+  "resume": "La build b12905 de llama.cpp corrige le noyau CUDA unary_op_kernel_strided : dst est indexé via ses strides d'octets (dst->nb[0..3]) et le chemin strided est emprunté dès que src0 ou dst n'est pas contigu. But : éviter que les opérations unary inplace sur des vues strided n'écrasent le padding. Les attestations de compilation (macOS, Linux, CUDA, ROCm, Vulkan, SYCL) accompagnent la release.",
+  "tags": [
+   "open-source",
+   "dev",
+   "matériel"
+  ],
+  "importance": 1,
+  "source": "llama.cpp (releases, préversions incluses)",
+  "lien_source": "https://github.com/ggml-org/llama.cpp/releases/tag/b12905",
+  "date_source": "2026-12-01T21:18:43+00:00",
+  "date_redac": "2026-12-01T21:43:27+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 911,
+   "sortie": 1168
+  }
+ },
+ {
+  "id": "e6fdd2125252f575",
+  "slug": "rsa-2048-casse-la-rumeur-qui-a-agite-l-ia-avant-les-recherches-d-anthr-e6fdd2",
+  "titre": "RSA 2048 cassé ? La rumeur qui a agité l'IA avant les recherches d'Anthropic",
+  "resume": "Pendant plusieurs jours, le monde de l'IA a spéculé sur un modèle interne d'Anthropic qui aurait cassé le RSA 2048, un standard de chiffrement essentiel aux plateformes internet, aux infrastructures financières et à la cryptomonnaie. Des commentateurs de premier plan ont évoqué la fin du chiffrement tel qu'on le connaît. Anthropic a depuis publié ses recherches sur le sujet.",
+  "tags": [
+   "sécurité",
+   "recherche",
+   "société"
+  ],
+  "importance": 4,
+  "source": "The Verge IA",
+  "lien_source": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+  "date_source": "2026-12-01T21:07:43+00:00",
+  "date_redac": "2026-12-01T21:43:31+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 672,
+   "sortie": 577
+  }
+ },
+ {
+  "id": "50d435e97497ca67",
+  "slug": "langgraph-cli-0-4-45-drapeaux-create-only-acceptes-a-la-mise-a-jour-d--50d435",
+  "titre": "LangGraph CLI 0.4.45 : drapeaux create-only acceptés à la mise à jour d'un Agent Server",
+  "resume": "La CLI de LangGraph passe en version 0.4.45. La publication ajoute un comportement plus tolérant : les drapeaux « create-only » sont désormais acceptés lorsqu'ils restent inchangés au moment de mettre à jour un Agent Server. Pour les développeurs qui pilotent le déploiement de leurs agents en ligne de commande, c'est un paramètre de moins à surveiller dans leurs scripts.",
+  "tags": [
+   "agents",
+   "dev",
+   "open-source"
+  ],
+  "importance": 2,
+  "source": "LangGraph (releases, préversions incluses)",
+  "lien_source": "https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.4.45",
+  "date_source": "2026-12-01T20:56:52+00:00",
+  "date_redac": "2026-12-01T21:43:39+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 639,
+   "sortie": 1265
+  }
+ },
+ {
+  "id": "a27b8bf826266e89",
+  "slug": "android-drop-de-decembre-partage-par-contact-et-gemini-dans-android-au-a27b8b",
+  "titre": "Android Drop de décembre : partage par contact et Gemini dans Android Auto",
+  "resume": "Le Drop Android de décembre ne se limite plus aux Pixel : le partage par simple contact arrive chez Xiaomi, Oppo et Motorola. Côté logiciel, Gemini prend la main sur les e-mails dans Android Auto, et un espace famille fait son apparition dans les réglages. Sept nouveautés au total, dont l'ouverture à des fabricants tiers marque un changement d'ampleur pour l'écosystème Android.",
+  "tags": [
+   "gemini",
+   "matériel",
+   "société"
+  ],
+  "importance": 2,
+  "source": "Frandroid",
+  "lien_source": "https://www.frandroid.com/android/3349379_android-drop-de-decembre-7-nouveautes-pas-seulement-pour-les-pixel",
+  "date_source": "2026-12-01T20:55:03+00:00",
+  "date_redac": "2026-12-01T21:43:43+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 662,
+   "sortie": 309
+  }
+ },
+ {
   "id": "4ba45b78d69ba700",
   "slug": "transformers-v5-25-0-accueille-ergo-d-amazon-et-kolibri-1-1-d-aleph-al-4ba45b",
   "titre": "Transformers v5.25.0 accueille Ergo d'Amazon et Kolibri 1.1 d'Aleph Alpha",

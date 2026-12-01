@@ -50,5 +50,31 @@ Les 68 fichiers de preuves/publications contrôlés sont inchangés et le préfi
 du journal est intact. Aucune donnée de recette reprise dans Git. Pièces
 privées : `crabe-chantiers/croissance/2026-11-30-docling/`, qualification,
 validation, logs rouge/vert, suite et pipeline. Ces contrôles locaux ne
-prouvent pas encore la publication ; les observations de livraison sont
-consignées séparément après les relectures distantes.
+prouvent pas à eux seuls la publication ; les observations de livraison
+suivent séparément.
+
+## Livraison du 1er décembre — publication ciblée vérifiée
+
+Commit de code `574ba6b9e619a466953518efc0cc4c6df14edea9`, après rebase sur
+`a49a86e5145f1cb6fcd6a6af7fbc37a34121dbe3` : **30 contrats sources rejoués
+avec succès**. Les recettes répétées ne s'additionnent pas. Push non forcé
+sur `main` et dispatch du run `46604962057` effectués.
+
+À 08:13:50 UTC, préflight SFTP : clé hôte épinglée avant le secret, sauvegarde
+des deux cibles, ancien OPML exact au catalogue parent de 47 sources, égalité
+HTTPS/SFTP. Inventaire paginé des runs actifs : seul le run sur notre SHA
+reste actif, aucun ancien catalogue en attente observé ; aucun pipeline local
+de publication détecté. Ce contrôle n'est pas un verrou transactionnel.
+
+À **08:14:16 UTC**, livraison ciblée par fichiers temporaires et renommage,
+relecture SFTP exacte puis **deux relectures HTTPS canoniques identiques** :
+- `/veille/sources.opml` : 6 059 octets, les 48 couples nom-URL exacts,
+  SHA256 `2f9ef29023dbd7c873e8d053e7b3eda0eefd7657e78872038c3ae7af6237e469`.
+- `/transparence/` : 42 745 octets, compteur 48,
+  SHA256 `446a24e36ec869bc3096050bf419cb3654834641cf344e45dec0766624b29969`.
+
+Seul le compteur de Transparence a changé : ses autres octets et statistiques
+servies sont préservés. Règles racine, `veille/.htaccess` et CORS Skool inchangés.
+Pièces privées : `livraison/preflight.json`, `sftp-result.json`, `https-result.json`
+et corps avant/après. Le cloud est encore en cours à ce relevé ; sa clôture et
+sa sauvegarde d'état ne sont pas déduites de cette publication ciblée.

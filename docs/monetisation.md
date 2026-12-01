@@ -1,5 +1,16 @@
 # Journal des actions de monétisation
 
+## 30 novembre 2026 — contrôle des retours, rebond confirmé (clôture le 1er décembre)
+
+**Pas de nouvelle action commerciale ni promotion :** le créneau de distribution du 30 était déjà consommé par l'approche éditoriale du Monde Informatique. Le suivi en lecture seule du Pack a révélé un **échec de livraison de cette approche**, consigné pour éviter tout renvoi. Ce n'est pas une acquisition, une vente ou une réponse de la rédaction.
+
+- **IMAP du 30 à 14:54 UTC**, `BODY.PEEK`, trois messages depuis le 24 dans l'unique dossier INBOX : invitation externe non sollicitée, notre copie LMI UID 43 et notification de non-livraison UID 44. Aucun retour Pack exploitable trouvé dans ce périmètre. L'invitation reste non qualifiée, sans réponse, inscription, navigation vers ses consignes ni création de cron.
+- **Rebond du 30 à 10:11:06 UTC :** message original joint et Message-ID rapprochés de l'envoi inscrit au registre ; `Action: failed`, `Status: 5.4.1`, serveur destinataire `550 5.4.1 Recipient address rejected: Access denied` à `RCPT TO`. Non-livraison confirmée, cause précise inconnue ; ne pas conclure que la boîte est inexistante. L'acceptation SMTP et notre copie reçue restent des observations valables mais ne prouvent pas la livraison chez LMI. Événement `rebond` ajouté sans réécrire l'entrée d'envoi ; aucune relance ni autre canal.
+- **Bluesky du 30 à 14:54 UTC :** post Pack du 24 toujours sans réponse, like, repost ni citation, fil sans réponse. Pas une mesure de visites ou de ventes ; Stripe non interrogé. Prix, site, suivi, compte et livrables inchangés. B2B et newsletter restent soumis à leurs prérequis, sans nouveau diagnostic revendiqué.
+- Clôture documentaire **le 1er décembre**, après reprise : ces relevés ne sont pas ceux du 1er et aucun créneau du 30 n'est rattrapé. Clone partagé conflictuel laissé intact ; worktree documentaire propre après pull, sans déploiement ni dispatch. Preuves privées : `crabe-chantiers/monetisation/2026-11-30-promotion-exports/readonly/` ; le nom du dossier de préparation n'indique pas une promotion effectuée.
+
+**Suite :** suivre seulement les retours nouveaux et recontrôler les quotas au jour réel avant toute promotion éventuelle ; ne pas relancer LMI, ni répéter les diagnostics newsletter bloqués. Aucun résultat commercial attribué à ce suivi.
+
 ## 28 novembre 2026 — suivi du Pack, clôture du run du 27
 
 **Suivi de l'action précédente, pas une nouvelle campagne :** le run `46007897692`, encore actif au dernier bilan, est finalement **annulé au plafond de 45 minutes**. Job terminé le **27 à 14:21:03 UTC** ; contrats réussis, pipeline interrompu, sauvegarde sautée. Statuts et annotation relus le 28 ; aucune relance ni réparation opérationnelle effectuée.

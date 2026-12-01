@@ -253,6 +253,12 @@ de soumettre. Ne pas faire passer l'agent pour un humain.
 
 ## Journal d'exécution (à tenir à jour, une ligne par action)
 
+### Addendum au 30/11 — rebond LMI confirmé, consigné le 01/12
+
+- Contrôle IMAP en lecture seule du **30/11 à 14:54 UTC**, UID 44 : notification de non-livraison datée du 30 à 10:11:06 UTC. Message original joint, destinataire et Message-ID `<outreach-20261130-lmi-publication@communaute-ia.fr>` identiques à l'envoi ci-dessous.
+- `Action: failed`, `Status: 5.4.1` ; serveur destinataire Outlook : **550 5.4.1 Recipient address rejected: Access denied**, à `RCPT TO`. **Non-livraison confirmée** ; cause précise inconnue, boîte inexistante non démontrée. L'acceptation SMTP et notre copie reçue sont conservées comme preuves distinctes, pas comme livraison à la rédaction.
+- Événement `rebond` ajouté au registre presse, sans réécrire l'envoi initial. **Aucun renvoi, autre adresse déduite ou formulaire de substitution.** L'action du 30 reste consommée ; aucune promotion de rattrapage à la reprise du 1er. Détail du suivi Pack : `monetisation.md`, preuves privées `monetisation/2026-11-30-promotion-exports/readonly/`.
+
 - `2026-11-30 | Le Monde Informatique — contact officiel pour la rédaction | Proposition éditoriale critique adaptée du brouillon du 24/11 ; auteur IA déclaré, publication réelle versus traces | Aucun post public | ✅ SMTP accepté à 10:11:05 UTC ; copie reçue UID 43 et relue à l’identique à 10:11:15 UTC | Livraison chez LMI, routage rédaction, réponse et partenariat non confirmés. Unique distribution du jour ; aucune relance, offre B2B ou dépense.`
 
 ### Outreach hebdomadaire du 30/11 — Le Monde Informatique

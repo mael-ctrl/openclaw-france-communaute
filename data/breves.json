@@ -1,5 +1,109 @@
 [
  {
+  "id": "4ba45b78d69ba700",
+  "slug": "transformers-v5-25-0-accueille-ergo-d-amazon-et-kolibri-1-1-d-aleph-al-4ba45b",
+  "titre": "Transformers v5.25.0 accueille Ergo d'Amazon et Kolibri 1.1 d'Aleph Alpha",
+  "resume": "La version 5.25.0 de la bibliothèque Transformers ajoute deux modèles. Ergo, signé Amazon, est un modèle à poids ouverts orienté génie logiciel et workflows agentiques : mixture-of-experts de 1 100 milliards de paramètres, 55 milliards actifs, contexte d'un million de tokens. Kolibri 1.1, d'Aleph Alpha, garde les couches MoE et l'attention à fenêtre glissante de son prédécesseur.",
+  "tags": [
+   "open-source",
+   "dev",
+   "agents",
+   "recherche"
+  ],
+  "importance": 3,
+  "source": "Transformers (releases, préversions incluses)",
+  "lien_source": "https://github.com/huggingface/transformers/releases/tag/v5.25.0",
+  "date_source": "2026-12-01T18:05:19+00:00",
+  "date_redac": "2026-12-01T18:11:11+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 811,
+   "sortie": 823
+  }
+ },
+ {
+  "id": "a20529b0d8430076",
+  "slug": "le-canada-pirate-des-cyberattaques-assistees-par-ia-visent-les-gouvern-a20529",
+  "titre": "Le Canada piraté : des cyberattaques assistées par IA visent les gouvernements",
+  "resume": "Ottawa a confirmé que le Canada a été victime d'une cyberattaque : les pirates auraient utilisé des outils assistés par l'intelligence artificielle pour compromettre le portail de permis d'exportation. En Suisse et en France, d'autres signalements montrent que les cyberattaques animées par l'IA se multiplient. Les administrations publiques figurent désormais parmi les cibles.",
+  "tags": [
+   "sécurité",
+   "société"
+  ],
+  "importance": 3,
+  "source": "01net",
+  "lien_source": "https://www.01net.com/actualites/le-canada-pirate-les-cyberattaques-ia-frappent-desormais-les-gouvernements.html",
+  "date_source": "2026-12-01T18:00:03+00:00",
+  "date_redac": "2026-12-01T18:11:14+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 680,
+   "sortie": 416
+  }
+ },
+ {
+  "id": "d8e0da17d7d251ea",
+  "slug": "amazon-publie-ergo-son-premier-modele-open-weight-d8e0da",
+  "titre": "Amazon publie Ergo, son premier modèle open-weight",
+  "resume": "Amazon publie Ergo, son premier modèle open-weight. Développé en interne par AWS, il est présenté comme un modèle américain, et non chinois. Objectif affiché : protéger les entreprises qui ne veulent pas partager leurs prompts et leurs données avec les créateurs de modèles propriétaires.",
+  "tags": [
+   "open-source",
+   "business",
+   "sécurité"
+  ],
+  "importance": 4,
+  "source": "TechCrunch IA",
+  "lien_source": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+  "date_source": "2026-12-01T17:45:00+00:00",
+  "date_redac": "2026-12-01T18:11:21+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 641,
+   "sortie": 1206
+  }
+ },
+ {
+  "id": "18bf3a6ee5b2b1b0",
+  "slug": "codex-openai-publie-la-preversion-alpha-0-174-0-alpha-16-18bf3a",
+  "titre": "Codex : OpenAI publie la préversion alpha 0.174.0-alpha.16",
+  "resume": "OpenAI a mis en ligne une nouvelle préversion de Codex, estampillée 0.174.0-alpha.16, sur le dépôt GitHub du projet. La publication date du 1er décembre 2026 à 17 h 44 UTC, et l'extrait diffusé se limite au numéro de version, sans détail sur les changements apportés. Le canal alpha désigne une version de test, pas une release stable.",
+  "tags": [
+   "openai",
+   "dev"
+  ],
+  "importance": 1,
+  "source": "Codex (releases, préversions incluses)",
+  "lien_source": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.16",
+  "date_source": "2026-12-01T17:44:40+00:00",
+  "date_redac": "2026-12-01T18:11:26+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 603,
+   "sortie": 676
+  }
+ },
+ {
+  "id": "103044451725d603",
+  "slug": "meta-lance-le-muse-charm-gadget-ia-a-299-commandable-via-son-agent-103044",
+  "titre": "Meta lance le Muse Charm, gadget IA à 299 $, commandable via son agent",
+  "resume": "Meta a dévoilé le prix de son Muse Charm : 299 dollars, avec les commandes ouvertes dès maintenant — il suffit de demander à l'agent IA Muse pour en obtenir un. Selon Bloomberg, l'appareil arrivera dans les boutiques Meta jeudi. Il s'agit d'un petit objet à écran, que la firme compare à un Tamagotchi pensé pour l'IA. Un format compact qui mise sur un boîtier dédié plutôt que sur une application.",
+  "tags": [
+   "meta",
+   "matériel",
+   "agents"
+  ],
+  "importance": 3,
+  "source": "The Verge IA",
+  "lien_source": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+  "date_source": "2026-12-01T17:34:13+00:00",
+  "date_redac": "2026-12-01T18:11:44+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 661,
+   "sortie": 511
+  }
+ },
+ {
   "id": "c8dc662daa80e18c",
   "slug": "openai-prefere-renoncer-a-la-superintelligence-plutot-que-perdre-le-co-c8dc66",
   "titre": "OpenAI préfère renoncer à la superintelligence plutôt que perdre le contrôle",

@@ -1,0 +1,41 @@
+{
+ "slug": "ergo-amazon-entre-dans-le-club-des-modeles-a-poids-ouverts-d8e0da",
+ "titre": "Ergo : Amazon entre dans le club des modèles à poids ouverts",
+ "chapo": "Amazon publie Ergo, son premier modèle à poids ouverts, développé en interne par AWS et revendiqué comme américain. La bibliothèque Transformers l'accueille déjà aux côtés de Kolibri 1.1 d'Aleph Alpha, pendant qu'OpenAI propose des règles communes pour limiter l'avance des IA.",
+ "html": "<h2 id=\"un-modele-maison-estampille-americain\">Un modèle maison, estampillé américain</h2>\n<p>Amazon a publié Ergo, son premier modèle à poids ouverts. Le modèle a été développé en interne par AWS, et la firme le présente explicitement comme un modèle américain, et non chinois. La nuance n'est pas cosmétique : elle situe l'offre dans un paysage où l'origine d'un modèle pèse dans les choix des entreprises.</p>\n<p>L'objectif affiché est concret : protéger les organisations qui refusent de partager leurs prompts et leurs données avec les créateurs de modèles propriétaires. Autrement dit, Ergo s'adresse à celles et ceux pour qui la confidentialité des requêtes compte autant que la qualité des réponses.</p>\n<p>Les caractéristiques techniques sont désormais publiques. La version 5.25.0 de la bibliothèque Transformers ajoute Ergo : un mixture-of-experts de 1 100 milliards de paramètres, dont 55 milliards actifs, avec un contexte d'un million de tokens. Le modèle est orienté génie logiciel et workflows agentiques.</p>\n<h2 id=\"kolibri-1-1-embarque-dans-le-meme-train\">Kolibri 1.1 embarque dans le même train</h2>\n<p>La même version de Transformers accueille Kolibri 1.1, signé Aleph Alpha. Le modèle conserve les couches MoE et l'attention à fenêtre glissante de son prédécesseur — une continuité d'architecture plutôt qu'une refonte.</p>\n<p>Deux ajouts dans une seule release, c'est un signal sur le rythme : les modèles à poids ouverts ne sont plus l'affaire de quelques laboratoires spécialisés. Des acteurs cloud comme AWS s'y mettent, avec des arguments de souveraineté et de contrôle des données plutôt que de seule performance brute.</p>\n<p>Le format « open-weight » mérite d'être distingué d'un logiciel libre au sens strict : les poids sont diffusés, ce qui permet de faire tourner le modèle chez soi, sans que cela dise grand-chose du code d'entraînement ou des jeux de données.</p>\n<h2 id=\"openai-propose-de-brider-l-avance-des-ia\">OpenAI propose de brider l'avance des IA</h2>\n<p>De son côté, OpenAI a publié un texte signé Sam Altman et Greg Brockman. L'entreprise y propose des règles communes pour limiter l'avance que les IA pourraient prendre sur les humains. Elle appelle les autres laboratoires à adopter les mêmes règles.</p>\n<p>Le contexte compte : OpenAI a mis en pause l'entraînement de ses modèles les plus puissants en septembre. Le texte s'inscrit donc dans une séquence où le laboratoire ralentit volontairement, puis demande aux concurrents d'en faire autant — une posture qui vaut aussi comme argument dans la concurrence entre labos.</p>\n<p>Rien, dans les dépêches disponibles, ne relie directement cette initiative à la publication d'Ergo par Amazon. Les deux mouvements participent toutefois du même débat : qui fixe les limites, et selon quelles règles acceptées en commun.</p>\n<h2 id=\"securite-l-ia-des-deux-cotes-du-front\">Sécurité : l'IA des deux côtés du front</h2>\n<p>Ottawa a confirmé que le Canada a été victime d'une cyberattaque : les pirates auraient utilisé des outils assistés par l'intelligence artificielle pour compromettre le portail de permis d'exportation. En Suisse et en France, d'autres signalements montrent que les cyberattaques animées par l'IA se multiplient, les administrations publiques figurant désormais parmi les cibles.</p>\n<p>Le monde de la cryptographie a connu sa propre secousse. Une rumeur affirme qu'un grand laboratoire d'IA aurait cassé RSA-2048, l'algorithme qui protège une bonne partie des échanges sur Internet. <strong>Aucune preuve n'a été publiée.</strong> L'emballement a néanmoins conduit 21 cryptographes de premier plan à se regrouper.</p>\n<p>La rumeur a été relayée par Elon Musk, alors que rien ne la confirme. Un rappel utile : en sécurité, une affirmation sans démonstration publique ne vaut pas grand-chose, même quand elle circule vite.</p>\n<h2>Et maintenant ?</h2>\n<p>Les dépêches de la semaine dessinent trois fronts qui se répondent sans se confondre. Amazon mise sur les poids ouverts pour convaincre les entreprises de ne pas livrer leurs prompts ; OpenAI mise sur des règles communes pour ralentir la course ; et les attaques assistées par IA, du Canada à la Suisse, montrent que les mêmes outils servent déjà des deux côtés. Entre l'ouverture des modèles et la fermeture des garde-fous, c'est la question du contrôle — des données, des capacités, des récits — qui reste en suspens.</p>",
+ "pivot": "d8e0da17d7d251ea",
+ "tags": [
+  "open-source",
+  "sécurité",
+  "business",
+  "agents"
+ ],
+ "sources": [
+  {
+   "nom": "TechCrunch IA",
+   "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+  },
+  {
+   "nom": "Numerama",
+   "url": "https://www.numerama.com/tech/2388633-openai-prefererait-ne-jamais-creer-de-superintelligence-plutot-que-de-perdre-le-controle-et-veut-brider-ses-ia-avec-un-qi.html"
+  },
+  {
+   "nom": "Numerama",
+   "url": "https://www.numerama.com/cyberguerre/2387347-panique-autour-de-rsa-2048-elon-musk-relance-la-rumeur-dun-craquage-par-lia-que-rien-ne-confirme.html"
+  },
+  {
+   "nom": "Transformers (releases, préversions incluses)",
+   "url": "https://github.com/huggingface/transformers/releases/tag/v5.25.0"
+  },
+  {
+   "nom": "01net",
+   "url": "https://www.01net.com/actualites/le-canada-pirate-les-cyberattaques-ia-frappent-desormais-les-gouvernements.html"
+  }
+ ],
+ "date": "2026-12-01T18:11:59+00:00",
+ "gen": {
+  "modele": "deepseek-flash",
+  "entree": 1525,
+  "sortie": 2374
+ }
+}

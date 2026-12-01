@@ -1,22 +1,18 @@
 {
- "runs": 522,
- "items_collectes": 5614,
- "breves_publiees": 2093,
- "articles_publies": 399,
- "tokens_entree": 2128482,
- "tokens_sortie": 2900039,
+ "runs": 523,
+ "items_collectes": 5654,
+ "breves_publiees": 2098,
+ "articles_publies": 400,
+ "tokens_entree": 2133403,
+ "tokens_sortie": 2906045,
  "premier_run": "2026-09-29T21:22:15+00:00",
- "dernier_run": "2026-12-01T11:52:53+00:00",
+ "dernier_run": "2026-12-01T18:11:59+00:00",
  "solde": {
-  "total": "79.32",
+  "total": "79.30",
   "devise": "USD",
   "disponible": true
  },
  "dernieres_erreurs": [
-  {
-   "ts": "2026-11-20T03:51:46+00:00",
-   "message": "archivage wayback : The read operation timed out"
-  },
   {
    "ts": "2026-11-24T20:34:22+00:00",
    "message": "déploiement : [Errno 104] Connection reset by peer"
@@ -32,15 +28,15 @@
   {
    "ts": "2026-11-28T22:36:53+00:00",
    "message": "brève impossible (b12840) : réponse non-JSON"
+  },
+  {
+   "ts": "2026-12-01T18:11:40+00:00",
+   "message": "brève impossible (Le frein voulu par Anthropic et OpenAI touche déjà leurs cli) : réponse non-JSON"
   }
  ],
  "solde_initial": "91.66",
- "depense_usd": 12.34,
+ "depense_usd": 12.36,
  "historique_solde": [
-  [
-   "2026-09-30T16:37:42+00:00",
-   "90.21"
-  ],
   [
    "2026-09-30T17:30:49+00:00",
    "90.00"
@@ -2036,10 +2032,14 @@
   [
    "2026-12-01T11:52:07+00:00",
    "79.32"
+  ],
+  [
+   "2026-12-01T18:11:05+00:00",
+   "79.30"
   ]
  ],
  "mode_budget": "normal",
- "depense_mois_usd": 0.04,
+ "depense_mois_usd": 0.06,
  "archive_tentatives": {
   "jour": "2026-12-01",
   "n": 1

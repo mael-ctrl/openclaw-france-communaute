@@ -1,5 +1,132 @@
 [
  {
+  "id": "ce77602c332ce588",
+  "slug": "codex-openai-publie-l-alpha-13-de-la-version-0-174-0-ce7760",
+  "titre": "Codex : OpenAI publie l'alpha 13 de la version 0.174.0",
+  "resume": "OpenAI a mis en ligne la version 0.174.0-alpha.13 de Codex sur GitHub, sous le tag rust-v0.174.0-alpha.13. Il s'agit d'une préversion : la note de publication se limite à cette mention. Elle ne détaille ni les changements, ni les correctifs, ni les éventuelles nouveautés fonctionnelles embarquées. Le contenu réel de cette itération reste donc inconnu à ce stade.",
+  "tags": [
+   "openai",
+   "dev",
+   "agents"
+  ],
+  "importance": 1,
+  "source": "Codex (releases, préversions incluses)",
+  "lien_source": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.13",
+  "date_source": "2026-12-01T05:46:36+00:00",
+  "date_redac": "2026-12-01T05:54:10+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 602,
+   "sortie": 730
+  }
+ },
+ {
+  "id": "88c10bbacfd9959b",
+  "slug": "hermes-agent-v0-23-5-canari-builds-macos-et-windows-valides-88c10b",
+  "titre": "Hermes Agent v0.23.5 canari : builds macOS et Windows validés",
+  "resume": "Hermes Agent publie une version canari v0.23.5 (canary.20261201T024413Z), datée du 1er décembre 2026. Les paquets macOS DMG + ZIP (arm64) et Windows MSIX (x64 et arm64) passent les tests d'installation et de chat. La disponibilité des téléchargements reste indépendante du statut de ces tests. Côté correctifs, le direct Kanban relit désormais max_spawn sans journaliser à chaque tick.",
+  "tags": [
+   "hermes",
+   "dev",
+   "agents",
+   "open-source"
+  ],
+  "importance": 2,
+  "source": "Hermes Agent (releases)",
+  "lien_source": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261201T024413Z-v0.23.5",
+  "date_source": "2026-12-01T05:32:34+00:00",
+  "date_redac": "2026-12-01T05:54:16+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 843,
+   "sortie": 852
+  }
+ },
+ {
+  "id": "008149f1a67ef113",
+  "slug": "edouard-philippe-esquisse-ses-propositions-sur-l-ia-depuis-saclay-008149",
+  "titre": "Édouard Philippe esquisse ses propositions sur l'IA depuis Saclay",
+  "resume": "Édouard Philippe a esquissé ses propositions en matière d'intelligence artificielle lors d'un déplacement sur le plateau de Saclay, rapporte Maddyness dans une dépêche publiée le 1er décembre 2026. Le contenu exact des mesures présentées n'est pas détaillé. Le sujet de l'IA s'invite ainsi dans le débat politique français.",
+  "tags": [
+   "france",
+   "société"
+  ],
+  "importance": 2,
+  "source": "Maddyness",
+  "lien_source": "https://www.maddyness.com/2026/12/01/sur-le-plateau-de-saclay-edouard-philippe-esquisse-ses-propositions-en-matiere-dia/",
+  "date_source": "2026-12-01T05:00:31+00:00",
+  "date_redac": "2026-12-01T05:54:22+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 660,
+   "sortie": 1072
+  }
+ },
+ {
+  "id": "ad01863f3269c617",
+  "slug": "llama-cpp-lecture-des-k-v-via-kv-rows-dans-le-noyau-cuda-de-flash-atte-ad0186",
+  "titre": "llama.cpp : lecture des K/V via kv_rows dans le noyau CUDA de flash attention",
+  "resume": "La préversion b12889 de llama.cpp modifie le noyau CUDA de flash attention dans sa variante « vec ». Les clés et les valeurs (K/V) y sont désormais lues via kv_rows. Le changement porte sur le code de calcul d'attention exécuté sur GPU.",
+  "tags": [
+   "dev",
+   "open-source",
+   "matériel"
+  ],
+  "importance": 1,
+  "source": "llama.cpp (releases, préversions incluses)",
+  "lien_source": "https://github.com/ggml-org/llama.cpp/releases/tag/b12889",
+  "date_source": "2026-12-01T04:40:27+00:00",
+  "date_redac": "2026-12-01T05:54:26+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 600,
+   "sortie": 645
+  }
+ },
+ {
+  "id": "d051b7004d127bec",
+  "slug": "openclaw-publie-la-version-v2026-12-1-beta-4-d051b7",
+  "titre": "OpenClaw publie la version v2026.12.1-beta.4",
+  "resume": "Le projet OpenClaw met en ligne la version v2026.12.1-beta.4, publiée le 1er décembre 2026 à 04:18 UTC sur son dépôt GitHub. Il s'agit d'une pré-version (beta) diffusée dans le canal des releases du projet. L'extrait de publication ne précise ni les changements ni les correctifs embarqués dans cette build.",
+  "tags": [
+   "openclaw",
+   "dev",
+   "open-source"
+  ],
+  "importance": 1,
+  "source": "OpenClaw (releases)",
+  "lien_source": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.1-beta.4",
+  "date_source": "2026-12-01T04:18:25+00:00",
+  "date_redac": "2026-12-01T05:54:31+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 602,
+   "sortie": 563
+  }
+ },
+ {
+  "id": "b6187457d369bcdc",
+  "slug": "openclaw-2026-11-13-706-commits-511-pull-requests-54-contributeurs-b61874",
+  "titre": "OpenClaw 2026.11.13 : 706 commits, 511 pull requests, 54 contributeurs",
+  "resume": "OpenClaw publie la version 2026.11.13 : la livraison regroupe 706 commits, 511 pull requests et 54 contributeurs. Les notes de version et le changelog reprennent le même contenu sous deux formats, l'un rédigé pour les humains, l'autre en Markdown brut destiné aux agents et aux outils d'IA. Le dépôt remercie nommément l'ensemble des contributeurs de cette version.",
+  "tags": [
+   "openclaw",
+   "open-source",
+   "dev",
+   "agents"
+  ],
+  "importance": 2,
+  "source": "OpenClaw (releases)",
+  "lien_source": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.13",
+  "date_source": "2026-12-01T04:02:07+00:00",
+  "date_redac": "2026-12-01T05:54:34+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 910,
+   "sortie": 421
+  }
+ },
+ {
   "id": "8eca580643867c5b",
   "slug": "no-man-s-sky-s-ameliore-sur-ps5-grace-au-qssr-de-sony-8eca58",
   "titre": "No Man's Sky s'améliore sur PS5 grâce au QSSR de Sony",

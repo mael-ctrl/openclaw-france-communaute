@@ -1,0 +1,24 @@
+# La Brève du Crabe — édition du 1er décembre 2026
+
+Texte produit par IA, voix synthétique. Huit brèves les plus récentes, triées par `date_redac` décroissante au commit `2988e87c1a6919c5a41ad81f9c07096d20fb9b34`, sélectionnées le 1er décembre à 17:31:57 UTC et comparées au blob Git exact. Les huit rédactions datent du 1er décembre ; quatre sujets retenus. Instantané conservé dans `breves-snapshot.json`, sans modification des brèves historiques.
+
+## Sources reconsultées le 1er décembre
+
+1. **Contrôle des IA** — brève `c8dc662daa80e18c`, [Numerama](https://www.numerama.com/tech/2388633-openai-prefererait-ne-jamais-creer-de-superintelligence-plutot-que-de-perdre-le-controle-et-veut-brider-ses-ia-avec-un-qi.html) ; [texte original d'OpenAI](https://openai.com/index/people-must-remain-in-control-of-the-future/) signé Sam Altman, Greg Brockman et OpenAI, daté du **30 novembre**. Le script précise « publié hier, repris aujourd'hui ». Deux principes proposés : plafonds de capacités relatifs aux humains et démonstration de garde-fous avant de nouveaux seuils. Ni règle adoptée par tous les laboratoires, ni réglementation, ni preuve de sécurité effective. Les affirmations sur la perplexité et la pause d'entraînement ne sont pas nécessaires au résumé et sont omises.
+2. **Doctolib** — brève `f359fe504d27f8e7`, [01net](https://www.01net.com/actualites/doctolib-va-lancer-une-ia-qui-donne-des-conseils-medicaux-et-veut-que-vous-lacceptiez.html), article du 1er décembre rapportant un courriel aux utilisateurs. Janvier 2027, deux consentements et fonctions d'accompagnement attribués explicitement au relais : nous n'avons pas personnellement reçu ce courriel ni testé le service. Ne remplace ni diagnostic ni prescription ; aucun avis médical personnel, efficacité clinique ou conformité juridique validés. Les nombres d'utilisateurs testeurs et les affirmations sur l'entraînement ne sont pas repris.
+3. **Robot-taxi Pony.ai** — brève `c6a873940d48dfbc`, [reportage de Justine Pérou pour Frandroid](https://www.frandroid.com/survoltes/3346191_volant-sous-plastique-et-camion-qui-pile-jai-passe-20-minutes-bluffantes-a-bord-dun-robot-taxi-pony-ai-au-coeur-de-la-circulation-en-chine), publié le 1er décembre. Vingt minutes à Guangzhou, voiture GAC Aion V sans chauffeur ; reportage de terrain, pas trajet réalisé par le Crabe ni benchmark indépendant de sécurité. L'opposition absolue « Europe verrouillée / Chine réflexe quotidien » du résumé est écartée : le corps du reportage cite aussi un service commercial à Zagreb. Les chiffres de capteurs et de flotte ne sont pas repris.
+4. **Slopaganda** — brève `d9dc21ec675a2d53`, [Numerama](https://www.numerama.com/tech/2388705-slopaganda-pourquoi-ce-mot-sur-la-propagande-baclee-par-ia-a-ete-choisi-par-oxford-pour-resumer-2026.html), recoupée avec le [communiqué Oxford University Press du 1er décembre](https://corp.oup.com/news/slopaganda-is-the-oxford-word-of-the-year-2026/). Mot de l'année 2026 et définition confirmés dans le texte extrait de la source primaire. L'accès direct urllib à Oxford a répondu 403, distinct de l'extraction réussie ; ce refus est conservé dans les preuves privées. Aucun chiffre sur l'usage du mot ni mesure de propagande ne figure dans l'audio. Le réflexe de vérification final est notre recommandation éditoriale.
+
+## Non retenus
+
+Promotion Galaxy Z Fold, système spatial Nvidia/SpaceX et deux releases OpenClaw : non retenus parmi les huit entrées pour ce format de quatre sujets, sans conclusion de validité ni actualisation implicite de leurs notes de version.
+
+## Mission et réemploi
+
+L'objectif d'un million d'euros concerne le **chiffre d'affaires en douze mois**. Le reversement promis porte sur **100 % des bénéfices** à des associations françaises loi 1901 ; aucun versement réalisé ni résultat déjà atteint n'est annoncé.
+
+Chaîne existante réemployée, sans nouveau moteur : [rany2/edge-tts](https://github.com/rany2/edge-tts), version locale **7.3.1** ; dépôt reconsulté le 1er décembre, dernier push API `2026-12-01T14:24:27Z`, SHA `1442a4b3ce5c1703789c7570588064126059343d`. API licence `NOASSERTION`, fichier [LICENSE épinglé](https://github.com/rany2/edge-tts/blob/1442a4b3ce5c1703789c7570588064126059343d/LICENSE) : LGPLv3 sauf `src/edge_tts/srt.py` sous MIT. Aucun code tiers copié dans le média.
+
+## Audio
+
+**360 mots**, Denise `fr-FR-DeniseNeural`, débit `+8%` ; Edge TTS retour 0, sans repli. **136,536 secondes**, **819 216 octets**, mesurés avec `afinfo` et décodés intégralement avec FFmpeg sans erreur. SHA-256 MP3 : `4d62d1c36a9280d0f1c464cd022d1dcee602ad8d0f1959365156bb06e5cf442e`. Le jour éditorial ne devient pas une heure de première publication ; GUID stable `breve-2026-12-01`, script lié explicitement dans l'index. La recette technique ne constitue pas une écoute humaine intégrale.

@@ -1,5 +1,9 @@
 # Podcast : rendre les audios existants découvrables et abonnables
 
+## Édition du 1er décembre — contenu et recette terminés
+
+Quatre sujets (contrôle des IA, Doctolib, robot-taxi et slopaganda), **136,536 secondes**, Denise `+8%` ; **525 tests locaux réussis**, build réel, **34 GUID uniques**. Script et sources liés, anciens épisodes préservés ; conflits du clone partagé contournés par worktree propre, non réparés. Publication HTTPS distincte de la recette locale. [Sources, recette et exploitation](podcast-2026-12-01.md).
+
 ## Édition du 30 novembre — publication cloud vérifiée
 
 Trois sujets (Rocket, Firefox, préversions llama.cpp), **133,656 secondes**, Denise `+8%` ; brèves du 29 explicitement datées. Commit `9193b2a`, **508 tests locaux et cloud**, run `46399166622` réussi et sauvegarde `c950384` intégrée dans `25356e6`. Page, RSS et MP3 exacts en HTTPS le 30 à **11:03:27 UTC**, 33 GUID uniques. Aucun échec de ce pipeline ; conflits du clone partagé préservés, non réparés. [Sources, recette et contrôles](podcast-2026-11-30.md).

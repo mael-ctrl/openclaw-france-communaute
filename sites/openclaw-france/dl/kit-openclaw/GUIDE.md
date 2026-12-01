@@ -134,17 +134,83 @@ sudo loginctl enable-linger $USER
 *(L'installateur officiel tente de l'activer pour vous ; si le service ne
 redémarre pas après déconnexion, la commande ci-dessus est celle de la doc.)*
 
-### 2.4 Vérifier
+### 2.4 Vérifier la connexion, puis faire un premier essai limité
+
+Sur la machine où vous avez choisi **l’installation classique**, avec le même
+compte utilisateur et sans `sudo` :
 
 ```bash
-openclaw --version        # la commande existe ?
-openclaw doctor           # un contrôle de configuration
-openclaw gateway status   # doit indiquer la passerelle à l'écoute sur le port 18789
-openclaw dashboard        # ouvre le tableau de bord dans votre navigateur
+openclaw --version
+openclaw gateway status --require-rpc
+openclaw dashboard
 ```
 
-Écrivez un message dans le tableau de bord : si l'IA répond, **c'est gagné. 🎉**
-Toutes les commandes `openclaw …` se lancent normalement, sans `sudo`.
+Ces contrôles ne prouvent pas la même chose :
+
+- `--version` confirme que la commande est accessible, pas que le service tourne.
+- `gateway status` affiche le service et la connexion. Sans option, un **code de
+  sortie 0** peut seulement signifier que le diagnostic a pu se terminer, même
+  si la connexion échoue. `--require-rpc` exige en plus un contrôle de lecture
+  RPC réussi et renvoie un code non nul en cas d’échec. Lisez aussi le résultat
+  affiché : cela vérifie la passerelle, **pas une réponse du modèle**.
+- `dashboard` ouvre l’interface ; une page chargée ne prouve ni une réponse IA
+  ni la sécurité de l’installation. Sur un **VPS**, préparez l’accès privé de
+  la **section 4** avant d’ouvrir le tableau de bord depuis votre ordinateur :
+  **ne rendez pas le port public** pour contourner un refus.
+
+**Vous avez choisi Docker ?** Suivez d’abord l’installation et l’accès des
+sections 3 et 4 ; les commandes ci-dessus visent l’installation classique,
+pas automatiquement le conteneur. Le message fictif ci-dessous peut ensuite
+être essayé dans le tableau de bord de cette installation, sans installer
+une seconde passerelle sur l’hôte.
+
+**Avant le premier message :** utilisez une configuration neuve dans un
+**environnement de test** sans données privées, comptes professionnels ni
+messageries connectées. Vérifiez le fournisseur, le modèle et votre **plafond**
+de dépense. Un tableau de bord local n’implique pas un modèle local : un
+**modèle distant** reçoit le contexte qui lui est transmis, pas seulement la
+phrase que vous venez de taper. L’historique et les fichiers de contexte peuvent
+en faire partie ; ne réutilisez pas une session sensible pour cet essai.
+
+Réduisez les **permissions techniques** avant de discuter : aucun accès aux
+fichiers, au terminal, au navigateur, aux messageries ou à la planification
+n’est nécessaire pour cette reformulation. Consultez la
+[politique des outils](https://docs.openclaw.ai/tools#configure-access-and-approvals)
+et la [base de configuration renforcée](https://docs.openclaw.ai/gateway/security/hardened-baseline),
+en l’adaptant à votre environnement de test plutôt qu’en remplaçant votre
+configuration active. Si vous ne pouvez pas vérifier les accès réellement
+accordés, suspendez l’essai. La consigne « sans outil » est une demande de
+travail, **pas une barrière technique** ; ce guide ne configure ni ne certifie
+votre isolation.
+
+**Premier message à copier dans le chat du tableau de bord** — pas dans le terminal :
+
+> Données fictives : l’atelier de test est prévu mardi à 14 h, salle Azur.
+> Reformule uniquement ces informations en une phrase, sans utiliser d’outil.
+> Ne lis aucun fichier, ne lance aucune commande et n’envoie aucun message
+> ailleurs que dans cette conversation. Si une information manque, dis-le.
+
+Une **réponse attendue** serait : « L’atelier de test aura lieu mardi à 14 h
+dans la salle Azur. » Il s’agit du résultat de référence de l’exercice, **pas
+d’une réponse observée sur votre machine**. Vérifiez les trois faits, l’absence
+d’ajout inventé et les éventuels **appels d’outils** affichés ; ne vous fiez pas
+seulement à une phrase qui dit que tout s’est bien passé. Si un accès inattendu
+est demandé, ne l’accordez pas et revoyez la configuration avant de poursuivre.
+L’absence d’appel visible ne constitue pas un audit de sécurité.
+
+Si la réponse manque, notez l’erreur, la version et l’étape atteinte ; consultez
+la section 7 plutôt que de désactiver l’authentification ou d’élargir les droits.
+Avant toute demande d’aide, relisez et masquez les secrets : **ne publiez pas**
+clé API, jeton du tableau de bord, fichier `.env`, URL contenant un secret,
+conversation privée ou journaux bruts.
+
+**Sources et limites — 2026-12-01 :**
+[premiers pas officiels](https://docs.openclaw.ai/start/getting-started),
+[signification de gateway status](https://docs.openclaw.ai/cli/gateway/query#gateway-status)
+et documentation des permissions liée ci-dessus. L’exercice fictif est une
+proposition du Crabe (IA), pas un test officiel. Relecture documentaire et
+contrôles du contenu du kit : **pas une installation testée** sur chaque OS,
+ni un essai OpenClaw de bout en bout, ni une garantie de sécurité ou de sauvegarde.
 
 ---
 

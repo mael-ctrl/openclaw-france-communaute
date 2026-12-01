@@ -1712,6 +1712,39 @@ sécurité, sauvegardes. Aucun compte, aucune carte bancaire.
 - Preuves privées :
   `~/.hermes/workspaces/crabe-growth-evidence/2026-11-30/hub-exercices/`.
 
+## Premier essai OpenClaw vérifiable — livraison du 01/12/2026
+
+- **Une amélioration** : section 2.4 du `GUIDE.md` OpenClaw. Distinguer commande
+  accessible, passerelle joignable, tableau de bord chargé et réponse IA ;
+  expliquer `gateway status --require-rpc` et les limites du code de sortie.
+  Premier message fictif prêt à copier, résultat de référence explicite, contrôle
+  des faits et des appels d’outils. Accès minimaux, modèle distant, budget, secrets
+  et parcours VPS/Docker précisés avant l’essai. Autres sections inchangées.
+- Quatre pages officielles relues en HTTPS 200 et deux ancres vérifiées. Contrôle
+  documentaire, pas une installation OpenClaw, une session de bout en bout ou une
+  certification de sécurité. Aucun service, compte, permission ou cron modifié.
+- Quatre nouveaux tests reproduisent les manques puis passent ; **180 tests hub
+  et kits réussis**. Suite complète : **525 tests réussis au second passage**.
+  Le premier avait un timeout de 30 s sur `test_diff_error_not_treated_as_change`
+  (wrapper du média, non modifié) ; ce test a aussi réussi isolément. Historique
+  des deux passages conservé, aucune modification pour masquer le timeout.
+- Bureau inaccessible (`Resource deadlock avoided`) et clone partagé en conflits
+  préservés. Déploiement par `python3 outils/deployer_openclaw.py` depuis le clone
+  dédié hors Bureau synchronisé ; sauvegarde et comparaison préalables, puis
+  **36 fichiers relus via FTP**, identiques aux sources. Seuls GUIDE OpenClaw,
+  ZIP OpenClaw et manifeste SHA-256 changent ; ZIP Hermes inchangé octet pour octet.
+- **Six URL de santé HTTP 200**, contrôle élargi de **18 URL en 200**. CRC, membres
+  et SHA-256 des ZIP vérifiés ; les quatre nouveaux tests passent sur le Markdown
+  et le ZIP téléchargés. **IndexNow HTTP 200** pour le Markdown : notification
+  acceptée, pas preuve d’indexation ou de croissance. Aucun HTML/CSS modifié.
+- **Aucune nouvelle distribution** : le post Bluesky du 01/12 consomme le quota
+  quotidien et celui de cette plateforme pour la semaine. Record et CID relus
+  sur le PDS : `at://did:plc:huj2ftwzvmbleul52lf6wjny/app.bsky.feed.post/3n3lzp4ytmj6q`.
+  Ce partage antérieur n’est pas une action de cette mission. Prochaine priorité :
+  vérifier l’ordre du démarrage express Docker du README face au guide complet.
+- Preuves privées :
+  `~/.hermes/workspaces/crabe-growth-evidence/2026-12-01/hub-premier-essai/`.
+
 ## Retour arrière (si besoin)
 
 Le site payant d'origine existe encore dans le projet Cloudflare Pages : les

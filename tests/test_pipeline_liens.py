@@ -6,6 +6,16 @@ import test_pipeline_deploiement as pipeline
 class PipelineLiensTests(unittest.TestCase):
     executer = pipeline.PipelineDeploiementTests.executer
 
+    def test_volume_courant_scane_integralement_avant_ftp(self):
+        resultat, info = self.executer('liens-volume-courant', '--tout')
+        self.assertEqual(resultat.returncode, 0, resultat.stdout)
+        scan, = info['scans_liens']
+        self.assertTrue(scan['build_intact'])
+        self.assertIs(scan['rapport']['complete'], True)
+        self.assertEqual(scan['rapport']['errors'], [])
+        self.assertEqual(scan['rapport']['stats']['html_bytes'], 101299372)
+        self.assertLess(info['appels'].index('liens'), info['appels'].index('ftp'))
+
     def test_bon_lien_scan_apres_build_et_cle_avant_ftp(self):
         resultat, info = self.executer('liens-bon', '--tout')
         self.assertEqual(resultat.returncode, 0, resultat.stdout)
@@ -23,6 +33,22 @@ class PipelineLiensTests(unittest.TestCase):
         evenements = [e['evenement'] for e in info['journal']]
         self.assertLess(evenements.index('construction'), evenements.index('verification_liens'))
         self.assertLess(evenements.index('verification_liens'), evenements.index('deploiement'))
+
+    def test_plafond_octets_exact_accepte(self):
+        resultat, info = self.executer('liens-volume-limite', '--tout')
+        self.assertEqual(resultat.returncode, 0, resultat.stdout)
+        scan, = info['scans_liens']
+        self.assertTrue(scan['build_intact'])
+        self.assertIs(scan['rapport']['complete'], True)
+        self.assertEqual(scan['rapport']['errors'], [])
+        self.assertEqual(scan['rapport']['stats']['html_bytes'], 120000000)
+        self.assertIn('ftp', info['appels'])
+
+    def test_plafond_octets_plus_un_refuse_sans_relever(self):
+        r = self.verifier_refus_reel('liens-volume-octet-supplementaire', 'budget_exceeded')
+        self.assertFalse(r['complete'])
+        self.assertIn('bytes', [e.get('dimension') for e in r['errors']])
+        self.assertEqual(r['budgets']['bytes'], 120000000)
 
     def verifier_refus_reel(self, scenario, code):
         resultat, info = self.executer(scenario, '--tout')

@@ -122,6 +122,19 @@ def worker(repo, racine, scenario, arguments):
                 for numero in range(nombre):
                     (sortie / f'charge-{numero:03d}.html').write_bytes(b' ' * 1000000)
                 (sortie / 'index.html').write_text('<a href="/charge-100.html">cible</a>')
+            volumes = {'liens-volume-courant': 101299372,
+                       'liens-volume-limite': 120000000,
+                       'liens-volume-octet-supplementaire': 120000001}
+            if scenario in volumes:
+                # Volume réel du build figé du 02/12, réparti sous le plafond par page.
+                restant = volumes[scenario] - sum(p.stat().st_size for p in sortie.rglob('*.html'))
+                numero = 0
+                while restant:
+                    taille = min(restant, 2000000)
+                    (sortie / f'volume-{numero:03d}.html').write_bytes(b'x' * taille)
+                    restant -= taille
+                    numero += 1
+
             if scenario == 'liens-symlink':
                 (racine / 'hors-site.html').write_text('<p>Non lisible par le scan</p>')
                 (sortie / 'echappe.html').symlink_to(racine / 'hors-site.html')

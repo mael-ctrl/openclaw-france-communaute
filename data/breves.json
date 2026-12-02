@@ -1,5 +1,25 @@
 [
  {
+  "id": "becc6e5d88ddafcd",
+  "slug": "llama-cpp-un-pdb-distinct-pour-llama-app-sur-les-builds-windows-partag-becc6e",
+  "titre": "llama.cpp : un PDB distinct pour llama-app sur les builds Windows partagés",
+  "resume": "Sur les builds Windows en bibliothèques partagées (BUILD_SHARED_LIBS=ON et LLAMA_BUILD_APP=ON), llama.dll et llama-app — dont la sortie s'appelle llama.exe — écrivaient tous deux dans bin/<Config> avec le nom de PDB par défaut llama.pdb. Comme llama.exe était lié après llama.dll, link.exe de MSVC réécrivait llama.pdb sur place, cassant le chargement des symboles au débogage de la DLL. Le correctif fixe PDB_NAME sur ${TARGET} pour llama-app : llama.exe produit désormais llama-app.pdb tandis que llama.dll conserve llama.pdb. La modification a été validée sur Windows x64 avec VS 2022 et MSVC 19.40.",
+  "tags": [
+   "open-source",
+   "dev"
+  ],
+  "importance": 1,
+  "source": "llama.cpp (releases, préversions incluses)",
+  "lien_source": "https://github.com/ggml-org/llama.cpp/releases/tag/b12923",
+  "date_source": "2026-12-02T11:12:11+00:00",
+  "date_redac": "2026-12-02T11:12:23+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 842,
+   "sortie": 549
+  }
+ },
+ {
   "id": "7bccee41627427fb",
   "slug": "codex-une-preversion-alpha-0-175-0-pour-la-declinaison-rust-7bccee",
   "titre": "Codex : une préversion alpha 0.175.0 pour la déclinaison Rust",
@@ -408,6 +428,27 @@
    "modele": "deepseek-flash",
    "entree": 678,
    "sortie": 407
+  }
+ },
+ {
+  "id": "84dc4ad61c7f2031",
+  "slug": "llama-cpp-validation-des-types-k-etendue-aux-types-v-pour-le-flash-att-84dc4a",
+  "titre": "llama.cpp : validation des types K étendue aux types V pour le flash attention SYCL",
+  "resume": "La préversion b12924 de llama.cpp étend au backend SYCL la validation des types K, jusqu'ici limitée aux types V, pour le flash attention. Le correctif reprend celui déjà appliqué à CUDA dans la pull request #24403. La vérification du support des types KV est par ailleurs déplacée avant le chemin MKL.",
+  "tags": [
+   "open-source",
+   "dev",
+   "matériel"
+  ],
+  "importance": 2,
+  "source": "llama.cpp (releases, préversions incluses)",
+  "lien_source": "https://github.com/ggml-org/llama.cpp/releases/tag/b12924",
+  "date_source": "2026-12-02T05:55:14+00:00",
+  "date_redac": "2026-12-02T11:12:27+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 647,
+   "sortie": 543
   }
  },
  {

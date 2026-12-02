@@ -1,0 +1,41 @@
+{
+ "slug": "muse-charm-a-299-codex-en-python-72-gpu-en-orbite-6489a6",
+ "titre": "Muse Charm à 299 $, Codex en Python, 72 GPU en orbite",
+ "chapo": "Meta vend 299 $ un petit objet pour dialoguer avec son agent Muse. OpenAI fait tourner la boucle d'agents de Codex dans Python, Transformers accueille Ergo d'Amazon et Kolibri 1.1 d'Aleph Alpha, et Nvidia pousse des serveurs d'IA vers l'orbite. Quatre dépêches, trois échelles : l'accessoire, le SDK, le satellite.",
+ "html": "<h2 id=\"muse-charm-299-pour-parler-a-l-agent-de-\">Muse Charm : 299 $ pour parler à l'agent de Meta</h2>\n<p>Meta ajoute une pièce à sa série d'objets dédiés à l'IA. Après les lunettes connectées, le groupe lance <strong>Muse Charm</strong>, un appareil présenté comme petit et discret, proposé à <strong>299 $</strong>. Sa fonction : servir d'interface pour communiquer avec <strong>Muse</strong>, l'agent IA de l'entreprise.</p>\n<p>La nuance compte. Là où les lunettes reposaient en partie sur la captation d'images, Muse Charm recentre l'usage sur le dialogue : l'objet n'est qu'un point d'entrée vers l'agent, dans un format réduit. Un accessoire, en somme, plus qu'un écran.</p>\n<p>Le prix de 299 $ donne une idée du positionnement, pas du contenu. Les dépêches ne précisent ni les marchés ouverts, ni les langues prises en charge, ni ce que Muse sait faire concrètement une fois qu'on lui parle.</p>\n<h2 id=\"openai-installe-la-boucle-codex-dans-pyt\">OpenAI installe la boucle Codex dans Python</h2>\n<p>En face, OpenAI publie l'<strong>alpha 3</strong> de son SDK Agents pour Python. Le changement principal tient en une ligne : le paquet `openai_agents` sélectionne désormais <strong>Codex</strong>. Concrètement, la même boucle d'agents que celle du CLI Codex s'exécute dans le processus Python, l'application fournissant les outils, les contrôles d'accès, les approbations et le stockage.</p>\n<p>La bascule n'est pas silencieuse. Les workflows existants passent sur `openai_agents.classic`, tandis que `openai_agents.realtime` reste dédié à la parole. Le SDK distingue donc trois usages : la boucle Codex par défaut, l'ancien comportement pour ne rien casser, et le temps réel vocal.</p>\n<p>Le statut du paquet mérite d'être gardé en tête. Il s'agit d'une préversion, diffusée uniquement sur GitHub, avec quatre wheels par plateforme et un fichier SHA256SUMS pour vérifier les téléchargements. Rien qui relève encore d'une installation de production tranquille.</p>\n<h2 id=\"transformers-5-25-0-ergo-et-kolibri-entr\">Transformers 5.25.0 : Ergo et Kolibri entrent dans la bibliothèque</h2>\n<p>La bibliothèque <strong>Transformers</strong> passe en version 5.25.0 et accueille deux modèles. <strong>Ergo</strong>, signé Amazon, est un modèle à poids ouverts orienté génie logiciel et workflows agentiques : mixture-of-experts de <strong>1 100 milliards de paramètres</strong>, 55 milliards actifs, contexte d'un million de tokens. Le rapport entre paramètres totaux et paramètres actifs situe la bête dans la catégorie des très gros modèles, avec un coût de calcul contenu à chaque inférence.</p>\n<p><strong>Kolibri 1.1</strong>, d'Aleph Alpha, conserve les couches MoE et l'attention à fenêtre glissante de son prédécesseur. Deux façons de traiter la même contrainte : faire tenir un modèle capable dans un budget de calcul raisonnable.</p>\n<p>Le point commun des deux entrées est ailleurs. Ergo est explicitement taillé pour les workflows agentiques, c'est-à-dire exactement le terrain sur lequel OpenAI livre son SDK. Les modèles et l'outillage qui les fait tourner avancent désormais du même pas.</p>\n<h2 id=\"nvidia-et-spacex-72-gpu-a-refroidir-dans\">Nvidia et SpaceX : 72 GPU à refroidir dans le vide</h2>\n<p>Côté matériel, <strong>Nvidia et SpaceX</strong> ont mis au point un serveur d'IA assez compact pour tenir à bord d'un satellite. Le premier lancement pourrait intervenir dès l'année prochaine. Deux points restent à régler : refroidir <strong>72 GPU</strong> dans le vide, et savoir quoi faire de puces qui tourneraient à plusieurs centaines de kilomètres d'altitude.</p>\n<p>Le projet a aussi un nom et un chiffre. Selon TechCrunch, SpaceX prévoit de lancer chaque année pour <strong>19 milliards de dollars</strong> de puces dans l'espace, dans le cadre de <strong>Starmind</strong>, la future constellation d'Elon Musk. Nvidia est associé à la configuration de ces puces destinées au calcul embarqué en orbite.</p>\n<p>Reste que la dépêche de Nvidia et SpaceX pose les questions avant les réponses. Le refroidissement en environnement spatial et le devenir des processeurs une fois en altitude ne sont pas tranchés. À ce stade, le serveur existe ; son exploitation, non.</p>\n<h2>Et maintenant ?</h2>\n<p>Les quatre dépêches dessinent trois échelles bien distinctes : un objet à 299 $ pour parler à un agent, un SDK qui installe une boucle d'agents dans un processus Python, des serveurs de 72 GPU envoyés en orbite. Entre les trois, la même trajectoire : l'agent devient une brique que l'on déploie, sur un bureau, dans un pipeline ou à plusieurs centaines de kilomètres au-dessus du sol. Ce que valent les modèles qui tourneront là-haut reste, pour l'instant, une question ouverte.</p>",
+ "pivot": "6489a6379931de42",
+ "tags": [
+  "meta",
+  "agents",
+  "matériel",
+  "open-source"
+ ],
+ "sources": [
+  {
+   "nom": "Journal du Geek",
+   "url": "https://www.journaldugeek.com/2026/12/02/apres-les-lunettes-meta-lance-muse-charm-a-quoi-sert-ce-petit-objet-a-299/"
+  },
+  {
+   "nom": "OpenAI Agents Python (releases, préversions incluses)",
+   "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.3"
+  },
+  {
+   "nom": "Journal du Geek",
+   "url": "https://www.journaldugeek.com/2026/12/02/vos-prochaines-questions-a-une-ia-pourraient-etre-traitees-dans-lespace/"
+  },
+  {
+   "nom": "TechCrunch IA",
+   "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/"
+  },
+  {
+   "nom": "Transformers (releases, préversions incluses)",
+   "url": "https://github.com/huggingface/transformers/releases/tag/v5.25.0"
+  }
+ ],
+ "date": "2026-12-02T11:12:49+00:00",
+ "gen": {
+  "modele": "deepseek-flash",
+  "entree": 1591,
+  "sortie": 3798
+ }
+}

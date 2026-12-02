@@ -1,0 +1,41 @@
+{
+ "slug": "nvidia-vise-l-orbite-amazon-ouvre-ses-poids-steam-sature-57d2ec",
+ "titre": "Nvidia vise l'orbite, Amazon ouvre ses poids, Steam sature",
+ "chapo": "Un serveur d'IA prêt à partir en orbite, Amazon qui ouvre ses poids, Character.AI en faillite qui monnaie ses données, et Steam qui annule son festival faute de pouvoir trier les jeux. Cette semaine, l'IA ne bute pas sur ses modèles, mais sur le réel.",
+ "html": "<h2 id=\"72-gpu-dans-le-vide\">72 GPU dans le vide</h2>\n<p><strong>Nvidia et SpaceX</strong> ont mis au point un serveur d'IA suffisamment compact pour tenir à bord d'un satellite, rapporte le Journal du Geek. Le premier lancement pourrait intervenir dès l'année prochaine. Le conditionnel est de rigueur : deux points restent à régler avant que la machine ne quitte le sol.</p>\n<p>Le premier est thermique — refroidir 72 GPU dans le vide, là où l'air ne fait pas le travail qu'il fait au sol. Le second est plus inhabituel : il faut encore décider quoi faire de puces qui tourneraient à plusieurs centaines de kilomètres d'altitude. La dépêche ne précise ni quel modèle serait servi, ni à quels clients. On sait seulement que le matériel est dimensionné pour l'orbite, ce qui déplace la question du calcul embarqué : non plus où brancher la baie, mais ce qu'on fait là-haut.</p>\n<h2 id=\"ergo-l-open-weight-a-l-americaine\">Ergo, l'open-weight à l'américaine</h2>\n<p>Amazon publie <strong>Ergo</strong>, son premier modèle open-weight, développé en interne par AWS. La présentation est explicitement géopolitique : le modèle est posé comme américain, et non chinois. L'objectif affiché n'est pas la performance brute mais la protection des entreprises qui ne veulent pas partager leurs prompts et leurs données avec les créateurs de modèles propriétaires.</p>\n<p>Latent Space apporte les chiffres : <strong>Ergo 1.1T-A55B</strong>, environ 1 100 milliards de paramètres. Le média y voit le nouveau leader américain du camp des poids ouverts, se demande s'il dépasse Thinky, et pose une question plus large : Amazon, nouveau laboratoire de frontière de l'open ?</p>\n<p>Les deux lectures ne s'excluent pas. Ergo est un argument commercial — vos données restent chez vous — autant qu'une pièce dans la bataille des poids ouverts, où la nationalité d'un modèle devient un argument de vente.</p>\n<h2 id=\"character-ai-les-conversations-a-vendre\">Character.AI : les conversations à vendre</h2>\n<p>Character.AI, autrefois valorisée plus d'un milliard de dollars, est en faillite. L'entreprise s'apprête à céder ses données utilisateurs pour <strong>10 millions de dollars</strong> à un acheteur anonyme. Quarante-deux procureurs généraux d'État tentent de bloquer l'opération : selon eux, l'acheteur ne serait aucunement tenu de respecter la politique de confidentialité du chatbot.</p>\n<p>L'écart entre les deux montants résume la situation. Ce qui se vend ici n'est ni un produit ni une technologie, mais des conversations. Et le fait que l'acheteur reste anonyme explique sans doute la mobilisation des procureurs généraux.</p>\n<h2 id=\"steam-deborde-par-le-volume\">Steam, débordé par le volume</h2>\n<p>Valve fait l'impasse sur le Steam Next Fest de février prochain. Motif : les jeux et les démos affluent sur Steam, les validations prennent du retard et certains studios ont déjà dû décaler leur sortie. L'entreprise vise désormais <strong>juin</strong> pour reprendre son festival et faciliter la découverte des jeux.</p>\n<p>Le Journal du Geek relie explicitement l'annulation à l'<strong>AI slop</strong>. C'est le seul endroit de ces dépêches où la production automatisée apparaît sous l'angle de la saturation : non pas « l'IA fabrique des jeux », mais « il en arrive trop pour qu'on puisse les trier ». Le goulot n'est pas la publication, c'est la validation — et derrière elle, l'attention de ceux qui jouent.</p>\n<h2>Et maintenant ?</h2>\n<p>Quatre dépêches, quatre points de friction : refroidir des GPU dans le vide, faire d'un modèle open-weight un argument de souveraineté, justifier la revente de conversations à un acheteur anonyme, trier des milliers de démos. Aucune ne porte sur la qualité des modèles. Ce sont les coûts annexes — thermique, juridique, logistique — qui décident de ce qui passe à l'échelle, et de ce qui reste bloqué en chemin.</p>",
+ "pivot": "57d2ec7a333d3f70",
+ "tags": [
+  "matériel",
+  "open-source",
+  "business",
+  "société"
+ ],
+ "sources": [
+  {
+   "nom": "Journal du Geek",
+   "url": "https://www.journaldugeek.com/2026/12/02/vos-prochaines-questions-a-une-ia-pourraient-etre-traitees-dans-lespace/"
+  },
+  {
+   "nom": "TechCrunch IA",
+   "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
+  },
+  {
+   "nom": "TechCrunch IA",
+   "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+  },
+  {
+   "nom": "Journal du Geek",
+   "url": "https://www.journaldugeek.com/2026/12/02/a-cause-de-lai-slop-steam-annule-son-next-fest-de-fevrier/"
+  },
+  {
+   "nom": "Latent Space",
+   "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/"
+  }
+ ],
+ "date": "2026-12-02T08:02:28+00:00",
+ "gen": {
+  "modele": "deepseek-flash",
+  "entree": 1488,
+  "sortie": 3523
+ }
+}

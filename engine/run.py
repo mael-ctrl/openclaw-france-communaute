@@ -143,7 +143,7 @@ def main():
     if not args.essai and not args.sans_deploiement:
         try:
             # Après tous les producteurs locaux, avant FTP et toute annonce.
-            # Budgets requalifiés le 22/11 ; aucun relèvement automatique.
+            # Budgets requalifiés le 02/12 ; aucun relèvement automatique.
             url_liens = urlsplit(config.URL_SITE)
             hote_liens = url_liens.hostname or ''
             if (url_liens.scheme not in ('http', 'https')
@@ -153,7 +153,7 @@ def main():
                     or len(hote_liens) > 253 or any(len(label) > 63 for label in hote_liens.split('.'))
                     or not re.fullmatch(r'[a-z0-9](?:[a-z0-9-]*[a-z0-9])?(?:\.[a-z0-9](?:[a-z0-9-]*[a-z0-9])?)*', hote_liens)):
                 raise ValueError('liens locaux : URL_SITE non qualifiable')
-            budgets_liens = {'files': 10000, 'bytes': 100000000, 'page_bytes': 2000000,
+            budgets_liens = {'files': 10000, 'bytes': 120000000, 'page_bytes': 2000000,
                             'links': 200000, 'depth': 32}
             rapport_liens = verifier_liens_hors_ligne.check(
                 config.DOSSIER_SORTIE, hote_liens, budgets_liens)

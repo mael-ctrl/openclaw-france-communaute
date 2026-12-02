@@ -18,7 +18,7 @@ class PipelineLiensTests(unittest.TestCase):
         self.assertIs(r['complete'], True)
         self.assertEqual(r['stats']['checked'], 2)
         self.assertEqual(r['stats']['html_files'], 3)
-        self.assertEqual(r['budgets'], {'files': 10000, 'bytes': 100000000, 'page_bytes': 2000000,
+        self.assertEqual(r['budgets'], {'files': 10000, 'bytes': 120000000, 'page_bytes': 2000000,
                                        'links': 200000, 'depth': 32})
         evenements = [e['evenement'] for e in info['journal']]
         self.assertLess(evenements.index('construction'), evenements.index('verification_liens'))
@@ -49,6 +49,26 @@ class PipelineLiensTests(unittest.TestCase):
     def test_symlink_reel_refuse(self):
         r = self.verifier_refus_reel('liens-symlink', 'symlink_refused')
         self.assertFalse(r['complete'])
+
+    def test_volume_media_superieur_a_cent_mo_scanne_avant_ftp(self):
+        resultat, info = self.executer('liens-volume', '--tout')
+        self.assertEqual(resultat.returncode, 0, resultat.stdout)
+        scan, = info['scans_liens']
+        self.assertTrue(scan['build_intact'])
+        r = scan['rapport']
+        self.assertTrue(r['complete'])
+        self.assertEqual(r['errors'], [])
+        self.assertGreater(r['stats']['html_bytes'], 100000000)
+        self.assertLess(r['stats']['html_bytes'], 120000000)
+        self.assertEqual(r['stats']['html_files'], 104)
+        self.assertEqual(r['stats']['checked'], 1)
+        self.assertLess(info['appels'].index('liens'), info['appels'].index('ftp'))
+        self.assertIn('indexation', info['appels'])
+
+    def test_volume_media_superieur_a_cent_vingt_mo_refuse(self):
+        r = self.verifier_refus_reel('liens-volume-depasse', 'budget_exceeded')
+        self.assertFalse(r['complete'])
+        self.assertIn('bytes', [e.get('dimension') for e in r['errors']])
 
     def test_build_sans_html_refuse(self):
         self.verifier_refus_reel('liens-sans-html', 'no_html')

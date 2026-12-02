@@ -116,6 +116,12 @@ def worker(repo, racine, scenario, arguments):
                 (sortie / 'index.html').write_text('<a href="/articles/neuf/#absent">absent</a>')
             if scenario == 'liens-quota':
                 (sortie / 'index.html').write_text('x' * 2000001)
+            if scenario in ('liens-volume', 'liens-volume-depasse'):
+                # Vrai volume HTML, pages sous le plafond individuel ; aucun réseau.
+                nombre = 101 if scenario == 'liens-volume' else 121
+                for numero in range(nombre):
+                    (sortie / f'charge-{numero:03d}.html').write_bytes(b' ' * 1000000)
+                (sortie / 'index.html').write_text('<a href="/charge-100.html">cible</a>')
             if scenario == 'liens-symlink':
                 (racine / 'hors-site.html').write_text('<p>Non lisible par le scan</p>')
                 (sortie / 'echappe.html').symlink_to(racine / 'hors-site.html')

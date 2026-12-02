@@ -1,22 +1,18 @@
 {
- "runs": 532,
- "items_collectes": 5785,
- "breves_publiees": 2146,
- "articles_publies": 409,
- "tokens_entree": 2180612,
- "tokens_sortie": 2965921,
+ "runs": 533,
+ "items_collectes": 5797,
+ "breves_publiees": 2152,
+ "articles_publies": 410,
+ "tokens_entree": 2186312,
+ "tokens_sortie": 2972189,
  "premier_run": "2026-09-29T21:22:15+00:00",
- "dernier_run": "2026-12-02T12:19:15+00:00",
+ "dernier_run": "2026-12-02T13:29:06+00:00",
  "solde": {
-  "total": "79.22",
+  "total": "79.21",
   "devise": "USD",
   "disponible": true
  },
  "dernieres_erreurs": [
-  {
-   "ts": "2026-12-02T08:03:15+00:00",
-   "message": "déploiement : liens locaux : diagnostic incomplet ou défaut, déploiement refusé"
-  },
   {
    "ts": "2026-12-02T08:43:30+00:00",
    "message": "déploiement : liens locaux : diagnostic incomplet ou défaut, déploiement refusé"
@@ -32,15 +28,15 @@
   {
    "ts": "2026-12-02T12:19:51+00:00",
    "message": "déploiement : liens locaux : diagnostic incomplet ou défaut, déploiement refusé"
+  },
+  {
+   "ts": "2026-12-02T13:29:53+00:00",
+   "message": "déploiement : liens locaux : diagnostic incomplet ou défaut, déploiement refusé"
   }
  ],
  "solde_initial": "91.66",
- "depense_usd": 12.44,
+ "depense_usd": 12.45,
  "historique_solde": [
-  [
-   "2026-10-01T00:06:51+00:00",
-   "89.37"
-  ],
   [
    "2026-10-01T06:25:12+00:00",
    "89.35"
@@ -2036,10 +2032,14 @@
   [
    "2026-12-02T12:18:21+00:00",
    "79.22"
+  ],
+  [
+   "2026-12-02T13:28:20+00:00",
+   "79.21"
   ]
  ],
  "mode_budget": "normal",
- "depense_mois_usd": 0.14,
+ "depense_mois_usd": 0.15,
  "archive_tentatives": {
   "jour": "2026-12-02",
   "n": 1

@@ -1,0 +1,41 @@
+{
+ "slug": "ergo-amazon-mise-sur-un-modele-ouvert-pour-garder-les-donnee-cd4724",
+ "titre": "Ergo : Amazon mise sur un modèle ouvert pour garder les données des entreprises",
+ "chapo": "Amazon a dévoilé le 1er décembre Ergo, un modèle d'IA spécialisé dans le code dont les poids sont librement téléchargeables. Derrière l'annonce technique, un argument commercial explicite : les entreprises qui refusent de partager leurs prompts et leurs données avec les créateurs de modèles propriétaires.",
+ "html": "<h2 id=\"un-premier-modele-open-weight-developpe-\">Un premier modèle open-weight développé en interne chez AWS</h2>\n<p>Ergo est le premier modèle <strong>open-weight</strong> d'Amazon : ses poids sont librement téléchargeables, et le modèle a été développé en interne par AWS. Le géant américain le présente comme le meilleur modèle ouvert des États-Unis — c'est lui qui le dit, et personne, dans les dépêches disponibles, ne vient confirmer ou contredire la hiérarchie.</p>\n<p>La spécialité d'Ergo, c'est le code. Un choix qui n'a rien d'anecdotique quand on regarde à qui le modèle s'adresse : TechCrunch rapporte que l'objectif affiché est de protéger les entreprises qui ne veulent pas partager leurs prompts et leurs données avec les créateurs de modèles propriétaires. Autrement dit, un modèle qu'on installe chez soi plutôt qu'un service qu'on interroge à distance.</p>\n<p>Le positionnement n'est pas seulement technique, il est aussi commercial : Amazon vend ici une forme de retenue. Les poids circulent, les données restent.</p>\n<h2 id=\"la-chine-comme-boussole\">La Chine comme boussole</h2>\n<p>Amazon ne cache pas la lecture géopolitique de son annonce. Le rival désigné d'Ergo est chinois : <strong>Kimi K3.1 Pro</strong>, et l'objectif affiché est de rattraper la Chine sur le terrain des modèles ouverts. TechCrunch résume la même idée autrement : Ergo est présenté comme un modèle américain, et non chinois.</p>\n<p>C'est un cadrage intéressant, parce qu'il déplace la question. On ne discute plus seulement de performances ou de benchmarks, mais d'origine. Un modèle ouvert n'est pas automatiquement un modèle neutre, et la nationalité de celui qui publie les poids devient un argument de vente.</p>\n<p>Reste que la dépêche ne dit rien des performances réelles d'Ergo face à son concurrent chinois, ni des conditions exactes de la licence. Sur ces deux points, il faudra attendre autre chose qu'un communiqué.</p>\n<h2 id=\"chez-nvidia-le-trafic-de-puces-refait-su\">Chez Nvidia, le trafic de puces refait surface</h2>\n<p>Pendant qu'Amazon parle d'ouverture, Nvidia parle de fuites. Sous serment, <strong>Jensen Huang</strong> a reconnu avoir consulté des rapports faisant état de trafics de puces de son entreprise vers la Chine. Le même Huang affirmait pourtant auparavant qu'aucun détournement n'était avéré.</p>\n<p>Il assure toutefois avoir ignoré les soupçons visant <strong>MegaSpeed</strong>, une entreprise singapourienne au cœur de l'affaire. La nuance compte : reconnaître qu'on a lu des rapports n'équivaut pas à reconnaître une implication, et la dépêche ne permet pas d'aller plus loin.</p>\n<p>Le contraste est net avec l'annonce d'Amazon. L'un construit son argumentaire sur la circulation libre des poids, l'autre doit s'expliquer sur la circulation, moins libre, de matériel. Les deux sujets ne sont pas liés par autre chose que leur proximité dans l'actualité.</p>\n<h2 id=\"les-donnees-des-utilisateurs-actif-cote-\">Les données des utilisateurs, actif coté et actif risqué</h2>\n<p>Character.AI, autrefois valorisée plus d'un milliard de dollars, est en faillite. Le chatbot s'apprête à céder ses données utilisateurs pour <strong>10 millions de dollars</strong> à un acheteur anonyme. Quarante-deux procureurs généraux d'État tentent de bloquer l'opération : selon eux, l'acheteur ne serait aucunement tenu de respecter la politique de confidentialité du service.</p>\n<p>Le même jour, une autre dépêche rappelle que la confiance dans les tuyaux n'est pas mieux assurée. Plus de 70 % des banques centrales estiment qu'une panne de 24 heures des moyens de paiement pourrait gravement nuire à leur stabilité financière. La Banque centrale d'Australie, la Banque centrale européenne et la Banque d'Angleterre alertent en parallèle sur le risque de cyberattaques pilotées par l'IA.</p>\n<p>Deux échelles, une même matière première : des données et des flux qu'on croyait protégés par une politique de confidentialité ou par une infrastructure.</p>\n<h2>Et maintenant ?</h2>\n<p>Ergo illustre une promesse simple : garder ses prompts chez soi. La faillite de Character.AI montre l'inverse, avec des données utilisateurs mises sur le marché pour 10 millions de dollars et un acheteur que rien n'obligerait à respecter les engagements pris envers les utilisateurs. Entre les deux, le dossier Nvidia rappelle que la circulation du matériel pose aussi question, y compris sous serment. Trois dossiers distincts, un même point de friction : qui détient réellement ce qu'on confie à un modèle.</p>",
+ "pivot": "cd472497c80c4736",
+ "tags": [
+  "open-source",
+  "business",
+  "sécurité",
+  "dev"
+ ],
+ "sources": [
+  {
+   "nom": "Numerama",
+   "url": "https://www.numerama.com/cyberguerre/2389757-objectif-rattraper-la-chine-amazon-lance-ergo-le-modele-dia-americain-que-le-monde-attendait.html"
+  },
+  {
+   "nom": "01net",
+   "url": "https://www.01net.com/actualites/nouveau-scandale-nvidia-sous-serment-jensen-huang-reconnait-un-trafic-de-puces-vers-la-chine.html"
+  },
+  {
+   "nom": "TechCrunch IA",
+   "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
+  },
+  {
+   "nom": "TechCrunch IA",
+   "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+  },
+  {
+   "nom": "01net",
+   "url": "https://www.01net.com/actualites/panne-geante-paiements-carte-ia-donne-sueurs-froides-banques-centrales.html"
+  }
+ ],
+ "date": "2026-12-02T13:29:05+00:00",
+ "gen": {
+  "modele": "deepseek-flash",
+  "entree": 1514,
+  "sortie": 2811
+ }
+}

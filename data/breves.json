@@ -1,5 +1,130 @@
 [
  {
+  "id": "8183edd1ac526582",
+  "slug": "llama-cpp-b12926-moins-de-re-verifications-de-tokens-a-temperature-0-8183ed",
+  "titre": "llama.cpp b12926 : moins de re-vérifications de tokens à température 0",
+  "resume": "La build b12926 de llama.cpp corrige le serveur : à température 0, les tokens rejoués lors d'un rejeu de checkpoint ne sont plus re-vérifiés, et les tokens de draft rejoués sont de nouveau acceptés. Correctif co-signé Ruixiang Wang et Georgi Gerganov. Les binaires couvrent macOS, iOS, Linux x64 et arm64 (CPU, Vulkan, CUDA 12.8 et 13.5, ROCm 10.0) ainsi que s390x.",
+  "tags": [
+   "open-source",
+   "dev"
+  ],
+  "importance": 1,
+  "source": "llama.cpp (releases, préversions incluses)",
+  "lien_source": "https://github.com/ggml-org/llama.cpp/releases/tag/b12926",
+  "date_source": "2026-12-02T13:25:51+00:00",
+  "date_redac": "2026-12-02T13:28:27+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 873,
+   "sortie": 858
+  }
+ },
+ {
+  "id": "83f7820aaba38795",
+  "slug": "paiements-plus-de-70-des-banques-centrales-craignent-une-panne-de-24-h-83f782",
+  "titre": "Paiements : plus de 70 % des banques centrales craignent une panne de 24 heures",
+  "resume": "Plus de 70 % des banques centrales estiment qu'une panne de 24 heures des moyens de paiement pourrait gravement nuire à leur stabilité financière. La Banque centrale d'Australie, la Banque centrale européenne et la Banque d'Angleterre alertent en parallèle sur le risque de cyberattaques pilotées par l'IA.",
+  "tags": [
+   "sécurité",
+   "business",
+   "société"
+  ],
+  "importance": 3,
+  "source": "01net",
+  "lien_source": "https://www.01net.com/actualites/panne-geante-paiements-carte-ia-donne-sueurs-froides-banques-centrales.html",
+  "date_source": "2026-12-02T13:20:24+00:00",
+  "date_redac": "2026-12-02T13:28:33+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 689,
+   "sortie": 806
+  }
+ },
+ {
+  "id": "98dce165c966abfc",
+  "slug": "apple-reduit-de-94-les-limites-d-usage-de-siri-ai-sur-iphone-mac-et-ip-98dce1",
+  "titre": "Apple réduit de 94 % les limites d'usage de Siri AI sur iPhone, Mac et iPad",
+  "resume": "Le code d'iOS 27.3 montre qu'Apple s'apprête à réduire fortement les limites d'utilisation quotidiennes de Siri AI. Le volume de requêtes autorisées chuterait de 94 %, selon Frandroid. La mesure vaudrait pour tout le monde, sur iPhone, Mac comme sur iPad. La firme n'a plus l'intention de subventionner l'usage de son IA auprès des utilisateurs.",
+  "tags": [
+   "business",
+   "matériel",
+   "société"
+  ],
+  "importance": 3,
+  "source": "Frandroid",
+  "lien_source": "https://www.frandroid.com/marques/apple/3349771_apple-prepare-une-reduction-de-94-des-requetes-siri-ai-ce-que-revele-le-code-dios-27-3",
+  "date_source": "2026-12-02T13:11:54+00:00",
+  "date_redac": "2026-12-02T13:28:37+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 707,
+   "sortie": 555
+  }
+ },
+ {
+  "id": "9e89a18335109185",
+  "slug": "jio-reliance-et-accenture-creent-une-coentreprise-ia-a-480-m-9e89a1",
+  "titre": "Jio (Reliance) et Accenture créent une coentreprise IA à 480 M$",
+  "resume": "Jio, la branche du groupe Reliance d'Ambani, vise le marché de l'IA pour les entreprises aux États-Unis avec une coentreprise de 480 millions de dollars montée avec Accenture. Le montage prévoit d'utiliser les activités de Reliance pour développer et tester des produits d'IA, puis de s'appuyer sur la base de clients mondiaux d'Accenture pour les commercialiser.",
+  "tags": [
+   "business",
+   "société"
+  ],
+  "importance": 3,
+  "source": "TechCrunch IA",
+  "lien_source": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+  "date_source": "2026-12-02T13:01:50+00:00",
+  "date_redac": "2026-12-02T13:28:41+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 645,
+   "sortie": 460
+  }
+ },
+ {
+  "id": "fa58f9055b11bb3f",
+  "slug": "ora-leve-75-m-pour-preparer-le-web-aux-agents-ia-fa58f9",
+  "titre": "Ora lève 75 M$ pour préparer le web aux agents IA",
+  "resume": "Ora, fondée il y a seulement six mois, lève 75 millions de dollars auprès de Sequoia, Index et Bessemer. La start-up est déjà valorisée 435 millions de dollars. Elle travaille avec Google, Anthropic et OpenAI sur la recherche autour des agents IA, avec l'objectif de rendre le web compatible avec ces agents.",
+  "tags": [
+   "agents",
+   "business",
+   "openai",
+   "recherche"
+  ],
+  "importance": 3,
+  "source": "TechCrunch IA",
+  "lien_source": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+  "date_source": "2026-12-02T13:00:00+00:00",
+  "date_redac": "2026-12-02T13:28:44+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 646,
+   "sortie": 367
+  }
+ },
+ {
+  "id": "0a7a107862f991fb",
+  "slug": "motional-lance-son-robotaxi-sans-conducteur-a-las-vegas-via-uber-0a7a10",
+  "titre": "Motional lance son robotaxi sans conducteur à Las Vegas via Uber",
+  "resume": "Motional, société de véhicules autonomes détenue majoritairement par Hyundai Motor Group, a lancé un service de robotaxi entièrement sans conducteur à Las Vegas. Le service passe par Uber. C'est la première fois que Motional exploite ses véhicules sans opérateur à bord, sur un marché où la concurrence des robotaxis s'intensifie.",
+  "tags": [
+   "business",
+   "société",
+   "robots"
+  ],
+  "importance": 3,
+  "source": "TechCrunch IA",
+  "lien_source": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+  "date_source": "2026-12-02T13:00:00+00:00",
+  "date_redac": "2026-12-02T13:28:47+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 626,
+   "sortie": 411
+  }
+ },
+ {
   "id": "16296c23c13351aa",
   "slug": "nvidia-jensen-huang-admet-avoir-lu-des-rapports-sur-un-trafic-de-puces-16296c",
   "titre": "Nvidia : Jensen Huang admet avoir lu des rapports sur un trafic de puces vers la Chine",

@@ -1,5 +1,130 @@
 [
  {
+  "id": "16296c23c13351aa",
+  "slug": "nvidia-jensen-huang-admet-avoir-lu-des-rapports-sur-un-trafic-de-puces-16296c",
+  "titre": "Nvidia : Jensen Huang admet avoir lu des rapports sur un trafic de puces vers la Chine",
+  "resume": "Sous serment, le patron de Nvidia Jensen Huang reconnaît avoir consulté des rapports faisant état de trafics de puces de son entreprise vers la Chine. Il affirmait pourtant auparavant qu'aucun détournement n'était avéré. Huang assure toutefois qu'il ignorait tout des soupçons visant MegaSpeed, une entreprise singapourienne au cœur de l'affaire.",
+  "tags": [
+   "business",
+   "matériel"
+  ],
+  "importance": 4,
+  "source": "01net",
+  "lien_source": "https://www.01net.com/actualites/nouveau-scandale-nvidia-sous-serment-jensen-huang-reconnait-un-trafic-de-puces-vers-la-chine.html",
+  "date_source": "2026-12-02T12:15:35+00:00",
+  "date_redac": "2026-12-02T12:18:26+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 703,
+   "sortie": 825
+  }
+ },
+ {
+  "id": "dbd5abf201524664",
+  "slug": "nvidia-la-theorie-du-grand-homme-autour-de-jensen-huang-fait-debat-dbd5ab",
+  "titre": "Nvidia : la « théorie du grand homme » autour de Jensen Huang fait débat",
+  "resume": "Dans une analyse, The Verge juge stratégiquement peu judicieux que la Silicon Valley ait choisi de faire reposer la valeur de ses entreprises sur une « théorie du grand homme » incarnée par Jensen Huang. Le média y voit surtout une source de divertissement. Le texte revient aussi sur le retour de Huang chez Nvidia, en veste de coton.",
+  "tags": [
+   "business",
+   "matériel",
+   "société"
+  ],
+  "importance": 2,
+  "source": "The Verge IA",
+  "lien_source": "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
+  "date_source": "2026-12-02T12:00:00+00:00",
+  "date_redac": "2026-12-02T12:18:31+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 651,
+   "sortie": 513
+  }
+ },
+ {
+  "id": "62c7920b32157298",
+  "slug": "llama-cpp-etend-la-validation-des-types-k-aux-types-v-pour-le-flash-at-62c792",
+  "titre": "llama.cpp étend la validation des types K aux types V pour le flash attention SYCL",
+  "resume": "La version b12924 de llama.cpp étend la validation des types K aux types V pour le flash attention sur le backend SYCL, en reprenant le correctif déjà appliqué à CUDA (#24403). Le contrôle de prise en charge des types KV est également déplacé avant le chemin MKL. Le commit mentionne une assistance par Claude Opus 5.5.",
+  "tags": [
+   "open-source",
+   "dev",
+   "matériel"
+  ],
+  "importance": 2,
+  "source": "llama.cpp (releases, préversions incluses)",
+  "lien_source": "https://github.com/ggml-org/llama.cpp/releases/tag/b12924",
+  "date_source": "2026-12-02T11:52:18+00:00",
+  "date_redac": "2026-12-02T12:18:36+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 878,
+   "sortie": 721
+  }
+ },
+ {
+  "id": "accaf8c09e637f71",
+  "slug": "openai-publie-codex-0-175-0-alpha-5-une-preversion-alpha-accaf8",
+  "titre": "OpenAI publie Codex 0.175.0-alpha.5, une préversion alpha",
+  "resume": "OpenAI a mis en ligne la version 0.175.0-alpha.5 de Codex, datée du 2 décembre 2026. Il s'agit d'une préversion alpha, publiée sur GitHub sous le tag rust-v0.175.0-alpha.5. La note de version tient en une seule ligne : « Release 0.175.0-alpha.5 ». Elle ne précise donc ni les changements fonctionnels ni les correctifs embarqués, et le contenu réel de cette itération reste à consulter directement dans le dépôt.",
+  "tags": [
+   "openai",
+   "dev",
+   "agents"
+  ],
+  "importance": 2,
+  "source": "Codex (releases, préversions incluses)",
+  "lien_source": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.5",
+  "date_source": "2026-12-02T11:51:25+00:00",
+  "date_redac": "2026-12-02T12:18:43+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 602,
+   "sortie": 881
+  }
+ },
+ {
+  "id": "4666b13ead8bc121",
+  "slug": "codex-la-preversion-alpha-0-175-0-alpha-6-est-publiee-sur-github-4666b1",
+  "titre": "Codex : la préversion alpha 0.175.0-alpha.6 est publiée sur GitHub",
+  "resume": "OpenAI met en ligne la préversion 0.175.0-alpha.6 de Codex, étiquetée « rust » dans le fil des releases GitHub du dépôt openai/codex. Le numéro indique une version alpha, donc une base de test et non une version stable. La note de publication associée ne détaille aucun changement.",
+  "tags": [
+   "openai",
+   "dev",
+   "open-source"
+  ],
+  "importance": 1,
+  "source": "Codex (releases, préversions incluses)",
+  "lien_source": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.6",
+  "date_source": "2026-12-02T11:26:49+00:00",
+  "date_redac": "2026-12-02T12:18:48+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 603,
+   "sortie": 553
+  }
+ },
+ {
+  "id": "cd472497c80c4736",
+  "slug": "amazon-lance-ergo-un-modele-d-ia-ouvert-specialise-dans-le-code-cd4724",
+  "titre": "Amazon lance Ergo, un modèle d'IA ouvert spécialisé dans le code",
+  "resume": "Amazon a dévoilé le 1er décembre Ergo, un modèle d'IA spécialisé dans le code dont les poids sont librement téléchargeables. Le géant américain le présente comme le meilleur modèle ouvert des États-Unis. Son rival désigné est chinois : Kimi K3.1 Pro. L'objectif affiché est de rattraper la Chine sur ce terrain.",
+  "tags": [
+   "open-source",
+   "dev",
+   "business"
+  ],
+  "importance": 4,
+  "source": "Numerama",
+  "lien_source": "https://www.numerama.com/cyberguerre/2389757-objectif-rattraper-la-chine-amazon-lance-ergo-le-modele-dia-americain-que-le-monde-attendait.html",
+  "date_source": "2026-12-02T11:19:00+00:00",
+  "date_redac": "2026-12-02T12:18:52+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 696,
+   "sortie": 433
+  }
+ },
+ {
   "id": "becc6e5d88ddafcd",
   "slug": "llama-cpp-un-pdb-distinct-pour-llama-app-sur-les-builds-windows-partag-becc6e",
   "titre": "llama.cpp : un PDB distinct pour llama-app sur les builds Windows partagés",

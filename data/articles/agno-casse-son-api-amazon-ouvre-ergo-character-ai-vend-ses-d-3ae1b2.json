@@ -1,0 +1,41 @@
+{
+ "slug": "agno-casse-son-api-amazon-ouvre-ergo-character-ai-vend-ses-d-3ae1b2",
+ "titre": "Agno casse son API, Amazon ouvre Ergo, Character.AI vend ses données",
+ "chapo": "Agno livre une 3.3.0 qui casse ses routes REST, Amazon ouvre Ergo pour garder les prompts des entreprises chez elles, et Character.AI en faillite veut céder les données de ses utilisateurs. Pendant ce temps, une rumeur sur le RSA 2048 a rappelé que la confiance se gagne avant les benchmarks.",
+ "html": "<h2 id=\"agno-3-3-0-product-devient-goal-et-les-s\">Agno 3.3.0 : Product devient Goal, et les scopes se resserrent</h2>\n<p>Agno publie la version 3.3.0 et assume les ruptures de compatibilité. Les routes `/company/products` deviennent `/company/goals`, et les champs changent de nom : `goal_id` et `objective` prennent la place des anciens. Les alias Python subsistent, mais les anciens champs REST renvoient désormais une erreur 422 — de quoi casser net un client qui n'aurait pas suivi le mouvement.</p>\n<p>Le second changement touche l'autorisation. Les scopes de jeton comptent désormais par défaut avec les rôles stockés. Conséquence directe : les scopes génériques `agents:run` ou `teams:run` ne couvrent plus Super Agent, Platform Builder ni Mini Agent.</p>\n<p>Sur le fond, les deux modifications vont dans le même sens : un glissement du vocabulaire produit vers celui de l'objectif, et une authorisation qui cesse d'être une clé passe-partout. Pour les équipes qui exploitent Agno en production, la migration n'est pas cosmétique — elle touche les contrats d'API et le modèle de permissions, deux endroits où l'on préfère découvrir les changements dans un changelog plutôt qu'en erreur 422.</p>\n<h2 id=\"ergo-amazon-mise-sur-l-open-weight-pour-\">Ergo : Amazon mise sur l'open-weight pour retenir les prompts</h2>\n<p>Amazon a dévoilé le 1er décembre Ergo, un modèle spécialisé dans le code dont les poids sont librement téléchargeables. Développé en interne par AWS, c'est le premier modèle open-weight du groupe. Il est présenté comme un modèle américain, pas chinois : le géant le décrit comme le meilleur modèle ouvert des États-Unis, désigne Kimi K3.1 Pro comme rival et affiche l'objectif de rattraper la Chine sur ce terrain.</p>\n<p>L'argument avancé est moins la performance brute que le contrôle. Ergo vise à protéger les entreprises qui ne veulent pas partager leurs prompts et leurs données avec les créateurs de modèles propriétaires. C'est un discours d'infrastructure : on ne vend pas seulement un modèle de code, on vend la possibilité de l'exécuter sans envoyer ses données ailleurs.</p>\n<p>Une nuance de vocabulaire s'impose : <em>open-weight</em> ne veut pas dire open source. Les poids sont téléchargeables, ce qui n'implique rien sur la licence, les données d'entraînement ou la documentation. La distinction compte, parce que c'est précisément sur ce terrain — ce qui sort de l'entreprise, et ce qui reste — que se joue la bataille commerciale annoncée.</p>\n<h2 id=\"character-ai-10-millions-de-dollars-pour\">Character.AI : 10 millions de dollars pour des données sous scellés</h2>\n<p>Character.AI, autrefois valorisée plus d'un milliard de dollars, est en faillite et s'apprête à céder ses données utilisateurs pour 10 millions de dollars à un acheteur anonyme. Quarante-deux procureurs généraux d'État tentent de bloquer l'opération : selon eux, l'acheteur ne serait aucunement tenu de respecter la politique de confidentialité du chatbot.</p>\n<p>Le déséquilibre est net. Une plateforme qui avait bâti son modèle sur la conversation intime de ses utilisateurs voit cet actif monnayé pour une fraction de sa valorisation passée, vers un repreneur dont l'identité n'est pas publique.</p>\n<p>Le point juridique soulevé par les procureurs généraux est le vrai enjeu : une politique de confidentialité est un engagement pris par une entreprise envers ses utilisateurs, pas une servitude qui suit les données quand elles changent de main. Si la cession passe, c'est cette logique de continuité — ou plutôt son absence — qui fera jurisprudence pour les prochaines liquidations du secteur.</p>\n<h2 id=\"rsa-2048-la-speculation-avant-la-publica\">RSA 2048 : la spéculation avant la publication</h2>\n<p>Pendant plusieurs jours, le monde de l'IA a spéculé sur un modèle interne d'Anthropic qui aurait cassé le RSA 2048, standard de chiffrement essentiel aux plateformes internet, aux infrastructures financières et à la cryptomonnaie. Des commentateurs de premier plan ont évoqué la fin du chiffrement tel qu'on le connaît. Anthropic a depuis publié ses recherches sur le sujet.</p>\n<p>La séquence est intéressante en soi : la rumeur a couru avant que les travaux ne soient disponibles, et elle a circulé avec suffisamment de poids pour que des voix reconnues en tirent des conclusions générales. Sur un sujet aussi structurant que le chiffrement asymétrique, l'écart entre la spéculation et la publication mesurable n'est jamais anodin.</p>\n<p>Rien dans les dépêches ne permet de dire ce que concluent ces recherches. Ce qui est documenté, c'est le mécanisme : un bruit de couloir sur un modèle interne, une montée en généralité immédiate, puis la publication — en dernier.</p>\n<h2>Et maintenant ?</h2>\n<p>Les quatre dépêches de la semaine ne racontent pas la même histoire, mais elles butent sur la même question : qui tient les données, et selon quelles règles. Agno resserre ses permissions, Amazon ouvre ses poids pour que les prompts restent chez le client, Character.AI illustre ce qui arrive quand les données d'utilisateurs deviennent un actif cessible, et la rumeur RSA rappelle qu'un modèle capable de casser un standard de chiffrement déplacerait bien plus qu'une leaderboard. Aucune de ces décisions n'est spectaculaire prise seule. Mises bout à bout, elles dessinent surtout un secteur qui découvre que la gouvernance des données n'est pas un chapitre annexe de la fiche produit.</p>",
+ "pivot": "3ae1b2d14e3107c3",
+ "tags": [
+  "dev",
+  "sécurité",
+  "open-source",
+  "agents"
+ ],
+ "sources": [
+  {
+   "nom": "Agno (releases, préversions incluses)",
+   "url": "https://github.com/agno-agi/agno/releases/tag/v3.3.0"
+  },
+  {
+   "nom": "Numerama",
+   "url": "https://www.numerama.com/cyberguerre/2389757-objectif-rattraper-la-chine-amazon-lance-ergo-le-modele-dia-americain-que-le-monde-attendait.html"
+  },
+  {
+   "nom": "TechCrunch IA",
+   "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
+  },
+  {
+   "nom": "The Verge IA",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped"
+  },
+  {
+   "nom": "TechCrunch IA",
+   "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+  }
+ ],
+ "date": "2026-12-02T14:20:06+00:00",
+ "gen": {
+  "modele": "deepseek-flash",
+  "entree": 1548,
+  "sortie": 3215
+ }
+}

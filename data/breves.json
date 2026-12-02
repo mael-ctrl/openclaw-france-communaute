@@ -1,5 +1,108 @@
 [
  {
+  "id": "3ae1b2d14e3107c3",
+  "slug": "agno-v3-3-0-l-api-company-passe-de-product-a-goal-l-autorisation-chang-3ae1b2",
+  "titre": "Agno v3.3.0 : l'API Company passe de Product à Goal, l'autorisation change",
+  "resume": "Agno publie la version 3.3.0, avec plusieurs ruptures de compatibilité. Les routes /company/products deviennent /company/goals et les champs deviennent goal_id et objective : les alias Python subsistent, mais les anciens champs REST renvoient une erreur 422. Les scopes de jeton comptent désormais par défaut avec les rôles stockés ; les scopes génériques agents:run ou teams:run ne couvrent plus Super Agent, Platform Builder ni Mini Agent.",
+  "tags": [
+   "agents",
+   "dev",
+   "open-source",
+   "sécurité"
+  ],
+  "importance": 3,
+  "source": "Agno (releases, préversions incluses)",
+  "lien_source": "https://github.com/agno-agi/agno/releases/tag/v3.3.0",
+  "date_source": "2026-12-02T14:15:41+00:00",
+  "date_redac": "2026-12-02T14:19:08+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 814,
+   "sortie": 1222
+  }
+ },
+ {
+  "id": "abe295593afdf429",
+  "slug": "llama-cpp-corrige-le-pas-de-boucle-grid-stride-du-kernel-cuda-k-get-ro-abe295",
+  "titre": "llama.cpp corrige le pas de boucle grid-stride du kernel CUDA k_get_rows",
+  "resume": "La build b12927 de llama.cpp corrige la boucle grid-stride du kernel CUDA k_get_rows. Chaque thread y traite deux éléments par itération : l'index de départ vaut 2*(blockIdx.y*blockDim.x + threadIdx.x). Le pas de boucle doit donc être doublé, sinon les itérations se répètent et les écritures se chevauchent dès que ne00 dépasse 256. Un correctif discret, mais qui évite des calculs faussés sur GPU.",
+  "tags": [
+   "open-source",
+   "dev",
+   "matériel"
+  ],
+  "importance": 2,
+  "source": "llama.cpp (releases, préversions incluses)",
+  "lien_source": "https://github.com/ggml-org/llama.cpp/releases/tag/b12927",
+  "date_source": "2026-12-02T14:11:25+00:00",
+  "date_redac": "2026-12-02T14:19:14+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 869,
+   "sortie": 818
+  }
+ },
+ {
+  "id": "625c9b2f935f7004",
+  "slug": "codex-une-preversion-0-175-0-alpha-8-publiee-par-openai-625c9b",
+  "titre": "Codex : une préversion 0.175.0-alpha.8 publiée par OpenAI",
+  "resume": "OpenAI a mis en ligne le 2 décembre 2026 la préversion 0.175.0-alpha.8 de Codex, sur le dépôt GitHub du projet, sous l'étiquette rust-v0.175.0-alpha.8. La note de version ne mentionne que le numéro de build, sans détailler les changements apportés. C'est une version alpha : une préversion de test, et non une version stable.",
+  "tags": [
+   "openai",
+   "dev"
+  ],
+  "importance": 1,
+  "source": "Codex (releases, préversions incluses)",
+  "lien_source": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.8",
+  "date_source": "2026-12-02T14:04:45+00:00",
+  "date_redac": "2026-12-02T14:19:21+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 603,
+   "sortie": 1041
+  }
+ },
+ {
+  "id": "d271a54d49122c2a",
+  "slug": "codex-0-175-0-alpha-7-openai-met-en-ligne-une-nouvelle-preversion-d271a5",
+  "titre": "Codex 0.175.0-alpha.7 : OpenAI met en ligne une nouvelle préversion",
+  "resume": "OpenAI a publié la version 0.175.0-alpha.7 de Codex, une préversion alpha, le 2 décembre 2026. La note de version tient en une ligne : seul le numéro est annoncé, sans aucun détail sur les changements apportés. Le dépôt openai/codex poursuit donc son cycle d'itérations, avec des versions alpha intermédiaires avant stabilisation.",
+  "tags": [
+   "openai",
+   "dev"
+  ],
+  "importance": 2,
+  "source": "Codex (releases, préversions incluses)",
+  "lien_source": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.7",
+  "date_source": "2026-12-02T13:55:08+00:00",
+  "date_redac": "2026-12-02T14:19:27+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 602,
+   "sortie": 842
+  }
+ },
+ {
+  "id": "89b8524772c3efbc",
+  "slug": "my-deezer-year-2026-signale-pour-la-premiere-fois-les-albums-a-musique-89b852",
+  "titre": "My Deezer Year 2026 signale pour la première fois les albums à musique générée par IA",
+  "resume": "Deezer a lancé lundi 30 novembre My Deezer Year 2026, le bilan personnalisé des écoutes de ses utilisateurs. Nouveauté de cette édition : la plateforme signale pour la première fois les albums contenant de la musique générée par IA. En France, Jul reste l'artiste le plus écouté du service pour la septième année d'affilée.",
+  "tags": [
+   "société",
+   "france"
+  ],
+  "importance": 2,
+  "source": "Frandroid",
+  "lien_source": "https://www.frandroid.com/android/3350277_my-deezer-year-2026-le-recapitulatif-de-votre-ecoute-est-disponible-et-voici-le-top-en-france",
+  "date_source": "2026-12-02T13:49:29+00:00",
+  "date_redac": "2026-12-02T14:19:32+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 703,
+   "sortie": 467
+  }
+ },
+ {
   "id": "8183edd1ac526582",
   "slug": "llama-cpp-b12926-moins-de-re-verifications-de-tokens-a-temperature-0-8183ed",
   "titre": "llama.cpp b12926 : moins de re-vérifications de tokens à température 0",

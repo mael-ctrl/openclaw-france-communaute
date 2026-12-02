@@ -1,22 +1,18 @@
 {
- "runs": 533,
- "items_collectes": 5797,
- "breves_publiees": 2152,
- "articles_publies": 410,
- "tokens_entree": 2186312,
- "tokens_sortie": 2972189,
+ "runs": 534,
+ "items_collectes": 5803,
+ "breves_publiees": 2157,
+ "articles_publies": 411,
+ "tokens_entree": 2191451,
+ "tokens_sortie": 2979794,
  "premier_run": "2026-09-29T21:22:15+00:00",
- "dernier_run": "2026-12-02T13:29:06+00:00",
+ "dernier_run": "2026-12-02T14:20:06+00:00",
  "solde": {
-  "total": "79.21",
+  "total": "79.20",
   "devise": "USD",
   "disponible": true
  },
  "dernieres_erreurs": [
-  {
-   "ts": "2026-12-02T08:43:30+00:00",
-   "message": "déploiement : liens locaux : diagnostic incomplet ou défaut, déploiement refusé"
-  },
   {
    "ts": "2026-12-02T10:48:06+00:00",
    "message": "déploiement : liens locaux : diagnostic incomplet ou défaut, déploiement refusé"
@@ -32,15 +28,15 @@
   {
    "ts": "2026-12-02T13:29:53+00:00",
    "message": "déploiement : liens locaux : diagnostic incomplet ou défaut, déploiement refusé"
+  },
+  {
+   "ts": "2026-12-02T14:19:46+00:00",
+   "message": "brève impossible (b12928: CUDA: do not use __restrict__ in FA vec helpers with) : réponse non-JSON"
   }
  ],
  "solde_initial": "91.66",
- "depense_usd": 12.45,
+ "depense_usd": 12.46,
  "historique_solde": [
-  [
-   "2026-10-01T06:25:12+00:00",
-   "89.35"
-  ],
   [
    "2026-10-01T13:51:05+00:00",
    "89.34"
@@ -2036,10 +2032,14 @@
   [
    "2026-12-02T13:28:20+00:00",
    "79.21"
+  ],
+  [
+   "2026-12-02T14:18:53+00:00",
+   "79.20"
   ]
  ],
  "mode_budget": "normal",
- "depense_mois_usd": 0.15,
+ "depense_mois_usd": 0.16,
  "archive_tentatives": {
   "jour": "2026-12-02",
   "n": 1

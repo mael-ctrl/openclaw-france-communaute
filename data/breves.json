@@ -1,5 +1,133 @@
 [
  {
+  "id": "caf5a145ba4091a1",
+  "slug": "gemini-cli-repli-coherent-sur-google-cloud-project-id-en-nightly-caf5a1",
+  "titre": "Gemini CLI : repli cohérent sur GOOGLE_CLOUD_PROJECT_ID en nightly",
+  "resume": "La version nightly v0.73.0 du CLI Gemini embarque deux correctifs. Le premier assure un support cohérent du repli sur la variable GOOGLE_CLOUD_PROJECT_ID, à la fois dans le cœur et dans l'interface en ligne de commande. Le second porte sur ACP, avec l'implémentation de session/close et l'annonce de la capacité correspondante. Cette publication marque aussi la première contribution d'@azarmajd au projet.",
+  "tags": [
+   "gemini",
+   "dev",
+   "agents",
+   "open-source"
+  ],
+  "importance": 2,
+  "source": "Gemini CLI (releases, préversions incluses)",
+  "lien_source": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261202.ge98c23e8a",
+  "date_source": "2026-12-02T01:28:24+00:00",
+  "date_redac": "2026-12-02T02:02:09+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 730,
+   "sortie": 485
+  }
+ },
+ {
+  "id": "fe66870694abd35d",
+  "slug": "llama-cpp-pas-d-octet-nul-dans-les-cles-et-noms-de-tenseurs-gguf-fe6687",
+  "titre": "llama.cpp : pas d'octet nul dans les clés et noms de tenseurs GGUF",
+  "resume": "La build b12910 de llama.cpp précise la règle du format GGUF en tête de gguf.h : les clés et les noms de tenseurs ne doivent pas contenir d'octet nul, tandis que les valeurs de type chaîne le peuvent. Deux cas de test faits main sont ajoutés — une clé avec un NUL intégré placée avant celle qu'elle masquerait, et des noms de tenseurs qui ne diffèrent qu'après un NUL. Ces fichiers sont désormais rejetés.",
+  "tags": [
+   "open-source",
+   "dev",
+   "sécurité"
+  ],
+  "importance": 2,
+  "source": "llama.cpp (releases, préversions incluses)",
+  "lien_source": "https://github.com/ggml-org/llama.cpp/releases/tag/b12910",
+  "date_source": "2026-12-02T01:22:37+00:00",
+  "date_redac": "2026-12-02T02:02:15+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 845,
+   "sortie": 839
+  }
+ },
+ {
+  "id": "7ceaf9b226067561",
+  "slug": "codex-passe-en-version-0-173-0-sur-github-7ceaf9",
+  "titre": "Codex passe en version 0.173.0 sur GitHub",
+  "resume": "OpenAI met en ligne la version 0.173.0 de Codex, publiée sous le tag rust-v0.173.0 sur le dépôt GitHub du projet. La release date du 2 décembre 2026. La note associée se limite à la mention « Release 0.173.0 » : elle ne précise ni la nature ni le détail des changements. Pour les développeurs qui font tourner Codex au quotidien, c'est donc une nouvelle version à installer, sans information supplémentaire disponible à ce stade.",
+  "tags": [
+   "openai",
+   "dev",
+   "agents"
+  ],
+  "importance": 2,
+  "source": "Codex (releases, préversions incluses)",
+  "lien_source": "https://github.com/openai/codex/releases/tag/rust-v0.173.0",
+  "date_source": "2026-12-02T01:08:26+00:00",
+  "date_redac": "2026-12-02T02:02:21+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 594,
+   "sortie": 865
+  }
+ },
+ {
+  "id": "6b62d73ae6b9e886",
+  "slug": "hermes-agent-publie-la-rc-3-v0-23-6-6b62d7",
+  "titre": "Hermes Agent publie la rc.3-v0.23.6",
+  "resume": "Le projet Hermes Agent, porté par NousResearch, publie la version rc.3-v0.23.6. La note est datée du 2 décembre 2026 et s'accompagne d'un extrait essentiellement technique : numéro de tentative, indicateur d'autopublication désactivé, identifiant de commit tronqué. Le détail des changements n'est pas lisible dans cet extrait.",
+  "tags": [
+   "hermes",
+   "agents",
+   "open-source",
+   "dev"
+  ],
+  "importance": 1,
+  "source": "Hermes Agent (releases)",
+  "lien_source": "https://github.com/NousResearch/hermes-agent/releases/tag/rc.3-v0.23.6",
+  "date_source": "2026-12-02T00:56:07+00:00",
+  "date_redac": "2026-12-02T02:02:26+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 612,
+   "sortie": 777
+  }
+ },
+ {
+  "id": "2103a18a4a4696cc",
+  "slug": "litellm-1-108-22-lts-cache-openai-et-correctifs-bedrock-2103a1",
+  "titre": "LiteLLM 1.108.22 LTS : cache OpenAI et correctifs Bedrock",
+  "resume": "LiteLLM sort la 1.108.22 en LTS : 15 pull requests au programme, dont 2 ajouts et 11 correctifs, sans action requise pour la mise à jour. Côté OpenAI, prompt_cache_key, prompt_cache_options et les points de cache arrivent sur les requêtes Decisions. Deux correctifs AWS Bedrock : les hits S3 Vectors portaient tous le même nom de fichier au lieu du document source, et Converse renvoyait une erreur 400 avec extra_body.",
+  "tags": [
+   "dev",
+   "open-source",
+   "openai"
+  ],
+  "importance": 2,
+  "source": "LiteLLM (releases, préversions incluses)",
+  "lien_source": "https://github.com/BerriAI/litellm/releases/tag/v1.108.22",
+  "date_source": "2026-12-02T00:23:46+00:00",
+  "date_redac": "2026-12-02T02:02:35+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 832,
+   "sortie": 941
+  }
+ },
+ {
+  "id": "84544439b821fdb1",
+  "slug": "amazon-publie-ergo-un-modele-a-poids-ouverts-de-1-1-t-de-parametres-845444",
+  "titre": "Amazon publie Ergo, un modèle à poids ouverts de 1,1 T de paramètres",
+  "resume": "Amazon met en ligne Ergo 1.1T-A55B, un modèle à poids ouverts d'environ 1 100 milliards de paramètres. Latent Space y voit le nouveau leader américain du camp des poids ouverts et se demande s'il dépasse Thinky. Le média pose surtout une question plus large : Amazon, nouveau laboratoire de frontière de l'open ?",
+  "tags": [
+   "open-source",
+   "business",
+   "recherche"
+  ],
+  "importance": 3,
+  "source": "Latent Space",
+  "lien_source": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+  "date_source": "2026-12-02T00:02:51+00:00",
+  "date_redac": "2026-12-02T02:02:44+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 626,
+   "sortie": 688
+  }
+ },
+ {
   "id": "db705f6b2514cf36",
   "slug": "spacex-veut-envoyer-19-milliards-de-dollars-de-puces-dans-l-espace-cha-db705f",
   "titre": "SpaceX veut envoyer 19 milliards de dollars de puces dans l'espace chaque année",

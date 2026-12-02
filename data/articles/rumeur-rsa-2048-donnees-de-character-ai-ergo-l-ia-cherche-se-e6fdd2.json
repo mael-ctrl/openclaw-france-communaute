@@ -1,0 +1,41 @@
+{
+ "slug": "rumeur-rsa-2048-donnees-de-character-ai-ergo-l-ia-cherche-se-e6fdd2",
+ "titre": "Rumeur RSA-2048, données de Character.AI, Ergo : l'IA cherche ses garde-fous",
+ "chapo": "Une rumeur de craquage du RSA-2048 a enflammé le milieu de l'IA bien avant qu'Anthropic ne publie ses recherches. La même semaine, Character.AI en faillite veut céder les données de ses utilisateurs, tandis qu'Amazon et OpenAI avancent chacun leur définition du contrôle.",
+ "html": "<h2 id=\"rsa-2048-la-rumeur-a-couru-avant-la-publ\">RSA-2048 : la rumeur a couru avant la publication</h2>\n<p>Pendant plusieurs jours, le monde de l'IA a spéculé sur un modèle interne d'Anthropic qui aurait cassé le <strong>RSA 2048</strong>, ce standard de chiffrement dont dépendent les plateformes internet, les infrastructures financières et la cryptomonnaie. Des commentateurs de premier plan ont évoqué la fin du chiffrement tel qu'on le connaît. Un point de détail : aucune preuve n'a été publiée.</p>\n<p>L'emballement a pris assez d'ampleur pour que <strong>21 cryptographes de premier plan</strong> se regroupent, et pour qu'Elon Musk relance la rumeur. Anthropic a depuis publié ses recherches sur le sujet — soit après que la spéculation a fait son chemin, pas avant.</p>\n<h2 id=\"un-modele-interne-donc-rien-a-verifier\">Un modèle interne, donc rien à vérifier</h2>\n<p>L'épisode tient à une asymétrie simple : la rumeur portait sur un modèle <strong>interne</strong>, donc sur un objet que personne, en dehors du laboratoire, ne pouvait examiner. Une affirmation non vérifiable sur une capacité de rupture circule plus vite qu'une publication de recherche, surtout quand elle touche au chiffrement, c'est-à-dire à la confiance matérielle d'Internet.</p>\n<p>Rien dans les dépêches ne dit ce que concluent les recherches d'Anthropic. Ce qui est établi, c'est l'ordre des faits : d'abord la spéculation, ensuite la publication. Le reste — ce que le modèle sait ou ne sait pas faire — appartient à la recherche, pas au commentaire.</p>\n<h2 id=\"character-ai-la-faillite-qui-transforme-\">Character.AI : la faillite qui transforme les données en actif</h2>\n<p>Autre dossier, autre registre. <strong>Character.AI</strong>, autrefois valorisée plus d'un milliard de dollars, est en faillite et s'apprête à céder ses données utilisateurs pour <strong>10 millions de dollars</strong> à un acheteur anonyme. Quarante-deux procureurs généraux d'État tentent de bloquer l'opération : selon eux, l'acheteur ne serait aucunement tenu de respecter la politique de confidentialité du chatbot.</p>\n<p>Le raisonnement est mécanique. Quand une entreprise tombe, son passif le plus concret n'est pas son modèle mais ses conversations. Et une politique de confidentialité, dans une cession, ne suit pas forcément les données qu'elle protégeait. Les procureurs généraux contestent précisément ce point de continuité juridique.</p>\n<h2 id=\"ergo-et-openai-deux-manieres-de-poser-le\">Ergo et OpenAI : deux manières de poser le contrôle</h2>\n<p>Deux annonces, deux stratégies. Amazon publie <strong>Ergo</strong>, son premier modèle open-weight, développé en interne par AWS et présenté comme un modèle américain, et non chinois. L'objectif affiché : protéger les entreprises qui ne veulent pas partager leurs prompts et leurs données avec les créateurs de modèles propriétaires.</p>\n<p>OpenAI, de son côté, signe un texte par Sam Altman et Greg Brockman proposant des <strong>règles communes</strong> pour limiter l'avance que les IA pourraient prendre sur les humains. L'entreprise, qui a mis en pause l'entraînement de ses modèles les plus puissants en septembre, appelle les autres laboratoires à adopter les mêmes règles.</p>\n<p>D'un côté, on ouvre les poids pour rassurer sur les données. De l'autre, on verrouille l'entraînement pour rassurer sur le contrôle. Les deux ne répondent pas à la même question, et rien n'indique qu'ils se coordonnent.</p>\n<h2>Et maintenant ?</h2>\n<p>Mis bout à bout, ces dépôts dessinent trois terrains distincts : la preuve scientifique, la propriété des données et la gouvernance des modèles. Le cas RSA-2048 montre qu'une rumeur sur un modèle fermé peut occuper l'espace public pendant des jours sans qu'aucun élément vérifiable ne soit disponible. Character.AI montre ce qu'il advient des données quand l'entreprise qui les détenait disparaît. Ergo et le texte d'OpenAI montrent que les laboratoires répondent désormais à ces inquiétudes avec des annonces produit et des cadres de règles. Trois registres différents, une même interrogation sur ce qui reste vérifiable.</p>",
+ "pivot": "e6fdd2125252f575",
+ "tags": [
+  "sécurité",
+  "business",
+  "open-source",
+  "openai"
+ ],
+ "sources": [
+  {
+   "nom": "The Verge IA",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped"
+  },
+  {
+   "nom": "TechCrunch IA",
+   "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
+  },
+  {
+   "nom": "TechCrunch IA",
+   "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+  },
+  {
+   "nom": "Numerama",
+   "url": "https://www.numerama.com/tech/2388633-openai-prefererait-ne-jamais-creer-de-superintelligence-plutot-que-de-perdre-le-controle-et-veut-brider-ses-ia-avec-un-qi.html"
+  },
+  {
+   "nom": "Numerama",
+   "url": "https://www.numerama.com/cyberguerre/2387347-panique-autour-de-rsa-2048-elon-musk-relance-la-rumeur-dun-craquage-par-lia-que-rien-ne-confirme.html"
+  }
+ ],
+ "date": "2026-12-02T02:03:01+00:00",
+ "gen": {
+  "modele": "deepseek-flash",
+  "entree": 1532,
+  "sortie": 2504
+ }
+}

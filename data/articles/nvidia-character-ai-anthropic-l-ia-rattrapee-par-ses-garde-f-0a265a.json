@@ -1,0 +1,41 @@
+{
+ "slug": "nvidia-character-ai-anthropic-l-ia-rattrapee-par-ses-garde-f-0a265a",
+ "titre": "Nvidia, Character.AI, Anthropic : l'IA rattrapée par ses garde-fous",
+ "chapo": "Douze heures d'audition pour Jensen Huang, quarante-deux procureurs généraux contre la vente des données de Character.AI, une rumeur de cassage du RSA 2048 : la même semaine, le secteur a découvert que ses garde-fous n'avaient rien de décoratif. Pendant ce temps, Amazon ouvre un modèle et OpenAI serre les boulons.",
+ "html": "<h2 id=\"nvidia-douze-heures-d-audition-et-des-re\">Nvidia : douze heures d'audition et des réponses évasives</h2>\n<p>Jensen Huang a passé près de douze heures devant le Congrès américain. Le patron de Nvidia devait s'expliquer sur ses liens avec Alice Huang, soupçonnée d'espionnage au profit de la Chine. Un exercice que le dirigeant n'a visiblement pas maîtrisé : ses nombreuses réponses évasives ont suscité les critiques de plusieurs élus américains.</p>\n<p>Le contraste est net selon qui écoute. Là où une partie du Congrès a jugé la défense peu crédible, Donald Trump s'est dit convaincu par les explications de Jensen Huang. Deux lectures d'une même audition, à quelques jours d'intervalle, pour la première capitalisation du secteur et l'un de ses fournisseurs les plus stratégiques.</p>\n<h2 id=\"character-ai-les-donnees-utilisateurs-mi\">Character.AI : les données utilisateurs mises sur le bloc</h2>\n<p>Autrefois valorisée plus d'un milliard de dollars, Character.AI est en faillite et s'apprête à céder ses données utilisateurs pour 10 millions de dollars à un acheteur anonyme. L'écart entre les deux sommes résume la trajectoire : ce qui valait une licorne se négocie aujourd'hui au prix d'un actif de rebut.</p>\n<p>Quarante-deux procureurs généraux d'État tentent de bloquer l'opération. Leur argument est juridique et tient en une phrase : l'acheteur ne serait aucunement tenu de respecter la politique de confidentialité du chatbot. Autrement dit, les conversations confiées à un service grand public changeront de mains sans que les intéressés aient leur mot à dire.</p>\n<p>C'est le scénario que redoutent tous ceux qui ont construit des produits sur des API de modèles : la faillite d'un opérateur n'efface pas les données, elle les transforme en gage.</p>\n<h2 id=\"rsa-2048-la-rumeur-avant-la-recherche\">RSA 2048 : la rumeur avant la recherche</h2>\n<p>Pendant plusieurs jours, le monde de l'IA a spéculé sur un modèle interne d'Anthropic qui aurait cassé le RSA 2048, standard de chiffrement essentiel aux plateformes internet, aux infrastructures financières et à la cryptomonnaie. Des commentateurs de premier plan ont évoqué rien de moins que la fin du chiffrement tel qu'on le connaît.</p>\n<p>Anthropic a depuis publié ses recherches sur le sujet. La séquence retient surtout une mécanique : une rumeur, des relais influents, une hypothèse extrême transformée en quasi-certitude avant toute publication. Le décalage entre l'emballement et ce qui a fini par être documenté dit beaucoup de la manière dont le secteur traite l'information.</p>\n<h2 id=\"ergo-et-la-superintelligence-chacun-pose\">Ergo et la superintelligence : chacun pose ses garde-fous</h2>\n<p>Amazon publie Ergo, son premier modèle open-weight. Développé en interne par AWS, il est présenté comme un modèle américain, et non chinois. L'objectif affiché : protéger les entreprises qui ne veulent pas partager leurs prompts et leurs données avec les créateurs de modèles propriétaires. La souveraineté des usages passe désormais par le poids des fichiers autant que par les traités.</p>\n<p>OpenAI prend le chemin inverse sur le plan des principes. Dans un texte signé Sam Altman et Greg Brockman, l'entreprise propose des règles communes pour limiter l'avance que les IA pourraient prendre sur les humains. Elle rappelle avoir mis en pause l'entraînement de ses modèles les plus puissants en septembre, et appelle les autres laboratoires à adopter les mêmes règles.</p>\n<p>Deux stratégies, deux discours : l'ouverture des modèles d'un côté, la coordination des laboratoires de l'autre. Les deux dépêches ont en commun de déplacer la question du modèle vers celle du contrôle.</p>\n<h2>Et maintenant ?</h2>\n<p>Vu de loin, ces quatre dossiers n'ont rien en commun : une audition parlementaire, une liquidation judiciaire, une rumeur de cryptographie, un modèle open-weight. Ils décrivent pourtant le même déplacement. Le débat ne porte plus sur ce que les modèles savent faire, mais sur qui garde la main dessus : un Congrès, quarante-deux procureurs, une équipe de recherche qui publie après coup, un laboratoire qui demande à ses concurrents de se brider. Aucun de ces acteurs ne tranche seul, et c'est peut-être l'information la plus solide de la semaine.</p>",
+ "pivot": "0a265a8e27a05d2e",
+ "tags": [
+  "sécurité",
+  "open-source",
+  "business",
+  "openai"
+ ],
+ "sources": [
+  {
+   "nom": "01net",
+   "url": "https://www.01net.com/actualites/aucune-credibilite-patron-nvidia-peine-convaincre-lors-audition.html"
+  },
+  {
+   "nom": "TechCrunch IA",
+   "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
+  },
+  {
+   "nom": "The Verge IA",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped"
+  },
+  {
+   "nom": "TechCrunch IA",
+   "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+  },
+  {
+   "nom": "Numerama",
+   "url": "https://www.numerama.com/tech/2388633-openai-prefererait-ne-jamais-creer-de-superintelligence-plutot-que-de-perdre-le-controle-et-veut-brider-ses-ia-avec-un-qi.html"
+  }
+ ],
+ "date": "2026-12-02T10:47:41+00:00",
+ "gen": {
+  "modele": "deepseek-flash",
+  "entree": 1522,
+  "sortie": 1916
+ }
+}

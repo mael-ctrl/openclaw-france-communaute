@@ -4317,3 +4317,7 @@
 {"ts": "2026-12-02T08:43:22+00:00", "evenement": "construction", "details": {"fichiers": 2781}, "sha256": "09e1f8dd8e83fe499a9383f9aed10a2deb25fa80a383007a802061359bffe4ef"}
 {"ts": "2026-12-02T08:43:30+00:00", "evenement": "erreur", "details": {"message": "déploiement : liens locaux : diagnostic incomplet ou défaut, déploiement refusé"}, "sha256": "b079a6c8580f2ab93d10277d33929773691ca58eeb45b1d288e4ad0cb7bbad6a"}
 {"ts": "2026-12-02T08:43:30+00:00", "evenement": "bilan", "details": {"duree_s": 129.1, "neufs": 8, "breves": 6, "articles": 1, "fichiers": 2781, "deploiement": "echec"}, "sha256": "b014455a2b224d5065069c3c3a6a52cbae4bafd71684db70f28be9137720fd1d"}
+{"ts": "2026-12-02T10:47:00+00:00", "evenement": "collecte", "details": {"neufs": 16}, "sha256": "7e2c520576320c1627045aea7f30f5ada5456cf1ce153ea4534dc1e2c1e73201"}
+{"ts": "2026-12-02T10:48:01+00:00", "evenement": "construction", "details": {"fichiers": 2788}, "sha256": "7275578bb12996a95910a15435efa5430ae5b61bb78e629326c340bc0d68c52e"}
+{"ts": "2026-12-02T10:48:06+00:00", "evenement": "erreur", "details": {"message": "déploiement : liens locaux : diagnostic incomplet ou défaut, déploiement refusé"}, "sha256": "e3607502bfa58936dd6d67dab5446af1060cad8975f3163fc09e0336f4520db6"}
+{"ts": "2026-12-02T10:48:06+00:00", "evenement": "bilan", "details": {"duree_s": 90.5, "neufs": 16, "breves": 6, "articles": 1, "fichiers": 2788, "deploiement": "echec"}, "sha256": "e8e8363560107d7d665ac66ded9bf7d0a4aa6f526156a878bf836452622f3846"}

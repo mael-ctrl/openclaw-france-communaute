@@ -1,5 +1,9 @@
 # Podcast : rendre les audios existants découvrables et abonnables
 
+## Édition du 2 décembre — contenu et recette vérifiés
+
+Quatre sujets (Deezer, robotaxis Motional, Agno et llama.cpp), **135,144 secondes**, Denise `+8%` ; **535 tests locaux réussis**, build réel, **35 GUID uniques**. Script et sources conservés ; 33 anciens épisodes intacts. Publication distante et HTTPS à vérifier après push, distinctes de la recette locale. [Sources, recette et exploitation](podcast-2026-12-02.md).
+
 ## Édition du 1er décembre — publication cloud vérifiée le 2
 
 Quatre sujets (contrôle des IA, Doctolib, robot-taxi et slopaganda), **136,536 secondes**, Denise `+8%`, commit `433fa1c` ; **526 tests locaux et cloud réussis**, run `46709937116` réussi le 1er à **18:47:42 UTC**, sauvegarde `c3fd669` intégrée dans `a8377a5`. Page, RSS et MP3 exacts en HTTPS le 2 à **08:44:46 UTC**, **34 GUID uniques**. Ancien run expiré à 45 min et conflits du clone partagé documentés séparément ; aucune réécriture de l'édition lors du contrôle tardif. [Sources, recette et exploitation](podcast-2026-12-01.md).

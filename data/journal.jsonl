@@ -4303,3 +4303,9 @@
 {"ts": "2026-12-02T04:46:56+00:00", "evenement": "construction", "details": {"fichiers": 2762}, "sha256": "d8d59e93849894e93b39a12b2efb4bb94a530cae38aa4e1a4a92c9457861b458"}
 {"ts": "2026-12-02T04:47:01+00:00", "evenement": "erreur", "details": {"message": "déploiement : liens locaux : diagnostic incomplet ou défaut, déploiement refusé"}, "sha256": "6dc0e0689dd41cb8e6a7f7ca63dfdf83a52b98280bbc378a321b5a280a208bed"}
 {"ts": "2026-12-02T04:47:01+00:00", "evenement": "bilan", "details": {"duree_s": 162.3, "neufs": 19, "breves": 6, "articles": 1, "fichiers": 2762, "deploiement": "echec"}, "sha256": "f9048f7177d33733c6e557cbae12da7f0d8d62c365c2f04c56c01a52c88ca1d9"}
+{"ts": "2026-12-02T06:10:16+00:00", "evenement": "collecte", "details": {"neufs": 7}, "sha256": "44aca1bc8930e6d2b108e035ba3fe933908bb9129ca8001947d2ebdd1668ef12"}
+{"ts": "2026-12-02T06:10:47+00:00", "evenement": "erreur", "details": {"message": "brève impossible (openclaw 2026.12.1) : réponse non-JSON"}, "sha256": "92f9f953e6848085eb241a15f5e9968dfcd409a582fe07fb67c0b943acb1d7c0"}
+{"ts": "2026-12-02T06:11:17+00:00", "evenement": "erreur", "details": {"message": "brève impossible (Release v0.73.0-preview.2) : réponse non-JSON"}, "sha256": "78838cda98b733421a1325893afe3ca535d471e93207d66328612a2ef9f3fe1e"}
+{"ts": "2026-12-02T06:12:13+00:00", "evenement": "construction", "details": {"fichiers": 2767}, "sha256": "990ddd35ab12669ceb094354858ca6c30e98b86a583c9fd8edd903bc5e2b6cc5"}
+{"ts": "2026-12-02T06:12:19+00:00", "evenement": "erreur", "details": {"message": "déploiement : liens locaux : diagnostic incomplet ou défaut, déploiement refusé"}, "sha256": "6ed5de529897cb78cfb6b9c86b487663655203b830478b8ea5810dba553ba9be"}
+{"ts": "2026-12-02T06:12:19+00:00", "evenement": "bilan", "details": {"duree_s": 162.3, "neufs": 7, "breves": 4, "articles": 1, "fichiers": 2767, "deploiement": "echec"}, "sha256": "c18f35715c41cd4ff9ef41cd956d58538250479917b96245887854ed40d52481"}

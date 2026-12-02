@@ -1,5 +1,90 @@
 [
  {
+  "id": "ed3034ff4bbe96fb",
+  "slug": "volkswagen-id-cross-un-suv-urbain-electrique-confortable-mais-dependan-ed3034",
+  "titre": "Volkswagen ID. Cross : un SUV urbain électrique confortable, mais dépendant d'une option",
+  "resume": "Après l'ID. Polo, Volkswagen a fait essayer à Numerama son SUV urbain électrique, l'ID. Cross. Le verdict : un habitacle spacieux pour ce gabarit et un confort de route jugé bluffant. Notre modèle d'essai doit toutefois beaucoup à une option indisponible au lancement.",
+  "tags": [
+   "matériel",
+   "société"
+  ],
+  "importance": 1,
+  "source": "Numerama",
+  "lien_source": "https://www.numerama.com/vroom/2388287-au-volant-du-volkswagen-id-cross-jai-ete-surprise-par-son-confort-pour-ce-gabarit.html",
+  "date_source": "2026-12-02T06:07:00+00:00",
+  "date_redac": "2026-12-02T06:10:21+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 680,
+   "sortie": 522
+  }
+ },
+ {
+  "id": "b13595bd900bc5a4",
+  "slug": "steam-annule-son-next-fest-de-fevrier-deborde-par-l-afflux-de-jeux-et--b13595",
+  "titre": "Steam annule son Next Fest de février, débordé par l'afflux de jeux et l'AI slop",
+  "resume": "Valve fait l'impasse sur le Steam Next Fest de février prochain. Les jeux et les démos affluent sur Steam, les validations prennent du retard et certains studios ont déjà dû décaler leur sortie. L'entreprise vise désormais juin pour reprendre son festival et faciliter la découverte des jeux.",
+  "tags": [
+   "business",
+   "dev",
+   "société"
+  ],
+  "importance": 3,
+  "source": "Journal du Geek",
+  "lien_source": "https://www.journaldugeek.com/2026/12/02/a-cause-de-lai-slop-steam-annule-son-next-fest-de-fevrier/",
+  "date_source": "2026-12-02T06:02:57+00:00",
+  "date_redac": "2026-12-02T06:10:25+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 678,
+   "sortie": 407
+  }
+ },
+ {
+  "id": "6f5816d92ecbb8c5",
+  "slug": "gemini-cli-v0-72-0-correctifs-gitignore-chemins-windows-et-sessions-6f5816",
+  "titre": "Gemini CLI v0.72.0 : correctifs .gitignore, chemins Windows et sessions",
+  "resume": "La version 0.72.0 de Gemini CLI est publiée, avec une série de correctifs : gestion des négations imbriquées dans les fichiers .gitignore sous les motifs dir/**, expansion des chemins home-relative Windows via tilde et antislash, et reprise de la session la plus récemment active plutôt que la plus récemment démarrée. Le serveur a2a-server renforce par ailleurs son authentification par bearer token et la validation des entrées de requête. Une préversion 0.72.0-preview.1 a également été générée depuis une cherry-pick.",
+  "tags": [
+   "gemini",
+   "dev",
+   "open-source",
+   "sécurité"
+  ],
+  "importance": 2,
+  "source": "Gemini CLI (releases, préversions incluses)",
+  "lien_source": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0",
+  "date_source": "2026-12-02T05:40:47+00:00",
+  "date_redac": "2026-12-02T06:10:50+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 804,
+   "sortie": 374
+  }
+ },
+ {
+  "id": "7919237246c38da6",
+  "slug": "hermes-agent-v0-23-6-feishu-qq-dingtalk-et-weixin-passent-en-plugins-791923",
+  "titre": "Hermes Agent v0.23.6 : Feishu, QQ, DingTalk et Weixin passent en plugins",
+  "resume": "Hermes Agent v0.23.6 regroupe les 586 pull requests fusionnées depuis la v0.23.5 en une release stable pour GitHub, le Microsoft Store, Docker et Hermes Cloud. Feishu/Lark, QQ Bot, DingTalk et Weixin quittent le cœur pour devenir des plugins, installés automatiquement sur les installations existantes. Les fournisseurs mémoire ByteRover et RetainDB sont supprimés.",
+  "tags": [
+   "hermes",
+   "agents",
+   "dev",
+   "open-source"
+  ],
+  "importance": 2,
+  "source": "Hermes Agent (releases)",
+  "lien_source": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.6",
+  "date_source": "2026-12-02T05:35:59+00:00",
+  "date_redac": "2026-12-02T06:11:00+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 815,
+   "sortie": 1401
+  }
+ },
+ {
   "id": "9dbb0c05eccea298",
   "slug": "llama-cpp-optimise-les-grid-gathers-iq2-xss-sur-le-npu-hexagon-de-qual-9dbb0c",
   "titre": "llama.cpp optimise les grid gathers IQ2_XSS sur le NPU Hexagon de Qualcomm",

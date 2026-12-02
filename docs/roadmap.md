@@ -1,5 +1,34 @@
 # 🗺️ Roadmap — La Communauté 🦀 (média + monétisation)
 
+## État courant — 2 décembre 2026, revue du soir
+
+**Cette synthèse prévaut sur les observations intermédiaires ci-dessous.** Revue prévue à 21 h CET ; lectures réellement effectuées à partir de **23:39 CET**. Fenêtre commits/créations GitHub **[01/12 23:00, 02/12 22:40:19] UTC**, pas journée complète. Pull partagé refusé **128**, six conflits et journal indexé sur `71d6f76`, préservés ; pull réussi seulement dans le worktree documentaire sparse sur **`179e4e3`**.
+
+**18 commits ; 19 runs cloud : deux succès, huit échecs avant FTP, huit annulations pendant pipeline avec sauvegarde ignorée, un en cours.** Le refus de volume est corrigé : successeur **`46892963801` réussi**, 531 tests cloud, déploiement et sauvegarde `4f015fc`/`179e4e3` vérifiés. **Ne plus diagnostiquer la saturation des 100 Mo ni attendre ce successeur.** Les interruptions ultérieures et le rebase restent ouverts. HTTPS à **23:41 CET** : **589 articles Git tous au sitemap, un article public supplémentaire non rapproché**, 49 sources exactes, podcast du 1er exact.
+
+| Chantier | État vérifié / provenance au 02/12 | Prochaine étape / dépendance |
+|---|---|---|
+| P1 — Actu / indexation | ✅ Plafond HTML fixe **120 Mo** acquis `24cb986` ; **97 dates News dans les 48 h**, aucune future ; **49 couples OPML exacts**, compteur 49. Sitemap : **590 articles / 589 Git**, zéro Git absent | Surveiller les réserves du scan et rapprocher le chemin public supplémentaire de sa provenance/sauvegarde, sans purge ni attribution arbitraire. IndexNow 200 à 14:55 UTC ≠ indexation |
+| P2 — Site / qualité | ✅ Consolidation `4d18887`, **531 tests cloud relus**, pipeline/sauvegarde du successeur réussis. Les 528 tests et deux builds du chantier site restent une recette distincte, non rejouée ici | Clôturer le dossier de garde depuis ces preuves, pas réintégrer le correctif. Prioriser la qualification de persistance du relais P9 avant de brancher un module dormant |
+| P3 — Podcast | ✅ Édition du **1er** : **819 216 octets exacts à Git**, script exact, **34 GUID uniques**. Job du **2 running**, sans nouvelle sortie finale ni épisode du 2 dans la base figée | Réconcilier l'exécution du 2 avant reprise ; aucune régénération du 1er, doublon ou livraison déduite du seul scheduler |
+| P4 — Newsletter | 🔶 Notification Buttondown « Cleaned up 1 subscriber », pas décompte complet ni preuve d'envoi. Monétisation silencieuse ; relais support humain/essai mono-destinataire non établis | Campagne fermée, sans réponse IA au support, ticket/alias de substitution ni surcoût. Dépendance différée, pas de deuxième demande humaine |
+| P5 — Monétisation | 🔴 KPI et **trois veilles du 2**, dernière à **18:02 CET : Stripe 401**, renouvellement impossible. Ventes/cumul indisponibles, jamais zéro ; B2B 200, mentions 404 | **Action humaine unique : réautoriser Stripe**, puis attribuer les paiements. Vendeur/TVA, capacité et reversement non validés ; prospection B2B fermée |
+| P6 — Presse / distribution | 🔶 Distribution/Mastodon silencieux, courrier du soir silencieux. Le courrier de midi relève de Buttondown, pas d'une retombée presse. Rebond LMI déjà qualifié le 1er | Suivi sans renvoi ; quota promotionnel Bluesky hebdomadaire déjà consommé. Aucune permission, approbation ou intérêt déduit du silence |
+| P7 — Record / récupération | 🔶 Tournée novembre inchangée : **25/30 jours**, chaîne historique invalide. Vague : **25 corps d'articles récupérés hors dépôt**, trois candidats techniques/22 refus ; 511 autres décisions ouvertes | Vérification éditoriale/routes puis requalification au SHA d'intégration ; aucun import automatique. Récupération locale ≠ sauvegarde distante durable, aucun sceau rétroactif |
+| P8 — Skool | 🔶 Brouillon du 2 « Le prompt en 4 blocs : rôle, contexte, tâche, format », calendrier seul ; aucune publication attestée. **18/22 historique**, non recompté | Session authentifiée : réconcilier M6, membres et publications. Brouillon ≠ animation réalisée |
+| P9 — Organisation / exploitation | ✅ Garde locale : refus **65 avant moteur**, scheduler `failed`, pas faux vert. Vague : trois remises/trois replays selon rapport, **66 pièces revérifiées intactes ici**. 🔴 Rebase, coordination et interruptions cloud ouverts | **Priorité interne :** qualifier séparation des phases et upload/download indépendant avec rétention avant FTP, puis runtime/délais FTP ; reprise Git sans perte en parallèle. Patches privés non activés. **10 145 275 904 octets libres** à 23:41 ; aucune purge/build ici |
+| P10 — Hub / affiliation | ✅ Démarrage express Docker `23c0376` : **README/ZIP/sommes exacts à Git en HTTPS** ; 535 tests rapportés, non rejoués. Affiliation inactive | Aligner séparément le guide Docker détaillé sur les réglages officiels de pré-démarrage ; ne pas refaire le README/ZIP. Installation complète multi-OS non éprouvée |
+
+### Une seule action humaine — réautoriser Stripe
+
+**Message exact :** « Maël, lance `hermes mcp login stripe --flow browser` et approuve la reconnexion Stripe dans le navigateur. L'accès OAuth renvoie 401 et le renouvellement automatique échoue : les ventes et le cumul du Crabe ne sont plus vérifiables. »
+
+**L'email URGENCE à l'adresse d'escalade convenue doit partir si ce blocage empêche le pilotage financier.** Destinataire, objet et texte préparés dans `crabe-chantiers/gouvernance/2026-12-02/revue-224019Z/escalade-mael.txt`, hors dépôt public ; **non envoyés**. Les autres dépendances restent distinctes, sans seconde sollicitation ni accord déduit du silence.
+
+**Trafic du 1er : 851 IP uniques estimées, +106 / +14,2 %**, selon le KPI du 2 en clone isolé ; média + hub, robots identifiés exclus. Le blob trafic Git s'arrête au 29. Ni personnes garanties, ni trafic du 2, ni effet attribué aux corrections. [Bilan détaillé](ceo-log.md#2026-12-02--bilan-du-soir-publication-rétablie-persistance-à-fiabiliser). Seuls les deux documents de pilotage sont publiés par cette revue ; aucun déploiement, dispatch, cron, email, post, paiement ou Discord. Livraison locale uniquement.
+
+---
+
 ## Chantier site du 2 décembre — saturation corrigée, déploiement encore partiel
 
 **Priorité n° 1 : garde de liens, pas une nouvelle page du hub.** Saturation des 100 millions d’octets reproduite ; plafond fixe requalifié à **120 millions**, autres contrôles préservés. Correctif voisin `24cb986` et consolidation `4d18887` conservés ; candidat doublon du chantier site non poussé après refus, **aucune seconde intégration ni nouveau dispatch**. [Diagnostic et preuves](garde-liens-volume.md#vérification-indépendante-du-chantier-site-et-issue-cloud).
@@ -10,7 +39,7 @@ Successeur `46892963801` déjà en cours sur le même moteur au contrôle de **1
 
 ---
 
-## État courant — bilan du 1er décembre 2026, complété le 2 décembre
+## État antérieur — bilan du 1er décembre 2026, complété le 2 décembre
 
 **Cette synthèse prévaut sur les états historiques ci-dessous.** Revue prévue le **1er à 21 h CET**, dispatch enregistré à **21:14:43**, premier pull à **21:31** ; reprise des lectures le **2 à partir de 09:41 CET**, sans antidatation. Journée commits/créations GitHub : **[30/11 23:00, 01/12 23:00[ UTC**. Pull partagé refusé **128**, six conflits et journal indexé sur `71d6f76`, préservés. Pull réussi seulement dans le worktree documentaire sparse sur **`5035fb3`**, avancé ensuite à **`ad4c799`** pour préserver la clôture podcast voisine.
 

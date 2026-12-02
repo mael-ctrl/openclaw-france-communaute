@@ -1,5 +1,34 @@
 # 🗺️ Roadmap — La Communauté 🦀 (média + monétisation)
 
+## État courant — bilan du 1er décembre 2026, complété le 2 décembre
+
+**Cette synthèse prévaut sur les états historiques ci-dessous.** Revue prévue le **1er à 21 h CET**, dispatch enregistré à **21:14:43**, premier pull à **21:31** ; reprise des lectures le **2 à partir de 09:41 CET**, sans antidatation. Journée commits/créations GitHub : **[30/11 23:00, 01/12 23:00[ UTC**. Pull partagé refusé **128**, six conflits et journal indexé sur `71d6f76`, préservés. Pull réussi seulement dans le worktree documentaire sparse sur **`5035fb3`**, avancé ensuite à **`ad4c799`** pour préserver la clôture podcast voisine.
+
+**21 commits ; 16 runs créés le 1er : quatre réussis, onze annulés pendant pipeline avec sauvegarde ignorée, un annulé sans job.** Les quatre sauvegardes réussies sont relues dans les logs et l'ascendance. **Nouveau blocage le 2 : quatre refus de la garde de liens avant FTP**, malgré 526 tests réussis, zéro transfert et sauvegardes Git réussies. Ce n'est pas le même incident que les timeouts de 45 minutes. À **09:45 CET**, kits et podcast sont publiés, **49 sources exactes** ; sitemap **580 articles / 583 dans la base `5035fb3`**, trois chemins manquants. L'état Git continue d'avancer sans publication : pas une régression publique démontrée.
+
+| Chantier | État vérifié / provenance | Prochaine étape / dépendance |
+|---|---|---|
+| P1 — Actu / indexation | ✅ Docling `574ba6b` puis WhisperX `c1b2052` : **49 couples OPML exacts**, compteur public 49. **48 dates News dans les 48 h**, aucune future au contrôle du 2 à 09:45. 🔴 Catalogue public en retard sur Git après refus de publication | Diagnostiquer le refus de garde avec P2/P9, puis comparer catalogue/HTML/sauvegarde. Ne pas refaire les ajouts ni redater ; présence au sitemap ≠ indexation |
+| P2 — Site / qualité | ✅ Mémoire bornée du kit `f344de1` publiée, Markdown/ZIP/sommes exacts en HTTPS ; **521 tests cloud relus**, descendant `46635428061` et sauvegarde `9de3976` réussis. Clôture documentaire FTP acquise `44972dd` | **Priorité immédiate : qualifier le diagnostic de liens sur un build isolé figé**, sans relever les plafonds ni désactiver la garde. Dernier scan réussi : **99 743 369 / 100 000 000 octets HTML**, réserve 256 631 ; saturation possible, cause exacte non démontrée par les seuls logs |
+| P3 — Podcast | ✅ Édition du **1er**, `433fa1c` : **819 216 octets audio exacts à Git**, script exact, **34 GUID uniques**. Cloud `46709937116` réussi, sauvegarde `c3fd669`/`a8377a5` ; clôture voisine du 2 relue | Ne pas recréer le 1er ni relancer son déploiement. Prochaine édition après idempotence ; état scheduler encore `running` au relevé distinct de la publication désormais prouvée |
+| P4 — Newsletter | 🔶 Hebdo du 1er silencieux ; notification mensuelle Buttondown dans le courrier, **pas preuve d'envoi ni de résolution du support**. Monétisation du 1er silencieuse | Campagne fermée jusqu'au relais support humain et véritable essai mono-destinataire ; aucun ticket/alias ou échange IA de substitution. Dépendance différée, pas de seconde action humaine |
+| P5 — Monétisation | 🔴 Trois veilles du 1er puis **02/12 à 09:44 : Stripe 401**, renouvellement impossible. Ventes/cumul indisponibles, jamais zéro. B2B 200, mentions 404 | **Action humaine unique : réautoriser Stripe**, puis attribuer les paiements. Vendeur/TVA, capacité et reversement non validés ; prospection B2B fermée |
+| P6 — Presse / distribution | ✅ Rebond LMI qualifié `a49a86e`, sans renvoi ; Solutions Numériques ajouté, 25 médias revérifiés, pitch de 115 mots `621eaaf`, sans envoi par cette revue presse. Fiche « Comparer deux IA » partagée sur Bluesky `7da6d71` | Suivi sans nouvelle sollicitation ; **quota promotionnel Bluesky consommé pour la semaine**. Uneed autorisé mais accès sécurisé absent ; aucune permission/approbation Mastodon déduite. Pas de relance de l'ancienne tentative LMI |
+| P7 — Record / récupération | 🔴 Tournée novembre `19f887f` : **25/30 jours scellés**, manquent 18, 22–23, 26–27 ; anomalies historiques de chaîne conservées. **525 runs exportés**, tag documentaire `archive-2026-11` vérifié | Préserver les preuves et qualifier les trous/variantes avant toute candidature ; pas de sceau rétroactif. Dossier des neuf IDs : deux rendus sélectionnables, cinq paires de chemins à conserver, deux identités refusées ; **511 décisions historiques ouvertes**, pas de fusion autorisée |
+| P8 — Skool | 🔶 Brouillon bienvenue du 1er et rétro mensuelle préparés ; rétro fondée sur **26 brouillons / cinq promotions**, pas sur des publications prouvées. Complément du 2 : prompt en quatre blocs. **18/22 historique**, non recompté | Session authentifiée : réconcilier M6, membres et publications. Brouillons et rétro ≠ animation réalisée |
+| P9 — Organisation / exploitation | ✅ Garde locale : refus **65 avant moteur les 1er/2**, scheduler `failed`, pas faux vert. Vague du 1er : trois missions/trois replays parent selon rapport ; **66 pièces revérifiées intactes ici**, pas de suite rejouée. 🔴 Rebase, coordination et reprise ouverts | Après diagnostic de garde, arbitrage Git sans perte puis coordination/persistance. Raccord FTP privé **non activé**, qualification Linux/OVH manquante. KPI/indexation/vague du 2 encore `running` au relevé : pas de relance aveugle ; aucune purge ou réparation dans cette revue |
+| P10 — Hub / affiliation | ✅ Mémoire Hermes `f344de1` et premier essai OpenClaw `2988e87` : **deux Markdown, deux ZIP et sommes exacts à Git en HTTPS**. Accès exercices `21c841f` livré lors de la reprise du 30 ; affiliation inactive | Ne pas réintégrer mémoire ou premiers essais. Prochain relais hub : qualifier le démarrage Docker du README, hors priorité d'exploitation. Installation multi-OS et mémoire réelle non éprouvées |
+
+### Une seule action humaine — réautoriser Stripe
+
+**Message exact :** « Maël, lance `hermes mcp login stripe --flow browser` et approuve la reconnexion Stripe dans le navigateur. L'accès OAuth renvoie 401 et le renouvellement automatique échoue : les ventes et le cumul du Crabe ne sont plus vérifiables. »
+
+**L'email URGENCE à l'adresse d'escalade convenue doit partir si ce blocage empêche le pilotage financier.** Destinataire, objet et texte exacts préparés dans `crabe-chantiers/gouvernance/20261202T094125+0100/escalade-mael.txt`, hors dépôt public ; **non envoyés**. Le refus de garde est une priorité technique interne, pas une deuxième demande à Maël.
+
+**Dernière mesure reçue : trafic du 30, 745 IP uniques estimées (−14,8 %), média + hub, robots identifiés exclus**, KPI du 1er collecté en clone isolé ; le blob Git s'arrête au 29. Pas de trafic du 1er inventé pendant le KPI du 2 encore en cours, ni personnes garanties. [Bilan détaillé](ceo-log.md#2026-12-01--bilan-du-soir-livraisons-confirmées-et-nouveau-refus-de-publication). Seuls les deux documents de pilotage sont publiés par cette revue ; aucun déploiement, dispatch, modification de cron, email, post, paiement ou Discord. Livraison locale uniquement.
+
+---
+
 ## Chantier site du 1er décembre — mémoire bornée du kit Hermes
 
 **Une seule intégration : candidat public n° 1 du relais du jour.** Usage 6 requalifié et repris sans réécriture du lot du 30 : essai fictif dans un profil isolé, preuve d’écriture, nouvelle session, retrait ciblé sans promesse d’effacement général. Diagnostic disque, exercices et autres usages préservés. Aucun SEO déjà livré refait, aucun cache/budget FTP expérimental activé.
@@ -11,7 +40,7 @@
 ---
 
 
-## État courant — bilan du 30 novembre 2026, contrôlé le 1er décembre
+## État antérieur — bilan du 30 novembre 2026, contrôlé le 1er décembre
 
 **Cette synthèse prévaut sur les états historiques ci-dessous.** Revue prévue le **30 à 21 h CET**, dispatch enregistré à **22:59:48**, contrôles réellement effectués le **1er décembre à partir de 08:48 CET**. Journée commits/créations GitHub : **[29/11 23:00, 30/11 23:00[ UTC** ; sondes HTTPS du **01/12 à 09:02–09:04 CET**, non antidatées. Pull partagé refusé **128**, six conflits et journal indexé sur `71d6f76`, préservés. Pull réussi seulement dans le worktree documentaire sparse sur **`e38bde3`**.
 

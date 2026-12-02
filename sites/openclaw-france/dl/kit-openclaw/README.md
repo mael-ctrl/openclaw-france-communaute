@@ -79,19 +79,43 @@ indique les commandes suivantes (`openclaw onboard`, `openclaw gateway status`,
 
 ### 3. Le chemin Docker (pour isoler OpenClaw sur un serveur)
 
-Dans le dossier du kit :
+**Pour une nouvelle installation**, suivez cet ordre dans [GUIDE.md](GUIDE.md),
+plutôt que de lancer la passerelle avant sa configuration. Ce résumé est une
+carte de lecture, **pas une procédure autonome à copier dans le terminal**.
+Si vous avez déjà une installation, **ne remplacez pas** son fichier `.env`
+ni ses données : faites une sauvegarde et consultez la procédure de mise à jour.
 
-```bash
-cp .env.example .env      # puis générez et collez votre jeton : openssl rand -hex 32
-chmod 600 .env
-mkdir -p donnees/etat donnees/secrets-auth sauvegardes
-sudo chown -R 1000:1000 donnees sauvegardes   # Linux uniquement
-docker compose pull
-docker compose up -d openclaw-gateway
-```
+1. **Préparer la machine et les données — sections 3.1 à 3.3.** Vérifiez Docker
+   et Compose, le dossier du kit, le jeton privé et les droits des volumes.
+   Les commandes Linux de gestion des utilisateurs et des propriétaires ne
+   s’appliquent pas aveuglément à macOS ou Windows. Vérifiez aussi l’accès au
+   fournisseur IA et votre **plafond** de dépense ; ne publiez pas vos secrets.
+2. **Configurer avant de démarrer — section 3.4.** Après le téléchargement de
+   l’image, terminez l’assistant de configuration. Le premier lancement utilise
+   le service `openclaw-gateway` avec `--no-deps --entrypoint node` :
+   `openclaw-cli` partage le réseau de la passerelle et n’est pas le raccourci
+   à utiliser avant sa création. Si une étape échoue, **arrêtez-vous** ; ne
+   démarrez pas la passerelle pour contourner l’erreur.
+3. **Vérifier les réglages Docker avant le démarrage.** Le
+   [parcours manuel officiel](https://docs.openclaw.ai/install/docker#manual-flow)
+   prévoit aussi `gateway.mode`, `gateway.bind` et les origines autorisées
+   `gateway.controlUi.allowedOrigins`. Comparez votre configuration à cette
+   étape officielle : l’assistant seul ne dispense pas de ce contrôle. Le
+   réglage `lan` concerne l’intérieur du conteneur ; le port publié par le kit
+   reste limité à `127.0.0.1`. N’élargissez pas l’exposition pour résoudre un refus.
+4. **Démarrer puis contrôler — section 3.5.** Seulement après les étapes de
+   configuration réussies, démarrez la passerelle et lisez son état. Un
+   conteneur actif ou un contrôle de vie réussi ne prouve **pas une réponse du modèle**.
+5. **Accéder au tableau de bord — section 3.6 et section 4.** Sur un VPS,
+   préparez l’accès privé depuis votre ordinateur (par exemple le tunnel SSH)
+   avant d’ouvrir l’interface. Ne rendez pas le port public. Le premier essai
+   limité et ses vérifications sont décrits en section 2.4 du guide.
 
-La suite (assistant de configuration, tableau de bord) est détaillée dans le
-**GUIDE.md**.
+**Sources et limites — 2026-12-02 :** documentation Docker officielle OpenClaw
+liée ci-dessus et [comportement de Compose run](https://docs.docker.com/reference/cli/docker/compose/run/).
+Relecture de l’ordre des étapes et contrôle du kit, **pas une installation Docker testée**
+de bout en bout, ni un audit de sécurité. En cas d’écart, la documentation officielle
+prévaut ; ce résumé ne valide pas toutes les autres instructions du guide.
 
 ### 4. Après l'installation
 

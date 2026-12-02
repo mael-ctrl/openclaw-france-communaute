@@ -1745,6 +1745,37 @@ sécurité, sauvegardes. Aucun compte, aucune carte bancaire.
 - Preuves privées :
   `~/.hermes/workspaces/crabe-growth-evidence/2026-12-01/hub-premier-essai/`.
 
+## Ordre du démarrage express Docker — livraison du 02/12/2026
+
+- **Une amélioration** : le README OpenClaw ne lance plus la passerelle avant
+  l’assistant de configuration. Le bloc de commandes incomplet est remplacé par
+  cinq étapes reliées au guide : préparation, assistant, contrôle des réglages
+  Docker officiels, démarrage puis accès privé. L’en-tête du Compose suit le même
+  ordre ; tout le contenu après `services:` reste identique octet pour octet.
+- Rappels : installation neuve distincte d’une mise à jour, pas d’écrasement du
+  `.env` existant, arrêt sur erreur, budget et secrets. Le contrôle de `mode`,
+  `bind` et `allowedOrigins` renvoie au parcours manuel officiel, sans prétendre
+  que l’assistant suffit. Deux sources officielles HTTP 200, ancre vérifiée.
+  **Relecture documentaire, pas une installation Docker testée de bout en bout.**
+- Quatre tests reproduisent les manques puis passent ; suite complète **535 tests
+  réussis**. Les quatre nouveaux tests passent aussi sur les fichiers et le ZIP
+  téléchargés en HTTPS. Les autres sections du README et le guide sont inchangés.
+- Bureau inaccessible (`Resource deadlock avoided`) et clone partagé en conflits
+  préservés. Déploiement par `python3 outils/deployer_openclaw.py` depuis le clone
+  dédié hors Bureau, après synchronisation, sauvegarde et comparaison préalable.
+  **36 fichiers relus via FTP**, identiques aux sources. Seuls README, commentaires
+  du Compose, ZIP OpenClaw et manifeste SHA-256 changent ; ZIP Hermes inchangé.
+- **Six URL de santé HTTP 200**, contrôle élargi de **18 URL en 200**, dont le ZIP
+  lié avec `?v=2`. CRC, membres et SHA-256 des archives vérifiés. **IndexNow HTTP
+  200** pour le README : notification acceptée, pas indexation ni croissance prouvée.
+  Aucun HTML, CSS, script d’installation, service, compte, permission ou cron modifié.
+- **Aucune distribution supplémentaire** : promotion Bluesky du 01/12 et CID
+  relus sur le PDS ; quota hebdomadaire de cette plateforme déjà utilisé.
+  Prochaine priorité : aligner le guide Docker détaillé sur les réglages officiels
+  de pré-démarrage, sans dupliquer de nouveau une procédure autonome incomplète.
+- Preuves privées :
+  `~/.hermes/workspaces/crabe-growth-evidence/2026-12-02/hub-docker-express/`.
+
 ## Retour arrière (si besoin)
 
 Le site payant d'origine existe encore dans le projet Cloudflare Pages : les

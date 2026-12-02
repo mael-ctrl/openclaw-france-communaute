@@ -5,13 +5,15 @@
 #  officiel du projet OpenClaw (github.com/openclaw/openclaw), simplifié et
 #  commenté en français.
 #
-#  DÉMARRAGE RAPIDE (dans ce dossier) :
-#    1. cp .env.example .env        puis chaque ligne expliquée dans GUIDE.md
-#    2. chmod 600 .env
-#    3. mkdir -p donnees/etat donnees/secrets-auth sauvegardes
-#       sudo chown -R 1000:1000 donnees sauvegardes      (Linux uniquement)
-#    4. docker compose pull
-#    5. docker compose up -d openclaw-gateway
+#  ORDRE DU PREMIER DÉMARRAGE — lire README.md et GUIDE.md avant exécution :
+#    1. Préparer une installation neuve : GUIDE.md, sections 3.1 à 3.3.
+#       Ne pas remplacer un .env ou des données existantes sans sauvegarde.
+#    2. Télécharger l’image et terminer l’assistant : section 3.4, avant
+#       le démarrage permanent (service openclaw-gateway, pas openclaw-cli).
+#    3. Vérifier mode, bind et allowedOrigins selon le parcours Docker officiel.
+#    4. Démarrer et contrôler la passerelle : section 3.5.
+#    5. Tableau de bord et accès privé : sections 3.6 et 4.
+#  Ceci est un repère de lecture, pas une recette autonome d’installation.
 #
 #  SÉCURITÉ : le port n'est exposé QUE sur 127.0.0.1 (votre machine locale).
 #  Pour y accéder à distance, lisez « Exposition sécurisée » dans securite.md

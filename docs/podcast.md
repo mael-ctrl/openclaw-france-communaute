@@ -1,8 +1,8 @@
 # Podcast : rendre les audios existants découvrables et abonnables
 
-## Édition du 1er décembre — contenu et recette terminés
+## Édition du 1er décembre — publication cloud vérifiée le 2
 
-Quatre sujets (contrôle des IA, Doctolib, robot-taxi et slopaganda), **136,536 secondes**, Denise `+8%` ; **525 tests locaux réussis**, build réel, **34 GUID uniques**. Script et sources liés, anciens épisodes préservés ; conflits du clone partagé contournés par worktree propre, non réparés. Publication HTTPS distincte de la recette locale. [Sources, recette et exploitation](podcast-2026-12-01.md).
+Quatre sujets (contrôle des IA, Doctolib, robot-taxi et slopaganda), **136,536 secondes**, Denise `+8%`, commit `433fa1c` ; **526 tests locaux et cloud réussis**, run `46709937116` réussi le 1er à **18:47:42 UTC**, sauvegarde `c3fd669` intégrée dans `a8377a5`. Page, RSS et MP3 exacts en HTTPS le 2 à **08:44:46 UTC**, **34 GUID uniques**. Ancien run expiré à 45 min et conflits du clone partagé documentés séparément ; aucune réécriture de l'édition lors du contrôle tardif. [Sources, recette et exploitation](podcast-2026-12-01.md).
 
 ## Édition du 30 novembre — publication cloud vérifiée
 

@@ -1,5 +1,135 @@
 [
  {
+  "id": "9dbb0c05eccea298",
+  "slug": "llama-cpp-optimise-les-grid-gathers-iq2-xss-sur-le-npu-hexagon-de-qual-9dbb0c",
+  "titre": "llama.cpp optimise les grid gathers IQ2_XSS sur le NPU Hexagon de Qualcomm",
+  "resume": "La révision b12919 de llama.cpp intègre le commit #33407, co-signé par Max Krasnyansky (Qualcomm), qui optimise les grid gathers de la quantification IQ2_XSS sur le NPU Hexagon. Les builds Snapdragon couvrent Linux arm64 et Android, avec CPU, GPU Adreno et NPU Hexagon. L'inférence quantifiée en 2 bits progresse donc côté matériel embarqué.",
+  "tags": [
+   "open-source",
+   "dev",
+   "matériel"
+  ],
+  "importance": 2,
+  "source": "llama.cpp (releases, préversions incluses)",
+  "lien_source": "https://github.com/ggml-org/llama.cpp/releases/tag/b12919",
+  "date_source": "2026-12-02T04:45:21+00:00",
+  "date_redac": "2026-12-02T04:45:35+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 890,
+   "sortie": 485
+  }
+ },
+ {
+  "id": "32b740b1691bd69c",
+  "slug": "codex-preversion-0-175-0-alpha-1-du-client-rust-32b740",
+  "titre": "Codex : préversion 0.175.0-alpha.1 du client Rust",
+  "resume": "OpenAI a publié une nouvelle préversion de Codex, estampillée 0.175.0-alpha.1 et taguée rust-v0.175.0-alpha.1 sur le dépôt GitHub du projet. La note de version se limite à la mention « Release 0.175.0-alpha.1 » : aucun détail sur les changements, correctifs ou ajouts n'y figure. Il s'agit donc d'un jalon de développement dont le contenu reste non documenté.",
+  "tags": [
+   "openai",
+   "dev",
+   "open-source"
+  ],
+  "importance": 1,
+  "source": "Codex (releases, préversions incluses)",
+  "lien_source": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.1",
+  "date_source": "2026-12-02T04:27:10+00:00",
+  "date_redac": "2026-12-02T04:45:40+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 603,
+   "sortie": 683
+  }
+ },
+ {
+  "id": "c62e090a4aef2c19",
+  "slug": "hermes-agent-publie-la-release-candidate-rc-5-v0-23-6-c62e09",
+  "titre": "Hermes Agent publie la release candidate rc.5-v0.23.6",
+  "resume": "Le dépôt Hermes Agent de NousResearch a publié le 2 décembre 2026 la version rc.5-v0.23.6, une release candidate. L'extrait transmis ne détaille aucun changement : il s'agit de métadonnées techniques, avec un identifiant de commit « a6… », une valeur attempt à 5 et un indicateur autopublish désactivé. Aucune note de version ni description fonctionnelle n'accompagne cette publication.",
+  "tags": [
+   "hermes",
+   "agents",
+   "dev",
+   "open-source"
+  ],
+  "importance": 1,
+  "source": "Hermes Agent (releases)",
+  "lien_source": "https://github.com/NousResearch/hermes-agent/releases/tag/rc.5-v0.23.6",
+  "date_source": "2026-12-02T04:25:15+00:00",
+  "date_redac": "2026-12-02T04:45:47+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 612,
+   "sortie": 684
+  }
+ },
+ {
+  "id": "89d44567814f4261",
+  "slug": "hermes-agent-abandonne-sa-quatrieme-release-candidate-de-la-v0-23-6-89d445",
+  "titre": "Hermes Agent abandonne sa quatrième release candidate de la v0.23.6",
+  "resume": "Le dépôt Hermes Agent, porté par NousResearch, publie une étiquette « abandoned-rc.4-v0.23.6 ». Les métadonnées associées décrivent une quatrième tentative (attempt 4), référencée rc.4-v0.23.6, avec le schéma 1 et la version 0.23.6. La mention « abandoned » signale que cette release candidate est abandonnée et écartée de la publication.",
+  "tags": [
+   "hermes",
+   "agents",
+   "dev",
+   "open-source"
+  ],
+  "importance": 1,
+  "source": "Hermes Agent (releases)",
+  "lien_source": "https://github.com/NousResearch/hermes-agent/releases/tag/abandoned-rc.4-v0.23.6",
+  "date_source": "2026-12-02T04:24:34+00:00",
+  "date_redac": "2026-12-02T04:45:52+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 623,
+   "sortie": 776
+  }
+ },
+ {
+  "id": "e575754cc951ddf8",
+  "slug": "hermes-agent-publie-un-tag-de-version-candidate-rc-4-v0-23-6-e57575",
+  "titre": "Hermes Agent publie un tag de version candidate rc.4-v0.23.6",
+  "resume": "Le dépôt NousResearch/hermes-agent a publié le 02/12/2026 un tag de version candidate, rc.4-v0.23.6. L'extrait joint se limite à des métadonnées d'automatisation : numéro de tentative, indicateur d'autopublication, horodatage de claim et identifiant de commit. Aucune note de version fonctionnelle n'accompagne ce tag. Le nom du tag situe la publication en pré-version du projet.",
+  "tags": [
+   "hermes",
+   "agents",
+   "dev",
+   "open-source"
+  ],
+  "importance": 1,
+  "source": "Hermes Agent (releases)",
+  "lien_source": "https://github.com/NousResearch/hermes-agent/releases/tag/rc.4-v0.23.6",
+  "date_source": "2026-12-02T04:21:07+00:00",
+  "date_redac": "2026-12-02T04:45:57+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 611,
+   "sortie": 785
+  }
+ },
+ {
+  "id": "892ae6781614c0e6",
+  "slug": "hermes-agent-abandonne-sa-troisieme-release-candidate-en-version-0-23--892ae6",
+  "titre": "Hermes Agent abandonne sa troisième release candidate en version 0.23.6",
+  "resume": "Le dépôt Hermes Agent de NousResearch publie une entrée intitulée « abandoned-rc.3-v0.23.6 ». Les métadonnées jointes précisent qu'il s'agit de la troisième tentative, référencée rc.3-v0.23.6, pour la version 0.23.6 du projet. L'extrait ne donne aucune indication sur les motifs de cet abandon ni sur le contenu de la version.",
+  "tags": [
+   "hermes",
+   "agents",
+   "dev",
+   "open-source"
+  ],
+  "importance": 1,
+  "source": "Hermes Agent (releases)",
+  "lien_source": "https://github.com/NousResearch/hermes-agent/releases/tag/abandoned-rc.3-v0.23.6",
+  "date_source": "2026-12-02T04:20:27+00:00",
+  "date_redac": "2026-12-02T04:46:02+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 623,
+   "sortie": 677
+  }
+ },
+ {
   "id": "caf5a145ba4091a1",
   "slug": "gemini-cli-repli-coherent-sur-google-cloud-project-id-en-nightly-caf5a1",
   "titre": "Gemini CLI : repli cohérent sur GOOGLE_CLOUD_PROJECT_ID en nightly",

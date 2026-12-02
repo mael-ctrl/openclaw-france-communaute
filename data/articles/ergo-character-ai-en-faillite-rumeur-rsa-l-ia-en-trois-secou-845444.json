@@ -1,0 +1,41 @@
+{
+ "slug": "ergo-character-ai-en-faillite-rumeur-rsa-l-ia-en-trois-secou-845444",
+ "titre": "Ergo, Character.AI en faillite, rumeur RSA : l'IA en trois secousses",
+ "chapo": "Amazon met en ligne Ergo, un modèle à poids ouverts d'environ 1 100 milliards de paramètres, estampillé américain. La même semaine, Character.AI en faillite monnaye les données de ses utilisateurs pour 10 millions de dollars, et une rumeur de cassage du RSA-2048 a enflammé le milieu crypto avant qu'aucune preuve ne soit publiée.",
+ "html": "<h2 id=\"ergo-1-100-milliards-de-parametres-devel\">Ergo : 1 100 milliards de paramètres, développés chez AWS</h2>\n<p>Amazon met en ligne <strong>Ergo 1.1T-A55B</strong>, un modèle à poids ouverts d'environ <strong>1 100 milliards de paramètres</strong>. TechCrunch précise qu'il a été développé en interne par AWS et qu'il est présenté comme un modèle <strong>américain, et non chinois</strong> — la formulation est explicite, dans un débat où l'origine des poids ouverts compte autant que leurs performances.</p>\n<p>Latent Space y voit le <strong>nouveau leader américain du camp des poids ouverts</strong>, et se demande s'il dépasse Thinky. Le média élargit surtout la question : Amazon, nouveau laboratoire de frontière de l'open ? La dépêche ne tranche pas, et aucun benchmark n'est cité dans les deux articles.</p>\n<h2 id=\"l-argument-commercial-les-prompts-des-en\">L'argument commercial : les prompts des entreprises</h2>\n<p>L'objectif affiché par Amazon, selon TechCrunch, est de <strong>protéger les entreprises qui ne veulent pas partager leurs prompts et leurs données</strong> avec les créateurs de modèles propriétaires. Autrement dit : le poids ouvert comme argument de conformité autant que de performance.</p>\n<p>C'est une manière de déplacer le débat. On ne discute plus seulement de la qualité du modèle, mais de ce qu'implique le fait de passer par une API fermée quand on est une entreprise avec des données sensibles. Sur ce terrain, Ergo n'est pas seulement un modèle de plus : c'est une pièce dans une négociation commerciale.</p>\n<h2 id=\"character-ai-ce-que-valent-10-millions-d\">Character.AI : ce que valent 10 millions de dollars de données</h2>\n<p>Changement d'échelle et de tonalité. <strong>Character.AI</strong>, autrefois valorisée plus d'un milliard de dollars, est <strong>en faillite</strong> et s'apprête à céder ses données utilisateurs pour <strong>10 millions de dollars</strong> à un acheteur anonyme.</p>\n<p><strong>Quarante-deux procureurs généraux d'État</strong> tentent de bloquer l'opération. Leur argument, rapporté par TechCrunch : l'acheteur ne serait <strong>aucunement tenu de respecter la politique de confidentialité</strong> du chatbot. Le prix d'entrée est dérisoire au regard de la valorisation passée, et c'est précisément ce qui rend le dossier intéressant : la valeur d'une base de données de conversations ne se mesure pas au cours de bourse d'hier.</p>\n<h2 id=\"rsa-2048-l-emballement-avant-la-recherch\">RSA-2048 : l'emballement avant la recherche</h2>\n<p>Pendant plusieurs jours, le monde de l'IA a spéculé sur un <strong>modèle interne d'Anthropic</strong> qui aurait cassé le <strong>RSA 2048</strong>, standard de chiffrement essentiel aux plateformes internet, aux infrastructures financières et à la cryptomonnaie. Des commentateurs de premier rang ont évoqué la fin du chiffrement tel qu'on le connaît.</p>\n<p>Numerama rappelle qu'<strong>aucune preuve n'a été publiée</strong> à l'appui de la rumeur, et qu'<strong>Elon Musk l'a relancée</strong>. L'emballement a tout de même conduit <strong>21 cryptographes de premier rang</strong> à se regrouper. <strong>Anthropic a depuis publié ses recherches</strong> sur le sujet — la séquence est instructive en soi : la rumeur a couru plus vite que la publication, et c'est elle qui a organisé la réaction.</p>\n<h2>Et maintenant ?</h2>\n<p>Trois dépêches, un même fil : ce que les modèles permettent, ce qu'ils coûtent, et à qui on confie ses données. Amazon vend Ergo comme un rempart pour les entreprises qui refusent de livrer leurs prompts ; Character.AI illustre l'inverse, une base de conversations bradée à un acheteur que la politique de confidentialité ne lierait pas ; la rumeur RSA-2048 montre enfin qu'un modèle peut peser sur le débat public avant même d'avoir produit le moindre résultat vérifiable. Aucune de ces trois histoires ne se conclut cette semaine.</p>",
+ "pivot": "84544439b821fdb1",
+ "tags": [
+  "open-source",
+  "sécurité",
+  "business",
+  "société"
+ ],
+ "sources": [
+  {
+   "nom": "Latent Space",
+   "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/"
+  },
+  {
+   "nom": "TechCrunch IA",
+   "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
+  },
+  {
+   "nom": "The Verge IA",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped"
+  },
+  {
+   "nom": "TechCrunch IA",
+   "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+  },
+  {
+   "nom": "Numerama",
+   "url": "https://www.numerama.com/cyberguerre/2387347-panique-autour-de-rsa-2048-elon-musk-relance-la-rumeur-dun-craquage-par-lia-que-rien-ne-confirme.html"
+  }
+ ],
+ "date": "2026-12-02T04:46:25+00:00",
+ "gen": {
+  "modele": "deepseek-flash",
+  "entree": 1520,
+  "sortie": 2420
+ }
+}

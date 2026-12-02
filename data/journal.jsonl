@@ -4299,3 +4299,7 @@
 {"ts": "2026-12-02T02:39:03+00:00", "evenement": "diffusion", "details": {"reseau": "bluesky", "publications": 4}, "sha256": "bb9ed3bef1a1f52bbe52aca9d0bdada67b9f3dae99a806172828f4b17ab06dba"}
 {"ts": "2026-12-02T02:39:03+00:00", "evenement": "preuves", "details": {"manifeste": "manifeste-2026-12-02.json", "publications": 2713}, "sha256": "5d075f9fb8bc07b231a9ac570200ecc632868cddb348beaed13fd44d3019c2c5"}
 {"ts": "2026-12-02T02:39:03+00:00", "evenement": "bilan", "details": {"duree_s": 2304.5, "neufs": 20, "breves": 6, "articles": 1, "fichiers": 2755, "envois": 2827, "publications": 4}, "sha256": "95d2e3dbf63deb3ba06a95e520cb0b05b4e0eb5cd4ac77bc2f655009118243de"}
+{"ts": "2026-12-02T04:45:32+00:00", "evenement": "collecte", "details": {"neufs": 19}, "sha256": "7c07581b273d58cbe5f6b45e7ae76510fb943854dbd7ff0012e65d74d714c3f8"}
+{"ts": "2026-12-02T04:46:56+00:00", "evenement": "construction", "details": {"fichiers": 2762}, "sha256": "d8d59e93849894e93b39a12b2efb4bb94a530cae38aa4e1a4a92c9457861b458"}
+{"ts": "2026-12-02T04:47:01+00:00", "evenement": "erreur", "details": {"message": "déploiement : liens locaux : diagnostic incomplet ou défaut, déploiement refusé"}, "sha256": "6dc0e0689dd41cb8e6a7f7ca63dfdf83a52b98280bbc378a321b5a280a208bed"}
+{"ts": "2026-12-02T04:47:01+00:00", "evenement": "bilan", "details": {"duree_s": 162.3, "neufs": 19, "breves": 6, "articles": 1, "fichiers": 2762, "deploiement": "echec"}, "sha256": "f9048f7177d33733c6e557cbae12da7f0d8d62c365c2f04c56c01a52c88ca1d9"}

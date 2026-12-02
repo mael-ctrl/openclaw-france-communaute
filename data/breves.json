@@ -1,5 +1,128 @@
 [
  {
+  "id": "15b27f5935349966",
+  "slug": "litellm-1-113-0-rc-1-665-pull-requests-et-quatre-changements-a-anticip-15b27f",
+  "titre": "LiteLLM 1.113.0-rc.1 : 665 pull requests et quatre changements à anticiper",
+  "resume": "LiteLLM publie la préversion 1.113.0-rc.1 : 665 pull requests, dont 78 ajouts, 221 corrections, 23 modifications, 20 améliorations et 2 suppressions. Quatre changements exigent une action, dont le retrait des paramètres container, top_k et inference_geo des requêtes /v1/messages dirigées vers les modèles OpenAI. Les routes /watsonx et /langfuse sont désormais autorisées pour les clés non-admin, et les chemins de guardrails personnalisés pointent vers une classe plutôt qu'une instance.",
+  "tags": [
+   "open-source",
+   "dev",
+   "agents"
+  ],
+  "importance": 2,
+  "source": "LiteLLM (releases, préversions incluses)",
+  "lien_source": "https://github.com/BerriAI/litellm/releases/tag/v1.113.0-rc.1",
+  "date_source": "2026-12-02T08:40:11+00:00",
+  "date_redac": "2026-12-02T08:41:58+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 856,
+   "sortie": 1127
+  }
+ },
+ {
+  "id": "0fa83c82eb26b520",
+  "slug": "openai-agents-sdk-l-alpha-3-fait-tourner-la-boucle-d-agents-de-codex-e-0fa83c",
+  "titre": "OpenAI Agents SDK : l'alpha 3 fait tourner la boucle d'agents de Codex en Python",
+  "resume": "OpenAI publie l'alpha 3 de son SDK Agents pour Python. Le paquet openai_agents sélectionne désormais Codex : la même boucle d'agents que le CLI Codex s'exécute dans le processus Python, l'application fournissant les outils, les contrôles d'accès, les approbations et le stockage. Les workflows existants basculent sur openai_agents.classic, tandis que openai_agents.realtime reste dédié à la parole. Cette préversion n'est diffusée que sur GitHub, avec quatre wheels par plateforme et un fichier SHA256SUMS.",
+  "tags": [
+   "openai",
+   "agents",
+   "dev"
+  ],
+  "importance": 3,
+  "source": "OpenAI Agents Python (releases, préversions incluses)",
+  "lien_source": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.3",
+  "date_source": "2026-12-02T08:37:55+00:00",
+  "date_redac": "2026-12-02T08:42:03+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 791,
+   "sortie": 655
+  }
+ },
+ {
+  "id": "6489a6379931de42",
+  "slug": "meta-lance-muse-charm-un-objet-a-299-pour-dialoguer-avec-son-agent-ia-6489a6",
+  "titre": "Meta lance Muse Charm, un objet à 299 $ pour dialoguer avec son agent IA",
+  "resume": "Meta lance Muse Charm, un petit appareil discret proposé à 299 $. Il sert d'interface pour communiquer avec Muse, l'agent IA de l'entreprise. Après les lunettes connectées, Meta poursuit donc sa série d'objets dédiés à l'IA, avec ici un format réduit et un usage centré sur le dialogue avec l'agent plutôt que sur la captation d'images.",
+  "tags": [
+   "meta",
+   "agents",
+   "matériel"
+  ],
+  "importance": 3,
+  "source": "Journal du Geek",
+  "lien_source": "https://www.journaldugeek.com/2026/12/02/apres-les-lunettes-meta-lance-muse-charm-a-quoi-sert-ce-petit-objet-a-299/",
+  "date_source": "2026-12-02T08:29:04+00:00",
+  "date_redac": "2026-12-02T08:42:08+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 640,
+   "sortie": 735
+  }
+ },
+ {
+  "id": "2d1d03f6a7c5b248",
+  "slug": "le-tcl-75q7c-televiseur-75-pouces-qd-mini-led-144-hz-a-799-2d1d03",
+  "titre": "Le TCL 75Q7C, téléviseur 75 pouces QD-Mini LED 144 Hz, à 799 €",
+  "resume": "Le TCL 75Q7C est un téléviseur de 75 pouces QD-Mini LED, avec un pic de luminosité de 3 000 nits en HDR. Sur le site Joybuy, son prix passe de 1 399 à 799 euros, soit une baisse de 42 %. L'offre place un grand écran Mini LED sous la barre des 800 euros.",
+  "tags": [
+   "matériel",
+   "business"
+  ],
+  "importance": 1,
+  "source": "Frandroid",
+  "lien_source": "https://www.frandroid.com/bons-plans/3348467_un-tv-geant-de-75-pouces-qd-mini-led-et-144-hz-pour-moins-de-800-e-cest-possible-avec-ce-modele-signe-tcl",
+  "date_source": "2026-12-02T08:19:00+00:00",
+  "date_redac": "2026-12-02T08:42:11+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 722,
+   "sortie": 477
+  }
+ },
+ {
+  "id": "8e1215fc7c59ba60",
+  "slug": "codex-openai-publie-l-alpha-3-de-la-version-0-175-0-en-rust-8e1215",
+  "titre": "Codex : OpenAI publie l'alpha 3 de la version 0.175.0 en Rust",
+  "resume": "OpenAI a mis en ligne la préversion 0.175.0-alpha.3 de Codex, dans sa déclinaison Rust. Le suffixe alpha signale une version de test, publiée avant toute stabilisation du numéro 0.175.0. La sortie est datée du 2 décembre 2026 et publiée sous le tag rust-v0.175.0-alpha.3 sur le dépôt GitHub du projet. L'extrait associé ne détaille aucun changement.",
+  "tags": [
+   "openai",
+   "dev"
+  ],
+  "importance": 1,
+  "source": "Codex (releases, préversions incluses)",
+  "lien_source": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.3",
+  "date_source": "2026-12-02T08:03:19+00:00",
+  "date_redac": "2026-12-02T08:42:16+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 603,
+   "sortie": 678
+  }
+ },
+ {
+  "id": "c7059b32f0782c85",
+  "slug": "prix-des-pc-et-smartphones-trendforce-voit-une-stabilisation-de-la-ram-c7059b",
+  "titre": "Prix des PC et smartphones : TrendForce voit une stabilisation de la RAM en 2027",
+  "resume": "TrendForce anticipe une stabilisation des prix de la RAM à partir de 2027, avant une baisse en 2028. Ces prévisions concernent directement le coût des smartphones et des PC. Elles intègrent les récents changements politiques aux États-Unis, ainsi qu'une éventuelle modification de la politique de financement des neocloud par Nvidia.",
+  "tags": [
+   "matériel",
+   "business"
+  ],
+  "importance": 2,
+  "source": "Journal du Geek",
+  "lien_source": "https://www.journaldugeek.com/2026/12/02/prix-des-smartphones-et-des-pc-en-2027-voici-a-quoi-il-faut-vous-attendre/",
+  "date_source": "2026-12-02T08:02:57+00:00",
+  "date_redac": "2026-12-02T08:42:19+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 681,
+   "sortie": 445
+  }
+ },
+ {
   "id": "78debad145397cb9",
   "slug": "xpeng-fait-passer-ses-batteries-de-5c-a-6c-par-simple-mise-a-jour-78deba",
   "titre": "Xpeng fait passer ses batteries de 5C à 6C par simple mise à jour",

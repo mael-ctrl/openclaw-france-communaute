@@ -1,0 +1,41 @@
+{
+ "slug": "codex-dans-python-garde-fous-chez-openai-la-semaine-des-agen-0fa83c",
+ "titre": "Codex dans Python, garde-fous chez OpenAI : la semaine des agents",
+ "chapo": "L'alpha 3 du SDK Agents fait tourner la boucle d'agents de Codex directement dans le processus Python. La même semaine, OpenAI signe un texte sur les limites à poser avant la superintelligence, Meta sort un objet à 299 $ pour parler à son agent, et Valve reporte son Next Fest.",
+ "html": "<h2 id=\"le-sdk-agents-passe-en-alpha-3-avec-code\">Le SDK Agents passe en alpha 3, avec Codex embarqué</h2>\n<p>Le paquet <strong>openai_agents</strong> change de moteur : l'alpha 3 sélectionne désormais <strong>Codex</strong>. Concrètement, la même boucle d'agents que celle du CLI Codex s'exécute dans le processus Python, l'application fournissant les outils, les contrôles d'accès, les approbations et le stockage. Autrement dit, le socle qui fait tourner l'agent en ligne de commande devient disponible comme brique dans du code Python.</p>\n<p>Pour les workflows déjà en place, la bascule se fait vers <strong>openai_agents.classic</strong>. Le module <strong>openai_agents.realtime</strong> reste de son côté dédié à la parole.</p>\n<p>Cette préversion n'est diffusée que sur GitHub, avec quatre wheels par plateforme et un fichier <strong>SHA256SUMS</strong> pour vérifier les empreintes. Le numéro de version — 1.0.0-alpha.3 — situe le paquet : la direction est annoncée, la stabilité ne l'est pas encore.</p>\n<h2 id=\"superintelligence-des-regles-communes-et\">Superintelligence : des règles communes, et un appel aux autres labos</h2>\n<p>Dans un texte signé par <strong>Sam Altman</strong> et <strong>Greg Brockman</strong>, OpenAI propose des règles communes destinées à limiter l'avance que les IA pourraient prendre sur les humains. L'entreprise ne se contente pas de poser un cadre pour elle-même : elle appelle les autres laboratoires à adopter les mêmes règles.</p>\n<p>Le contexte de ce texte compte. OpenAI a mis en pause l'entraînement de ses modèles les plus puissants en septembre. La difficulté reste entière : des règles communes n'ont de portée que si elles sont effectivement partagées, et l'appel lancé aux concurrents reste, par définition, un appel.</p>\n<h2 id=\"meta-299-pour-dialoguer-avec-muse\">Meta : 299 $ pour dialoguer avec Muse</h2>\n<p>Meta lance <strong>Muse Charm</strong>, un petit appareil discret proposé à 299 $. Sa fonction : servir d'interface pour communiquer avec <strong>Muse</strong>, l'agent IA de l'entreprise.</p>\n<p>Après les lunettes connectées, Meta poursuit donc sa série d'objets dédiés à l'IA. La différence tient ici au format — réduit — et à l'usage, centré sur le dialogue avec l'agent plutôt que sur la captation d'images.</p>\n<h2 id=\"deux-modeles-de-plus-dans-transformers-e\">Deux modèles de plus dans Transformers, et un festival reporté</h2>\n<p>La version <strong>5.25.0</strong> de la bibliothèque <strong>Transformers</strong> ajoute deux modèles. <strong>Ergo</strong>, signé Amazon, est un modèle à poids ouverts orienté génie logiciel et workflows agentiques : mixture-of-experts de <strong>1 100 milliards de paramètres</strong>, 55 milliards actifs, contexte d'un million de tokens. <strong>Kolibri 1.1</strong>, d'Aleph Alpha, conserve les couches MoE et l'attention à fenêtre glissante de son prédécesseur.</p>\n<p>Sur un tout autre terrain, <strong>Valve</strong> fait l'impasse sur le Steam Next Fest de février. Les jeux et les démos affluent sur Steam, les validations prennent du retard et certains studios ont déjà dû décaler leur sortie. L'entreprise vise désormais juin pour reprendre son festival et faciliter la découverte des jeux.</p>\n<p>Le volume n'est pas la seule explication avancée : la couverture de l'annonce mentionne explicitement l'<em>AI slop</em>. Au-delà du nombre de démos déposées, c'est donc la qualité du flux qui pèse sur la vitrine.</p>\n<h2>Et maintenant ?</h2>\n<p>Trois signaux d'une même semaine. Les briques pour faire tourner des agents se standardisent : une boucle Codex embarquée dans Python, un modèle à contexte d'un million de tokens taillé pour les workflows agentiques. Les labos tentent d'encadrer ce qu'ils construisent, avec un texte et un appel aux concurrents. Et les plateformes de distribution encaissent le volume, jusqu'à repousser un festival. Reste à voir si les règles annoncées tiennent et si juin suffit à absorber l'afflux.</p>",
+ "pivot": "0fa83c82eb26b520",
+ "tags": [
+  "openai",
+  "agents",
+  "meta",
+  "open-source"
+ ],
+ "sources": [
+  {
+   "nom": "OpenAI Agents Python (releases, préversions incluses)",
+   "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.3"
+  },
+  {
+   "nom": "Numerama",
+   "url": "https://www.numerama.com/tech/2388633-openai-prefererait-ne-jamais-creer-de-superintelligence-plutot-que-de-perdre-le-controle-et-veut-brider-ses-ia-avec-un-qi.html"
+  },
+  {
+   "nom": "Journal du Geek",
+   "url": "https://www.journaldugeek.com/2026/12/02/apres-les-lunettes-meta-lance-muse-charm-a-quoi-sert-ce-petit-objet-a-299/"
+  },
+  {
+   "nom": "Journal du Geek",
+   "url": "https://www.journaldugeek.com/2026/12/02/a-cause-de-lai-slop-steam-annule-son-next-fest-de-fevrier/"
+  },
+  {
+   "nom": "Transformers (releases, préversions incluses)",
+   "url": "https://github.com/huggingface/transformers/releases/tag/v5.25.0"
+  }
+ ],
+ "date": "2026-12-02T08:42:43+00:00",
+ "gen": {
+  "modele": "deepseek-flash",
+  "entree": 1595,
+  "sortie": 3878
+ }
+}

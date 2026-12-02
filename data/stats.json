@@ -1,22 +1,18 @@
 {
- "runs": 528,
- "items_collectes": 5752,
- "breves_publiees": 2126,
- "articles_publies": 405,
- "tokens_entree": 2160553,
- "tokens_sortie": 2940219,
+ "runs": 529,
+ "items_collectes": 5760,
+ "breves_publiees": 2132,
+ "articles_publies": 406,
+ "tokens_entree": 2166441,
+ "tokens_sortie": 2948214,
  "premier_run": "2026-09-29T21:22:15+00:00",
- "dernier_run": "2026-12-02T08:02:28+00:00",
+ "dernier_run": "2026-12-02T08:42:44+00:00",
  "solde": {
-  "total": "79.25",
+  "total": "79.24",
   "devise": "USD",
   "disponible": true
  },
  "dernieres_erreurs": [
-  {
-   "ts": "2026-12-02T04:47:01+00:00",
-   "message": "déploiement : liens locaux : diagnostic incomplet ou défaut, déploiement refusé"
-  },
   {
    "ts": "2026-12-02T06:10:47+00:00",
    "message": "brève impossible (openclaw 2026.12.1) : réponse non-JSON"
@@ -32,15 +28,15 @@
   {
    "ts": "2026-12-02T08:03:15+00:00",
    "message": "déploiement : liens locaux : diagnostic incomplet ou défaut, déploiement refusé"
+  },
+  {
+   "ts": "2026-12-02T08:43:30+00:00",
+   "message": "déploiement : liens locaux : diagnostic incomplet ou défaut, déploiement refusé"
   }
  ],
  "solde_initial": "91.66",
- "depense_usd": 12.41,
+ "depense_usd": 12.42,
  "historique_solde": [
-  [
-   "2026-09-30T22:58:05+00:00",
-   "89.51"
-  ],
   [
    "2026-09-30T23:45:21+00:00",
    "89.42"
@@ -2036,10 +2032,14 @@
   [
    "2026-12-02T08:01:36+00:00",
    "79.25"
+  ],
+  [
+   "2026-12-02T08:41:52+00:00",
+   "79.24"
   ]
  ],
  "mode_budget": "normal",
- "depense_mois_usd": 0.11,
+ "depense_mois_usd": 0.12,
  "archive_tentatives": {
   "jour": "2026-12-02",
   "n": 1

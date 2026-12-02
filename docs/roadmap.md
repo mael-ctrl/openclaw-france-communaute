@@ -1,5 +1,15 @@
 # 🗺️ Roadmap — La Communauté 🦀 (média + monétisation)
 
+## Chantier site du 2 décembre — saturation corrigée, déploiement encore partiel
+
+**Priorité n° 1 : garde de liens, pas une nouvelle page du hub.** Saturation des 100 millions d’octets reproduite ; plafond fixe requalifié à **120 millions**, autres contrôles préservés. Correctif voisin `24cb986` et consolidation `4d18887` conservés ; candidat doublon du chantier site non poussé après refus, **aucune seconde intégration ni nouveau dispatch**. [Diagnostic et preuves](garde-liens-volume.md#vérification-indépendante-du-chantier-site-et-issue-cloud).
+
+**528 tests locaux sur le code distant et 528 cloud réussis** ; deux builds isolés : **5 635 fichiers identiques**, **786 sources exactes à Git**, deux scans complets sans erreur. **Run `46891648810` annulé à la limite officielle de 45 min, après 1 952 transferts, sauvegarde ignorée.** La garde est franchie, pas le déploiement complet. HTTPS après l’annulation : sitemap **580 articles / 588 Git**, quatre des six contenus récents sondés encore 404 ; marqueur public toujours 02/12 02:03:23 UTC. **P1/P2 : catalogue non rétabli ; P9 : durée/reprise/persistance toujours bloquantes.**
+
+Successeur `46892963801` déjà en cours sur le même moteur au contrôle de **14:17 UTC** : suivre son issue sans redispatch, exiger sauvegarde et HTTPS avant clôture. Conflits du clone partagé intacts, pull réussi seulement dans le worktree isolé. Aucun cache/délai FTP expérimental, cron ou sceau modifié. Cette section actualise uniquement P1/P2/P9 de la revue historique ci-dessous.
+
+---
+
 ## État courant — bilan du 1er décembre 2026, complété le 2 décembre
 
 **Cette synthèse prévaut sur les états historiques ci-dessous.** Revue prévue le **1er à 21 h CET**, dispatch enregistré à **21:14:43**, premier pull à **21:31** ; reprise des lectures le **2 à partir de 09:41 CET**, sans antidatation. Journée commits/créations GitHub : **[30/11 23:00, 01/12 23:00[ UTC**. Pull partagé refusé **128**, six conflits et journal indexé sur `71d6f76`, préservés. Pull réussi seulement dans le worktree documentaire sparse sur **`5035fb3`**, avancé ensuite à **`ad4c799`** pour préserver la clôture podcast voisine.

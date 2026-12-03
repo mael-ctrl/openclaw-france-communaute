@@ -1,5 +1,130 @@
 [
  {
+  "id": "4938a658db511504",
+  "slug": "dew-devoile-un-navigateur-web-alternative-a-arc-avec-agents-ia-4938a6",
+  "titre": "Dew dévoile un navigateur web, alternative à Arc, avec agents IA",
+  "resume": "Dew lance son propre navigateur web, présenté comme une alternative à Arc, qui embarque des agents IA. Pour l'instant, il n'est disponible que sur Mac. Des versions pour Linux et Windows sont annoncées, sans date. Le projet rejoint la vague des navigateurs qui intègrent directement des fonctions d'IA.",
+  "tags": [
+   "agents",
+   "dev"
+  ],
+  "importance": 2,
+  "source": "TechCrunch IA",
+  "lien_source": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+  "date_source": "2026-12-03T15:17:42+00:00",
+  "date_redac": "2026-12-03T15:35:55+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 622,
+   "sortie": 338
+  }
+ },
+ {
+  "id": "f8550d5586083164",
+  "slug": "le-bitcoin-chute-a-52-000-dollars-apres-des-alertes-sur-la-cryptograph-f8550d",
+  "titre": "Le bitcoin chute à 52 000 dollars après des alertes sur la cryptographie et l'IA",
+  "resume": "Le bitcoin est tombé à environ 52 000 dollars, son plus bas niveau depuis septembre 2024, après l'annonce par Amazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare et Oracle de leur soutien à des recommandations gouvernementales. Celles-ci appellent à migrer vers des systèmes de cryptographie post-quantique, en raison de risques de sécurité liés à l'IA qui n'ont pas été détaillés.",
+  "tags": [
+   "sécurité",
+   "business",
+   "openai"
+  ],
+  "importance": 3,
+  "source": "The Verge IA",
+  "lien_source": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
+  "date_source": "2026-12-03T15:16:24+00:00",
+  "date_redac": "2026-12-03T15:35:58+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 670,
+   "sortie": 424
+  }
+ },
+ {
+  "id": "9e3688e0d85b3b0b",
+  "slug": "llama-cpp-b12957-des-operations-internes-pour-le-backend-cuda-9e3688",
+  "titre": "llama.cpp b12957 : des opérations internes pour le backend CUDA",
+  "resume": "La build b12957 de llama.cpp ajoute des opérations internes au backend CUDA (PR #33600). Une évolution discrète du moteur d'inférence open source, qui publie à chaque version des binaires pour un large éventail de plateformes. Cette build couvre notamment CUDA 12.8 et 13.5, ROCm 10.0, Vulkan, SYCL et OpenVINO, sur macOS, Linux, Android et Windows, avec le support KleidiAI désactivé sur macOS Apple Silicon.",
+  "tags": [
+   "open-source",
+   "dev",
+   "matériel"
+  ],
+  "importance": 2,
+  "source": "llama.cpp (releases, préversions incluses)",
+  "lien_source": "https://github.com/ggml-org/llama.cpp/releases/tag/b12957",
+  "date_source": "2026-12-03T15:16:16+00:00",
+  "date_redac": "2026-12-03T15:36:02+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 890,
+   "sortie": 544
+  }
+ },
+ {
+  "id": "e41015e1730498b5",
+  "slug": "le-patron-de-zocdoc-se-prepare-a-un-monde-sans-sites-web-e41015",
+  "titre": "Le patron de Zocdoc se prépare à un monde sans sites web",
+  "resume": "Le patron de Zocdoc, Oliver Kharraz, s'exprime dans un entretien accordé à The Verge sur la préparation à un monde sans sites web. Un peu plus d'un an auparavant, il affirmait ne pas craindre que des agents IA perturbent Zocdoc en prenant directement rendez-vous auprès des médecins et des cliniques. Zocdoc est l'application qui permet de réserver des rendez-vous de santé.",
+  "tags": [
+   "agents",
+   "business",
+   "société"
+  ],
+  "importance": 2,
+  "source": "The Verge IA",
+  "lien_source": "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
+  "date_source": "2026-12-03T15:00:00+00:00",
+  "date_redac": "2026-12-03T15:36:06+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 679,
+   "sortie": 639
+  }
+ },
+ {
+  "id": "714fb21d2a9c94be",
+  "slug": "llama-cpp-b12952-moins-de-memoire-pour-le-masque-de-candidats-de-l-ind-714fb2",
+  "titre": "llama.cpp b12952 : moins de mémoire pour le masque de candidats de l'indexeur",
+  "resume": "La build b12952 de llama.cpp est publiée. Elle intègre une contribution signée deepseek41 (PR #33495) qui réduit la mémoire occupée par le masque de candidats de l'indexeur. Les binaires couvrent macOS Apple Silicon, Linux (CPU, Vulkan, CUDA 12 et 13, ROCm, OpenVINO, SYCL), Snapdragon avec CPU, GPU Adreno et NPU Hexagon, Android et Windows x64.",
+  "tags": [
+   "open-source",
+   "dev",
+   "matériel"
+  ],
+  "importance": 2,
+  "source": "llama.cpp (releases, préversions incluses)",
+  "lien_source": "https://github.com/ggml-org/llama.cpp/releases/tag/b12952",
+  "date_source": "2026-12-03T14:57:42+00:00",
+  "date_redac": "2026-12-03T15:36:10+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 890,
+   "sortie": 666
+  }
+ },
+ {
+  "id": "f7a7d0c3d68d6fbc",
+  "slug": "llama-cpp-b12951-metal-retire-les-noyaux-fa-quantifies-hors-tetes-mult-f7a7d0",
+  "titre": "llama.cpp b12951 : Metal retire les noyaux FA quantifiés hors têtes multiples de 32",
+  "resume": "La build b12951 de llama.cpp supprime, côté backend Metal, les noyaux d'attention flash (FA) quantifiés pour les tailles de tête qui ne sont pas des multiples de 32. En cause : les branches K/V quantifiées adressent le cache par blocs entiers relatifs au premier élément de la tête, ce qui impose une taille de tête divisible par la taille de bloc (32 pour q4_0, q4_1, q5_0, q5_1 et q8_0). Les configurations de cache KV quantifié concernées ne sont donc plus couvertes par ces noyaux sur Apple Silicon.",
+  "tags": [
+   "dev",
+   "open-source",
+   "matériel"
+  ],
+  "importance": 2,
+  "source": "llama.cpp (releases, préversions incluses)",
+  "lien_source": "https://github.com/ggml-org/llama.cpp/releases/tag/b12951",
+  "date_source": "2026-12-03T14:44:58+00:00",
+  "date_redac": "2026-12-03T15:36:14+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 874,
+   "sortie": 739
+  }
+ },
+ {
   "id": "59166dfa8906cfde",
   "slug": "codex-une-preversion-alpha-0-175-0-alpha-22-mise-en-ligne-59166d",
   "titre": "Codex : une préversion alpha 0.175.0-alpha.22 mise en ligne",

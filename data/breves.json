@@ -1,5 +1,128 @@
 [
  {
+  "id": "a7eede1c4002f5bb",
+  "slug": "openclaw-2026-12-2-mises-a-jour-allegees-et-gateway-plus-stable-a7eede",
+  "titre": "OpenClaw 2026.12.2 : mises à jour allégées et Gateway plus stable",
+  "resume": "OpenClaw 2026.12.2 allège les mises à jour : plus besoin d'une copie complète de l'état pour une mise à jour sur place, et les avis de plugins ne peuvent plus bloquer leur finalisation. La Gateway reste réactive : longs messages d'erreur des fournisseurs, fichiers manquants dans de gros dossiers ou plafond de worktree atteint ne bloquent plus les nouvelles sessions. Les longues conversations reprennent après compaction.",
+  "tags": [
+   "openclaw",
+   "dev",
+   "open-source"
+  ],
+  "importance": 2,
+  "source": "OpenClaw (releases)",
+  "lien_source": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.2",
+  "date_source": "2026-12-03T21:38:00+00:00",
+  "date_redac": "2026-12-03T21:50:26+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 810,
+   "sortie": 1031
+  }
+ },
+ {
+  "id": "cb79076e035a224b",
+  "slug": "codex-preversion-0-175-0-alpha-27-publiee-sur-github-cb7907",
+  "titre": "Codex : préversion 0.175.0-alpha.27 publiée sur GitHub",
+  "resume": "Le projet Codex, hébergé dans l'organisation GitHub d'OpenAI, publie la version 0.175.0-alpha.27. Le tag « rust-v0.175.0-alpha.27 » désigne une préversion alpha d'un composant Rust, poussée dans le flux de releases du dépôt. L'annonce se limite au numéro de version : aucune note de version détaillée n'accompagne cette publication.",
+  "tags": [
+   "openai",
+   "dev"
+  ],
+  "importance": 1,
+  "source": "Codex (releases, préversions incluses)",
+  "lien_source": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.27",
+  "date_source": "2026-12-03T21:23:04+00:00",
+  "date_redac": "2026-12-03T21:50:30+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 603,
+   "sortie": 849
+  }
+ },
+ {
+  "id": "7994295811bf16f3",
+  "slug": "codex-la-preversion-0-175-0-alpha-26-publiee-sur-github-799429",
+  "titre": "Codex : la préversion 0.175.0-alpha.26 publiée sur GitHub",
+  "resume": "Le dépôt Codex d'OpenAI a publié la préversion 0.175.0-alpha.26. La note de version se limite au numéro : aucun détail sur les changements, corrections ou nouveautés n'est fourni. Il s'agit d'une version alpha, donc une publication de test et non une version stable. Les utilisateurs qui suivent le dépôt ne peuvent pour l'instant que constater l'incrément de numéro.",
+  "tags": [
+   "openai",
+   "dev"
+  ],
+  "importance": 2,
+  "source": "Codex (releases, préversions incluses)",
+  "lien_source": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.26",
+  "date_source": "2026-12-03T21:06:49+00:00",
+  "date_redac": "2026-12-03T21:50:36+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 602,
+   "sortie": 1012
+  }
+ },
+ {
+  "id": "0893168bf9b2addc",
+  "slug": "litellm-1-108-24-lts-une-action-requise-pour-les-deploiements-anthropi-089316",
+  "titre": "LiteLLM 1.108.24 LTS : une action requise pour les déploiements Anthropic",
+  "resume": "LiteLLM sort la 1.108.24 en LTS : 16 pull requests, dont 3 ajouts, 7 correctifs et 1 changement. Une action est requise côté Anthropic : les déploiements Opus 5.5, Fable et Mythos qui reçoivent reasoning_effort: \"none\" doivent activer drop_params: true, sinon les requêtes renvoient une erreur 400. Le correctif règle aussi le rejet de reasoning_effort=\"xhigh\" sur les modèles Claude 5+ absents de la liste.",
+  "tags": [
+   "dev",
+   "open-source",
+   "claude"
+  ],
+  "importance": 2,
+  "source": "LiteLLM (releases, préversions incluses)",
+  "lien_source": "https://github.com/BerriAI/litellm/releases/tag/v1.108.24",
+  "date_source": "2026-12-03T20:38:53+00:00",
+  "date_redac": "2026-12-03T21:50:41+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 853,
+   "sortie": 1187
+  }
+ },
+ {
+  "id": "5db49be6977d3290",
+  "slug": "free-s-autorise-a-entrainer-ses-ia-avec-les-donnees-de-ses-abonnes-5db49b",
+  "titre": "Free s'autorise à entraîner ses IA avec les données de ses abonnés",
+  "resume": "À l'occasion de sa fusion avec Free Mobile, Free a discrètement mis à jour sa politique de confidentialité. L'opérateur s'autorise désormais à utiliser les données de ses abonnés Freebox et mobile pour entraîner ses modèles d'IA, sans préciser lesquelles. La mesure ouvre aussi la porte au démarchage par RCS, et l'information a été glissée avec la facture.",
+  "tags": [
+   "france",
+   "société",
+   "sécurité"
+  ],
+  "importance": 3,
+  "source": "Frandroid",
+  "lien_source": "https://www.frandroid.com/marques/free/3352723_free-entraine-ses-ia-avec-vos-donnees-sans-votre-accord-et-glisse-linfo-avec-votre-facture-voici-comment-sy-opposer",
+  "date_source": "2026-12-03T20:25:29+00:00",
+  "date_redac": "2026-12-03T21:50:44+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 722,
+   "sortie": 366
+  }
+ },
+ {
+  "id": "d66b400f1f93ffbd",
+  "slug": "une-plainte-deposee-a-l-onu-contre-openai-pour-son-impact-climatique-d66b40",
+  "titre": "Une plainte déposée à l'ONU contre OpenAI pour son impact climatique",
+  "resume": "Une plainte a été déposée devant le Conseil des droits de l'homme des Nations unies contre OpenAI. Elle lui reproche de ne pas prévenir les atteintes aux droits humains causées par l'effet de ses centres de données, très gourmands en énergie, sur le changement climatique. La plainte soutient qu'OpenAI n'agit pas assez pour prévenir ou limiter ces atteintes.",
+  "tags": [
+   "openai",
+   "société"
+  ],
+  "importance": 3,
+  "source": "The Verge IA",
+  "lien_source": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+  "date_source": "2026-12-03T20:22:46+00:00",
+  "date_redac": "2026-12-03T21:50:47+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 660,
+   "sortie": 578
+  }
+ },
+ {
   "id": "4938a658db511504",
   "slug": "dew-devoile-un-navigateur-web-alternative-a-arc-avec-agents-ia-4938a6",
   "titre": "Dew dévoile un navigateur web, alternative à Arc, avec agents IA",

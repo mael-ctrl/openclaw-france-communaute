@@ -216,70 +216,176 @@ ni un essai OpenClaw de bout en bout, ni une garantie de sécurité ou de sauveg
 
 ## 3. Étape 2 (option) — Installer avec Docker
 
-Docker est une **option** dans la documentation officielle (utile pour isoler
-OpenClaw sur un serveur, ou si vous connaissez déjà Docker). L'installation
-classique de l'étape 1 reste le chemin recommandé. Le kit fournit un
-`docker-compose.yml` prêt à l'emploi.
+Docker est **facultatif**. Ce parcours concerne une **nouvelle installation**
+avec le Compose du kit, sans fichier de surcharge, et le port hôte **18789**.
+Si un `.env`, des données ou une passerelle existent déjà, **arrêtez-vous** :
+ne remplacez rien ; sauvegardez et consultez la procédure officielle de mise à jour.
+Un conteneur ne garantit pas l’isolation des outils ni la protection des données
+montées. Le sandbox des agents est un réglage distinct, désactivé par défaut
+amont ; ce guide ne le configure pas.
 
-### 3.1 Préparer le serveur
+### 3.1 Préparer la machine
 
-1. **Docker Engine + Docker Compose v2** — installez-les par la méthode officielle
-   de Docker (<https://docs.docker.com/engine/install/>), puis autorisez votre
-   utilisateur : `sudo usermod -aG docker $USER` et re-connectez-vous.
-2. **Copier le kit sur le serveur** depuis votre ordinateur :
-   `scp -r kit-openclaw utilisateur@votre-serveur:/home/utilisateur/`
-   (ou téléchargez le kit directement sur le serveur depuis openclaw-france.fr).
+1. Prévoyez **Docker Engine ou Desktop + Docker Compose v2** selon votre système :
+   [installation Docker](https://docs.docker.com/engine/install/).
+   Sur Linux, l’accès au groupe `docker` donne des privilèges élevés sur l’hôte :
+   ne l’accordez pas automatiquement. Les commandes Linux de droits ci-dessous
+   ne sont pas une procédure macOS/Windows ; vérifiez les droits des volumes
+   dans votre environnement avant de poursuivre.
+2. Travaillez dans une copie neuve du kit, sur la machine qui exécutera Docker
+   (sur un VPS, via SSH). Gardez les mêmes fichiers Compose pour toutes les
+   étapes ; une surcharge ou des variables exportées dans votre terminal peuvent
+   modifier les valeurs de `.env`. Ne publiez pas une sortie de configuration
+   Compose complète : elle peut contenir des secrets.
+3. Vérifiez le fournisseur IA, le modèle et votre **plafond de dépense**.
+   Pour un premier essai, ne connectez ni messagerie ni compte professionnel.
 
-### 3.2 Préparer la configuration
+### 3.2 Préparer les variables avant tout conteneur
+
+Uniquement dans cette copie neuve, sans `.env` préexistant :
 
 ```bash
 cd kit-openclaw
-cp .env.example .env
-openssl rand -hex 32        # copiez la valeur générée…
-nano .env                   # …collez-la dans OPENCLAW_GATEWAY_TOKEN, enregistrez (Ctrl+O, Entrée, Ctrl+X)
-chmod 600 .env              # protège vos secrets
+umask 077
+cp -n .env.example .env
+chmod 600 .env
+openssl rand -hex 32        # générez votre propre jeton, en privé
+nano .env                  # renseignez OPENCLAW_GATEWAY_TOKEN ; ne partagez pas ce fichier
 ```
 
-Ce jeton est la clé du tableau de bord : il ne se partage jamais.
+`cp -n` n’écrase pas un fichier existant : si vous en trouvez un, n’enchaînez pas
+sur la suite. Aucun jeton ni clé d’exemple n’est fourni. Renseignez seulement
+les accès nécessaires au fournisseur choisi ; une connexion sur l’hôte n’est
+pas automatiquement disponible dans le conteneur.
 
-### 3.3 Préparer les dossiers de données
+- `OPENCLAW_IMAGE` choisit l’image **avant** son téléchargement. Le `latest`
+  fourni est mobile : relevez la version réellement utilisée ; la révision des
+  sources citée plus bas ne prouve pas l’identité de cette image.
+- `OPENCLAW_GATEWAY_PORT` choisit le **port publié sur l’hôte** ; le kit fixe
+  toujours **18789 dans le conteneur**. Ce parcours garde 18789 sur l’hôte aussi.
+- Le Compose injecte `OPENCLAW_GATEWAY_TOKEN` et les chemins internes, notamment
+  `OPENCLAW_CONFIG_PATH=/home/node/.openclaw/openclaw.json`, dès les commandes
+  de pré-démarrage. Le fichier correspondant sur l’hôte sera
+  `donnees/etat/openclaw.json`.
+- `OPENCLAW_GATEWAY_BIND` n’est **pas interpolé par le Compose du kit** : sa
+  commande fixe `--bind lan`. Ajouter cette variable à `.env` ne remplace donc
+  pas le contrôle de `gateway.bind` ci-dessous. Les options de construction ou
+  de sandbox du script officiel ne sont pas activées par ce kit.
 
-Le conteneur tourne avec l'utilisateur interne `node` (identifiant 1000) — la
-doc officielle recommande donc de préparer les dossiers ainsi :
+### 3.3 Préparer les dossiers et les permissions
+
+L’image officielle utilise `node` (UID 1000). Sur **Linux avec cette identité**,
+préparez uniquement les dossiers neufs du kit, sans liens symboliques ni données
+préexistantes ; n’appliquez pas ces droits à votre répertoire personnel :
 
 ```bash
 mkdir -p donnees/etat donnees/secrets-auth sauvegardes
+chmod 700 donnees donnees/etat donnees/secrets-auth sauvegardes
 sudo chown -R 1000:1000 donnees sauvegardes
 ```
 
-### 3.4 Premier lancement : l'assistant de configuration
+En mode rootless ou avec Docker Desktop, vérifiez l’identité et les droits
+réellement appliqués au montage au lieu de recopier aveuglément `chown`.
+N’utilisez pas `chmod 777` ni un conteneur privilégié pour contourner un refus.
+Les dossiers d’état et de sauvegarde peuvent contenir des identifiants ; le
+montage séparé `secrets-auth` ne chiffre pas toutes les données d’état.
+
+### 3.4 Configurer avant de démarrer la passerelle
+
+**Exécutez chaque étape séparément et arrêtez-vous à la première erreur.**
+Téléchargez l’image puis terminez l’assistant, sans installer de service sur l’hôte :
 
 ```bash
 docker compose pull
 docker compose run --rm --no-deps --entrypoint node openclaw-gateway \
-  dist/index.js onboard --mode local --no-install-daemon
+  dist/index.js onboard --mode local --no-install-daemon \
+  --gateway-auth token --gateway-token-ref-env OPENCLAW_GATEWAY_TOKEN \
+  --skip-ui --suppress-gateway-token-output
 ```
 
-Répondez aux questions comme à l'étape 2.2 (valeurs déjà présentes dans `.env`
-réutilisées automatiquement).
+Ces options suivent le script officiel épinglé ci-dessous : elles référencent
+le jeton de l’environnement sans le passer en clair dans la ligne de commande.
+Si votre image ne les reconnaît pas, suspendez le parcours et comparez sa version
+à la documentation ; ne contournez pas l’erreur en désactivant l’authentification.
+L’assistant seul ne dispense pas des réglages Docker suivants.
 
-### 3.5 Démarrer la passerelle
+**Toujours avant `up`, après l’assistant réussi**, appliquez le bloc officiel
+pour le port par défaut et une configuration neuve :
+
+```bash
+docker compose run --rm --no-deps --entrypoint node openclaw-gateway \
+  dist/index.js config set --batch-json '[{"path":"gateway.mode","value":"local"},{"path":"gateway.bind","value":"lan"},{"path":"gateway.controlUi.allowedOrigins","value":["http://localhost:18789","http://127.0.0.1:18789"]}]'
+```
+
+- `gateway.mode=local` sélectionne la passerelle locale.
+- `gateway.bind=lan` concerne **l’intérieur du conteneur**, pas une autorisation
+  d’exposition Internet. Le kit publie `127.0.0.1:18789:18789` sur l’hôte ; gardez
+  cette restriction. `loopback` dans le conteneur empêcherait cet accès publié.
+- `gateway.controlUi.allowedOrigins` contient les origines exactes du navigateur
+  (schéma, hôte, port), **pas** une liste de réseaux autorisés ni un remplacement
+  de l’authentification. Aucun joker. Si vous changez le port hôte ou le port
+  local du tunnel SSH, adaptez les origines et les URL à cet accès réel avant
+  démarrage ; ne changez pas pour cela le port interne 18789. Ne remplacez pas
+  une liste existante ou un `gateway.publicOrigin` déjà configuré par cet exemple.
+
+Relisez les trois valeurs persistées, sans demander les secrets :
+
+```bash
+docker compose run --rm --no-deps --entrypoint node openclaw-gateway \
+  dist/index.js config get gateway.mode
+docker compose run --rm --no-deps --entrypoint node openclaw-gateway \
+  dist/index.js config get gateway.bind
+docker compose run --rm --no-deps --entrypoint node openclaw-gateway \
+  dist/index.js config get gateway.controlUi.allowedOrigins
+```
+
+Attendez respectivement `local`, `lan` et les deux origines de l’exemple (ou
+celles de votre accès adapté). En cas d’écart ou de code non nul, ne démarrez pas.
+Toutes ces commandes de pré-démarrage utilisent `openclaw-gateway` avec
+`--no-deps --entrypoint node` : **pas `openclaw-cli`**, qui partage le réseau
+d’une passerelle devant déjà exister. Ne rajoutez pas `--service-ports`.
+
+### 3.5 Démarrer, puis contrôler
+
+Seulement après les étapes précédentes réussies :
 
 ```bash
 docker compose up -d openclaw-gateway
-docker compose ps                          # « healthy » après quelques dizaines de secondes
-curl -fsS http://127.0.0.1:18789/healthz   # doit répondre (test de vie, sans jeton)
+docker compose ps
+curl -fsS http://127.0.0.1:18789/healthz
 ```
 
-### 3.6 Ouvrir le tableau de bord
+Lisez l’état et les erreurs ; aucun délai fixe ne garantit `healthy`.
+`/healthz` est un contrôle de vie sans jeton, **pas une réponse du modèle**, ni
+un audit de sécurité. Un refus ne justifie pas de publier le port sur Internet.
+Une modification ultérieure de `.env` exige la recréation avec `docker compose
+up -d openclaw-gateway` : un simple `restart` ne recharge pas l’environnement.
+
+### 3.6 Accéder au tableau de bord
+
+Sur un VPS, préparez **d’abord l’accès privé de la section 4**, par exemple le
+tunnel SSH depuis votre ordinateur. Puis, une fois la passerelle démarrée :
 
 ```bash
 docker compose run --rm openclaw-cli dashboard --no-open
 ```
 
-L'URL s'affiche : ouvrez-la et collez le jeton (celui de `.env`). Les commandes
-du quotidien passent par `docker compose run --rm openclaw-cli <commande>`
-(voir la doc : [docs.openclaw.ai/install/docker](https://docs.openclaw.ai/install/docker)).
+Ouvrez l’URL par cet accès privé et renseignez le jeton de `.env` uniquement dans
+votre interface. Avec un port hôte personnalisé, adaptez le port de l’URL affichée
+(le conteneur connaît son port interne). **Ne publiez pas** le jeton, l’URL privée,
+les journaux bruts ou `.env`. Le premier message limité est décrit en section 2.4.
+
+**Sources et limites — 2026-12-03 :**
+[parcours manuel officiel](https://github.com/openclaw/openclaw/blob/700d97933e74692a374ebf97756fecb7f820733d/docs/install/docker.md#manual-flow),
+[pré-démarrage dans le script officiel](https://github.com/openclaw/openclaw/blob/700d97933e74692a374ebf97756fecb7f820733d/scripts/docker/setup.sh#L145-L213),
+[options de l’assistant](https://github.com/openclaw/openclaw/blob/700d97933e74692a374ebf97756fecb7f820733d/scripts/docker/setup.sh#L867-L878)
+et [documentation Docker courante](https://docs.openclaw.ai/install/docker).
+Relecture documentaire et tests statiques, **pas une installation Docker testée**,
+ni un runtime, une sauvegarde ou une isolation éprouvés. Le Compose du kit reste
+une adaptation : l’amont actuel partage aussi le namespace PID de la passerelle
+avec sa CLI, ce que ce fichier ne fait pas. Ce correctif n’aligne pas ce contrat
+runtime ; vérifiez la compatibilité de l’image choisie avant usage, sans élargir
+les droits pour masquer un problème. Aucun script officiel n’est installé ici.
 
 ---
 

@@ -1,5 +1,13 @@
 # 🗺️ Roadmap — La Communauté 🦀 (média + monétisation)
 
+## Chantier site du 3 décembre — guide Docker détaillé
+
+**Une seule intégration : candidat public n° 1 du relais du 3.** Section Docker du GUIDE alignée sur l'ordre officiel assistant → réglages persistés → relecture → démarrage ; permissions, jeton et réseau précisés. README/Compose/scripts et autres sections inchangés, ZIP/sommes cohérents. La garde 120 Mo déjà livrée n'est pas refaite ; P9 reste prioritaire mais son prototype de phases est explicitement non activable, aucun module dormant importé.
+
+**538 tests Python réussis**, deux rouges attendus puis trois verts ciblés ; deux builds isolés, **5 689 fichiers média identiques**, **794 sources données/contenus préservées**. Huit membres ZIP comparés, sept non ciblés inchangés. [Dossier, sources et limites](kit-openclaw-guide-docker.md). **Au commit d'intégration : publication SFTP/HTTPS et cloud à confirmer.** Le workflow média ne déploie pas le hub. Installation Docker/multi-OS non éprouvée, différence PID du Compose explicitée ; conflits du clone partagé préservés, pull réussi seulement dans le worktree propre sur `4eef165`.
+
+---
+
 ## État courant — 2 décembre 2026, revue du soir
 
 **Cette synthèse prévaut sur les observations intermédiaires ci-dessous.** Revue prévue à 21 h CET ; lectures réellement effectuées à partir de **23:39 CET**. Fenêtre commits/créations GitHub **[01/12 23:00, 02/12 22:40:19] UTC**, pas journée complète. Pull partagé refusé **128**, six conflits et journal indexé sur `71d6f76`, préservés ; pull réussi seulement dans le worktree documentaire sparse sur **`179e4e3`**.

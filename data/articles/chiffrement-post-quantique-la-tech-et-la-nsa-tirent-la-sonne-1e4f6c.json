@@ -1,0 +1,41 @@
+{
+ "slug": "chiffrement-post-quantique-la-tech-et-la-nsa-tirent-la-sonne-1e4f6c",
+ "titre": "Chiffrement post-quantique : la tech et la NSA tirent la sonnette",
+ "chapo": "Huit des plus gros acteurs du numérique réclament un chiffrement post-quantique « dès que possible », en écho à la NSA. Dans le même temps, une rumeur sur RSA 2048 a agité le milieu de l'IA — et une faillite rappelle ce que valent les données utilisateurs.",
+ "html": "<h2 id=\"huit-geants-une-agence-le-meme-appel\">Huit géants, une agence, le même appel</h2>\n<p>Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI et Oracle portent le même message : adopter « dès que possible » un chiffrement capable de résister aux futurs ordinateurs quantiques. En miroir de la NSA, ces géants redoutent que l'IA accélère la découverte de failles dans les protections qui sécurisent aujourd'hui Internet.</p>\n<p>Le rapprochement des deux menaces est explicite : d'un côté une puissance de calcul quantique à venir, de l'autre des modèles susceptibles de trouver plus vite les trous dans les défenses actuelles. Huit entreprises et une agence de renseignement qui poussent dans le même sens, cela donne une idée du calendrier — la migration n'est plus seulement un sujet de recherche.</p>\n<p>La dépêche ne précise ni les algorithmes visés ni l'échéance que se fixent les signataires. L'appel reste une prise de position commune, signée par des acteurs qui comptent parmi les principaux fournisseurs d'infrastructure du web.</p>\n<h2 id=\"rsa-2048-la-rumeur-avant-la-publication\">RSA 2048 : la rumeur avant la publication</h2>\n<p>Avant qu'un standard ne tombe, il y a eu la spéculation. Pendant plusieurs jours, le monde de l'IA a évoqué un modèle interne d'Anthropic qui aurait cassé le RSA 2048 — un standard de chiffrement essentiel aux plateformes internet, aux infrastructures financières et à la cryptomonnaie. Des commentateurs de premier plan ont parlé de la fin du chiffrement tel qu'on le connaît. Anthropic a depuis publié ses recherches sur le sujet.</p>\n<p>La séquence dit quelque chose du climat : un modèle fermé, quelques indices, et la chaîne de spéculation s'emballe avant la moindre publication. Le RSA 2048 n'est pas un détail réservé aux cryptographes ; c'est l'une des briques sur lesquelles repose une bonne partie de l'économie en ligne. Que la simple évocation de sa chute suffise à faire le tour du milieu donne la mesure de la dépendance.</p>\n<h2 id=\"character-ai-les-donnees-comme-actif-de-\">Character.AI : les données comme actif de liquidation</h2>\n<p>Autre angle, même question de fond : qui détient les données ? Character.AI, autrefois valorisée plus d'un milliard de dollars, est en faillite et s'apprête à céder ses données utilisateurs pour 10 millions de dollars à un acheteur anonyme. Quarante-deux procureurs généraux d'État tentent de bloquer l'opération : selon eux, l'acheteur ne serait aucunement tenu de respecter la politique de confidentialité du chatbot.</p>\n<p>Le déséquilibre est net. Ce qui a été collecté sous une promesse de confidentialité changerait de mains sans que cette promesse suive le fichier — c'est en tout cas l'argument des procureurs. La valorisation passée et le prix de cession donnent aussi la mesure de ce que vaut un corpus de conversations une fois devenu un actif de liquidation.</p>\n<h2 id=\"ergo-d-un-cote-des-regles-communes-de-l-\">Ergo d'un côté, des règles communes de l'autre</h2>\n<p>Pendant que le chiffrement et les données font débat, les modèles continuent de sortir. Amazon publie Ergo, son premier modèle open-weight, développé en interne par AWS et présenté comme un modèle américain, et non chinois. L'objectif affiché : protéger les entreprises qui ne veulent pas partager leurs prompts et leurs données avec les créateurs de modèles propriétaires.</p>\n<p>Chez OpenAI, le texte est signé Sam Altman et Greg Brockman. L'entreprise y propose des règles communes pour limiter l'avance que les IA pourraient prendre sur les humains, et appelle les autres laboratoires à adopter les mêmes. Elle avait mis en pause l'entraînement de ses modèles les plus puissants en septembre.</p>\n<p>Deux stratégies opposées sur la forme — ouvrir les poids d'un côté, encadrer les usages de l'autre — et une même interrogation sur le contrôle, posée à quelques jours d'intervalle.</p>\n<h2>Et maintenant ?</h2>\n<p>Mises bout à bout, ces dépêches posent trois fois la question du contrôle : qui garde la clé avec le chiffrement post-quantique, qui garde le corpus chez Character.AI, qui garde la main sur le modèle entre Ergo et les règles proposées par OpenAI. Aucune de ces trois questions ne se règle par la seule technique. Et la spéculation autour du RSA 2048 rappelle qu'entre la rumeur et la publication des recherches, il y a un espace que le milieu de l'IA remplit vite.</p>",
+ "pivot": "1e4f6cfd75d8155a",
+ "tags": [
+  "sécurité",
+  "société",
+  "openai",
+  "open-source"
+ ],
+ "sources": [
+  {
+   "nom": "01net",
+   "url": "https://www.01net.com/actualites/des-que-possible-nsa-apple-google-et-openai-lancent-avertissement-commun-chiffrement-dinternet.html"
+  },
+  {
+   "nom": "TechCrunch IA",
+   "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
+  },
+  {
+   "nom": "The Verge IA",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped"
+  },
+  {
+   "nom": "TechCrunch IA",
+   "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+  },
+  {
+   "nom": "Numerama",
+   "url": "https://www.numerama.com/tech/2388633-openai-prefererait-ne-jamais-creer-de-superintelligence-plutot-que-de-perdre-le-controle-et-veut-brider-ses-ia-avec-un-qi.html"
+  }
+ ],
+ "date": "2026-12-03T08:30:57+00:00",
+ "gen": {
+  "modele": "deepseek-flash",
+  "entree": 1524,
+  "sortie": 3864
+ }
+}

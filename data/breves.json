@@ -1,5 +1,131 @@
 [
  {
+  "id": "ded244dbd469a010",
+  "slug": "openai-publie-codex-0-175-0-alpha-13-une-preversion-rust-ded244",
+  "titre": "OpenAI publie Codex 0.175.0-alpha.13, une préversion Rust",
+  "resume": "OpenAI a mis en ligne le 2 décembre 2026 la préversion rust-v0.175.0-alpha.13 de Codex. Elle est diffusée via les releases GitHub du projet, sous l'étiquette alpha. La publication ne s'accompagne d'aucune note détaillant les changements : seul le numéro de version est indiqué. Une préversion de ce type ne constitue pas une version stable du logiciel.",
+  "tags": [
+   "openai",
+   "dev"
+  ],
+  "importance": 1,
+  "source": "Codex (releases, préversions incluses)",
+  "lien_source": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.13",
+  "date_source": "2026-12-02T23:25:40+00:00",
+  "date_redac": "2026-12-03T00:04:15+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 603,
+   "sortie": 702
+  }
+ },
+ {
+  "id": "b978b7c66995c6d0",
+  "slug": "huit-industriels-europeens-dont-mistral-s-engagent-pour-gagner-la-cour-b978b7",
+  "titre": "Huit industriels européens, dont Mistral, s'engagent pour « gagner la course à l'IA »",
+  "resume": "Huit grands industriels européens, parmi lesquels Mistral, annoncent s'engager sur des projets destinés à « gagner la course à l'IA », rapporte Maddyness. L'extrait disponible ne précise ni la nature exacte de ces engagements, ni le nom des sept autres entreprises concernées.",
+  "tags": [
+   "mistral",
+   "business",
+   "france"
+  ],
+  "importance": 3,
+  "source": "Maddyness",
+  "lien_source": "https://www.maddyness.com/2026/12/03/huit-geants-industriels-europeens-dont-mistral-sengagent-sur-des-projets-pour-gagner-la-course-a-lia/",
+  "date_source": "2026-12-02T23:16:16+00:00",
+  "date_redac": "2026-12-03T00:04:19+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 681,
+   "sortie": 546
+  }
+ },
+ {
+  "id": "ca30684fc69ed47e",
+  "slug": "codex-openai-publie-la-preversion-alpha-0-175-0-alpha-12-ca3068",
+  "titre": "Codex : OpenAI publie la préversion alpha 0.175.0-alpha.12",
+  "resume": "OpenAI a mis en ligne le 2 décembre 2026 une nouvelle préversion de Codex, numérotée 0.175.0-alpha.12. La note de publication se limite à ce numéro de version, sans détail sur les changements qu'elle contient. Le tag du dépôt, rust-v0.175.0-alpha.12, place cette livraison du côté de Rust. Il s'agit d'une version alpha, donc d'une publication de test et non d'une version stable.",
+  "tags": [
+   "openai",
+   "dev",
+   "agents"
+  ],
+  "importance": 2,
+  "source": "Codex (releases, préversions incluses)",
+  "lien_source": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.12",
+  "date_source": "2026-12-02T23:08:20+00:00",
+  "date_redac": "2026-12-03T00:04:24+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 602,
+   "sortie": 632
+  }
+ },
+ {
+  "id": "0104e85f71d110a2",
+  "slug": "promptfoo-0-127-0-schemas-de-config-portables-pour-bedrock-gemini-et-v-0104e8",
+  "titre": "Promptfoo 0.127.0 : schémas de config portables pour Bedrock, Gemini et Vertex",
+  "resume": "Promptfoo 0.127.0 expose de nouveaux schémas de configuration portables pour Bedrock Converse, Gemini, LiteLLM et Vertex Responses, et permet de définir le modèle via config.model chez Vertex Responses. Le red team gagne un preset du framework AIUC-1, et Vertex OpenAI Responses se configure dans l'interface. La version impose aussi Node.js ^22.22.2, ^24.15.0 ou >=26 et rejette les PAC hébergés en FTP.",
+  "tags": [
+   "dev",
+   "open-source",
+   "sécurité",
+   "openai"
+  ],
+  "importance": 3,
+  "source": "Promptfoo (releases, préversions incluses)",
+  "lien_source": "https://github.com/promptfoo/promptfoo/releases/tag/0.127.0",
+  "date_source": "2026-12-02T22:46:07+00:00",
+  "date_redac": "2026-12-03T00:04:38+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 900,
+   "sortie": 945
+  }
+ },
+ {
+  "id": "bc464b39611244f3",
+  "slug": "litellm-1-112-1-corrige-un-blocage-oauth-cote-mcp-bc464b",
+  "titre": "LiteLLM 1.112.1 corrige un blocage OAuth côté MCP",
+  "resume": "LiteLLM publie la version 1.112.1 : deux pull requests, dont un correctif. Il répare un cas où les utilisateurs de l'authentification OAuth de MCP restaient bloqués après des rafraîchissements de token concurrents, une panne du fournisseur ou un refresh grant mort. Aucune action n'est nécessaire pour mettre à jour. La release fournit aussi la commande cosign pour vérifier les images ghcr.io/berriai/litellm et docker.io/litellm/litellm.",
+  "tags": [
+   "open-source",
+   "dev",
+   "agents"
+  ],
+  "importance": 2,
+  "source": "LiteLLM (releases, préversions incluses)",
+  "lien_source": "https://github.com/BerriAI/litellm/releases/tag/v1.112.1",
+  "date_source": "2026-12-02T21:39:27+00:00",
+  "date_redac": "2026-12-03T00:04:41+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 734,
+   "sortie": 442
+  }
+ },
+ {
+  "id": "63ad9fb0fba91216",
+  "slug": "llama-cpp-le-backend-rpc-sait-enfin-quelles-operations-il-peut-execute-63ad9f",
+  "titre": "llama.cpp : le backend RPC sait enfin quelles opérations il peut exécuter",
+  "resume": "llama.cpp ajoute la commande RPC_CMD_SUPPORTS_OP : le backend RPC reçoit un graphe sérialisé et renvoie un indicateur de support par nœud. Jusqu'ici, le device RPC déclarait toutes les opérations supportées, laissant le scheduler choisir des ops que le backend distant ne peut pas exécuter, comme le flash attention sur les lignes K/V sous Vulkan. Les réponses sont mises en cache par device.",
+  "tags": [
+   "dev",
+   "open-source",
+   "matériel"
+  ],
+  "importance": 2,
+  "source": "llama.cpp (releases, préversions incluses)",
+  "lien_source": "https://github.com/ggml-org/llama.cpp/releases/tag/b12931",
+  "date_source": "2026-12-02T21:26:40+00:00",
+  "date_redac": "2026-12-03T00:04:46+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 807,
+   "sortie": 880
+  }
+ },
+ {
   "id": "3ae1b2d14e3107c3",
   "slug": "agno-v3-3-0-l-api-company-passe-de-product-a-goal-l-autorisation-chang-3ae1b2",
   "titre": "Agno v3.3.0 : l'API Company passe de Product à Goal, l'autorisation change",

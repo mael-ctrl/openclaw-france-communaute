@@ -1,0 +1,41 @@
+{
+ "slug": "puces-europeennes-nvidia-ergo-character-ai-quatre-dossiers-65fdbb",
+ "titre": "Puces européennes, Nvidia, Ergo, Character.AI : quatre dossiers",
+ "chapo": "Huit industriels européens annoncent à l'Élysée des projets communs dans les puces, le calcul et l'IA industrielle, sans avancer un seul montant de financement. Pendant ce temps, Jensen Huang reconnaît sous serment avoir lu des rapports sur des trafics de puces, Amazon publie Ergo et Character.AI veut vendre ses données utilisateurs.",
+ "html": "<h2 id=\"a-l-elysee-des-puces-et-zero-montant\">À l'Élysée, des puces et zéro montant</h2>\n<p>Huit groupes européens ont annoncé à l'Élysée des projets communs dans les puces, le calcul et l'IA industrielle. Aucun montant de financement n'a été communiqué. L'annonce porte donc sur une intention et un périmètre, pas sur un budget.</p>\n<p>Le rapport Snabe, endossé par le sommet, propose lui une maison de conception de puces financée par les industriels eux-mêmes. Le calendrier affiché est précis : engagements attendus au deuxième trimestre 2027, premières puces en 2028. Côté retombées, l'Élysée en attend <strong>jusqu'à 150 milliards d'euros de PIB supplémentaire par an</strong> — une attente, pas un engagement signé.</p>\n<h2 id=\"nvidia-le-patron-sous-serment\">Nvidia : le patron sous serment</h2>\n<p>Jensen Huang a reconnu sous serment avoir consulté des rapports faisant état de trafics de puces de son entreprise vers la Chine. Il affirmait pourtant auparavant qu'aucun détournement n'était avéré. La déclaration ne porte pas sur les faits eux-mêmes, mais sur ce que le patron de Nvidia savait et lisait.</p>\n<p>Huang assure toutefois qu'il ignorait tout des soupçons visant <strong>MegaSpeed</strong>, une entreprise singapourienne au cœur de l'affaire. Le dossier porte sur des flux physiques de composants ; celui de l'Élysée sur leur conception. Deux problèmes distincts, un même objet : la puce.</p>\n<h2 id=\"ergo-amazon-passe-a-l-open-weight\">Ergo : Amazon passe à l'open-weight</h2>\n<p>Le 1er décembre, Amazon a dévoilé Ergo, un modèle spécialisé dans le code dont les poids sont librement téléchargeables. Développé en interne par AWS, il est présenté comme un modèle <strong>américain, et non chinois</strong> — le géant le décrit comme le meilleur modèle ouvert des États-Unis. Son rival désigné est chinois : Kimi K3.1 Pro. L'objectif affiché est de rattraper la Chine sur ce terrain.</p>\n<p>Le second argument est commercial : un modèle open-weight permet aux entreprises de ne pas partager leurs prompts et leurs données avec les créateurs de modèles propriétaires. Amazon vend donc moins un modèle qu'une garantie de cloisonnement.</p>\n<p>Les deux dépêches insistent sur des aspects différents — l'une sur la spécialisation code, l'autre sur la protection des données d'entreprise. Elles décrivent le même lancement.</p>\n<h2 id=\"character-ai-la-faillite-et-les-donnees\">Character.AI : la faillite et les données</h2>\n<p>Character.AI, autrefois valorisée plus d'un milliard de dollars, est en faillite. L'entreprise s'apprête à céder ses données utilisateurs pour <strong>10 millions de dollars</strong> à un acheteur anonyme.</p>\n<p>Quarante-deux procureurs généraux d'État tentent de bloquer l'opération. Leur argument : l'acheteur ne serait aucunement tenu de respecter la politique de confidentialité du chatbot. Autrement dit, le contrat de départ ne suivrait pas les données.</p>\n<p>Les deux histoires de données de ce tour d'horizon se répondent sans se confondre : Amazon met en avant l'absence de partage, Character.AI met en vente ce qui a déjà été partagé.</p>\n<h2>Et maintenant ?</h2>\n<p>Les quatre dossiers tournent autour de la même ressource : le contrôle de la chaîne, qu'il s'agisse de concevoir une puce, d'empêcher qu'elle parte ailleurs, de distribuer les poids d'un modèle ou de céder les données qu'il a collectées. Ce contrôle a un prix, et ce prix reste souvent absent des annonces : l'Élysée avance un calendrier et un PIB espéré, Nvidia une déposition, Amazon un positionnement. Seul Character.AI affiche un chiffre — 10 millions de dollars — et quarante-deux procureurs contestent qu'il suffise.</p>",
+ "pivot": "65fdbb58162ce88b",
+ "tags": [
+  "matériel",
+  "business",
+  "open-source",
+  "sécurité"
+ ],
+ "sources": [
+  {
+   "nom": "ActuIA",
+   "url": "https://www.actuia.com/actualite/les-industriels-europeens-sont-invites-a-financer-la-conception-de-leurs-propres-puces-dia/"
+  },
+  {
+   "nom": "01net",
+   "url": "https://www.01net.com/actualites/nouveau-scandale-nvidia-sous-serment-jensen-huang-reconnait-un-trafic-de-puces-vers-la-chine.html"
+  },
+  {
+   "nom": "Numerama",
+   "url": "https://www.numerama.com/cyberguerre/2389757-objectif-rattraper-la-chine-amazon-lance-ergo-le-modele-dia-americain-que-le-monde-attendait.html"
+  },
+  {
+   "nom": "TechCrunch IA",
+   "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
+  },
+  {
+   "nom": "TechCrunch IA",
+   "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+  }
+ ],
+ "date": "2026-12-03T04:45:35+00:00",
+ "gen": {
+  "modele": "deepseek-flash",
+  "entree": 1545,
+  "sortie": 3338
+ }
+}

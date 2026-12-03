@@ -1,5 +1,128 @@
 [
  {
+  "id": "f11aea4b19f39b00",
+  "slug": "openai-publie-la-preversion-0-175-0-alpha-16-de-codex-f11aea",
+  "titre": "OpenAI publie la préversion 0.175.0-alpha.16 de Codex",
+  "resume": "OpenAI a mis en ligne, le 3 décembre 2026 à 04:41 UTC, la préversion 0.175.0-alpha.16 de Codex, étiquetée rust-v0.175.0-alpha.16 sur le dépôt GitHub du projet. Il s'agit d'une version alpha, donc d'une préversion et non d'une release stable. La note de publication se limite au numéro de version : aucun détail sur les changements apportés n'est fourni.",
+  "tags": [
+   "openai",
+   "dev"
+  ],
+  "importance": 1,
+  "source": "Codex (releases, préversions incluses)",
+  "lien_source": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.16",
+  "date_source": "2026-12-03T04:41:13+00:00",
+  "date_redac": "2026-12-03T04:44:41+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 603,
+   "sortie": 715
+  }
+ },
+ {
+  "id": "178864d2a357e91d",
+  "slug": "codex-openai-publie-la-preversion-alpha-0-175-0-alpha-15-178864",
+  "titre": "Codex : OpenAI publie la préversion alpha 0.175.0-alpha.15",
+  "resume": "OpenAI a mis en ligne la version 0.175.0-alpha.15 de Codex le 3 décembre 2026. Il s'agit d'une préversion alpha, publiée sur le dépôt GitHub du projet sous l'étiquette rust-v0.175.0-alpha.15. La note de version se limite au numéro : aucun détail sur les changements n'est fourni dans l'extrait. Le contenu réel de cette mise à jour reste donc indocumenté côté release.",
+  "tags": [
+   "openai",
+   "dev"
+  ],
+  "importance": 1,
+  "source": "Codex (releases, préversions incluses)",
+  "lien_source": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.15",
+  "date_source": "2026-12-03T04:19:47+00:00",
+  "date_redac": "2026-12-03T04:44:47+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 602,
+   "sortie": 575
+  }
+ },
+ {
+  "id": "65fdbb58162ce88b",
+  "slug": "les-industriels-europeens-invites-a-financer-leurs-propres-puces-d-ia-65fdbb",
+  "titre": "Les industriels européens invités à financer leurs propres puces d'IA",
+  "resume": "Huit groupes européens ont annoncé à l'Élysée des projets communs dans les puces, le calcul et l'IA industrielle, sans montant de financement. Le rapport Snabe, endossé par le sommet, propose une maison de conception de puces financée par les industriels : engagements attendus au deuxième trimestre 2027, premières puces en 2028. L'Élysée en attend jusqu'à 150 milliards d'euros de PIB supplémentaire par an.",
+  "tags": [
+   "business",
+   "matériel",
+   "france"
+  ],
+  "importance": 4,
+  "source": "ActuIA",
+  "lien_source": "https://www.actuia.com/actualite/les-industriels-europeens-sont-invites-a-financer-la-conception-de-leurs-propres-puces-dia/",
+  "date_source": "2026-12-03T03:54:39+00:00",
+  "date_redac": "2026-12-03T04:44:51+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 742,
+   "sortie": 658
+  }
+ },
+ {
+  "id": "fec98e3aa3f81b22",
+  "slug": "llama-cpp-b12939-corrige-un-test-rope-instable-sur-mistral-large4-fec98e",
+  "titre": "llama.cpp b12939 corrige un test rope instable sur mistral-large4",
+  "resume": "llama.cpp publie la build b12939, dont la seule correction listée porte sur un test du rope de mistral-large4 qui échouait de façon aléatoire. La publication détaille aussi les plateformes compilées : macOS Apple Silicon, Linux x64 et arm64, CUDA 12 et 13, ROCm, Vulkan, OpenVINO, SYCL, Android et Windows. Sur macOS arm64, la variante KleidiAI est désactivée.",
+  "tags": [
+   "open-source",
+   "dev",
+   "mistral"
+  ],
+  "importance": 2,
+  "source": "llama.cpp (releases, préversions incluses)",
+  "lien_source": "https://github.com/ggml-org/llama.cpp/releases/tag/b12939",
+  "date_source": "2026-12-03T02:57:50+00:00",
+  "date_redac": "2026-12-03T04:44:55+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 887,
+   "sortie": 517
+  }
+ },
+ {
+  "id": "c976291ecda73c2e",
+  "slug": "codex-la-preversion-0-175-0-alpha-14-est-disponible-sur-github-c97629",
+  "titre": "Codex : la préversion 0.175.0-alpha.14 est disponible sur GitHub",
+  "resume": "OpenAI a mis en ligne la préversion 0.175.0-alpha.14 de Codex sur GitHub, datée du 3 décembre 2026. Il s'agit d'une version alpha, donc d'une publication de test en amont du canal stable. La note de version se limite au numéro de release et ne détaille aucun changement.",
+  "tags": [
+   "openai",
+   "dev"
+  ],
+  "importance": 1,
+  "source": "Codex (releases, préversions incluses)",
+  "lien_source": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.14",
+  "date_source": "2026-12-03T02:48:35+00:00",
+  "date_redac": "2026-12-03T04:44:59+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 602,
+   "sortie": 640
+  }
+ },
+ {
+  "id": "d1231048f07aacbb",
+  "slug": "llama-cpp-ajoute-la-prise-en-charge-des-modeles-amazon-fmr-ergo-d12310",
+  "titre": "llama.cpp ajoute la prise en charge des modèles Amazon-FMR/Ergo",
+  "resume": "La version b12938 de llama.cpp intègre le support des modèles Amazon-FMR/Ergo, avec une correction du mapping des tenseurs dans conversion/ergo.py. La modification est co-signée avec Sigbjørn Skjæret, de Hugging Face. Les artefacts publiés couvrent macOS Apple Silicon, iOS, Ubuntu x64 et arm64, avec des variantes CUDA, ROCm, Vulkan, OpenVINO et SYCL.",
+  "tags": [
+   "open-source",
+   "dev",
+   "matériel"
+  ],
+  "importance": 2,
+  "source": "llama.cpp (releases, préversions incluses)",
+  "lien_source": "https://github.com/ggml-org/llama.cpp/releases/tag/b12938",
+  "date_source": "2026-12-03T02:43:24+00:00",
+  "date_redac": "2026-12-03T04:45:06+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 886,
+   "sortie": 990
+  }
+ },
+ {
   "id": "ded244dbd469a010",
   "slug": "openai-publie-codex-0-175-0-alpha-13-une-preversion-rust-ded244",
   "titre": "OpenAI publie Codex 0.175.0-alpha.13, une préversion Rust",

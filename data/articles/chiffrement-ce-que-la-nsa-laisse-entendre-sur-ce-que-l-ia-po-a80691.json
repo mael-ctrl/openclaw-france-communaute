@@ -1,0 +1,41 @@
+{
+ "slug": "chiffrement-ce-que-la-nsa-laisse-entendre-sur-ce-que-l-ia-po-a80691",
+ "titre": "Chiffrement : ce que la NSA laisse entendre sur ce que l'IA pourrait casser",
+ "chapo": "La NSA a publié une liste d'actions concrètes, après une alerte relayée par Anthropic et OpenAI. Des cryptographes y lisent, entre les lignes, quels algorithmes tiendraient encore face à l'IA. Pendant ce temps, la rumeur d'un RSA 2048 cassé a agité le milieu — avant la publication des recherches d'Anthropic.",
+ "html": "<h2 id=\"une-liste-d-actions-pas-un-communique-de\">Une liste d'actions, pas un communiqué de cassure</h2>\n<p>L'alerte est venue de Washington, relayée par les géants de la tech — Anthropic et OpenAI compris. La NSA a ensuite publié une liste d'actions concrètes. C'est là que ça devient intéressant : des cryptographes y lisent, entre les lignes, quels algorithmes cryptographiques seraient menacés par l'IA et lesquels tiennent encore, rapporte Numerama, qui résume un message « assez clair quand on lit entre les lignes ».</p>\n<p>La nuance compte. Une agence qui recommande des mesures ne dit pas « tel algorithme est tombé ». Elle décrit ce qu'il faut faire, et laisse les spécialistes remonter le fil : si telle protection doit être remplacée, c'est que telle autre n'est plus jugée suffisante. La déduction passe par les recommandations, pas par une annonce de cassure.</p>\n<p>Autrement dit, le débat sur « l'IA qui casse le chiffrement » se joue désormais sur des documents d'orientation, pas sur des démonstrations publiques. Et leur lecture reste une lecture : elle suppose une interprétation, avec la marge d'erreur que cela implique.</p>\n<h2 id=\"rsa-2048-la-rumeur-a-pris-trois-jours-d-\">RSA 2048 : la rumeur a pris trois jours d'avance</h2>\n<p>Avant cela, il y a eu la spéculation. Pendant plusieurs jours, le monde de l'IA a imaginé un modèle interne d'Anthropic qui aurait cassé le RSA 2048, un standard de chiffrement essentiel aux plateformes internet, aux infrastructures financières et à la cryptomonnaie. Des commentateurs de premier plan ont évoqué la fin du chiffrement tel qu'on le connaît, rapporte The Verge.</p>\n<p>Anthropic a depuis publié ses recherches sur le sujet. Entre la rumeur et la publication, il y a un écart que le débat a franchi allègrement : on a discuté d'une cassure avant de savoir ce qui avait été fait, mesuré, reproduit.</p>\n<p>Ce qui reste, c'est un réflexe. Dès qu'un laboratoire d'IA travaille sur de la cryptographie, la question posée n'est plus « est-ce que ça marche ? » mais « est-ce que c'est déjà fini ? » — et ce réflexe se nourrit très bien de l'absence de résultats détaillés.</p>\n<h2 id=\"huit-entreprises-une-meme-consigne-des-q\">Huit entreprises, une même consigne : « dès que possible »</h2>\n<p>En parallèle, un front plus large s'est formé. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI et Oracle appellent à adopter « dès que possible » un chiffrement capable de résister aux futurs ordinateurs quantiques, rapporte 01net. En miroir de la NSA, ces géants redoutent que l'IA accélère la découverte de failles dans les protections qui sécurisent aujourd'hui Internet.</p>\n<p>La liste des signataires dit quelque chose : fournisseurs de cloud, de navigateurs, de modèles, de réseaux de diffusion. Des acteurs qui devraient migrer leurs propres systèmes en même temps qu'ils demandent aux autres de le faire.</p>\n<p>Le calendrier, lui, tient en trois mots. « Dès que possible » n'est pas une date, et encore moins un plan de migration.</p>\n<h2 id=\"deux-autres-signaux-plus-loin-du-chiffre\">Deux autres signaux, plus loin du chiffrement</h2>\n<p>Character.AI, autrefois valorisée plus d'un milliard de dollars, est en faillite et s'apprête à céder ses données utilisateurs pour 10 millions de dollars à un acheteur anonyme, selon TechCrunch. Quarante-deux procureurs généraux d'État tentent de bloquer l'opération : à leurs yeux, l'acheteur ne serait aucunement tenu de respecter la politique de confidentialité du chatbot.</p>\n<p>Chez Amazon, la logique est présentée à l'inverse. AWS publie Ergo, le premier modèle open-weight de la maison, décrit comme un modèle américain et non chinois. Objectif affiché : protéger les entreprises qui ne veulent pas partager leurs prompts et leurs données avec les créateurs de modèles propriétaires.</p>\n<p>Deux façons opposées de poser la même question : qui garde la main sur les données, et selon quelles règles.</p>\n<h2>Et maintenant ?</h2>\n<p>Les quatre dépêches racontent la même chose sous des angles différents : la confiance dans le chiffrement et dans la garde des données est devenue un sujet d'infrastructure, traité par des agences, des consortiums d'entreprises et des tribunaux — pas seulement par des chercheurs. Ce qui manque encore dans les documents publics relayés, c'est le détail vérifiable : quels algorithmes, dans quel délai, avec quelle reproduction des résultats. La séquence du RSA 2048 a montré à quelle vitesse un vide de ce type se remplit.</p>",
+ "pivot": "a80691ae098f3bc2",
+ "tags": [
+  "sécurité",
+  "recherche",
+  "open-source",
+  "business"
+ ],
+ "sources": [
+  {
+   "nom": "Numerama",
+   "url": "https://www.numerama.com/cyberguerre/2390909-le-message-est-assez-clair-quand-on-lit-entre-les-lignes-apres-lalerte-relayee-par-anthropic-et-openai-des-cryptographes-deduisent-ce-que-lia-aurait-casse.html"
+  },
+  {
+   "nom": "01net",
+   "url": "https://www.01net.com/actualites/des-que-possible-nsa-apple-google-et-openai-lancent-avertissement-commun-chiffrement-dinternet.html"
+  },
+  {
+   "nom": "TechCrunch IA",
+   "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
+  },
+  {
+   "nom": "The Verge IA",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped"
+  },
+  {
+   "nom": "TechCrunch IA",
+   "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+  }
+ ],
+ "date": "2026-12-03T11:05:58+00:00",
+ "gen": {
+  "modele": "deepseek-flash",
+  "entree": 1543,
+  "sortie": 4727
+ }
+}

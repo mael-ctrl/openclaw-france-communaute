@@ -1,5 +1,131 @@
 [
  {
+  "id": "65eff2b2717c303e",
+  "slug": "vera-search-40-000-medecins-francais-utilisent-deja-ce-moteur-de-reche-65eff2",
+  "titre": "Vera Search : 40 000 médecins français utilisent déjà ce moteur de recherche médical",
+  "resume": "Déjà adopté par des dizaines de milliers de professionnels de santé en France, Vera Search est un moteur de recherche spécialisé qui s'appuie sur l'IA pour faciliter l'accès aux connaissances médicales. Le titre d'01net avance le chiffre de 40 000 médecins français utilisateurs. Reste à voir ce que vaut réellement l'outil et comment il fonctionne.",
+  "tags": [
+   "france",
+   "recherche",
+   "société"
+  ],
+  "importance": 3,
+  "source": "01net",
+  "lien_source": "https://www.01net.com/actualites/40-000-medecins-francais-utilisent-deja-cette-ia-on-sait-desormais-pourquoi.html",
+  "date_source": "2026-12-03T11:02:28+00:00",
+  "date_redac": "2026-12-03T11:05:15+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 669,
+   "sortie": 532
+  }
+ },
+ {
+  "id": "a80691ae098f3bc2",
+  "slug": "des-cryptographes-deduisent-ce-que-l-ia-aurait-casse-apres-l-alerte-de-a80691",
+  "titre": "Des cryptographes déduisent ce que l'IA aurait cassé, après l'alerte de la NSA",
+  "resume": "Après l'alerte lancée par Washington et les géants de la tech, relayée par Anthropic et OpenAI, la NSA a publié une liste d'actions concrètes. Des cryptographes y lisent, entre les lignes, quels algorithmes cryptographiques seraient menacés par l'IA et lesquels tiennent encore.",
+  "tags": [
+   "sécurité",
+   "recherche",
+   "openai"
+  ],
+  "importance": 4,
+  "source": "Numerama",
+  "lien_source": "https://www.numerama.com/cyberguerre/2390909-le-message-est-assez-clair-quand-on-lit-entre-les-lignes-apres-lalerte-relayee-par-anthropic-et-openai-des-cryptographes-deduisent-ce-que-lia-aurait-casse.html",
+  "date_source": "2026-12-03T10:46:02+00:00",
+  "date_redac": "2026-12-03T11:05:19+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 716,
+   "sortie": 866
+  }
+ },
+ {
+  "id": "01463454a4f1ea49",
+  "slug": "idc-moins-d-un-milliard-de-smartphones-livres-en-2027-a-cause-de-la-pe-014634",
+  "titre": "IDC : moins d'un milliard de smartphones livrés en 2027 à cause de la pénurie de mémoire",
+  "resume": "Le cabinet IDC prévoit que moins d'un milliard de smartphones seront livrés dans le monde en 2027, une première depuis 2012. Les PC tomberaient de leur côté à leur plus bas niveau depuis 2005. En cause : la mémoire accaparée par l'IA, dont la pénurie ne devrait pas se calmer avant le second semestre 2028. Des volumes en baisse qui annoncent des appareils plus chers.",
+  "tags": [
+   "matériel",
+   "business",
+   "société"
+  ],
+  "importance": 3,
+  "source": "Frandroid",
+  "lien_source": "https://www.frandroid.com/produits-android/smartphone/3351425_votre-prochain-smartphone-android-coutera-beaucoup-plus-cher-en-2027-a-cause-de-lia",
+  "date_source": "2026-12-03T10:44:36+00:00",
+  "date_redac": "2026-12-03T11:05:23+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 701,
+   "sortie": 791
+  }
+ },
+ {
+  "id": "3b2284907cd1a9fd",
+  "slug": "codex-la-preversion-0-175-0-alpha-19-est-en-ligne-3b2284",
+  "titre": "Codex : la préversion 0.175.0-alpha.19 est en ligne",
+  "resume": "OpenAI publie la version 0.175.0-alpha.19 de Codex, distribueée sous le tag rust-v0.175.0-alpha.19 sur le dépôt GitHub openai/codex. Cette publication est une préversion : elle précède donc la version stable du projet. L'annonce ne détaille aucun changement ni correctif apporté par rapport à la release précédente.",
+  "tags": [
+   "openai",
+   "dev",
+   "agents"
+  ],
+  "importance": 1,
+  "source": "Codex (releases, préversions incluses)",
+  "lien_source": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.19",
+  "date_source": "2026-12-03T10:32:30+00:00",
+  "date_redac": "2026-12-03T11:05:28+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 602,
+   "sortie": 629
+  }
+ },
+ {
+  "id": "f9f7d54a239cf348",
+  "slug": "llama-cpp-openvino-2026-5-support-multimodal-et-images-pour-qwen3-5-et-f9f7d5",
+  "titre": "llama.cpp : OpenVINO 2026.5, support multimodal et images pour Qwen3.5 et Gemma4",
+  "resume": "La build b12948 de llama.cpp passe son backend ggml-openvino à OpenVINO 2026.5, avec correctifs de CI, ajout de support de modèles et support mtmd. Les replay graphs récurrents sont traduits et indexés par formes de contrôle déclarées, les écritures passant par des sinks Assign, tandis que les anciennes opérations natives de cache récurrent sont supprimées. Il active aussi les entrées image de Qwen3.5 et Gemma4.",
+  "tags": [
+   "open-source",
+   "dev",
+   "matériel"
+  ],
+  "importance": 2,
+  "source": "llama.cpp (releases, préversions incluses)",
+  "lien_source": "https://github.com/ggml-org/llama.cpp/releases/tag/b12948",
+  "date_source": "2026-12-03T10:30:28+00:00",
+  "date_redac": "2026-12-03T11:05:33+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 802,
+   "sortie": 1283
+  }
+ },
+ {
+  "id": "651acc62b116fce6",
+  "slug": "smartphones-et-pc-deux-ans-de-hausse-des-prix-a-cause-de-l-ia-651acc",
+  "titre": "Smartphones et PC : deux ans de hausse des prix à cause de l'IA",
+  "resume": "La ruée des centres de données pour l'IA sur les composants pèse directement sur le marché des smartphones et des PC. L'industrie s'apprête à traverser deux années de hausse continue des prix. Selon les projections d'IDC, les expéditions mondiales d'appareils chuteraient à un niveau historiquement bas d'ici 2027, et un retour à la normale n'est pas attendu de si tôt.",
+  "tags": [
+   "matériel",
+   "business",
+   "société"
+  ],
+  "importance": 3,
+  "source": "01net",
+  "lien_source": "https://www.01net.com/actualites/vous-trouvez-smartphones-pc-trop-chers-vous-netes-pas-pret-pour-ce-qui-arrive.html",
+  "date_source": "2026-12-03T10:28:38+00:00",
+  "date_redac": "2026-12-03T11:05:36+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 710,
+   "sortie": 487
+  }
+ },
+ {
   "id": "1e4f6cfd75d8155a",
   "slug": "chiffrement-post-quantique-la-nsa-et-les-geants-tech-sonnent-l-alerte-1e4f6c",
   "titre": "Chiffrement post-quantique : la NSA et les géants tech sonnent l'alerte",

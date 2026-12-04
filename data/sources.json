@@ -1,6 +1,7 @@
 [
  {"nom": "OpenAI", "url": "https://openai.com/blog/rss.xml", "langue": "en", "priorite": 5},
  {"nom": "Google AI", "url": "https://blog.google/technology/ai/rss/", "langue": "en", "priorite": 5},
+ {"nom": "Google Research (blog, filtre IA)", "url": "https://research.google/blog/rss/", "langue": "en", "priorite": 4, "filtre_ia": true},
  {"nom": "Hugging Face", "url": "https://huggingface.co/blog/feed.xml", "langue": "en", "priorite": 4},
  {"nom": "Ollama (blog officiel)", "url": "https://ollama.com/blog/rss.xml", "langue": "en", "priorite": 4},
  {"nom": "vLLM (blog officiel)", "url": "https://vllm.ai/blog/rss.xml", "langue": "en", "priorite": 4},

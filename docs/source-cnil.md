@@ -57,4 +57,25 @@ Preuves privées : `crabe-chantiers/croissance/2026-12-03/evidence/`.
 Au 4 décembre 08:42 CET, `origin/main` est à `50c7cae` : aucune évolution
 concurrente dans le moteur, les tests ou le catalogue depuis la base de recette.
 L'avancée de données sera conservée par rebase du seul correctif.
-La publication HTTPS et le résultat cloud sont à contrôler après push.
+## Publication vérifiée le 4 décembre à 07:47 UTC
+
+Commit livré : `5d0cdaddb3a7c1099e1ca19876faf753b7826b9f` ; les trois blobs
+ont été relus identiques sur `main` via l'API GitHub. Le rebase ne reprend
+que le correctif et conserve les données cloud ; le contrat ciblé a été rejoué.
+
+Déploiement ciblé de l'OPML et du seul compteur **49 → 50** de Transparence :
+clé hôte SFTP épinglée avant secret, sauvegardes privées, base exacte du parent,
+upload `.part` puis renommage et relecture intégrale. Tous les autres octets de
+Transparence et les témoins `.htaccess` racine, veille et CORS Skool sont conservés.
+L'inventaire paginé des runs actifs ne montrait que le nouveau catalogue ; aucun
+pipeline local de publication actif. Ce préflight n'est pas un verrou transactionnel.
+
+Deux lectures HTTPS canoniques exactes à 07:45:16 UTC, puis contrôle séparé
+à 07:47:10 UTC : OPML 50 sources / 6 298 octets, même empreinte qu'en recette ;
+Transparence affiche 50 flux. Pièces : `livraison/{preflight,sftp-result,https-result}.json`
+et `evidence/final-verification.json` dans le dossier privé.
+
+Le run cloud `47291565295` a **réussi ses contrats** et son pipeline reste **en cours**
+au dernier relevé. La livraison ciblée est vérifiée ; la fin du pipeline et sa sauvegarde
+ne sont pas annoncées comme acquises. Aucun nouvel article CNIL ni gain de trafic
+n'est déduit de cet ajout prospectif.

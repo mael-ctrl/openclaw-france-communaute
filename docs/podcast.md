@@ -1,5 +1,9 @@
 # Podcast : rendre les audios existants découvrables et abonnables
 
+## Édition du 3 décembre — recette terminée le 4
+
+Quatre sujets (mesure des IA, Pillsbury, climat et Codex alpha), **136,128 secondes**, Denise `+8%` ; **538 tests locaux réussis**, puis 20 contrats ciblés après rebase et nouveau build, **36 GUID uniques**. Script et sources relus, 34 anciens épisodes conservés. Commit **`6f8b290` poussé, sept fichiers distants exacts**. Run `47293949568` encore en attente le 4 à 08:06 UTC, MP3 absent et page/RSS sans l'épisode : **publication non confirmée**. Clone partagé toujours en conflit, contourné sans réparation. [Sources, recette et relais exploitation](podcast-2026-12-03.md).
+
 ## Édition du 2 décembre — contenu et recette vérifiés
 
 Quatre sujets (Deezer, robotaxis Motional, Agno et llama.cpp), **135,144 secondes**, Denise `+8%` ; **535 tests locaux réussis**, build réel, **35 GUID uniques**. Script et sources conservés ; 33 anciens épisodes intacts. Commit **`f57d425` poussé et sept fichiers relus sur GitHub**. Run `46988604461` encore en attente vers 22:57 UTC, MP3 non encore servi : publication non confirmée. [Sources, recette et exploitation](podcast-2026-12-02.md).

@@ -1776,6 +1776,40 @@ sécurité, sauvegardes. Aucun compte, aucune carte bancaire.
 - Preuves privées :
   `~/.hermes/workspaces/crabe-growth-evidence/2026-12-02/hub-docker-express/`.
 
+## Appairage explicite — mission du 03/12, livraison vérifiée le 04/12/2026
+
+- **Une amélioration** : section 7.1 du guide OpenClaw. Remplacement du raccourci
+  incomplet `devices approve <id>` par des commandes complètes pour installation
+  classique et Docker, avec choix de la bonne installation. Distinction refus
+  d’authentification/appairage, contrôle des rôles et scopes, identifiant exact de
+  demande (pas appareil), puis relecture de l’état et connexion effective.
+  Aucune approbation automatique, suppression globale ou ouverture de port.
+- Deux sources officielles consultées en HTTPS 200 le 04/12 : devices et
+  dépannage Docker. Contrôle documentaire uniquement : **aucun appareil approuvé,
+  aucun test d’appairage réel**, aucune installation ou isolation certifiée.
+  Le guide Docker détaillé livré par une autre mission était déjà publié :
+  il est préservé et ne fait pas partie de cette amélioration.
+- Trois nouveaux tests reproduisent les manques avant correction ; suite complète
+  **541 tests Python réussis**. Les trois nouveaux tests passent aussi sur le
+  Markdown et le ZIP téléchargés en HTTPS. Les autres sections du guide et les
+  autres fichiers sources des kits sont inchangés.
+- Bureau inaccessible (`Resource deadlock avoided`), clone partagé en conflits
+  préservé. Clone dédié hors Bureau synchronisé ; sauvegarde privée et comparaison
+  préalable de la production. Déploiement par `python3 outils/deployer_openclaw.py` ;
+  **36 fichiers relus via FTP**, identiques aux sources après envoi. Seuls GUIDE,
+  ZIP OpenClaw et sa somme SHA-256 changent ; ZIP Hermes inchangé octet pour octet.
+  Le déployeur régénère le ZIP OpenClaw compressé, sans changer ses autres membres.
+- Contrôle final : **six URL de santé HTTP 200**, contrôle élargi de **18 URL en
+  200**, CRC, membres et SHA-256 des archives vérifiés. **IndexNow HTTP 200** pour
+  le Markdown : notification acceptée, pas preuve d’indexation ou de croissance.
+  Aucun HTML/CSS, script d’installation, service, compte, permission ou cron modifié.
+- **Aucune nouvelle distribution** : promotion Bluesky du 01/12 et CID relus sur
+  le PDS ; quota hebdomadaire déjà utilisé. Aucun post, contact ni relance ajouté.
+  Prochaine priorité : clarifier le dépannage des permissions Docker sans
+  proposer une modification récursive des droits hors de son périmètre.
+- Preuves privées :
+  `~/.hermes/workspaces/crabe-growth-evidence/2026-12-04/hub-appairage/`.
+
 ## Retour arrière (si besoin)
 
 Le site payant d'origine existe encore dans le projet Cloudflare Pages : les

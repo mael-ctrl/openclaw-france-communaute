@@ -623,11 +623,82 @@ secrets, jetons et journaux bruts en sont exclus.
 | Node.js trop ancien | Relancez l'installateur officiel : il met Node à jour (`bash scripts/install.sh`). |
 | Le port 18789 est occupé | Changez `OPENCLAW_GATEWAY_PORT` dans `.env` (Docker) ou `gateway.port` dans la configuration. |
 | Docker : erreurs de permission (EACCES) | `sudo chown -R 1000:1000 donnees sauvegardes` (la doc officielle prévoit exactement ce cas). |
-| Le tableau de bord refuse la connexion | Vérifiez le jeton (celui de `.env`). En Docker : `docker compose run --rm openclaw-cli devices list` puis `devices approve <id>` (doc officielle). |
+| Le tableau de bord refuse la connexion | Distinguez authentification et demande d’appairage ; suivez la section 7.1 avant toute approbation. |
 | L'IA ne répond pas | Vérifiez la clé du fournisseur dans `.env` / `openclaw configure`, puis `openclaw doctor`. |
 
 Toujours bloqué ? `openclaw triage` prépare un résumé propre, et la communauté
 est là (section 9). Ne forcez pas des commandes au hasard sur un serveur.
+
+
+### 7.1 Tableau de bord : vérifier la demande avant d’approuver
+
+Un refus **unauthorized** peut concerner le jeton ou le mot de passe ; **pairing
+required** concerne une demande d’appairage. Ne traitez pas tous les refus en
+approuvant un appareil. Vérifiez d’abord la bonne passerelle, votre mode de
+connexion et l’erreur exacte ; gardez les secrets dans votre environnement privé.
+Ne désactivez pas l’authentification et ne rendez pas le port public pour réussir.
+
+**Listez les demandes sur la bonne installation.** Choisissez une seule variante,
+avec le compte et le profil habituels. En Docker, travaillez depuis le dossier
+du kit, avec les mêmes fichiers Compose et une passerelle déjà démarrée
+(section 3) ; ne lancez pas une seconde installation sur l’hôte.
+
+Installation classique :
+
+```bash
+openclaw devices list
+```
+
+Docker avec le Compose du kit :
+
+```bash
+docker compose run --rm openclaw-cli devices list
+```
+
+**Relisez la demande juste avant la décision.** Identifiez le navigateur ou
+l’appareil que vous venez réellement de connecter ; un nom affiché seul ne
+prouve pas son identité. Comparez les **rôles** et les **scopes** demandés aux
+accès déjà approuvés : une demande peut être une augmentation de droits,
+pas une connexion cassée. Si vous ne reconnaissez pas la demande ou si les
+droits sont excessifs, **ne l’approuvez pas**. Ne vous accordez pas des droits
+administrateur uniquement pour faire disparaître le diagnostic.
+
+Après cette vérification seulement, remplacez **ID_DE_DEMANDE** par l’**identifiant
+de demande** exact et actuel affiché dans la liste — **pas l’identifiant de
+l’appareil**, ni un code reçu sans contexte. Ce repère n’est pas à copier tel quel.
+Une nouvelle tentative peut remplacer l’identifiant précédent : relistez plutôt
+que de deviner. L’approbation **modifie les accès** ; choisissez une seule commande.
+
+Installation classique :
+
+```bash
+openclaw devices approve "ID_DE_DEMANDE"
+```
+
+Docker avec le Compose du kit :
+
+```bash
+docker compose run --rm openclaw-cli devices approve "ID_DE_DEMANDE"
+```
+
+**Après la commande**, contrôlez son résultat, **relancez la liste** avec la même
+variante, puis reconnectez le navigateur concerné. Vérifiez l’appareil et les
+droits effectivement accordés. Une approbation enregistrée ne prouve ni le
+chargement du tableau de bord ni une réponse du modèle. En cas d’échec ou de
+résultat incertain, arrêtez-vous et relisez l’état avant toute nouvelle écriture ;
+ne supprimez pas en bloc les appareils pour contourner le problème.
+
+Ces exemples visent l’appairage par demande locale. Un navigateur géré par
+**OpenClaw ID** se gère sur la page **Access**, pas en forçant cet appairage.
+Les droits disponibles et le comportement dépendent de la version et de la
+configuration. Pour demander de l’aide, masquez jetons, URL secrètes, identifiants
+privés et journaux sensibles ; ne publiez ni `.env` ni la liste brute.
+
+**Sources et limites — 2026-12-04 :**
+[commandes devices et droits demandés](https://docs.openclaw.ai/cli/devices)
+et [dépannage Docker officiel](https://docs.openclaw.ai/install/docker/sandbox-and-troubleshooting).
+Relecture documentaire et vérification des exemples du kit : **pas un test
+d’appairage réel**, aucune autorisation d’appareil modifiée pour cette notice.
 
 ---
 

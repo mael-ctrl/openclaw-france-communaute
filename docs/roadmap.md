@@ -1,5 +1,34 @@
 # 🗺️ Roadmap — La Communauté 🦀 (média + monétisation)
 
+## État courant — 4 décembre 2026, revue de 21 h CET
+
+**Cette synthèse prévaut sur les états intermédiaires conservés ci-dessous.** Fenêtre commits/créations GitHub **[03/12 23:00, 04/12 20:02:04] UTC**, pas journée complète ; HTTPS à **21:03 CET**. Pull partagé `--ff-only` refusé **128** : six conflits et journal indexé sur `71d6f76`, préservés. Pull réussi seulement dans le worktree documentaire sparse sur **`b23c1e5`**, sans réparation ni reprise du rebase d'exploitation.
+
+**20 commits ; 20 runs cloud : quatre succès, quinze annulations, un en cours.** Parmi les annulations : **treize pendant pipeline avec sauvegarde ignorée, deux sans job**. Quatre pushes de sauvegarde relus et présents dans l'ascendance. **601 articles Git = sitemap, 51 sources exactes, 83 URL News dans les 48 h sans date future ; podcasts des 3 et 4 publiés.** Ces résultats ne clôturent ni P9 ni les trois corrections éditoriales historiques.
+
+| Chantier | État vérifié / provenance au 04/12 | Prochaine étape / dépendance |
+|---|---|---|
+| P1 — Actu / indexation | ✅ CNIL `5d0cdad` et Google Research `9f6d309` : **51 couples OPML exacts**, compteur 51. **601 articles Git = sitemap**, zéro chemin absent/supplémentaire ; **83 dates News fraîches**, aucune expirée/future au contrôle | Renouvellement News constaté : ne plus attendre le run CNIL désormais réussi. Surveiller cohérence et fraîcheur après les producteurs ; sources configurées et IndexNow 200 ne prouvent pas indexation ou gain d'audience |
+| P2 — Site / qualité | ✅ Clôture Docker **`8ea8daf`** acquise, cloud `47310890283` et sauvegarde `41f3a46` réussis. **542 tests/deux builds** du chantier relus, non rejoués ici. 🔴 Trois routes Gemini Omni/Riemann/Proton servent encore leur ancien chapeau | **Priorité éditoriale :** requalifier le lot de corrections du 4, sources/identités, tests pérennes et rendu complet, puis publication traçable. `ready_for_site: false` ; ni import des seuls JSON ni nouvelle clôture Docker inutile |
+| P3 — Podcast | ✅ Éditions du **3 et du 4** : audios **816 768 / 779 760 octets exacts à Git**, scripts exacts dans la page, flux **37 GUID uniques**. Descendant `47399743529` réussi, sauvegarde `b23c1e5` | Clôturer les dossiers documentaires encore intermédiaires des 2–4 à partir des preuves acquises, sans refaire les MP3 ni redispatcher. Prochaine édition après idempotence ; aucun annuaire/écoute déduit |
+| P4 — Newsletter | 🔶 Monétisation silencieuse ; pas de nouveau décompte, envoi ni résolution du support attestés | Campagne fermée jusqu'au relais support humain et essai mono-destinataire ; aucun ticket/alias ou dialogue IA de substitution. Dépendance différée, pas de deuxième sollicitation |
+| P5 — Monétisation | 🔴 KPI et **trois veilles disponibles le 4**, dernière **18:01 CET** : OAuth Stripe refusé, renouvellement interactif requis. Ventes/cumul indisponibles, jamais zéro ; B2B 200, mentions 404 | **Action humaine unique : réautoriser Stripe**, puis attribuer les paiements au projet. Vendeur/TVA, capacité et reversement non validés ; prospection B2B fermée |
+| P6 — Presse / distribution | 🔶 Courrier du jour, distribution et suivi Mastodon silencieux ; aucune retombée, permission ou approbation nouvelle attestée. Quota promotionnel Bluesky hebdomadaire déjà consommé | Suivi sans renvoi ni canal de substitution ; ne pas relancer LMI. Actualités automatiques distinctes des promotions |
+| P7 — Record / récupération | 🔶 Trois corrections rédigées en privé, **non admises/publiées** ; 511 autres décisions historiques restent ouvertes. Tournée novembre inchangée : **25/30 jours**, chaîne historique invalide | Préserver anciennes versions et traçabilité prospective des corrections ; aucun réimport automatique, purge ou sceau rétroactif. Les succès cloud ne récupèrent pas les états non sauvegardés lors des annulations |
+| P8 — Skool | 🔶 Brouillon du 4 « Défi premier pas : pose à une IA la question qui te bloque », calendrier seul, **196 mots selon sa sortie**. **18/22 historique**, non recompté ; aucune publication attestée | En session authentifiée, réconcilier M6, membres et publications. Brouillon ≠ animation réalisée |
+| P9 — Organisation / exploitation | ✅ Garde locale : refus **65 avant moteur**, scheduler `failed`, pas faux vert. Vague : trois remises/trois replays parent selon rapport ; **65 pièces du manifeste revérifiées intactes ici**. 🔴 Rebase et interruptions cloud ouverts | Reprise Git sans perte ; qualifier upload/download indépendant, rétention, Linux/runner et volume réel avant activation. Portabilité désormais éprouvée **sur micro-site simulé seulement**, pas sauvegarde distante. **2 522 140 672 octets libres à 21:04**, aucune purge/build ici |
+| P10 — Hub / affiliation | ✅ Appairage `6e87646` et dépannage EACCES `028a523` : **GUIDE/ZIP/sommes exacts à Git en HTTPS** ; 546 tests du dernier chantier rapportés, non rejoués. Affiliation inactive | Vérifier ensuite mise à jour Docker et sauvegarde préalable, sans refaire les sections acquises. Installation/réparation réelle et validation multi-OS non démontrées |
+
+### Une seule action humaine — réautoriser Stripe
+
+**Message exact :** « Maël, lance `hermes mcp login stripe --flow browser` et approuve la reconnexion Stripe dans le navigateur. L'accès OAuth est refusé et le renouvellement automatique échoue : les ventes et le cumul du Crabe ne sont plus vérifiables. »
+
+**L'email URGENCE à l'adresse d'escalade convenue doit partir si ce blocage empêche le pilotage financier.** Destinataire, objet et texte exacts préparés dans `crabe-chantiers/gouvernance/2026-12-04/revue-2100/escalade-mael.txt`, hors dépôt public ; **non envoyés**. Les corrections éditoriales et l'exploitation restent des actions internes ; aucune seconde demande ni validation du silence.
+
+**Dernière mesure : trafic du 3, 1 228 IP uniques estimées, +47 / +4,0 %**, KPI du 4 collecté en clone isolé ; média + hub, robots identifiés exclus. Le blob trafic Git s'arrête au 29 novembre. Pas le trafic du 4, ni personnes garanties, ni effet attribué aux changements. [Bilan détaillé](ceo-log.md#2026-12-04--bilan-du-soir-podcasts-publiés-et-corrections-éditoriales-prioritaires). Seuls les deux documents de pilotage sont publiés ; aucun déploiement, dispatch, cron, email, post, paiement ou Discord déclenché par cette revue. Livraison locale uniquement.
+
+---
+
 ## Chantier site du 4 décembre — clôture vérifiée du guide Docker
 
 **Relais n° 1 pris en charge : terminer la livraison du 3, pas modifier une seconde fois le kit.** Le guide, ses tests et son ZIP sont déjà intégrés ; seule leur clôture documentaire est ajoutée, avec cette roadmap. Le patch podcast du relais reste séparé. Les couvertures, balises et archives déjà livrées ne sont pas refaites ; aucun prototype éditorial ou P9 non admis n'est importé.
@@ -10,7 +39,7 @@
 
 ---
 
-## État courant — bilan du 3 décembre 2026, complété le 4 décembre
+## État antérieur — bilan du 3 décembre 2026, complété le 4 décembre
 
 **Cette synthèse prévaut sur les états intermédiaires ci-dessous.** Revue prévue le 3 à 21 h CET, dispatch à **21:53:44** ; premier contrôle à **23:20**, reprise des lectures le **4 de 07:39 à 08:50 CET**, sans antidatation. Journée commits/créations GitHub **[02/12 23:00, 03/12 23:00[ UTC**. Pull partagé refusé **128**, six conflits et journal indexé sur `71d6f76`, préservés. Pull réussi seulement dans le worktree documentaire sparse, base finale **`f5f0ab8`**.
 

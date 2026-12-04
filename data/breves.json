@@ -1,5 +1,129 @@
 [
  {
+  "id": "b8c34168f7c56c95",
+  "slug": "codex-la-preversion-0-176-0-alpha-10-publiee-sur-github-b8c341",
+  "titre": "Codex : la préversion 0.176.0-alpha.10 publiée sur GitHub",
+  "resume": "OpenAI a publié la préversion 0.176.0-alpha.10 de son dépôt Codex sur GitHub, sous l'étiquette rust-v0.176.0-alpha.10. La note de version datée du 4 décembre 2026 tient en une ligne : « Release 0.176.0-alpha.10 ». Aucun détail sur les changements, correctifs ou fonctionnalités embarqués n'est fourni.",
+  "tags": [
+   "openai",
+   "dev"
+  ],
+  "importance": 1,
+  "source": "Codex (releases, préversions incluses)",
+  "lien_source": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.10",
+  "date_source": "2026-12-04T18:39:07+00:00",
+  "date_redac": "2026-12-04T18:42:21+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 603,
+   "sortie": 793
+  }
+ },
+ {
+  "id": "1346f1b394a91009",
+  "slug": "artificial-analysis-v5-le-classement-des-modeles-d-ia-reconstruit-1346f1",
+  "titre": "Artificial Analysis v5 : le classement des modèles d'IA reconstruit",
+  "resume": "Artificial Analysis, le classement de modèles d'IA que les ingénieurs consultent à chaque nouvelle sortie, revient dans le podcast Latent Space. Lancé à Sydney comme projet annexe, il a depuis été entièrement reconstruit : ses cofondateurs détaillent cette v5 et son fonctionnement.",
+  "tags": [
+   "recherche",
+   "dev"
+  ],
+  "importance": 2,
+  "source": "Latent Space",
+  "lien_source": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
+  "date_source": "2026-12-04T18:24:42+00:00",
+  "date_redac": "2026-12-04T18:42:24+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 650,
+   "sortie": 505
+  }
+ },
+ {
+  "id": "f4eb9ebd0216ff55",
+  "slug": "codex-0-176-0-alpha-9-une-nouvelle-preversion-publiee-sur-github-f4eb9e",
+  "titre": "Codex 0.176.0-alpha.9 : une nouvelle préversion publiée sur GitHub",
+  "resume": "Le dépôt openai/codex met en ligne la préversion 0.176.0-alpha.9, datée du 4 décembre 2026, accessible via GitHub. La note de version se limite au numéro de build et ne détaille aucun changement. Il s'agit d'une version alpha du projet, donc d'un palier de développement qui précède une éventuelle publication stable.",
+  "tags": [
+   "openai",
+   "dev"
+  ],
+  "importance": 1,
+  "source": "Codex (releases, préversions incluses)",
+  "lien_source": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.9",
+  "date_source": "2026-12-04T18:16:55+00:00",
+  "date_redac": "2026-12-04T18:42:28+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 602,
+   "sortie": 680
+  }
+ },
+ {
+  "id": "206ef01770dc5314",
+  "slug": "fastmcp-3-4-13-corrige-la-resolution-des-uri-de-ressources-avant-autor-206ef0",
+  "titre": "FastMCP 3.4.13 corrige la résolution des URI de ressources avant autorisation",
+  "resume": "FastMCP publie la version 3.4.13, un correctif rétroporté sur la branche 3.x. Les lectures de ressources passant par un montage ou un proxy résolvent désormais les autres écritures d'un URI — par exemple docs://reports/q%33 — vers l'URI transmise par le template avant l'autorisation. La visibilité, les règles d'authentification et d'AuthMiddleware de la ressource s'appliquent donc correctement.",
+  "tags": [
+   "dev",
+   "open-source",
+   "sécurité"
+  ],
+  "importance": 2,
+  "source": "FastMCP (releases, préversions incluses)",
+  "lien_source": "https://github.com/PrefectHQ/fastmcp/releases/tag/v3.4.13",
+  "date_source": "2026-12-04T18:14:26+00:00",
+  "date_redac": "2026-12-04T18:42:32+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 791,
+   "sortie": 1045
+  }
+ },
+ {
+  "id": "b3a27ac08a9f5f14",
+  "slug": "fastmcp-v4-2-7-les-evenements-arrivent-par-flux-et-sortent-par-webhook-b3a27a",
+  "titre": "FastMCP v4.2.7 : les événements arrivent par flux et sortent par webhooks",
+  "resume": "La version 4.2.7 de FastMCP ajoute une source d'événements externe au serveur : @events.source enregistre un écouteur longue durée, comme un websocket vers un firehose, exécuté une seule fois quel que soit le nombre de clients abonnés. Il reprend à sa dernière position enregistrée après un échec et ne tourne que sur une réplica à la fois quand plusieurs partagent un journal d'événements. Côté sortie, un client peut s'abonner avec une URL https et un secret : le serveur lui POSTe chaque événement, signé avec Standard Webhooks. La release corrige aussi des courses sur la révocation de jetons OAuthProxy et plusieurs bugs de schémas et de noms.",
+  "tags": [
+   "dev",
+   "open-source",
+   "agents",
+   "sécurité"
+  ],
+  "importance": 2,
+  "source": "FastMCP (releases, préversions incluses)",
+  "lien_source": "https://github.com/PrefectHQ/fastmcp/releases/tag/v4.2.7",
+  "date_source": "2026-12-04T18:14:24+00:00",
+  "date_redac": "2026-12-04T18:42:35+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 783,
+   "sortie": 332
+  }
+ },
+ {
+  "id": "afcf92bdd93a7ffc",
+  "slug": "llama-cpp-b12994-reglage-du-shader-flash-attention-vulkan-pour-rdna3-4-afcf92",
+  "titre": "llama.cpp b12994 : réglage du shader Flash Attention Vulkan pour RDNA3/4",
+  "resume": "La build b12994 de llama.cpp retouche le shader « flip » de Flash Attention dans son backend Vulkan. L'ajustement cible les GPU AMD RDNA3 et RDNA4 quand ils traitent de grands ubatch. C'est donc du réglage fin côté matériel, sur la voie Vulkan du moteur.",
+  "tags": [
+   "dev",
+   "open-source",
+   "matériel"
+  ],
+  "importance": 2,
+  "source": "llama.cpp (releases, préversions incluses)",
+  "lien_source": "https://github.com/ggml-org/llama.cpp/releases/tag/b12994",
+  "date_source": "2026-12-04T18:04:51+00:00",
+  "date_redac": "2026-12-04T18:42:38+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 603,
+   "sortie": 493
+  }
+ },
+ {
   "id": "a2d2fb5a4cde195e",
   "slug": "codex-preversion-alpha-0-176-0-alpha-9-cote-rust-a2d2fb",
   "titre": "Codex : préversion alpha 0.176.0-alpha.9 côté Rust",

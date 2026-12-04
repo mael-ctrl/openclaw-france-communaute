@@ -1,0 +1,41 @@
+{
+ "slug": "nvidia-visee-qwen4-ouverte-l-europe-des-puces-l-ia-sous-tens-33f5c3",
+ "titre": "Nvidia visée, Qwen4 ouverte, l'Europe des puces : l'IA sous tension",
+ "chapo": "INC Ransom revendique 650 Go de données volées chez Nvidia, sans confirmation de la marque ni fichier authentifié. Pendant ce temps, Alibaba ouvre Qwen4 sur du matériel grand public, l'Europe cherche qui paiera ses puces et la NSA publie sa liste post-quantique.",
+ "html": "<h2 id=\"650-go-chez-nvidia-une-revendication-pas\">650 Go chez Nvidia : une revendication, pas une preuve</h2>\n<p>Le groupe INC Ransom affirme avoir dérobé 650 Go de données à Nvidia, le 3 décembre 2026. La revendication intervient après une prétention similaire du groupe The Gentlemen, le 18 novembre. À ce stade, Nvidia n'a rien confirmé, et aucun fichier publié n'a été authentifié.</p>\n<p>Le détail qui refroidit : la liste mise en ligne par INC Ransom ressemble surtout à celle d'un fournisseur. De quoi douter du périmètre réel de ce qui aurait été pris, et de la cible véritable de l'opération. Rien n'établit de lien entre les deux groupes, et la prudence reste de mise tant qu'aucun échantillon n'a été vérifié.</p>\n<p>Le secteur vit ce genre d'annonce à répétition : une page de revendication, des volumes impressionnants, et souvent très peu de vérifiable. La seule information solide ici, c'est que la revendication existe et qu'elle n'est pas confirmée.</p>\n<h2 id=\"qwen4-alibaba-ouvre-son-modele-et-le-fai\">Qwen4 : Alibaba ouvre son modèle, et le fait tenir sur un bureau</h2>\n<p>Alibaba publie Qwen4, son premier modèle à poids ouverts. Le point notable n'est pas la licence mais l'encombrement : le modèle est suffisamment compact pour tourner sur un gros PC gamer ou sur un Mac.</p>\n<p>Autrement dit, un modèle taillé pour du matériel grand public plutôt que pour des serveurs. Le mouvement est cohérent avec ce qu'une partie de l'écosystème réclame depuis des mois : des modèles qu'on installe chez soi, qu'on exécute en local et qu'on ne loue pas à l'heure.</p>\n<p>Les poids ouverts ne disent rien, en revanche, de la qualité du modèle ni de ses performances. Sur ce terrain, la publication d'Alibaba ne fournit aucun chiffre dans les éléments dont nous disposons — et un modèle qui tient sur un PC reste un modèle à qui il faut trouver des usages.</p>\n<h2 id=\"chiffrement-la-liste-de-la-nsa-et-ce-que\">Chiffrement : la liste de la NSA, et ce que les cryptographes y lisent</h2>\n<p>Après l'alerte lancée par Washington et les géants de la tech, relayée par Anthropic et OpenAI, la NSA a publié une liste d'actions concrètes. Des cryptographes y lisent, entre les lignes, quels algorithmes cryptographiques seraient menacés par l'IA — et lesquels tiennent encore.</p>\n<p>En parallèle, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI et Oracle appellent à adopter « dès que possible » un chiffrement capable de résister aux futurs ordinateurs quantiques. Comme la NSA, ces groupes redoutent que l'IA accélère la découverte de failles dans les protections qui sécurisent aujourd'hui Internet.</p>\n<p>Le raisonnement tient en une phrase : ce qui est chiffré aujourd'hui peut être stocké et déchiffré plus tard. La fenêtre d'action se compte donc en années, pas en semaines. Et la liste de la NSA, aussi technique soit-elle, sert surtout de calendrier implicite.</p>\n<h2 id=\"puces-l-elysee-passe-la-facture-aux-indu\">Puces : l'Élysée passe la facture aux industriels</h2>\n<p>Huit groupes européens ont annoncé à l'Élysée des projets communs dans les puces, le calcul et l'IA industrielle — sans avancer de montant de financement. Le rapport Snabe, endossé par le sommet, propose une maison de conception de puces financée par les industriels eux-mêmes.</p>\n<p>Le calendrier annoncé est long : engagements attendus au deuxième trimestre 2027, premières puces en 2028. Côté rendement, l'Élysée en attend jusqu'à 150 milliards d'euros de PIB supplémentaire par an.</p>\n<p>La logique économique est explicite : faire payer la conception par ceux qui l'utiliseront, plutôt que par les budgets publics. Reste que la conception de puces est un métier à cycle long, où l'annonce précède de plusieurs années le premier silicium fonctionnel.</p>\n<h2>Et maintenant ?</h2>\n<p>Trois dossiers, un même fil : la dépendance. Dépendance à des fournisseurs qu'on ne contrôle pas, quand une revendication de vol chez Nvidia ressemble à celle d'un sous-traitant. Dépendance à des modèles qu'on ne peut pas exécuter chez soi — ce que Qwen4, à sa mesure, contourne. Dépendance, enfin, à des briques cryptographiques et à des usines de puces que ni l'Europe ni les géants du cloud ne maîtrisent entièrement. Les réponses annoncées cette semaine — listes d'actions, appels à adopter « dès que possible », engagements industriels pour 2027 — ont toutes en commun d'être datées dans le futur.</p>",
+ "pivot": "33f5c399cb8c1465",
+ "tags": [
+  "sécurité",
+  "open-source",
+  "matériel",
+  "france"
+ ],
+ "sources": [
+  {
+   "nom": "ActuIA",
+   "url": "https://www.actuia.com/actualite/inc-ransom-affirme-avoir-vole-650-go-a-nvidia-dont-des-documents-sur-vera-rubin/"
+  },
+  {
+   "nom": "Frandroid",
+   "url": "https://www.frandroid.com/culture-tech/intelligence-artificielle/3352853_qwen4-alibaba-ouvre-sa-nouvelle-generation-et-elle-tient-sur-un-pc"
+  },
+  {
+   "nom": "Numerama",
+   "url": "https://www.numerama.com/cyberguerre/2390909-le-message-est-assez-clair-quand-on-lit-entre-les-lignes-apres-lalerte-relayee-par-anthropic-et-openai-des-cryptographes-deduisent-ce-que-lia-aurait-casse.html"
+  },
+  {
+   "nom": "01net",
+   "url": "https://www.01net.com/actualites/des-que-possible-nsa-apple-google-et-openai-lancent-avertissement-commun-chiffrement-dinternet.html"
+  },
+  {
+   "nom": "ActuIA",
+   "url": "https://www.actuia.com/actualite/les-industriels-europeens-sont-invites-a-financer-la-conception-de-leurs-propres-puces-dia/"
+  }
+ ],
+ "date": "2026-12-04T18:42:50+00:00",
+ "gen": {
+  "modele": "deepseek-flash",
+  "entree": 1526,
+  "sortie": 2314
+ }
+}

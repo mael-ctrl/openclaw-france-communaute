@@ -622,7 +622,7 @@ secrets, jetons et journaux bruts en sont exclus.
 | La passerelle ne tourne pas | `openclaw gateway install` puis `openclaw gateway restart`. En Docker : `docker compose up -d openclaw-gateway` puis `docker compose logs -f openclaw-gateway`. |
 | Node.js trop ancien | Relancez l'installateur officiel : il met Node à jour (`bash scripts/install.sh`). |
 | Le port 18789 est occupé | Changez `OPENCLAW_GATEWAY_PORT` dans `.env` (Docker) ou `gateway.port` dans la configuration. |
-| Docker : erreurs de permission (EACCES) | `sudo chown -R 1000:1000 donnees sauvegardes` (la doc officielle prévoit exactement ce cas). |
+| Docker : erreurs de permission (EACCES) | Identifiez le chemin, le montage et l’identité concernés ; suivez la section 7.2 avant de modifier des droits. |
 | Le tableau de bord refuse la connexion | Distinguez authentification et demande d’appairage ; suivez la section 7.1 avant toute approbation. |
 | L'IA ne répond pas | Vérifiez la clé du fournisseur dans `.env` / `openclaw configure`, puis `openclaw doctor`. |
 
@@ -699,6 +699,100 @@ privés et journaux sensibles ; ne publiez ni `.env` ni la liste brute.
 et [dépannage Docker officiel](https://docs.openclaw.ai/install/docker/sandbox-and-troubleshooting).
 Relecture documentaire et vérification des exemples du kit : **pas un test
 d’appairage réel**, aucune autorisation d’appareil modifiée pour cette notice.
+
+---
+
+### 7.2 Docker : diagnostiquer EACCES avant de changer les droits
+
+`EACCES` signifie un accès refusé, **pas automatiquement un mauvais propriétaire**.
+Notez le chemin exact et le composant en échec : passerelle, sauvegarde ou sandbox
+d’un agent. Un refus du socket Docker n’est pas un refus d’accès aux données du
+kit ; ne modifiez pas les droits du socket et n’ajoutez pas un compte au groupe
+`docker` uniquement pour faire disparaître ce message.
+
+**Sur la bonne machine**, depuis le dossier de cette installation, gardez les
+**mêmes fichiers Compose**, leur ordre et le même contexte Docker. Les exemples
+visent le Compose du kit ; reprenez vos options `-f` si vous utilisez des
+surcharges. Si le moteur Docker est distant, les montages appartiennent à son
+hôte, pas à l’ordinateur qui envoie les commandes.
+
+**1. Relevez les chemins et droits sans les modifier.** Sur l’hôte des données,
+dans un terminal Linux/macOS, pas dans PowerShell :
+
+```bash
+pwd -P
+ls -ldn donnees donnees/etat donnees/secrets-auth sauvegardes
+```
+
+La liste montre les droits, **UID** et **GID** numériques des dossiers, pas la
+validité de tout leur contenu. Repérez aussi les **liens symboliques**, les
+répertoires parents et les ACL éventuelles. Un dossier absent ou un chemin qui
+sort du périmètre prévu doit être compris avant toute création ou correction.
+
+**2. Vérifiez le montage du conteneur existant**, même s’il est arrêté :
+
+```bash
+docker compose ps -a -q openclaw-gateway
+```
+
+Après avoir identifié le conteneur de cette installation, remplacez
+**ID_DU_CONTENEUR** par son identifiant exact affiché ci-dessus ;
+**ne le copiez pas tel quel**. Si la liste est vide ou ambiguë, arrêtez-vous
+plutôt que de viser un autre conteneur.
+
+```bash
+docker inspect --format '{{json .Mounts}}' "ID_DU_CONTENEUR"
+```
+
+Relisez `Source`, `Destination` et `RW` : un montage en **lecture seule** ne se
+répare pas avec un changement de propriétaire. Sans surcharge, le kit prévoit :
+
+- `donnees/etat` → `/home/node/.openclaw` ;
+- `donnees/secrets-auth` → `/home/node/.config/openclaw` ;
+- `sauvegardes` → `/home/node/sauvegardes`.
+
+Une erreur dans le **sandbox** concerne ses propres montages et son utilisateur,
+pas automatiquement ces trois dossiers de la passerelle. Consultez le dépannage
+sandbox officiel au lieu d’appliquer les droits de la passerelle à tout le disque.
+
+**3. Vérifiez l’identité sans passer root.** Seulement si la passerelle est
+**déjà en cours** d’exécution :
+
+```bash
+docker compose exec -T openclaw-gateway id
+```
+
+L’image officielle utilise normalement `node`, UID **1000**. Cette commande
+affiche l’identité du processus de diagnostic lancé dans le conteneur ; une
+surcharge `user`, une autre image ou un processus qui change d’identité peut
+modifier l’analyse. Si le conteneur ne démarre pas, n’en lancez pas un autre
+avec des droits élargis : examinez l’image et la configuration existantes.
+En mode **rootless**, avec remappage d’utilisateurs ou **Docker Desktop**, ne
+transposez pas mécaniquement `1000:1000` aux propriétaires de l’hôte.
+
+**Avant une correction**, préservez une **sauvegarde** des données et des droits
+actuels. Sur Linux classique, si l’identité et le mauvais propriétaire du
+montage sont confirmés, adaptez la procédure officielle au **seul chemin
+concerné**. Le bloc de préparation de la section 3.3 concerne des dossiers neufs,
+pas une réparation générique de données existantes. Ne faites pas de changement
+récursif sur votre dossier personnel, les sauvegardes non concernées ou un chemin
+non vérifié. N’utilisez ni `chmod 777`, ni un conteneur privilégié, ni la
+suppression de données pour contourner le refus. Si la cause reste incertaine,
+suspendez la correction et demandez de l’aide.
+
+Après une correction ciblée, relisez droits et montages, puis retestez uniquement
+l’opération qui échouait. Un conteneur démarré ne prouve pas une sauvegarde réussie
+ni une réponse du modèle. Pour le support, donnez l’étape, l’erreur masquée et la
+version ; **ne publiez pas** `.env`, jetons, chemins privés ou **journaux bruts**,
+ni une sortie complète de `docker inspect` ou `docker compose config`.
+
+**Sources et limites — 2026-12-04 :**
+[permissions de la passerelle](https://docs.openclaw.ai/install/docker/compose-operations#permissions-and-eacces),
+[dépannage sandbox](https://docs.openclaw.ai/install/docker/sandbox-and-troubleshooting),
+[montages Docker](https://docs.docker.com/engine/storage/bind-mounts/)
+et [commande Compose exec](https://docs.docker.com/reference/cli/docker/compose/exec/).
+Relecture documentaire, syntaxe et contenu du kit vérifiés : **pas une réparation
+Docker testée**, aucune permission ni installation active modifiée pour cette notice.
 
 ---
 

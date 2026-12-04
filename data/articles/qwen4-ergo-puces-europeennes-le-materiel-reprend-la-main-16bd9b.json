@@ -1,0 +1,41 @@
+{
+ "slug": "qwen4-ergo-puces-europeennes-le-materiel-reprend-la-main-16bd9b",
+ "titre": "Qwen4, Ergo, puces européennes : le matériel reprend la main",
+ "chapo": "Alibaba publie Qwen4, un modèle à poids ouverts assez compact pour tourner sur un PC gamer ou un Mac, quand Amazon dégaine Ergo, spécialisé dans le code. Au même moment, huit industriels européens planchent sur leurs propres puces et Jensen Huang reconnaît sous serment avoir lu des rapports sur des trafics de puces vers la Chine.",
+ "html": "<h2 id=\"qwen4-la-compacite-comme-argument\">Qwen4 : la compacité comme argument</h2>\n<p>Alibaba publie <strong>Qwen4</strong>, son premier modèle à poids ouverts. Ce que l'entreprise met en avant n'est pas la puissance brute mais l'encombrement : le modèle est suffisamment compact pour tourner sur un gros PC gamer ou sur un Mac. Le positionnement est clair — du matériel grand public, pas des serveurs.</p>\n<p>Des poids ouverts, cela veut dire que le modèle peut être récupéré et exécuté en local, sur une machine que l'on possède déjà, sans passer par une API distante. La taille devient alors un critère aussi décisif que la qualité des réponses : un modèle trop lourd reste hors de portée d'un particulier, quelle que soit sa licence.</p>\n<p>Alibaba n'arrive pas sur un terrain vide. La même semaine, un autre géant du cloud a choisi la même stratégie d'ouverture, sur un créneau plus étroit.</p>\n<h2 id=\"ergo-amazon-vise-le-code-et-la-chine\">Ergo : Amazon vise le code, et la Chine</h2>\n<p>Amazon a dévoilé le 1er décembre <strong>Ergo</strong>, un modèle spécialisé dans le code dont les poids sont librement téléchargeables. Le géant américain le présente comme le meilleur modèle ouvert des États-Unis.</p>\n<p>Son rival désigné est explicitement chinois : <strong>Kimi K3.1 Pro</strong>. L'objectif affiché est de rattraper la Chine sur ce terrain. La concurrence entre modèles ouverts se lit donc moins comme un duel entre laboratoires que comme un affrontement géographique, où chacun compte ses poids téléchargeables comme d'autres comptent leurs porte-conteneurs.</p>\n<h2 id=\"puces-europeennes-la-conception-pas-enco\">Puces européennes : la conception, pas encore le chéquier</h2>\n<p>Huit groupes européens ont annoncé à l'Élysée des projets communs dans les puces, le calcul et l'IA industrielle. Aucun montant de financement n'a été avancé.</p>\n<p>Le rapport Snabe, endossé par le sommet, propose une maison de conception de puces financée par les industriels eux-mêmes. Le calendrier donne la mesure de l'ambition et du retard : engagements attendus au deuxième trimestre 2027, premières puces en 2028. L'Élysée en attend jusqu'à 150 milliards d'euros de PIB supplémentaire par an.</p>\n<p>Le principe retenu est celui d'un financement privé, sans engagement public chiffré à ce stade. Autrement dit, l'Europe pose la conception avant de poser les moyens — et laisse aux industriels le soin de trancher.</p>\n<h2 id=\"nvidia-le-serment-et-le-rancongiciel\">Nvidia : le serment et le rançongiciel</h2>\n<p><strong>Jensen Huang</strong>, patron de Nvidia, a reconnu sous serment avoir consulté des rapports faisant état de trafics de puces de son entreprise vers la Chine. Il affirmait pourtant auparavant qu'aucun détournement n'était avéré. Huang assure toutefois qu'il ignorait tout des soupçons visant <strong>MegaSpeed</strong>, une entreprise singapourienne au cœur de l'affaire.</p>\n<p>Sur un autre front, le groupe <strong>INC Ransom</strong> affirme avoir dérobé 650 Go de données à Nvidia le 3 décembre 2026, après une revendication similaire de <strong>The Gentlemen</strong> le 18 novembre. Nvidia n'a rien confirmé et aucun fichier n'a été authentifié. La liste publiée par INC ressemble surtout à celle d'un fournisseur.</p>\n<p>Deux histoires distinctes, un même point sensible : la puce comme objet de convoitise, qu'elle sorte illégalement d'une chaîne d'approvisionnement ou d'un serveur mal protégé.</p>\n<h2>Et maintenant ?</h2>\n<p>Les quatre dépêches dessinent un déplacement net : la question n'est plus seulement de savoir qui entraîne le meilleur modèle, mais qui contrôle les puces, les poids et les circuits de distribution. D'un côté, des modèles compacts et téléchargeables qui s'installent sur un bureau ; de l'autre, une Europe qui finance la conception de ses processeurs sans annoncer de montants, et un Nvidia sommé de s'expliquer sur la circulation de son matériel. Le logiciel se rapproche de l'utilisateur, le matériel reste au centre des rapports de force.</p>",
+ "pivot": "16bd9bd2aa487c92",
+ "tags": [
+  "open-source",
+  "matériel",
+  "sécurité",
+  "business"
+ ],
+ "sources": [
+  {
+   "nom": "Frandroid",
+   "url": "https://www.frandroid.com/culture-tech/intelligence-artificielle/3352853_qwen4-alibaba-ouvre-sa-nouvelle-generation-et-elle-tient-sur-un-pc"
+  },
+  {
+   "nom": "ActuIA",
+   "url": "https://www.actuia.com/actualite/les-industriels-europeens-sont-invites-a-financer-la-conception-de-leurs-propres-puces-dia/"
+  },
+  {
+   "nom": "01net",
+   "url": "https://www.01net.com/actualites/nouveau-scandale-nvidia-sous-serment-jensen-huang-reconnait-un-trafic-de-puces-vers-la-chine.html"
+  },
+  {
+   "nom": "Numerama",
+   "url": "https://www.numerama.com/cyberguerre/2389757-objectif-rattraper-la-chine-amazon-lance-ergo-le-modele-dia-americain-que-le-monde-attendait.html"
+  },
+  {
+   "nom": "ActuIA",
+   "url": "https://www.actuia.com/actualite/inc-ransom-affirme-avoir-vole-650-go-a-nvidia-dont-des-documents-sur-vera-rubin/"
+  }
+ ],
+ "date": "2026-12-04T10:00:04+00:00",
+ "gen": {
+  "modele": "deepseek-flash",
+  "entree": 1518,
+  "sortie": 3351
+ }
+}

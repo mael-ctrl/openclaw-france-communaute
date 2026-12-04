@@ -2,7 +2,7 @@
 
 ## Édition du 3 décembre — recette terminée le 4
 
-Quatre sujets (mesure des IA, Pillsbury, climat et Codex alpha), **136,128 secondes**, Denise `+8%` ; **538 tests locaux réussis**, build réel, **36 GUID uniques**. Script et sources relus, 34 anciens épisodes conservés. Premier lancement des tests expiré à 240 s, replay complet réussi ; clone partagé toujours en conflit. Livraison Git/cloud et HTTPS à confirmer séparément. [Sources, recette et relais exploitation](podcast-2026-12-03.md).
+Quatre sujets (mesure des IA, Pillsbury, climat et Codex alpha), **136,128 secondes**, Denise `+8%` ; **538 tests locaux réussis**, puis 20 contrats ciblés après rebase et nouveau build, **36 GUID uniques**. Script et sources relus, 34 anciens épisodes conservés. Commit **`6f8b290` poussé, sept fichiers distants exacts**. Run `47293949568` encore en attente le 4 à 08:06 UTC, MP3 absent et page/RSS sans l'épisode : **publication non confirmée**. Clone partagé toujours en conflit, contourné sans réparation. [Sources, recette et relais exploitation](podcast-2026-12-03.md).
 
 ## Édition du 2 décembre — contenu et recette vérifiés
 

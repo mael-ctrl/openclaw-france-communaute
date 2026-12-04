@@ -76,3 +76,32 @@ Preuves privées : `crabe-chantiers/croissance/2026-12-04/evidence/`.
 Les fichiers `google-research/inria.*` et `google-research/inria-qualification.json`
 portent un nom hérité du premier candidat ; leur URL et leur contenu identifient
 Google Research sans ambiguïté. Ils restent conservés tels que capturés.
+
+## Publication vérifiée le 4 décembre
+
+Une livraison voisine a avancé le hub pendant la recette : rebase du seul
+correctif sur `028a523c8dfbdfdcf71c160f6ffe8d12d62413e1`, conservation de
+ses cinq chemins, puis **547 tests réussis** sur la combinaison (log
+`suite-rebase.log`). Moteur et données de production non remplacés par la recette.
+
+Commit fonctionnel poussé : `9f6d30922002230a3f5e00636334d7fa1e77c5dd`.
+Les trois blobs sources/test/document ont été relus exactement sur `main`.
+
+À **15:14:50 UTC**, livraison ciblée vérifiée en SFTP et par deux lectures
+HTTPS canoniques : `/veille/sources.opml` contient 51 sources et le seul
+compteur de `/transparence/` passe de 50 à 51. OPML : 6 411 octets,
+SHA256 `22a313257e828d95495ed2578140977206d559eadf588dfd2490b53a00b2670e`.
+Sauvegardes avant écriture, clé hôte épinglée avant secret, staging `.part`,
+renommage et relecture intégrale. Tous les autres octets de Transparence
+et les témoins racine/veille/CORS Skool sont conservés.
+
+Le relevé paginé des runs actifs ne montrait que le nouveau catalogue ; aucun
+pipeline local de publication actif. Ce préflight n'est pas un verrou global.
+Le run antérieur `47353949950`, annulé pendant son pipeline, n'est pas classé
+comme simple annulation en file d'attente et n'a pas été relancé.
+
+Le dispatch `47362527068`, au commit fonctionnel, a **validé ses contrats à
+15:17:07 UTC**. Son pipeline est alors en cours et la sauvegarde reste en
+attente : la livraison ciblée n'est pas une clôture cloud. Preuves dans
+`livraison/{preflight,sftp-result,https-result}.json` et `evidence/cloud-state.json`.
+Aucun gain d'audience ni nouvelle publication Google Research n'est déduit.

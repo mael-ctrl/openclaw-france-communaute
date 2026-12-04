@@ -1,0 +1,41 @@
+{
+ "slug": "climat-cryptographie-donnees-perso-l-ia-sous-pression-sur-tr-d66b40",
+ "titre": "Climat, cryptographie, données perso : l'IA sous pression sur trois fronts",
+ "chapo": "Une plainte déposée à l'ONU reproche à OpenAI de ne pas prévenir les atteintes climatiques de ses centres de données. Au même moment, huit géants de la tech et la NSA appellent à migrer vers un chiffrement post-quantique, et Free s'autorise à entraîner ses modèles sur les données de ses abonnés.",
+ "html": "<h2 id=\"une-plainte-climatique-devant-le-conseil\">Une plainte climatique devant le Conseil des droits de l'homme</h2>\n<p>Une plainte a été déposée devant le Conseil des droits de l'homme des Nations unies contre OpenAI. Le reproche est précis : l'entreprise ne préviendrait pas les atteintes aux droits humains causées par l'effet de ses centres de données sur le changement climatique. Ces infrastructures sont très gourmandes en énergie, et la plainte soutient qu'OpenAI n'agit pas assez pour prévenir ou limiter ces atteintes.</p>\n<p>La dépêche de <em>The Verge</em> ne précise pas qui a déposé la plainte, ni les remèdes demandés. Elle acte en revanche un déplacement du terrain : le débat sur la consommation énergétique de l'IA ne se joue plus seulement dans les rapports RSE des entreprises concernées, mais devant une instance onusienne chargée des droits humains.</p>\n<h2 id=\"cryptographie-l-alerte-de-la-nsa-et-des-\">Cryptographie : l'alerte de la NSA et des huit</h2>\n<p>Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI et Oracle appellent à adopter « dès que possible » un chiffrement capable de résister aux futurs ordinateurs quantiques. Ces géants redoutent que l'IA accélère la découverte de failles dans les protections qui sécurisent aujourd'hui Internet, en miroir de l'alerte lancée par la NSA.</p>\n<p>L'agence américaine a publié une liste d'actions concrètes. Des cryptographes y lisent, entre les lignes, quels algorithmes cryptographiques seraient menacés par l'IA et lesquels tiennent encore.</p>\n<p>Le calendrier n'a rien d'anodin : ce sont les mêmes acteurs qui pèsent sur les standards de sécurité d'Internet et qui développent les modèles d'IA susceptibles, selon eux, de fragiliser ces standards.</p>\n<h2 id=\"le-bitcoin-decroche\">Le bitcoin décroche</h2>\n<p>Le bitcoin est tombé à environ 52 000 dollars, son plus bas niveau depuis septembre 2024, après l'annonce par ces huit entreprises de leur soutien à des recommandations gouvernementales. Celles-ci appellent à migrer vers des systèmes de cryptographie post-quantique, en raison de risques de sécurité liés à l'IA qui n'ont pas été détaillés.</p>\n<p>La dépêche ne documente pas le mécanisme qui relie les deux événements : elle constate la chute après l'annonce. Le lien entre cryptographie et actifs numériques est évident pour qui suit le dossier, mais aucun élément publié ne vient expliquer le mouvement.</p>\n<h2 id=\"free-ou-la-case-confidentialite\">Free, ou la case confidentialité</h2>\n<p>À l'occasion de sa fusion avec Free Mobile, Free a discrètement mis à jour sa politique de confidentialité. L'opérateur s'autorise désormais à utiliser les données de ses abonnés Freebox et mobile pour entraîner ses modèles d'IA, sans préciser lesquelles.</p>\n<p>La mesure ouvre aussi la porte au démarchage par RCS. Et l'information a été glissée avec la facture, ce qui en dit long sur le niveau d'attention espéré.</p>\n<p>Le procédé n'est pas isolé dans le secteur, mais il illustre une asymétrie simple : côté entreprises, l'entraînement sur données personnelles devient une clause de contrat d'adhésion ; côté abonnés, l'information arrive après coup, dans un document que personne ne lit.</p>\n<h2>Et maintenant ?</h2>\n<p>Trois dossiers, trois arènes : les droits humains à l'ONU, la sécurité des infrastructures via la NSA et les géants du cloud, la vie privée dans une politique de confidentialité d'opérateur. Ils ne racontent pas la même histoire, mais ils posent la même question sous des formes différentes : qui décide des règles quand l'IA consomme, fragilise et exploite des ressources qui ne lui appartiennent pas ? Les réponses, pour l'instant, viennent plus souvent des entreprises concernées que des régulateurs.</p>",
+ "pivot": "d66b400f1f93ffbd",
+ "tags": [
+  "openai",
+  "sécurité",
+  "société",
+  "france"
+ ],
+ "sources": [
+  {
+   "nom": "The Verge IA",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate"
+  },
+  {
+   "nom": "Numerama",
+   "url": "https://www.numerama.com/cyberguerre/2390909-le-message-est-assez-clair-quand-on-lit-entre-les-lignes-apres-lalerte-relayee-par-anthropic-et-openai-des-cryptographes-deduisent-ce-que-lia-aurait-casse.html"
+  },
+  {
+   "nom": "01net",
+   "url": "https://www.01net.com/actualites/des-que-possible-nsa-apple-google-et-openai-lancent-avertissement-commun-chiffrement-dinternet.html"
+  },
+  {
+   "nom": "Frandroid",
+   "url": "https://www.frandroid.com/marques/free/3352723_free-entraine-ses-ia-avec-vos-donnees-sans-votre-accord-et-glisse-linfo-avec-votre-facture-voici-comment-sy-opposer"
+  },
+  {
+   "nom": "The Verge IA",
+   "url": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security"
+  }
+ ],
+ "date": "2026-12-04T07:47:31+00:00",
+ "gen": {
+  "modele": "deepseek-flash",
+  "entree": 1573,
+  "sortie": 2197
+ }
+}

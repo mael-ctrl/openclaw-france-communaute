@@ -1,5 +1,15 @@
 # 🗺️ Roadmap — La Communauté 🦀 (média + monétisation)
 
+## Chantier site du 4 décembre — clôture vérifiée du guide Docker
+
+**Relais n° 1 pris en charge : terminer la livraison du 3, pas modifier une seconde fois le kit.** Le guide, ses tests et son ZIP sont déjà intégrés ; seule leur clôture documentaire est ajoutée, avec cette roadmap. Le patch podcast du relais reste séparé. Les couvertures, balises et archives déjà livrées ne sont pas refaites ; aucun prototype éditorial ou P9 non admis n'est importé.
+
+**542 tests Python réussis**, puis deux builds isolés : **5 773 fichiers identiques**, **840 blobs sources exacts à Git et préservés**. Nouvelle recette HTTPS du **4 à 10:52 CET** : **14 réponses 200, 11 fichiers exacts, huit membres ZIP et 15 contrats sur les corps publics réussis**. L'appairage voisin `6e87646` est conservé. Replay des preuves historiques réussi : **15 contrats et cinq corruptions refusées**. [Clôture, preuves et limites](kit-openclaw-guide-docker.md#clôture-documentaire-du-4-décembre-2026).
+
+**P2/P10 : publication du guide confirmée, clôture historique cloud acquise** par le successeur `47091899609` : 538 tests, pipeline et sauvegarde `6220cb4` réussis. L'annulation initiale et l'échec fournisseur du cron du 3 restent consignés, sans les renommer en succès. **Au commit documentaire : nouvelle vérification cloud demandée par la routine encore à effectuer**, distincte de cette publication déjà attestée. Aucun SFTP ni régénération du kit. **P9 reste ouvert** : interruptions cloud, reprise Git sans perte, coordination et persistance indépendante ; **trois corrections éditoriales** restent également à qualifier avant intégration. Pull partagé refusé, conflits préservés ; pull réussi seulement dans le worktree propre sur `017d8bb`.
+
+---
+
 ## État courant — bilan du 3 décembre 2026, complété le 4 décembre
 
 **Cette synthèse prévaut sur les états intermédiaires ci-dessous.** Revue prévue le 3 à 21 h CET, dispatch à **21:53:44** ; premier contrôle à **23:20**, reprise des lectures le **4 de 07:39 à 08:50 CET**, sans antidatation. Journée commits/créations GitHub **[02/12 23:00, 03/12 23:00[ UTC**. Pull partagé refusé **128**, six conflits et journal indexé sur `71d6f76`, préservés. Pull réussi seulement dans le worktree documentaire sparse, base finale **`f5f0ab8`**.

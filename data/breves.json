@@ -1,5 +1,127 @@
 [
  {
+  "id": "a2d2fb5a4cde195e",
+  "slug": "codex-preversion-alpha-0-176-0-alpha-9-cote-rust-a2d2fb",
+  "titre": "Codex : préversion alpha 0.176.0-alpha.9 côté Rust",
+  "resume": "Le dépôt GitHub openai/codex a publié le tag 0.176.0-alpha.9 pour son composant Rust. L'intitulé indique une préversion alpha, donc une version intermédiaire du projet Codex, et non une release stable. La note de version se limite pour l'instant au nom de la publication, sans détail sur les changements apportés.",
+  "tags": [
+   "openai",
+   "dev"
+  ],
+  "importance": 1,
+  "source": "Codex (releases, préversions incluses)",
+  "lien_source": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.9",
+  "date_source": "2026-12-04T17:02:51+00:00",
+  "date_redac": "2026-12-04T17:09:19+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 603,
+   "sortie": 802
+  }
+ },
+ {
+  "id": "5df4eb0a995c393b",
+  "slug": "plaud-one-un-enregistreur-ia-dans-des-ecouteurs-et-une-boite-4g-5df4eb",
+  "titre": "Plaud One : un enregistreur IA dans des écouteurs et une boîte 4G",
+  "resume": "Plaud décline son enregistreur dopé à l'IA sous deux formes : une paire d'écouteurs et une boîte connectée en 4G. Sur le papier, l'ensemble est présenté comme le dictaphone ultime. Le Journal du Geek en publie le test, avec une question en filigrane : qui a encore besoin d'un assistant humain ?",
+  "tags": [
+   "matériel",
+   "société"
+  ],
+  "importance": 2,
+  "source": "Journal du Geek",
+  "lien_source": "https://www.journaldugeek.com/test/test-plaud-one-qui-a-encore-besoin-dun-assistant-humain/",
+  "date_source": "2026-12-04T17:00:34+00:00",
+  "date_redac": "2026-12-04T17:09:22+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 643,
+   "sortie": 424
+  }
+ },
+ {
+  "id": "21d07a334cc3f2ec",
+  "slug": "llama-cpp-le-backend-openvino-gagne-q2-0-le-npu-et-trois-nouveaux-mode-21d07a",
+  "titre": "llama.cpp : le backend OpenVINO gagne Q2_0, le NPU et trois nouveaux modèles",
+  "resume": "La build b12992 de llama.cpp enrichit son backend OpenVINO : support de la quantification Q2_0 et de Bonsai 2, inférence texte activée pour Nemotron Lightning et LFM3. Sur NPU, le host gather passe activé par défaut et les cos/sin du RoPE sont calculés sur l'hôte pour les contextes longs, avec un cache de modèles compilés maintenu en révision 14. La documentation OpenVINO est réorganisée et complétée d'un cookbook.",
+  "tags": [
+   "open-source",
+   "dev",
+   "matériel"
+  ],
+  "importance": 2,
+  "source": "llama.cpp (releases, préversions incluses)",
+  "lien_source": "https://github.com/ggml-org/llama.cpp/releases/tag/b12992",
+  "date_source": "2026-12-04T16:47:06+00:00",
+  "date_redac": "2026-12-04T17:09:27+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 839,
+   "sortie": 1013
+  }
+ },
+ {
+  "id": "6ad2df98a57f50ca",
+  "slug": "codex-openai-publie-la-preversion-0-176-0-alpha-8-6ad2df",
+  "titre": "Codex : OpenAI publie la préversion 0.176.0-alpha.8",
+  "resume": "OpenAI a mis en ligne la version 0.176.0-alpha.8 de Codex sur son dépôt GitHub, le 4 décembre 2026. Il s'agit d'une préversion alpha, identifiée par le tag rust-v0.176.0-alpha.8. La note de version se limite au numéro de build : aucun détail sur les changements, correctifs ou nouvelles fonctionnalités n'est fourni. Une publication alpha intervient en amont d'une version stable, mais le contenu exact de cette mise à jour reste inconnu.",
+  "tags": [
+   "openai",
+   "dev"
+  ],
+  "importance": 1,
+  "source": "Codex (releases, préversions incluses)",
+  "lien_source": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.8",
+  "date_source": "2026-12-04T16:45:53+00:00",
+  "date_redac": "2026-12-04T17:09:31+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 602,
+   "sortie": 697
+  }
+ },
+ {
+  "id": "06c0b021ca1504ac",
+  "slug": "pydantic-ai-v2-79-0-plafond-media-conversion-d-images-et-garde-fous-pa-06c0b0",
+  "titre": "Pydantic AI v2.79.0 : plafond média, conversion d'images et garde-fous par défaut",
+  "resume": "La version 2.79.0 de Pydantic AI introduit FileSystem(max_media_bytes=), qui fixe la taille maximale des images, PDF et vidéos que read_file renvoie comme fichier. ConvertFiles, nouvelle capacité, convertit en JPEG ou PNG les images qu'un modèle ne sait pas lire. DetectLoops et WrapUpAtLimits sont désormais activés par défaut dans Coder, avec des options pour les désactiver.",
+  "tags": [
+   "dev",
+   "agents",
+   "open-source"
+  ],
+  "importance": 2,
+  "source": "Pydantic AI (releases, préversions incluses)",
+  "lien_source": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.79.0",
+  "date_source": "2026-12-04T16:45:37+00:00",
+  "date_redac": "2026-12-04T17:09:35+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 821,
+   "sortie": 574
+  }
+ },
+ {
+  "id": "e51d44cbce39d293",
+  "slug": "presidentielle-2027-cinq-candidats-debattent-d-ia-sur-bfmtv-e51d44",
+  "titre": "Présidentielle 2027 : cinq candidats débattent d'IA sur BFMTV",
+  "resume": "Gabriel Attal, Raphaël Glucksmann, Marine Le Pen, Édouard Philippe et Bruno Retailleau ont débattu d'intelligence artificielle le vendredi 4 décembre sur BFMTV, depuis le sommet Adopt AI au Grand Palais. Frandroid, qui a suivi l'émission, estime qu'il reste impossible de débattre efficacement des enjeux de l'IA pour le moment.",
+  "tags": [
+   "france",
+   "société"
+  ],
+  "importance": 3,
+  "source": "Frandroid",
+  "lien_source": "https://www.frandroid.com/culture-tech/3353645_presidentielle-2027-on-a-suivi-le-grand-debat-ia-sur-bfm-tv-et-les-candidats-nont-rien-compris-aux-enjeux",
+  "date_source": "2026-12-04T16:35:00+00:00",
+  "date_redac": "2026-12-04T17:09:38+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 699,
+   "sortie": 525
+  }
+ },
+ {
   "id": "1ab4465cdf9b16d5",
   "slug": "codex-0-176-0-alpha-5-une-nouvelle-preversion-publiee-sur-github-1ab446",
   "titre": "Codex 0.176.0-alpha.5 : une nouvelle préversion publiée sur GitHub",

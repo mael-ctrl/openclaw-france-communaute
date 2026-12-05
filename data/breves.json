@@ -1,5 +1,47 @@
 [
  {
+  "id": "f97583a55dd69e1c",
+  "slug": "xpeng-veut-vendre-son-robot-humanoide-iron-au-prix-d-une-voiture-elect-f97583",
+  "titre": "Xpeng veut vendre son robot humanoïde Iron au prix d'une voiture électrique",
+  "resume": "Xpeng compte commercialiser un robot humanoïde, baptisé Iron, à un prix proche de celui d'une voiture électrique. Le constructeur chinois prévoit une production en série dès janvier prochain. Iron commencera par apprendre le métier de vendeur dans les boutiques de la marque en Chine, avant sa commercialisation au printemps.",
+  "tags": [
+   "robots",
+   "matériel",
+   "business"
+  ],
+  "importance": 3,
+  "source": "Journal du Geek",
+  "lien_source": "https://www.journaldugeek.com/2026/12/05/une-voiture-electrique-ou-un-robot-humanoide-chez-xpeng-ce-sera-a-peu-pres-le-meme-prix/",
+  "date_source": "2026-12-05T13:02:18+00:00",
+  "date_redac": "2026-12-05T13:13:53+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 700,
+   "sortie": 408
+  }
+ },
+ {
+  "id": "4cb063e101c8eb80",
+  "slug": "llama-cpp-b13007-mmq-few-row-pour-les-poids-f8-e4m3-sur-cuda-4cb063",
+  "titre": "llama.cpp b13007 : MMQ few-row pour les poids F8_E4M3 sur CUDA",
+  "resume": "La version b13007 de llama.cpp ajoute un noyau MMQ « few-row » pour les poids F8_E4M3 sur CUDA, avec une prise en charge sur les GPU Ada et Ampere. La note précise aussi la vérification des strides de dimension 0 et de la précision de src1 en F8. Les binaires publiés couvrent macOS Apple Silicon, Linux (CUDA 12.8 et 13.5, ROCm 10.0, Vulkan, SYCL) et Android ; la build macOS Intel x64 est désactivée.",
+  "tags": [
+   "open-source",
+   "dev",
+   "matériel"
+  ],
+  "importance": 2,
+  "source": "llama.cpp (releases, préversions incluses)",
+  "lien_source": "https://github.com/ggml-org/llama.cpp/releases/tag/b13007",
+  "date_source": "2026-12-05T12:40:29+00:00",
+  "date_redac": "2026-12-05T13:13:58+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 903,
+   "sortie": 1089
+  }
+ },
+ {
   "id": "aeb9768c78ff6d80",
   "slug": "openai-publie-codex-0-176-0-alpha-17-une-preversion-alpha-aeb976",
   "titre": "OpenAI publie Codex 0.176.0-alpha.17, une préversion alpha",
@@ -59,6 +101,47 @@
    "modele": "deepseek-flash",
    "entree": 864,
    "sortie": 1134
+  }
+ },
+ {
+  "id": "f65b7165da7065ba",
+  "slug": "llama-cpp-b13009-draft-vocabulary-trim-pour-le-decodage-speculatif-mtp-f65b71",
+  "titre": "llama.cpp b13009 : draft-vocabulary trim pour le décodage spéculatif MTP de qwen35",
+  "resume": "La build b13009 de llama.cpp, publiée par ggml-org, ajoute la prise en charge du « d2t draft-vocabulary trim » pour le décodage spéculatif MTP, dans la partie qwen35 du projet. La modification porte sur le vocabulaire de brouillon (draft) utilisé par ce mode de génération spéculative. La note de version ne fournit pas d'autre détail sur le changement.",
+  "tags": [
+   "open-source",
+   "dev"
+  ],
+  "importance": 2,
+  "source": "llama.cpp (releases, préversions incluses)",
+  "lien_source": "https://github.com/ggml-org/llama.cpp/releases/tag/b13009",
+  "date_source": "2026-12-05T10:28:17+00:00",
+  "date_redac": "2026-12-05T13:14:04+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 601,
+   "sortie": 1025
+  }
+ },
+ {
+  "id": "3a72ae4fd0f765f0",
+  "slug": "llama-cpp-separe-l-implementation-f8-e4m3-entre-code-generique-et-code-3a72ae",
+  "titre": "llama.cpp sépare l'implémentation f8_e4m3 entre code générique et code par architecture",
+  "resume": "La build b13008 de llama.cpp modifie la partie ggml-cpu du projet : l'implémentation du format f8_e4m3 y est désormais scindée en une version générique et une version spécifique à l'architecture. La modification, signée Aaron Teo (IBM) et référencée #33714, déplace aussi une macro AVX plus bas dans le fichier. Un travail de découpage interne du code CPU, qui ne change pas l'interface du projet.",
+  "tags": [
+   "dev",
+   "open-source",
+   "matériel"
+  ],
+  "importance": 2,
+  "source": "llama.cpp (releases, préversions incluses)",
+  "lien_source": "https://github.com/ggml-org/llama.cpp/releases/tag/b13008",
+  "date_source": "2026-12-05T10:26:13+00:00",
+  "date_redac": "2026-12-05T13:14:07+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 680,
+   "sortie": 349
   }
  },
  {
@@ -542,6 +625,28 @@
    "modele": "deepseek-flash",
    "entree": 626,
    "sortie": 390
+  }
+ },
+ {
+  "id": "e931ea669a2ec677",
+  "slug": "sglang-passe-en-1-0-routeur-unifie-stack-rust-et-gains-de-debit-e931ea",
+  "titre": "SGLang passe en 1.0 : routeur unifié, stack Rust et gains de débit",
+  "resume": "SGLang 1.0 consolide la série 0.5 et ouvre la branche 1.x avec des règles de compatibilité et de mise à jour plus claires. Les réglages non supportés sont désormais rejetés au démarrage ou en 4xx, les options dépréciées en 0.5 disparaissent et les routes d'administration exigent leur propre clé. Côté performance, jusqu'à 59 % de débit en plus par GPU pour DeepSeek-V4.1-Flash PD sur GB300.",
+  "tags": [
+   "dev",
+   "open-source",
+   "deepseek",
+   "matériel"
+  ],
+  "importance": 3,
+  "source": "SGLang (releases, préversions incluses)",
+  "lien_source": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0",
+  "date_source": "2026-12-04T23:33:38+00:00",
+  "date_redac": "2026-12-05T13:14:10+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 809,
+   "sortie": 719
   }
  },
  {

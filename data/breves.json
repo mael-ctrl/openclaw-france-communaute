@@ -1,5 +1,131 @@
 [
  {
+  "id": "1b80f1bda4809b6c",
+  "slug": "gemini-cli-image-docker-allegee-sur-node-22-dans-la-nightly-v0-73-0-1b80f1",
+  "titre": "Gemini CLI : image Docker allégée sur Node 22 dans la nightly v0.73.0",
+  "resume": "La nightly v0.73.0 de Gemini CLI, publiée le 5 décembre, embarque une refonte de l'image Docker : le CLI est désormais livré dans un build multi-étapes propre, basé sur un runtime Node 22. Une seconde modification met à jour les dépendances du workspace ainsi que les versions épinglées du runtime sandbox. Deux changements signés DavidAPierce, sur les pull requests #30601 et #30594.",
+  "tags": [
+   "gemini",
+   "dev",
+   "open-source"
+  ],
+  "importance": 1,
+  "source": "Gemini CLI (releases, préversions incluses)",
+  "lien_source": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261205.g8ba1fdb29",
+  "date_source": "2026-12-05T01:19:21+00:00",
+  "date_redac": "2026-12-05T01:19:47+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 711,
+   "sortie": 317
+  }
+ },
+ {
+  "id": "e72348c3f2a1f95a",
+  "slug": "codex-une-preversion-alpha-0-176-0-pour-le-composant-rust-e72348",
+  "titre": "Codex : une préversion alpha 0.176.0 pour le composant Rust",
+  "resume": "Le dépôt GitHub d'OpenAI a publié l'étiquette rust-v0.176.0-alpha.14 pour Codex. Il s'agit d'une préversion alpha : une version de test, et non une publication stable du projet. L'extrait disponible ne précise ni le contenu ni l'ampleur des changements apportés. Cette itération illustre le rythme de publication du dépôt, sans annonce fonctionnelle associée.",
+  "tags": [
+   "openai",
+   "dev",
+   "agents"
+  ],
+  "importance": 1,
+  "source": "Codex (releases, préversions incluses)",
+  "lien_source": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.14",
+  "date_source": "2026-12-05T01:03:54+00:00",
+  "date_redac": "2026-12-05T01:19:52+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 603,
+   "sortie": 988
+  }
+ },
+ {
+  "id": "07e31636880c1178",
+  "slug": "litellm-1-113-0-rc-2-vertex-ai-et-gemini-passent-par-gemini-api-base-07e316",
+  "titre": "LiteLLM 1.113.0-rc.2 : Vertex AI et Gemini passent par GEMINI_API_BASE",
+  "resume": "La préversion 1.113.0-rc.2 de LiteLLM impose désormais de définir GEMINI_API_BASE sur le proxy plutôt que d'envoyer un api_base par requête sur /v1beta/agents. La route renvoie maintenant une erreur 400 quand une requête fixe l'endpoint Gemini dans litellm_params_template. Une seule modification est concernée, et la release est signée via cosign pour les images ghcr.io et docker.io.",
+  "tags": [
+   "dev",
+   "gemini",
+   "open-source",
+   "agents"
+  ],
+  "importance": 2,
+  "source": "LiteLLM (releases, préversions incluses)",
+  "lien_source": "https://github.com/BerriAI/litellm/releases/tag/v1.113.0-rc.2",
+  "date_source": "2026-12-05T00:47:50+00:00",
+  "date_redac": "2026-12-05T01:19:54+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 789,
+   "sortie": 352
+  }
+ },
+ {
+  "id": "5b88fd0a3cd91a63",
+  "slug": "codex-la-preversion-alpha-0-176-0-alpha-13-publiee-sur-github-5b88fd",
+  "titre": "Codex : la préversion alpha 0.176.0-alpha.13 publiée sur GitHub",
+  "resume": "OpenAI a mis en ligne la préversion 0.176.0-alpha.13 de Codex sur son dépôt GitHub. La note de version se limite au numéro de build : aucun détail sur les changements, correctifs ou ajustements d'API n'y figure. Il s'agit d'une version alpha, et non d'une publication stable. En l'état, la dépêche ne permet donc pas de savoir ce qui change réellement dans cet outil.",
+  "tags": [
+   "openai",
+   "dev",
+   "agents"
+  ],
+  "importance": 1,
+  "source": "Codex (releases, préversions incluses)",
+  "lien_source": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.13",
+  "date_source": "2026-12-05T00:27:36+00:00",
+  "date_redac": "2026-12-05T01:19:59+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 602,
+   "sortie": 833
+  }
+ },
+ {
+  "id": "80fdfe29ac57182f",
+  "slug": "langflow-publie-la-preversion-nightly-v1-14-0-dev48-80fdfe",
+  "titre": "Langflow publie la préversion nightly v1.14.0.dev48",
+  "resume": "Langflow met en ligne la version v1.14.0.dev48, une préversion nightly publiée sur son dépôt GitHub. Il s'agit d'un build de développement rattaché à la branche 1.14, diffusé avant la version stable. L'extrait de publication ne précise ni les changements ni les correctifs apportés. Ces nightly sont des versions de test, pas des releases stables.",
+  "tags": [
+   "open-source",
+   "dev",
+   "agents"
+  ],
+  "importance": 1,
+  "source": "Langflow (releases, préversions incluses)",
+  "lien_source": "https://github.com/langflow-ai/langflow/releases/tag/v1.14.0.dev48",
+  "date_source": "2026-12-05T00:24:44+00:00",
+  "date_redac": "2026-12-05T01:20:03+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 600,
+   "sortie": 822
+  }
+ },
+ {
+  "id": "8f7267cc7996d9ab",
+  "slug": "openai-un-revenu-annualise-qui-plafonne-autour-de-50-milliards-de-doll-8f7267",
+  "titre": "OpenAI : un revenu annualisé qui plafonne autour de 50 milliards de dollars",
+  "resume": "D'après TechCrunch, le revenu annualisé d'OpenAI tourne autour de 50 milliards de dollars, la croissance étant à l'arrêt sur le trimestre. L'entreprise signale en parallèle un problème de facturation avec ses deux nouveaux modèles frontières. Les revenus publicitaires, eux, pourraient s'améliorer.",
+  "tags": [
+   "openai",
+   "business"
+  ],
+  "importance": 4,
+  "source": "TechCrunch IA",
+  "lien_source": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+  "date_source": "2026-12-05T00:14:47+00:00",
+  "date_redac": "2026-12-05T01:20:05+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 626,
+   "sortie": 390
+  }
+ },
+ {
   "id": "b8c34168f7c56c95",
   "slug": "codex-la-preversion-0-176-0-alpha-10-publiee-sur-github-b8c341",
   "titre": "Codex : la préversion 0.176.0-alpha.10 publiée sur GitHub",

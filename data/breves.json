@@ -1,5 +1,127 @@
 [
  {
+  "id": "5b88fd0a3cd91a63",
+  "slug": "codex-la-preversion-0-176-0-alpha-13-est-en-ligne-5b88fd",
+  "titre": "Codex : la préversion 0.176.0-alpha.13 est en ligne",
+  "resume": "OpenAI a publié la préversion 0.176.0-alpha.13 de Codex, mise en ligne le 5 décembre 2026 sur le dépôt GitHub du projet. La note de version se limite au numéro de build : aucun détail sur les changements n'y figure. Il s'agit d'une version alpha, et non d'une release stable.",
+  "tags": [
+   "openai",
+   "dev"
+  ],
+  "importance": 1,
+  "source": "Codex (releases, préversions incluses)",
+  "lien_source": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.13",
+  "date_source": "2026-12-05T00:27:36+00:00",
+  "date_redac": "2026-12-05T00:37:33+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 602,
+   "sortie": 694
+  }
+ },
+ {
+  "id": "80fdfe29ac57182f",
+  "slug": "langflow-publie-la-preversion-nightly-v1-14-0-dev48-80fdfe",
+  "titre": "Langflow publie la préversion nightly v1.14.0.dev48",
+  "resume": "Langflow met en ligne l'étiquette v1.14.0.dev48, une préversion nightly publiée sur le dépôt GitHub du projet. Il s'agit d'un instantané de développement, distinct d'une version stabilisée. L'extrait de publication ne détaille aucun changement fonctionnel pour cette build.",
+  "tags": [
+   "dev",
+   "open-source"
+  ],
+  "importance": 1,
+  "source": "Langflow (releases, préversions incluses)",
+  "lien_source": "https://github.com/langflow-ai/langflow/releases/tag/v1.14.0.dev48",
+  "date_source": "2026-12-05T00:24:44+00:00",
+  "date_redac": "2026-12-05T00:37:36+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 600,
+   "sortie": 487
+  }
+ },
+ {
+  "id": "8f7267cc7996d9ab",
+  "slug": "openai-un-revenu-annualise-qui-tourne-autour-de-50-milliards-de-dollar-8f7267",
+  "titre": "OpenAI : un revenu annualisé qui tourne autour de 50 milliards de dollars",
+  "resume": "Selon TechCrunch, le revenu annualisé d'OpenAI tournerait autour de 50 milliards de dollars. La croissance aurait stagné sur le trimestre. L'entreprise évoque aussi un problème de facturation lié à ses deux nouveaux modèles de pointe, tandis que les revenus publicitaires sembleraient s'améliorer.",
+  "tags": [
+   "openai",
+   "business"
+  ],
+  "importance": 4,
+  "source": "TechCrunch IA",
+  "lien_source": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+  "date_source": "2026-12-05T00:14:47+00:00",
+  "date_redac": "2026-12-05T00:37:38+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 626,
+   "sortie": 428
+  }
+ },
+ {
+  "id": "497686570748f9a2",
+  "slug": "simon-willison-invite-du-podcast-talk-python-datasette-et-python-3-11-497686",
+  "titre": "Simon Willison invité du podcast Talk Python : Datasette et Python 3.11",
+  "resume": "Simon Willison est l'invité du dernier épisode du podcast Talk Python, animé par Michael Kennedy. Au menu : Datasette Lite, Datasette Agent, et son billet expliquant pourquoi Python 3.15 lui permet enfin d'utiliser Python 3.11. Il y glisse aussi un mot pour la collecte annuelle de fonds de la PSF et pour l'appel à propositions de PyCon US 2027, dont la date limite est fixée au 19 décembre.",
+  "tags": [
+   "dev",
+   "open-source",
+   "agents"
+  ],
+  "importance": 2,
+  "source": "Simon Willison",
+  "lien_source": "https://simonwillison.net/2026/Dec/4/talk-python/",
+  "date_source": "2026-12-04T23:54:46+00:00",
+  "date_redac": "2026-12-05T00:37:41+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 732,
+   "sortie": 583
+  }
+ },
+ {
+  "id": "5f0e8543b2fe829a",
+  "slug": "llama-cpp-le-backend-hexagon-ajoute-les-operations-dsv4-5f0e85",
+  "titre": "llama.cpp : le backend Hexagon ajoute les opérations DSV4",
+  "resume": "La préversion b13002 de llama.cpp ajoute l'opération DSV4_HC_COMB au backend Hexagon. Le commit corrige aussi le chemin de données DMA seul, supprime les débordements en boucle et convertit les nouvelles opérations DSV4 vers dma_pipeline. S'y ajoutent le support du mixte f16/f32, l'abaissement en f16 et des retouches de précision sur la sigmoïde. Commit co-signé par Max Krasnyansky (Qualcomm).",
+  "tags": [
+   "dev",
+   "open-source",
+   "matériel"
+  ],
+  "importance": 2,
+  "source": "llama.cpp (releases, préversions incluses)",
+  "lien_source": "https://github.com/ggml-org/llama.cpp/releases/tag/b13002",
+  "date_source": "2026-12-04T23:39:55+00:00",
+  "date_redac": "2026-12-05T00:37:46+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 882,
+   "sortie": 976
+  }
+ },
+ {
+  "id": "17136e3e50e74347",
+  "slug": "datasette-lite-fait-tourner-l-application-python-datasette-dans-le-nav-17136e",
+  "titre": "Datasette Lite fait tourner l'application Python Datasette dans le navigateur",
+  "resume": "Datasette Lite (lite.datasette.io) exécute entièrement dans le navigateur l'application web Python Datasette, d'ordinaire côté serveur, grâce à WebAssembly et Pyodide. Le billet est accompagné d'une introduction vidéo montrant ce que l'outil permet. La démonstration s'appuie sur les données du recensement des écureuils de 2019, affichées sur une carte. La documentation détaille les options prises en charge.",
+  "tags": [
+   "dev",
+   "open-source"
+  ],
+  "importance": 2,
+  "source": "Simon Willison",
+  "lien_source": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+  "date_source": "2026-12-04T23:34:10+00:00",
+  "date_redac": "2026-12-05T00:37:50+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 725,
+   "sortie": 849
+  }
+ },
+ {
   "id": "b8c34168f7c56c95",
   "slug": "codex-la-preversion-0-176-0-alpha-10-publiee-sur-github-b8c341",
   "titre": "Codex : la préversion 0.176.0-alpha.10 publiée sur GitHub",

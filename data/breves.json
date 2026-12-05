@@ -1,5 +1,89 @@
 [
  {
+  "id": "8579b197ac3b8be1",
+  "slug": "codex-la-preversion-0-176-0-alpha-15-publiee-sur-github-8579b1",
+  "titre": "Codex : la préversion 0.176.0-alpha.15 publiée sur GitHub",
+  "resume": "OpenAI met en ligne la version 0.176.0-alpha.15 de Codex, publiée le 5 décembre 2026 sur le dépôt GitHub du projet. Il s'agit d'une préversion alpha, estampillée rust dans l'étiquette de publication. L'extrait ne détaille pas le contenu des changements apportés. Ces publications intermédiaires servent de point de repère aux développeurs qui suivent l'évolution de l'outil.",
+  "tags": [
+   "openai",
+   "dev",
+   "open-source"
+  ],
+  "importance": 1,
+  "source": "Codex (releases, préversions incluses)",
+  "lien_source": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.15",
+  "date_source": "2026-12-05T03:58:49+00:00",
+  "date_redac": "2026-12-05T03:59:14+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 602,
+   "sortie": 509
+  }
+ },
+ {
+  "id": "14672e3900f8f0f2",
+  "slug": "openclaw-2026-12-3-verrouille-les-plugins-et-les-regles-d-acces-a-la-m-14672e",
+  "titre": "OpenClaw 2026.12.3 verrouille les plugins et les règles d'accès à la messagerie",
+  "resume": "OpenClaw 2026.12.3 verrouille l'installation des plugins : un plugin dont l'installation a été interrompue ne se charge pas avant approbation de ses capacités. WhatsApp et Matrix rejettent les messages quand une liste d'autorisation ne contient aucune entrée exploitable, et les expéditeurs liés gardent leur rôle lors du transfert de gros lots. Le repli de modèle évite de rejouer une commande après une limite de débit.",
+  "tags": [
+   "openclaw",
+   "sécurité",
+   "dev",
+   "open-source"
+  ],
+  "importance": 2,
+  "source": "OpenClaw (releases)",
+  "lien_source": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.3",
+  "date_source": "2026-12-05T03:40:49+00:00",
+  "date_redac": "2026-12-05T03:59:20+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 811,
+   "sortie": 1340
+  }
+ },
+ {
+  "id": "6559edb6ea9fbe7d",
+  "slug": "anthropic-publie-a-son-tour-sa-courbe-de-preentrainement-6559ed",
+  "titre": "Anthropic publie à son tour sa courbe de préentraînement",
+  "resume": "Selon Latent Space, Anthropic rejoint OpenAI et MAI en publiant à son tour sa courbe de préentraînement. Les trois acteurs rendent donc publique une même catégorie de données sur l'entraînement de leurs modèles. Le billet, daté du 4 décembre 2026, ne détaille toutefois ni les chiffres ni la méthode : il se résume à cette annonce et à une question en forme de clin d'œil.",
+  "tags": [
+   "openai",
+   "claude",
+   "recherche"
+  ],
+  "importance": 3,
+  "source": "Latent Space",
+  "lien_source": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+  "date_source": "2026-12-05T02:53:58+00:00",
+  "date_redac": "2026-12-05T03:59:36+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 611,
+   "sortie": 1020
+  }
+ },
+ {
+  "id": "33292da4eeb1bb79",
+  "slug": "openai-publie-codex-0-176-0-alpha-14-en-preversion-33292d",
+  "titre": "OpenAI publie Codex 0.176.0-alpha.14 en préversion",
+  "resume": "OpenAI a mis en ligne la version 0.176.0-alpha.14 de Codex, une préversion publiée le 5 décembre 2026 sur le dépôt GitHub du projet. La note de version se limite au numéro de build, sans détail sur les changements apportés. Il s'agit d'une édition alpha, donc d'une version de test du projet Codex.",
+  "tags": [
+   "openai",
+   "dev"
+  ],
+  "importance": 1,
+  "source": "Codex (releases, préversions incluses)",
+  "lien_source": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.14",
+  "date_source": "2026-12-05T02:33:53+00:00",
+  "date_redac": "2026-12-05T03:59:40+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 602,
+   "sortie": 629
+  }
+ },
+ {
   "id": "d3ad836878280b99",
   "slug": "nvidia-met-en-cause-ses-propres-dirigeants-et-retarde-son-rapport-trim-d3ad83",
   "titre": "Nvidia met en cause ses propres dirigeants et retarde son rapport trimestriel",
@@ -17,6 +101,27 @@
    "modele": "deepseek-flash",
    "entree": 630,
    "sortie": 1379
+  }
+ },
+ {
+  "id": "46814c01b4949276",
+  "slug": "llama-cpp-b13003-le-fill-en-f16-arrive-dans-le-backend-opencl-46814c",
+  "titre": "llama.cpp b13003 : le fill en f16 arrive dans le backend OpenCL",
+  "resume": "La build b13003 de llama.cpp ajoute la prise en charge du fill en f16 dans son backend OpenCL, via la pull request #33678. Le changement touche donc la voie d'exécution utilisée pour faire tourner les modèles sur GPU via OpenCL. Pour les développeurs qui s'appuient sur ce backend, c'est une évolution à prendre en compte dans leurs tests.",
+  "tags": [
+   "open-source",
+   "dev",
+   "matériel"
+  ],
+  "importance": 2,
+  "source": "llama.cpp (releases, préversions incluses)",
+  "lien_source": "https://github.com/ggml-org/llama.cpp/releases/tag/b13003",
+  "date_source": "2026-12-05T01:28:38+00:00",
+  "date_redac": "2026-12-05T03:59:44+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 593,
+   "sortie": 561
   }
  },
  {
@@ -104,6 +209,27 @@
   }
  },
  {
+  "id": "5b88fd0a3cd91a63",
+  "slug": "codex-la-preversion-0-176-0-alpha-13-est-en-ligne-5b88fd",
+  "titre": "Codex : la préversion 0.176.0-alpha.13 est en ligne",
+  "resume": "OpenAI a publié la préversion 0.176.0-alpha.13 de Codex, mise en ligne le 5 décembre 2026 sur le dépôt GitHub du projet. La note de version se limite au numéro de build : aucun détail sur les changements n'y figure. Il s'agit d'une version alpha, et non d'une release stable.",
+  "tags": [
+   "openai",
+   "dev",
+   "agents"
+  ],
+  "importance": 1,
+  "source": "Codex (releases, préversions incluses)",
+  "lien_source": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.14",
+  "date_source": "2026-12-05T01:03:54+00:00",
+  "date_redac": "2026-12-05T01:19:52+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 603,
+   "sortie": 988
+  }
+ },
+ {
   "id": "07e31636880c1178",
   "slug": "litellm-v1-113-0-rc-2-gemini-api-base-a-definir-cote-proxy-07e316",
   "titre": "LiteLLM v1.113.0-rc.2 : GEMINI_API_BASE à définir côté proxy",
@@ -123,27 +249,6 @@
    "modele": "deepseek-flash",
    "entree": 789,
    "sortie": 808
-  }
- },
- {
-  "id": "5b88fd0a3cd91a63",
-  "slug": "codex-la-preversion-0-176-0-alpha-13-est-en-ligne-5b88fd",
-  "titre": "Codex : la préversion 0.176.0-alpha.13 est en ligne",
-  "resume": "OpenAI a publié la préversion 0.176.0-alpha.13 de Codex, mise en ligne le 5 décembre 2026 sur le dépôt GitHub du projet. La note de version se limite au numéro de build : aucun détail sur les changements n'y figure. Il s'agit d'une version alpha, et non d'une release stable.",
-  "tags": [
-   "openai",
-   "dev",
-   "agents"
-  ],
-  "importance": 1,
-  "source": "Codex (releases, préversions incluses)",
-  "lien_source": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.14",
-  "date_source": "2026-12-05T01:03:54+00:00",
-  "date_redac": "2026-12-05T01:19:52+00:00",
-  "gen": {
-   "modele": "deepseek-flash",
-   "entree": 603,
-   "sortie": 988
   }
  },
  {

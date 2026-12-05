@@ -1,0 +1,41 @@
+{
+ "slug": "courbes-d-entrainement-50-milliards-chiffrement-l-ia-sous-te-6559ed",
+ "titre": "Courbes d'entraînement, 50 milliards, chiffrement : l'IA sous tension",
+ "chapo": "Trois acteurs publient leur courbe de préentraînement, OpenAI voit sa croissance plafonner autour de 50 milliards de dollars annualisés, et huit géants réclament un chiffrement post-quantique. Une même journée où la transparence, l'argent et la sécurité avancent à des rythmes différents.",
+ "html": "<h2 id=\"une-courbe-publiee-mais-pas-documentee\">Une courbe publiée, mais pas documentée</h2>\n<p>Anthropic rejoint OpenAI et MAI et rend publique, à son tour, sa courbe de préentraînement. Selon Latent Space, les trois acteurs diffusent donc une même catégorie de données sur l'entraînement de leurs modèles. Ce qui ressemble à un geste de transparence coordonné mérite d'être regardé de près : le billet, daté du 4 décembre 2026, ne détaille ni les chiffres ni la méthode. Il se résume à l'annonce et à une question en forme de clin d'œil.</p>\n<p>Autrement dit, on sait que les courbes existent, pas ce qu'elles disent. Sans axes documentés ni protocole de mesure associé, elles restent difficiles à interpréter, voire à comparer d'un acteur à l'autre. Publier une catégorie de données n'est pas publier les données.</p>\n<h2 id=\"openai-50-milliards-et-une-croissance-a-\">OpenAI : 50 milliards, et une croissance à l'arrêt</h2>\n<p>Sur le front commercial, TechCrunch rapporte que le revenu annualisé d'OpenAI tourne autour de 50 milliards de dollars, la croissance étant à l'arrêt sur le trimestre. L'entreprise signale en parallèle un problème de facturation avec ses deux nouveaux modèles frontières. Les revenus publicitaires, eux, pourraient s'améliorer.</p>\n<p>Les trois informations se lisent ensemble. Une croissance qui plafonne, un souci de facturation sur les modèles les plus récents, et un levier publicitaire présenté comme piste d'amélioration : la question n'est plus seulement de savoir ce que coûte l'entraînement, mais comment la facturation suit la sortie des modèles. Sur l'ampleur du problème de facturation, aucune précision n'est donnée.</p>\n<h2 id=\"chiffrement-deux-menaces-une-meme-alerte\">Chiffrement : deux menaces, une même alerte</h2>\n<p>La sécurité occupe le reste de l'actualité. Après l'alerte lancée par Washington et les géants de la tech, relayée par Anthropic et OpenAI, la NSA a publié une liste d'actions concrètes. Numerama rapporte que des cryptographes y lisent, entre les lignes, quels algorithmes cryptographiques seraient menacés par l'IA et lesquels tiennent encore. Le titre du média résume leur position : « le message est assez clair quand on lit entre les lignes ».</p>\n<p>En miroir, 01net relaie l'appel d'Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI et Oracle à adopter « dès que possible » un chiffrement capable de résister aux futurs ordinateurs quantiques. Ces entreprises redoutent que l'IA accélère la découverte de failles dans les protections qui sécurisent aujourd'hui Internet. Deux menaces distinctes — quantique et IA — pour une même conclusion : les algorithmes en place ont une date de péremption.</p>\n<h2 id=\"a-l-onu-la-facture-climatique-d-openai\">À l'ONU, la facture climatique d'OpenAI</h2>\n<p>Une plainte a été déposée devant le Conseil des droits de l'homme des Nations unies contre OpenAI, rapporte The Verge. Elle lui reproche de ne pas prévenir les atteintes aux droits humains causées par l'effet de ses centres de données, très gourmands en énergie, sur le changement climatique. La plainte soutient qu'OpenAI n'agit pas assez pour prévenir ou limiter ces atteintes.</p>\n<p>Rien n'indique, dans les dépêches, quelle suite sera donnée à ce dépôt. Le fait notable est le forum choisi : le Conseil des droits de l'homme, et non un régulateur technique ou une juridiction commerciale. Le débat sur l'empreinte des centres de données quitte le terrain énergétique pour celui des droits fondamentaux.</p>\n<h2>Et maintenant ?</h2>\n<p>Quatre dépêches, quatre registres : la transparence sur l'entraînement, la trajectoire financière, la sécurité cryptographique et la responsabilité climatique. Aucune ne répond directement aux autres, mais toutes butent sur la même difficulté — obtenir des chiffres vérifiables. Une courbe sans axes, un revenu « autour de » 50 milliards, un incident de facturation non chiffré, une liste d'algorithmes à déduire par lecture indirecte : la matière première manque, et elle manque au moment où les décisions se prennent.</p>",
+ "pivot": "6559edb6ea9fbe7d",
+ "tags": [
+  "openai",
+  "sécurité",
+  "business",
+  "société"
+ ],
+ "sources": [
+  {
+   "nom": "Latent Space",
+   "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/"
+  },
+  {
+   "nom": "TechCrunch IA",
+   "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+  },
+  {
+   "nom": "Numerama",
+   "url": "https://www.numerama.com/cyberguerre/2390909-le-message-est-assez-clair-quand-on-lit-entre-les-lignes-apres-lalerte-relayee-par-anthropic-et-openai-des-cryptographes-deduisent-ce-que-lia-aurait-casse.html"
+  },
+  {
+   "nom": "01net",
+   "url": "https://www.01net.com/actualites/des-que-possible-nsa-apple-google-et-openai-lancent-avertissement-commun-chiffrement-dinternet.html"
+  },
+  {
+   "nom": "The Verge IA",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate"
+  }
+ ],
+ "date": "2026-12-05T03:59:57+00:00",
+ "gen": {
+  "modele": "deepseek-flash",
+  "entree": 1530,
+  "sortie": 3244
+ }
+}

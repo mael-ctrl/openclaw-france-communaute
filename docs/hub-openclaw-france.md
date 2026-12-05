@@ -1842,6 +1842,41 @@ sécurité, sauvegardes. Aucun compte, aucune carte bancaire.
 - Preuves privées :
   `~/.hermes/workspaces/crabe-growth-evidence/2026-12-04/hub-permissions/`.
 
+## Mise à jour de la bonne installation — livraison du 05/12/2026
+
+- **Une amélioration** : section 6 du guide OpenClaw. Choix explicite du compte,
+  profil et mode avant sauvegarde ; parcours Docker séparé : sauvegarde avec
+  l’image actuelle, téléchargement, arrêt confirmé, puis remplacement. Même
+  contexte/projet/Compose, surcharges, image mobile et référence de retour
+  expliqués. Contrôles de service distingués d’une réponse IA et d’une mise à
+  jour terminée ; avertissements sur les diagnostics non bloquants du script.
+- Quatre sources officielles relues en HTTPS 200 ; ancre du remplacement des
+  images vérifiée dans le HTML. Limite du namespace PID du Compose conservée
+  explicitement ; arrêt demandé si la sauvegarde échoue, sans supprimer les
+  verrous. **Relecture documentaire, pas une mise à jour Docker testée**, ni une
+  sauvegarde/restauration réelle. Aucun script, Compose, droit, service ou cron
+  modifié. Les autres sections du guide sont inchangées.
+- Quatre tests reproduisent les manques puis passent ; suite complète **560 tests
+  Python réussis**. Les quatre nouveaux tests passent aussi sur le Markdown et
+  le ZIP relus en HTTPS. Syntaxe Bash des blocs contrôlée, pas leur exécution
+  contre une installation OpenClaw.
+- Bureau inaccessible (`Resource deadlock avoided`) et clone partagé en conflits
+  préservés. Déploiement par `python3 outils/deployer_openclaw.py` depuis le clone
+  dédié hors Bureau synchronisé, après sauvegarde et comparaison préalable.
+  **36 fichiers relus via FTP**, identiques aux sources. Seuls GUIDE, ZIP OpenClaw
+  et sa somme SHA-256 changent ; les autres membres du ZIP et le ZIP Hermes sont
+  inchangés octet pour octet. Aucun HTML/CSS modifié.
+- **Six URL de santé HTTP 200**, contrôle élargi de **18 URL en 200**, dont le ZIP
+  effectivement lié avec `?v=2`. CRC, membres et SHA-256 vérifiés. **IndexNow HTTP
+  200** pour le Markdown : notification acceptée, pas preuve d’indexation ou de
+  croissance d’audience.
+- **Aucune nouvelle distribution** : record et CID de la promotion Bluesky du
+  01/12 relus sur le PDS ; quota hebdomadaire déjà utilisé. Aucun post, contact
+  ni relance ajouté. Prochaine priorité : aligner le script de mise à jour Docker
+  sur cet ordre, avec tests isolés avant toute publication.
+- Preuves privées :
+  `~/.hermes/workspaces/crabe-growth-evidence/2026-12-05/hub-mise-a-jour/`.
+
 ## Retour arrière (si besoin)
 
 Le site payant d'origine existe encore dans le projet Cloudflare Pages : les

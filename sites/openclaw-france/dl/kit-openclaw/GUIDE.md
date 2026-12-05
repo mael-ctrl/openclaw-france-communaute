@@ -576,27 +576,124 @@ ni une sauvegarde réelle, ni une restauration, ni le déclenchement par cron.**
 
 ---
 
-## 6. Étape 5 — Mises à jour
+## 6. Étape 5 — Mettre à jour la bonne installation
 
-Une mise à jour, c'est : sauvegarde → mise à jour → vérifications. Notre script
-fait les trois d'un coup :
+### 6.1 Choisir la cible avant la sauvegarde
+
+Travaillez sur la **bonne machine**, avec le **même compte**, le même **profil**
+et les chemins d’état de votre service. Relevez la version actuelle et lisez les
+notes de la version cible avant une interruption. Une application de bureau,
+un service système géré par un autre compte ou une installation personnalisée
+nécessitent leur procédure officielle : ne lancez pas ce script avec `sudo`
+pour contourner un refus.
+
+Sans réglage, `MODE=auto` du kit privilégie la commande locale `openclaw`, même
+si Docker est installé. **Choisissez un seul parcours** : ne sauvegardez pas
+l’installation locale pour mettre à jour ensuite les données du conteneur.
+
+**Installation classique compatible avec le script**, depuis le dossier du kit :
 
 ```bash
-bash scripts/mise-a-jour.sh
+MODE=classique bash scripts/mise-a-jour.sh
 ```
 
-Manuellement, la commande officielle est `openclaw update`, suivie de
-`openclaw doctor` et `openclaw health` pour vérifier. En Docker :
-`docker compose pull && docker compose up -d openclaw-gateway`
-(l'image officielle lance elle-même ses contrôles au redémarrage).
+Lisez d’abord les deux scripts : `scripts/sauvegarde.sh` doit être présent,
+la sauvegarde activée et sa destination privée vérifiée (section 5). Ne réglez
+pas `FAIRE_SAUVEGARDE=0` pour éviter une erreur. La rétention du script de
+sauvegarde s’applique aussi ici. Ce raccourci enchaîne les étapes après votre
+confirmation ; certains diagnostics finaux ne bloquent pas son code de sortie.
+Un message « C’est fini » ou un **code de sortie 0** ne suffit donc pas : relisez
+les résultats, puis `openclaw update status` et
+`openclaw gateway status --require-rpc` sur cette même installation. Une mise à
+jour encore en cours ou en attente d’activation n’est pas terminée ; ne la
+relancez pas aveuglément parce que la CLI a cessé d’attendre.
 
-- La doc officielle recommande de **sauvegarder avant toute mise à jour
-  importante** — le script le fait pour vous.
-- Si votre installation date de plusieurs mois, la doc indique un passage
-  intermédiaire (« version pont » 2026.9.5) : voir
-  [docs.openclaw.ai/install/updating](https://docs.openclaw.ai/install/updating).
-- OpenClaw sait aussi se mettre à jour tout seul ; les nouveautés sont listées
-  dans les notes de version officielles.
+### 6.2 Docker : sauvegarder avant de télécharger la nouvelle image
+
+Pour le Compose du kit, préférez les étapes séparées ci-dessous au raccourci
+`mise-a-jour.sh` : celui-ci ne contient pas l’arrêt explicite recommandé par
+l’amont. Gardez le **même contexte Docker**, le même projet et les **mêmes fichiers
+Compose**, dans le même ordre. En présence de **surcharges**, vérifiez qu’elles
+sont réellement utilisées aussi par le script de sauvegarde ; des options `-f`
+tapées dans une autre commande ne lui sont pas transmises automatiquement.
+Si vous ne pouvez pas identifier les montages et la cible, suspendez l’opération.
+
+**1. Sauvegardez avec l’image actuelle, avant tout téléchargement.** La passerelle
+doit déjà fonctionner pour le chemin de sauvegarde du kit :
+
+```bash
+MODE=docker bash scripts/sauvegarde.sh
+```
+
+Contrôlez la nouvelle archive dans `sauvegardes/` et la vérification réussie
+(section 5), puis conservez une copie privée hors de cette machine. Gardez aussi
+votre `.env`, vos fichiers Compose et la référence exacte de l’ancienne image
+(version et **digest**) dans un stockage privé : ne supposez pas que l’archive
+OpenClaw inclut tout le déploiement. Une archive vérifiée n’est pas un essai de
+**restauration**. Le tag `latest` est mobile ; choisissez la cible via
+`OPENCLAW_IMAGE` seulement après avoir relevé l’image actuelle.
+
+**Limite du kit :** son service CLI ne partage pas le **namespace PID** de la
+passerelle, contrairement au Compose officiel actuel (section 3.6). Vérifiez la
+compatibilité de votre version ; une erreur de propriété de l’état n’autorise
+pas à forcer la sauvegarde. En cas d’échec, **ne mettez pas à jour** et
+**ne supprimez ni données ni verrous** pour passer outre.
+
+**2. Exécutez chaque étape séparément ; arrêtez-vous à la première erreur.**
+Après la sauvegarde validée, depuis le même projet Compose :
+
+```bash
+docker compose pull openclaw-gateway openclaw-cli
+```
+
+Le téléchargement réussi ne remplace pas encore le conteneur actif. Prévoyez
+l’interruption et terminez les opérations CLI en cours avant l’arrêt :
+
+```bash
+docker compose stop openclaw-gateway
+```
+
+Seulement après l’arrêt confirmé :
+
+```bash
+docker compose up -d openclaw-gateway
+```
+
+Gardez **une seule passerelle** par volume d’état. Dans l’image officielle,
+`openclaw update` ne remplace pas l’image ; un simple `restart` ne sélectionne
+pas non plus la nouvelle image. Le démarrage applique les migrations prises en
+charge, mais ne remplace ni votre sauvegarde préalable ni les contrôles suivants.
+
+### 6.3 Vérifier le service, puis l’usage
+
+Pour le port hôte par défaut du kit, sur la machine qui héberge la passerelle :
+
+```bash
+docker compose ps
+curl -fsS http://127.0.0.1:18789/healthz
+```
+
+Adaptez l’URL au **port hôte** réellement publié ; un contexte Docker distant
+ne transforme pas votre `127.0.0.1` local en celui du serveur. Relisez l’état,
+les erreurs et la version réellement exécutée, pas seulement le tag configuré.
+`/healthz` confirme la vie du service, **pas une réponse du modèle**, ni la fin
+de toutes les opérations de plugins. Vérifiez ensuite votre accès privé au
+tableau de bord et un essai limité (section 2.4), sans ouvrir le port public.
+
+En cas d’échec, conservez l’archive et l’ancienne image, puis consultez la
+procédure officielle de récupération. Ne purgez pas les images et ne réinjectez
+pas une sauvegarde dans les données actives au hasard : une ancienne version
+peut ne plus lire les données migrées. Pour le support, masquez les secrets ;
+ne publiez ni `.env`, ni archive, ni **journaux bruts**.
+
+**Sources et limites — 2026-12-05 :**
+[mises à jour officielles](https://docs.openclaw.ai/install/updating),
+[remplacement des images Docker](https://docs.openclaw.ai/install/docker#upgrading-container-images),
+[opérations Compose](https://docs.openclaw.ai/install/docker/compose-operations)
+et [sauvegarde officielle](https://docs.openclaw.ai/cli/backup).
+Relecture documentaire, ordre des commandes et syntaxe vérifiés : **pas une mise
+à jour Docker testée**, ni une sauvegarde ou restauration réelle. Aucun script,
+service, droit ou planificateur modifié pour cette notice.
 
 ---
 

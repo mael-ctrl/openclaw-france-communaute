@@ -1,0 +1,41 @@
+{
+ "slug": "nvidia-met-en-cause-ses-dirigeants-openai-plafonne-a-50-mill-d3ad83",
+ "titre": "Nvidia met en cause ses dirigeants, OpenAI plafonne à 50 milliards",
+ "chapo": "Nvidia explique le retard de son rapport trimestriel en mettant en cause ses propres dirigeants dans un dépôt à la SEC, alors que se poursuit l'enquête visant Huang. Le même jour, OpenAI voit son revenu annualisé tourner autour de 50 milliards de dollars et Alibaba publie Qwen4, un modèle assez compact pour tenir sur un PC.",
+ "html": "<h2 id=\"nvidia-l-aveu-noir-sur-blanc-dans-un-doc\">Nvidia : l'aveu noir sur blanc dans un document réglementaire</h2>\n<p>Le dépôt auprès de la SEC ne raconte pas un incident technique. Nvidia y explique le retard de son rapport trimestriel par un problème de « tone at the top » — comprendre le climat insufflé par la direction — et met ainsi en cause ses propres dirigeants, alors que se poursuit l'enquête visant Huang. L'aveu, consigné dans un document réglementaire, place la gouvernance de l'entreprise au centre de l'attention.</p>\n<p>À ce contexte s'ajoutent deux revendications de vol de données. Le groupe INC Ransom affirme avoir dérobé 650 Go chez Nvidia le 3 décembre 2026, après une revendication similaire de The Gentlemen le 18 novembre. Nvidia n'a rien confirmé et aucun fichier n'a été authentifié ; la liste publiée par INC ressemble surtout à celle d'un fournisseur. Rien, dans les dépêches disponibles, n'établit de lien entre ces affirmations et le dépôt réglementaire.</p>\n<h2 id=\"openai-50-milliards-annualises-croissanc\">OpenAI : 50 milliards annualisés, croissance à plat</h2>\n<p>Selon TechCrunch, le revenu annualisé d'OpenAI tournerait autour de 50 milliards de dollars, avec une croissance qui aurait stagné sur le trimestre. L'entreprise évoque par ailleurs un problème de facturation lié à ses deux nouveaux modèles de pointe, tandis que les revenus publicitaires sembleraient s'améliorer.</p>\n<p>Ce sont des informations rapportées, pas des chiffres publiés par l'entreprise elle-même. Pris séparément, les deux signaux pointent des chantiers distincts : un rythme de croissance qui cale à ce niveau de revenus annualisés d'un côté, un outillage commercial qui dérape sur les modèles les plus récents de l'autre. La facturation est une plomberie peu spectaculaire, mais elle conditionne directement ce qui rentre.</p>\n<h2 id=\"qwen4-l-encombrement-devient-l-argument\">Qwen4 : l'encombrement devient l'argument</h2>\n<p>Alibaba publie Qwen4, son premier modèle à poids ouverts. Sa caractéristique mise en avant n'est pas la performance brute mais l'encombrement : il est suffisamment compact pour tourner sur un gros PC gamer ou sur un Mac. Le modèle est donc taillé pour du matériel grand public plutôt que pour des serveurs.</p>\n<p>La nuance compte. Un modèle à poids ouverts peut être récupéré et exécuté localement, ce qui déplace une partie de la question du calcul vers la machine de l'utilisateur. Dans les éléments rapportés, l'accent porte sur la compatibilité matérielle, pas sur des benchmarks.</p>\n<h2 id=\"puces-europeennes-engagements-en-2027-pr\">Puces européennes : engagements en 2027, premières puces en 2028</h2>\n<p>Huit groupes européens ont annoncé à l'Élysée des projets communs dans les puces, le calcul et l'IA industrielle, sans avancer de montant de financement. Le rapport Snabe, endossé par le sommet, propose une maison de conception de puces financée par les industriels eux-mêmes : les engagements sont attendus au deuxième trimestre 2027, les premières puces en 2028.</p>\n<p>L'Élysée en attend jusqu'à 150 milliards d'euros de PIB supplémentaire par an. C'est un ordre de grandeur attendu, pas une enveloppe engagée : à ce stade, aucun montant de financement n'a été annoncé pour les projets des huit groupes.</p>\n<p>Le rapprochement avec Qwen4 tient à une même question, celle du lieu où tourne le calcul : sur un Mac pour un modèle ouvert compact, dans une usine européenne pour des puces encore à concevoir. Les deux calendriers sont très différents — disponibles maintenant d'un côté, 2028 de l'autre.</p>\n<h2>Et maintenant ?</h2>\n<p>Sur une même journée, ces dépêches dessinent trois terrains : la gouvernance chez Nvidia, la facturation chez OpenAI, le silicium pour Alibaba et pour les industriels européens. Le fil commun n'est pas une tendance de marché mais une question de contrôle : qui décide, qui paie, où tourne le calcul. Les montants européens restent des attentes, les revenus d'OpenAI des chiffres rapportés, les revendications de rançongiciel des affirmations non authentifiées. Ce qui est daté et documenté, c'est le dépôt à la SEC, le rapport Snabe et le calendrier 2027-2028.</p>",
+ "pivot": "d3ad836878280b99",
+ "tags": [
+  "openai",
+  "business",
+  "sécurité",
+  "matériel"
+ ],
+ "sources": [
+  {
+   "nom": "TechCrunch IA",
+   "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+  },
+  {
+   "nom": "TechCrunch IA",
+   "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+  },
+  {
+   "nom": "Frandroid",
+   "url": "https://www.frandroid.com/culture-tech/intelligence-artificielle/3352853_qwen4-alibaba-ouvre-sa-nouvelle-generation-et-elle-tient-sur-un-pc"
+  },
+  {
+   "nom": "ActuIA",
+   "url": "https://www.actuia.com/actualite/les-industriels-europeens-sont-invites-a-financer-la-conception-de-leurs-propres-puces-dia/"
+  },
+  {
+   "nom": "ActuIA",
+   "url": "https://www.actuia.com/actualite/inc-ransom-affirme-avoir-vole-650-go-a-nvidia-dont-des-documents-sur-vera-rubin/"
+  }
+ ],
+ "date": "2026-12-05T02:03:28+00:00",
+ "gen": {
+  "modele": "deepseek-flash",
+  "entree": 1485,
+  "sortie": 4273
+ }
+}

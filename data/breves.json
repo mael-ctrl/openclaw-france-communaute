@@ -1,5 +1,131 @@
 [
  {
+  "id": "d3ad836878280b99",
+  "slug": "nvidia-met-en-cause-ses-propres-dirigeants-et-retarde-son-rapport-trim-d3ad83",
+  "titre": "Nvidia met en cause ses propres dirigeants et retarde son rapport trimestriel",
+  "resume": "Nvidia explique le retard de son rapport trimestriel dans un nouveau dépôt auprès de la SEC. Le groupe y pointe un problème de « tone at the top » : la société met en cause ses propres dirigeants, alors que se poursuit l'enquête visant Huang. L'aveu, consigné dans un document réglementaire, place la gouvernance de l'entreprise au centre de l'attention.",
+  "tags": [
+   "business",
+   "matériel"
+  ],
+  "importance": 4,
+  "source": "TechCrunch IA",
+  "lien_source": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+  "date_source": "2026-12-05T01:29:08+00:00",
+  "date_redac": "2026-12-05T02:02:51+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 630,
+   "sortie": 1379
+  }
+ },
+ {
+  "id": "4dcc4cef50169b33",
+  "slug": "openclaw-publie-la-version-2026-10-35-etiquetee-extended-stable-4dcc4c",
+  "titre": "OpenClaw publie la version 2026.10.35, étiquetée extended-stable",
+  "resume": "OpenClaw met en ligne la version 2026.10.35, publiée le 5 décembre 2026 sur sa page GitHub Releases. La publication porte l'étiquette « extended-stable ». La note de version ne fournit aucun autre détail : ni contenu, ni correctifs, ni changements listés.",
+  "tags": [
+   "openclaw",
+   "dev",
+   "open-source"
+  ],
+  "importance": 1,
+  "source": "OpenClaw (releases)",
+  "lien_source": "https://github.com/openclaw/openclaw/releases/tag/v2026.10.35",
+  "date_source": "2026-12-05T01:26:16+00:00",
+  "date_redac": "2026-12-05T02:02:54+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 598,
+   "sortie": 509
+  }
+ },
+ {
+  "id": "eef0fc4b8dcd7081",
+  "slug": "openclaw-publie-la-version-2026-12-3-eef0fc",
+  "titre": "OpenClaw publie la version 2026.12.3",
+  "resume": "OpenClaw publie la version 2026.12.3 de son projet. L'extrait transmis ne détaille pas les changements embarqués dans cette mise à jour. Faute de notes de version exploitables, impossible d'évaluer l'impact concret pour les utilisateurs.",
+  "tags": [
+   "openclaw",
+   "dev",
+   "open-source"
+  ],
+  "importance": 1,
+  "source": "OpenClaw (releases)",
+  "lien_source": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.3",
+  "date_source": "2026-12-05T01:24:18+00:00",
+  "date_redac": "2026-12-05T02:02:59+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 593,
+   "sortie": 691
+  }
+ },
+ {
+  "id": "1b80f1bda4809b6c",
+  "slug": "gemini-cli-build-docker-allege-sur-node-22-et-dependances-a-jour-1b80f1",
+  "titre": "Gemini CLI : build Docker allégé sur Node 22 et dépendances à jour",
+  "resume": "La version nightly v0.73.0 de Gemini CLI embarque un CLI packagé dans une image Docker multi-étapes reposant sur un runtime Node 22 propre. Les dépendances du workspace et les versions du runtime sandbox ont aussi été mises à jour. Ces changements d'infrastructure visent à simplifier le déploiement de l'outil en conteneur.",
+  "tags": [
+   "gemini",
+   "dev",
+   "open-source"
+  ],
+  "importance": 2,
+  "source": "Gemini CLI (releases, préversions incluses)",
+  "lien_source": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261205.g8ba1fdb29",
+  "date_source": "2026-12-05T01:19:21+00:00",
+  "date_redac": "2026-12-05T02:03:00+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 711,
+   "sortie": 128
+  }
+ },
+ {
+  "id": "e72348c3f2a1f95a",
+  "slug": "codex-preversion-0-176-0-alpha-14-publiee-sur-le-depot-github-d-openai-e72348",
+  "titre": "Codex : préversion 0.176.0-alpha.14 publiée sur le dépôt GitHub d'OpenAI",
+  "resume": "OpenAI a publié la préversion 0.176.0-alpha.14 de Codex sur le dépôt GitHub openai/codex. Le suffixe alpha du numéro de version signale une build de test, pas une release stable : elle concerne surtout ceux qui suivent les versions en amont du projet. L'extrait se limite au numéro de version, sans note de changement associée.",
+  "tags": [
+   "openai",
+   "dev",
+   "agents"
+  ],
+  "importance": 1,
+  "source": "Codex (releases, préversions incluses)",
+  "lien_source": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.14",
+  "date_source": "2026-12-05T01:03:54+00:00",
+  "date_redac": "2026-12-05T02:03:05+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 603,
+   "sortie": 908
+  }
+ },
+ {
+  "id": "07e31636880c1178",
+  "slug": "litellm-v1-113-0-rc-2-gemini-api-base-a-definir-cote-proxy-07e316",
+  "titre": "LiteLLM v1.113.0-rc.2 : GEMINI_API_BASE à définir côté proxy",
+  "resume": "La version candidate 1.113.0-rc.2 de LiteLLM ne contient qu'un changement, mais il demande une action. Pour Vertex AI et Gemini, la variable GEMINI_API_BASE doit désormais être définie sur le proxy plutôt qu'envoyée en api_base à chaque requête sur /v1beta/agents. Les requêtes qui fixent l'endpoint Gemini dans litellm_params_template reçoivent maintenant une erreur 400.",
+  "tags": [
+   "dev",
+   "open-source",
+   "gemini",
+   "agents"
+  ],
+  "importance": 2,
+  "source": "LiteLLM (releases, préversions incluses)",
+  "lien_source": "https://github.com/BerriAI/litellm/releases/tag/v1.113.0-rc.2",
+  "date_source": "2026-12-05T00:47:50+00:00",
+  "date_redac": "2026-12-05T02:03:10+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 789,
+   "sortie": 808
+  }
+ },
+ {
   "id": "5b88fd0a3cd91a63",
   "slug": "codex-la-preversion-0-176-0-alpha-13-est-en-ligne-5b88fd",
   "titre": "Codex : la préversion 0.176.0-alpha.13 est en ligne",

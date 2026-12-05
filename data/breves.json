@@ -1,5 +1,130 @@
 [
  {
+  "id": "9f99e04ea194cc43",
+  "slug": "llama-cpp-b13016-un-correctif-de-build-pour-x86-sans-avx-9f99e0",
+  "titre": "llama.cpp b13016 : un correctif de build pour x86 sans AVX",
+  "resume": "La version b13016 de llama.cpp déplace les variables locales du produit scalaire f8_e4m3 dans le garde d’architecture de ggml-cpu. Ce correctif règle l’erreur -Werror=unused-variable sur les cibles x86 sans AVX, apparue avec la modification #33714. Le build publié couvre notamment macOS Apple Silicon, Linux x64 et arm64, CUDA 12 et 13, ROCm 10, Vulkan, OpenVINO et SYCL.",
+  "tags": [
+   "dev",
+   "open-source",
+   "matériel"
+  ],
+  "importance": 2,
+  "source": "llama.cpp (releases, préversions incluses)",
+  "lien_source": "https://github.com/ggml-org/llama.cpp/releases/tag/b13016",
+  "date_source": "2026-12-05T16:24:00+00:00",
+  "date_redac": "2026-12-05T16:24:15+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 911,
+   "sortie": 1094
+  }
+ },
+ {
+  "id": "ec7c2a7afada0be0",
+  "slug": "retrospectives-annuelles-revolut-devient-banque-et-chiffrement-post-qu-ec7c2a",
+  "titre": "Rétrospectives annuelles, Revolut devient banque et chiffrement post-quantique",
+  "resume": "Spotify, Deezer, Apple Music, YouTube, Strava et la SNCF ont lancé leurs rétrospectives annuelles. Revolut est devenue une vraie banque en migrant ses 9 millions de clients français vers sa nouvelle entité bancaire. Côté sécurité, les acteurs de la tech appellent les organisations à adopter le chiffrement post-quantique ; des experts craignent qu'une IA ait cassé la sécurité des systèmes standards.",
+  "tags": [
+   "sécurité",
+   "business",
+   "société"
+  ],
+  "importance": 3,
+  "source": "Numerama",
+  "lien_source": "https://www.numerama.com/tech/2392479-retrospectives-de-lannee-migration-revolut-et-cryptographie-post-quantique-le-recap-tech-de-la-semaine.html",
+  "date_source": "2026-12-05T16:10:00+00:00",
+  "date_redac": "2026-12-05T16:24:18+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 745,
+   "sortie": 595
+  }
+ },
+ {
+  "id": "2b487144faeb286c",
+  "slug": "codex-preversion-0-176-0-alpha-19-publiee-sur-la-branche-rust-2b4871",
+  "titre": "Codex : préversion 0.176.0-alpha.19 publiée sur la branche Rust",
+  "resume": "OpenAI publie la préversion 0.176.0-alpha.19 de Codex sur sa branche Rust, via une release GitHub taguée rust-v0.176.0-alpha.19. Le statut alpha signale une version de test, pas une publication stable. L'extrait ne précise pas le contenu des changements. Les développeurs qui suivent Codex côté Rust peuvent consulter la publication directement sur le dépôt.",
+  "tags": [
+   "openai",
+   "dev",
+   "agents"
+  ],
+  "importance": 1,
+  "source": "Codex (releases, préversions incluses)",
+  "lien_source": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.19",
+  "date_source": "2026-12-05T15:30:08+00:00",
+  "date_redac": "2026-12-05T16:24:22+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 603,
+   "sortie": 854
+  }
+ },
+ {
+  "id": "098d5538cdc5fcbe",
+  "slug": "llama-cpp-b13015-des-vecteurs-de-controle-pour-qwen4exp-098d55",
+  "titre": "llama.cpp b13015 : des vecteurs de contrôle pour qwen4exp",
+  "resume": "La révision b13015 de llama.cpp, publiée en préversion, applique des vecteurs de contrôle au modèle qwen4exp. Elle correspond à la pull request #33786 du dépôt ggml-org/llama.cpp. Le commit est co-signé par eltkey et mentionne une assistance par Claude Opus 5.5.",
+  "tags": [
+   "open-source",
+   "dev",
+   "claude"
+  ],
+  "importance": 2,
+  "source": "llama.cpp (releases, préversions incluses)",
+  "lien_source": "https://github.com/ggml-org/llama.cpp/releases/tag/b13015",
+  "date_source": "2026-12-05T15:04:09+00:00",
+  "date_redac": "2026-12-05T16:24:28+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 628,
+   "sortie": 1097
+  }
+ },
+ {
+  "id": "679ac99442212e6d",
+  "slug": "odyssey-et-ses-world-models-pour-piloter-des-robots-oliver-cameron-dan-679ac9",
+  "titre": "Odyssey et ses world models pour piloter des robots : Oliver Cameron dans Decoder",
+  "resume": "Oliver Cameron, CEO d'Odyssey, était l'invité de Decoder pour un enregistrement public réalisé au AWS re:Invent. Son entreprise développe des « world models », des modèles d'IA capables de contrôler des robots et d'autres appareils mécaniques dans le monde réel. Cameron a passé plusieurs années à travailler sur la voiture autonome avant de fonder Odyssey.",
+  "tags": [
+   "robots",
+   "recherche"
+  ],
+  "importance": 2,
+  "source": "The Verge IA",
+  "lien_source": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+  "date_source": "2026-12-05T15:00:00+00:00",
+  "date_redac": "2026-12-05T16:24:31+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 670,
+   "sortie": 474
+  }
+ },
+ {
+  "id": "42110e3e62bad314",
+  "slug": "llama-cpp-ajuste-le-passage-mmvq-mmq-sur-vega20-backend-hip-42110e",
+  "titre": "llama.cpp ajuste le passage MMVQ-MMQ sur Vega20 (backend HIP)",
+  "resume": "La préversion b13014 de llama.cpp retouche, côté backend HIP, le seuil de bascule entre les noyaux MMVQ et MMQ sur les GPU AMD Vega20. Ce réglage vise la phase de vérification du décodage spéculatif, où la taille de batch varie d'un appel à l'autre. L'enjeu est de ne pas laisser cette architecture partir sur un noyau sous-optimal.",
+  "tags": [
+   "dev",
+   "open-source",
+   "matériel"
+  ],
+  "importance": 2,
+  "source": "llama.cpp (releases, préversions incluses)",
+  "lien_source": "https://github.com/ggml-org/llama.cpp/releases/tag/b13014",
+  "date_source": "2026-12-05T14:43:26+00:00",
+  "date_redac": "2026-12-05T16:24:35+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 599,
+   "sortie": 573
+  }
+ },
+ {
   "id": "f97583a55dd69e1c",
   "slug": "xpeng-veut-vendre-son-robot-humanoide-iron-au-prix-d-une-voiture-elect-f97583",
   "titre": "Xpeng veut vendre son robot humanoïde Iron au prix d'une voiture électrique",

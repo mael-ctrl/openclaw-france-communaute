@@ -1,4 +1,18 @@
-# Livraison prospective — trois corrections éditoriales
+# Trois corrections éditoriales — publication vérifiée
+
+## Publication du 5 décembre 2026 à 11:04–11:05 UTC
+
+**Corrections publiées : commit `57a5b0010bd93bf22e563a26d3f65452bd0e87ef`.** Les huit fichiers ont été relus sur GitHub après push. Le run demandé [`47507014187`](https://github.com/mael-ctrl/openclaw-france-communaute/actions/runs/47507014187) a réussi **555 tests**, puis a été **annulé à la limite officielle de 45 minutes** : pipeline interrompu, sauvegarde ignorée. **1 959 transferts réels** relevés dans son groupe pipeline, dont les trois corrections et leurs images. Aucun succès global ni sauvegarde cloud annoncés ; aucune relance en boucle.
+
+Après arrêt du run et contrôle des cinq statuts actifs de `maj.yml` (listes complètes, aucun run actif), les trois corps corrigés, images et index étaient servis, mais les trois routes manquaient encore au sitemap. **Repli SFTP limité à `sitemap.xml`**, clé hôte épinglée avant secret, base exacte sauvegardée, `.part` puis renommage et relecture : seuls trois blocs URL ajoutés, **tous les anciens octets préservés** et huit témoins distants inchangés. Ni réécriture des pages déjà livrées, ni redatation, ni modification du marqueur de build.
+
+**Deux recettes HTTPS strictes de 13 réponses chacune**, aux alentours de 11:04 et 11:05 UTC : trois blocs éditoriaux complets et trois JPEG exacts au build testé, canoniques/notes/ancres préservées ; **610 articles Git = sitemap**. Deux HTML entiers sont identiques ; sur Proton, seule la liste « Autres articles » diffère, avec l’article nouveau de la collecte cloud interrompue. Tous les autres octets sont identiques. Les trois articles historiques ne sont pas artificiellement remis dans les flux RSS/News récents. Six parcours Chromium sans JS rejoués sur les **corps HTTPS capturés**, pas une session navigateur publique ; couvertures décodées et ancres au clavier vérifiées.
+
+Les premiers contrôles intermédiaires sont conservés : ancien Gemini encore servi pendant transfert, puis erreur du vérificateur privé qui omettait le suffixe de site existant dans `og:title`, puis sitemap incomplet. Seul le vérificateur a été corrigé pour comparer la balise exacte au build ; aucun changement de production destiné à masquer ces refus.
+
+**Un événement prospectif `correction_editoriale` est consigné après ces contrôles**, avec les empreintes des trois anciens JSON, des nouveaux JSON, des HTML effectivement servis et le commit. Il date l’observation vérifiée, pas la première seconde de mise en ligne. Aucun ancien journal ou manifeste n’est réécrit ; les archives JSON restent privées.
+
+**P2 : correction ciblée publiée ; P9 : toujours ouvert.** L’annulation a perdu la sauvegarde automatique de cette collecte ; le repli du sitemap ne la récupère pas et ne répare ni la concurrence, ni le clone partagé conflictuel, ni la persistance indépendante. Aucun nouveau cron, aucune modification du workflow, aucun Discord.
 
 ## Intégration du 5 décembre — recettes acquises, publication à vérifier
 

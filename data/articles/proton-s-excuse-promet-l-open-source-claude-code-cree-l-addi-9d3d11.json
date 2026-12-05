@@ -1,0 +1,33 @@
+{
+  "slug": "proton-s-excuse-promet-l-open-source-claude-code-cree-l-addi-9d3d11",
+  "titre": "Proton : publier les politiques IA et ouvrir des outils sont deux engagements distincts",
+  "chapo": "Dans un message affiché au 30 octobre 2026, Proton présente des excuses et dément un suivi mesurant la quantité de code IA produite sur les ordinateurs des salariés. L’entreprise promet séparément de publier ses politiques et d’ouvrir plusieurs outils internes. Ces déclarations ne prouvent pas que les engagements ont été réalisés.",
+  "html": "<h2 id=\"proton-des-excuses-un-dementi-des-regles\">Un démenti dont il faut conserver le périmètre</h2>\n<p>Dans un message du compte <strong>ProtonPrivacy</strong> sur X affiché au 30 octobre 2026, Proton présente des excuses et dément installer sur les ordinateurs de ses salariés un logiciel de suivi mesurant la quantité de code généré par IA qu’ils produisent. Il s’agit du démenti de l’entreprise, pas d’une inspection indépendante de ses équipements. Ce texte ne permet pas de conclure à l’absence de tout outil de gestion ou de tout suivi informatique.</p>\n<p>Le post affiche « 10:54 PM · Oct 30, 2026 ». Le fuseau de cet affichage n’est pas établi dans les captures conservées ; nous n’en déduisons donc pas un instant universel de publication.</p>\n<h2>Deux promesses, et non une licence donnée aux règles</h2>\n<p>Proton promet de rendre publics et <strong>open source plusieurs outils internes</strong>, dont des versions plus avancées de Lumo dotées de capacités qui n’avaient pas été rendues disponibles hors de l’entreprise. Dans un passage distinct, Proton promet de publier ses procédures de revue de code et de sécurité, ainsi que ses politiques IA : où l’usage est permis, où il ne l’est pas et pourquoi.</p>\n<p>Notre version antérieure confondait ces deux engagements en parlant de règles internes publiées « en open source ». Publier une politique ne suffit pas à lui attribuer une licence open source. Le message annonce une intention ; le contrôle de ce message n’établit pas à lui seul la livraison des outils ou des documents promis.</p>\n<h2><span id=\"living-canvas-un-depot-trois-cases-un-sv\"></span><span id=\"claude-code-cinq-projets-et-des-nuits-en\"></span>Un périmètre recentré, sans affirmation sur l’addiction</h2>\n<p>Cette version retire les développements sur living-canvas et sur un témoignage Reddit relatif à Claude Code. Lors de l’audit, le corps exact du témoignage n’a pas pu être obtenu. Les détails concernant la profession de son auteur, son nombre de projets, son abonnement et ses habitudes de travail ne sont donc pas conservés comme faits vérifiés.</p>\n<p>La formule du titre selon laquelle Claude Code « crée l’addiction » est également retirée. Une causalité de cette nature n’était pas démontrée ; même un témoignage personnel accessible n’aurait pas suffi à établir une conclusion clinique ou générale.</p>\n<p>Le sujet de cette correction reste le message de Proton : des excuses, un démenti ciblé et des engagements de transparence à distinguer de leur réalisation. Elle ne constitue pas un audit de sécurité de Proton, ni une vérification actuelle de l’exécution de toutes ses promesses.</p>",
+  "pivot": "9d3d114724b4c3ea",
+  "tags": [
+    "open-source",
+    "société"
+  ],
+  "sources": [
+    {
+      "nom": "ProtonPrivacy — déclaration sur X",
+      "url": "https://x.com/ProtonPrivacy/status/2116302824577405320"
+    },
+    {
+      "nom": "Frandroid",
+      "url": "https://www.frandroid.com/culture-tech/web/3305439_excuses-dementis-ia-et-open-source-proton-change-de-ton-face-a-la-polemique"
+    }
+  ],
+  "date": "2026-11-02T08:05:23+00:00",
+  "gen": {
+    "modele": "deepseek-flash",
+    "entree": 1217,
+    "sortie": 4411
+  },
+  "correction": {
+    "date_controle": "2026-12-05T09:46:40.832724+01:00",
+    "note": "Nous avions confondu l’ouverture annoncée d’outils internes avec la publication promise des politiques IA et des procédures de revue. Le démenti de Proton est limité au suivi de la quantité de code IA sur les ordinateurs des salariés ; ce n’est pas une vérification indépendante de l’absence de suivi. Les passages living-canvas et le témoignage Reddit non obtenu sont retirés de ce correctif, ainsi que la causalité non démontrée « Claude Code crée l’addiction ». Les engagements annoncés ne sont pas présentés comme réalisés. Le titre, le chapeau, le corps et les sources sont révisés ; l’adresse historique est maintenue malgré son ancien libellé.",
+    "original_sha256": "0146619183228a658a13e80561a013a336367145a617bc035ddfe578db540d1a",
+    "preparation": "Hermes Agent — réécriture assistée par IA ; contrôle documentaire, sans validation humaine ni certification des affirmations"
+  }
+}

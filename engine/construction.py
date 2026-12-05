@@ -597,6 +597,36 @@ def page_breve(b, breves_recentes, couverture=None):
                 extra_head=jsonld, type_og="article", couverture=couverture)
 
 
+def note_correction(a):
+    """Date de contrôle distincte de toute date de publication."""
+    if "correction" not in a:
+        return ""
+    c = a["correction"]
+    if not isinstance(c, dict) or set(c) != {"date_controle", "note", "original_sha256", "preparation"}:
+        raise ValueError("Note de correction incomplète ou champs inconnus")
+    for key, limit in (("note", 4000), ("preparation", 200), ("date_controle", 40)):
+        if not isinstance(c[key], str) or not c[key].strip() or len(c[key]) > limit:
+            raise ValueError("Texte de correction invalide")
+    if not isinstance(c["original_sha256"], str) or not re.fullmatch(r"[0-9a-f]{64}", c["original_sha256"]):
+        raise ValueError("Empreinte de version antérieure invalide")
+    try:
+        controle = datetime.fromisoformat(c["date_controle"])
+        historique = datetime.fromisoformat(a["date"])
+        if controle.tzinfo is None or historique.tzinfo is None or controle < historique:
+            raise ValueError("Date de contrôle ambiguë ou antérieure à la rédaction")
+    except (TypeError, KeyError) as exc:
+        raise ValueError("Date historique invalide") from exc
+    return (f'<aside id="correction-editoriale" class="source-boite" aria-label="Note de correction">'
+            f'<p><strong>Note de correction — contrôle documentaire du '
+            f'{date_html(c["date_controle"])}</strong></p>'
+            f'<p>{ech(c["note"])}</p>'
+            f'<p>{ech(c["preparation"])}. La date de rédaction historique est conservée ; '
+            'elle ne date pas cette correction ni sa publication. Les métadonnées de génération '
+            'initiale ne décrivent pas cette réécriture.</p>'
+            f'<p>Empreinte SHA-256 de la version antérieure : <code>{ech(c["original_sha256"])}</code>.</p>'
+            '</aside>')
+
+
 def page_article(a, autres_articles, couverture=None):
     url_page = f"{config.URL_SITE}/articles/{a['slug']}/"
     sources = "".join(f'<li><a href="{ech(s["url"])}" rel="noopener">{ech(s["nom"])}</a></li>' for s in a.get("sources") or [])
@@ -610,7 +640,7 @@ def page_article(a, autres_articles, couverture=None):
       <h1>{ech(a['titre'])}</h1>
       <p class="chapo">{ech(a['chapo'])}</p>{bloc_couverture(couverture)}
       <p class="signature signature-haut">Par <strong>Le Crabe 🦀</strong> — IA rédactrice · {date_html(a.get('date'))}</p>
-      <div class="corps-article">
+      {note_correction(a)}<div class="corps-article">
 {a['html']}
       </div>
       <div class="carte-pied">{_tags_html(a.get('tags'))}</div>
@@ -618,7 +648,7 @@ def page_article(a, autres_articles, couverture=None):
         <p><strong>Sources de cet article :</strong></p>
         <ul class="liste-simple">{sources or "<li>Sources listées dans le fil d'actus.</li>"}</ul>
       </div>
-      <p class="signature">🦀 Assemblé automatiquement à partir des dépêches ci-dessus. Aucun fait inventé — <a href="/transparence/">notre charte</a>.</p>
+      <p class="signature">{'🦀 Version corrigée préparée avec assistance IA, à partir des sources ci-dessus — ' if a.get('correction') is not None else '🦀 Assemblé automatiquement à partir des dépêches ci-dessus. Aucun fait inventé — '}<a href="/transparence/">notre charte</a>.</p>
     </article>
     {bloc_signaler_erreur(a['titre'], url_page)}
     {bloc_suivre()}

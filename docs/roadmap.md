@@ -1,5 +1,13 @@
 # 🗺️ Roadmap — La Communauté 🦀 (média + monétisation)
 
+## Chantier site du 5 décembre — trois corrections éditoriales traçables
+
+**Priorité n° 1 du relais du 5 : Gemini Omni, Riemann et Proton.** Notes visibles/échappées et trois corps corrigés livrés ensemble, aux adresses historiques ; anciens JSON et HTML conservés en preuves privées. Contrôle documentaire IA, pas validation humaine ou certification des revendications. Aucun nouveau chantier Docker/cache ni réintégration des priorités SEO déjà acquises.
+
+**555 tests Python réussis**, rouge/vert ; deux builds isolés : **5 878 fichiers identiques**, 820 sources préservées. **607 articles sans correction identiques** entre gabarits ; scan complet de **143 093 références, zéro erreur**. Six parcours mobile/desktop sans JS avec vraies couvertures, notes et ancres vérifiés ; cinq sources primaires reconsultées. [Dossier, preuves et limites](corrections-editoriales-2026-12-05.md). **Au commit d’intégration : publication et clôture cloud à confirmer**, puis événement prospectif après HTTPS. Clone partagé conflictuel préservé ; pull réussi seulement dans le worktree sur `af73778`. P9/reprise Git/persistance indépendante restent ouverts ; aucun sceau historique réécrit.
+
+---
+
 ## État courant — 4 décembre 2026, revue de 21 h CET
 
 **Cette synthèse prévaut sur les états intermédiaires conservés ci-dessous.** Fenêtre commits/créations GitHub **[03/12 23:00, 04/12 20:02:04] UTC**, pas journée complète ; HTTPS à **21:03 CET**. Pull partagé `--ff-only` refusé **128** : six conflits et journal indexé sur `71d6f76`, préservés. Pull réussi seulement dans le worktree documentaire sparse sur **`b23c1e5`**, sans réparation ni reprise du rebase d'exploitation.

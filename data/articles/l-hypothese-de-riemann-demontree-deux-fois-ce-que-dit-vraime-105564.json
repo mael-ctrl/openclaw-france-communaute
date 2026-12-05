@@ -1,0 +1,37 @@
+{
+  "slug": "l-hypothese-de-riemann-demontree-deux-fois-ce-que-dit-vraime-105564",
+  "titre": "Riemann : deux revendications de preuve, pas un résultat validé par notre rédaction",
+  "chapo": "Levent Alpöge et Alessandro Maria Masullo sont nommés dans les documents relayés par Latent Space. Une note revendique un travail avec Claude ; l’annonce concernant Masullo signale des problèmes dans la preuve proposée. Nous ne concluons ni à une démonstration acquise ni à l’indépendance établie des deux arguments.",
+  "html": "<h2 id=\"ce-que-la-depeche-dit-et-ce-qu-elle-ne-d\">Des auteurs et des documents étaient bien accessibles</h2>\n<p>L’édition de <strong>Latent Space</strong> intitulée « Riemann Hypothesis proved...twice independently » affiche la date du 20 novembre 2026. Elle nomme <strong>Levent Alpöge</strong> et <strong>Alessandro Masullo</strong> et renvoie à des documents. Notre version antérieure allait donc trop loin en décrivant la source entière comme dépourvue de noms, de méthode et de texte à consulter. Nous ne disposons pas du résumé exact reçu au moment de la rédaction historique.</p>\n<p>Dans sa note, Alpöge écrit qu’il croit avoir découvert, avec Claude, une preuve de l’hypothèse de Riemann. Il affirme également avoir formalisé les arguments. Nous rapportons ici ses déclarations : lire cette note n’équivaut pas à vérifier une démonstration ou à compiler les fichiers de formalisation.</p>\n<h2 id=\"deux-fois-independamment-ce-que-l-expres\">Une proposition accompagnée de réserves explicites</h2>\n<p>Le billet de Ravi Vakil, daté du 20 novembre et portant une mise à jour du 22 novembre 2026, décrit une <strong>proposition de preuve de l’hypothèse de Riemann généralisée (GRH)</strong> par Alessandro Maria Masullo. Il rapporte ensuite que plusieurs personnes ont signalé des problèmes, identifiés avec l’aide de différents modèles d’IA.</p>\n<p>Vakil précise que les difficultés doivent être résolues à la satisfaction de la communauté avant que la preuve soit acceptée comme vraie. Il indique ne pas se prononcer sur la correction de la stratégie de preuve. Ce passage interdit de présenter son relais comme une validation mathématique sans réserve.</p>\n<h2 id=\"ce-qu-un-lecteur-peut-reellement-faire-d\">Lire les revendications sans les certifier</h2>\n<p>Les liens ci-dessous permettent de consulter la note d’Alpöge, l’annonce de Vakil et le relais de Latent Space. Notre contrôle des 4 et 5 décembre porte sur leur contenu documentaire. Nous n’avons ni vérifié les arguments mathématiques, ni compilé Lean, ni établi l’indépendance des deux propositions. Le titre antérieur ne devait pas laisser entendre qu’une démonstration était acquise deux fois.</p>\n<h2 id=\"ce-que-ca-change-pour-le-hub\">Des dates et des niveaux de preuve distincts</h2>\n<p>La date d’édition du relais, la date de rédaction de notre article et la date de cette correction ne désignent pas le même événement. La balise horaire de Latent Space conservée dans l’audit indique le 21 novembre en UTC ; elle ne doit pas être confondue avec son libellé d’édition du 20 novembre. Aucune date certaine de première publication de notre article n’est établie par ce contrôle.</p>\n<p>La correction consiste à nommer les auteurs, donner accès aux documents et conserver les réserves explicites. Elle ne tranche pas l’état mathématique du problème : une annonce, une proposition et une preuve validée restent des choses différentes.</p>",
+  "pivot": "105564f8e9625840",
+  "tags": [
+    "recherche",
+    "société"
+  ],
+  "sources": [
+    {
+      "nom": "Levent Alpöge — note de revendication",
+      "url": "https://alpo.ge/remark.pdf"
+    },
+    {
+      "nom": "Ravi Vakil — annonce concernant Alessandro Masullo (GRH)",
+      "url": "https://math216.wordpress.com/2026/11/20/hurried-announcement-alessandro-masullo-grh/"
+    },
+    {
+      "nom": "Latent Space",
+      "url": "https://latent.space/p/ainews-riemann-hypothesis-proved-twice-independently/"
+    }
+  ],
+  "date": "2026-11-22T08:11:24+00:00",
+  "gen": {
+    "modele": "deepseek-flash",
+    "entree": 806,
+    "sortie": 2386
+  },
+  "correction": {
+    "date_controle": "2026-12-05T09:46:40.832724+01:00",
+    "note": "Le titre antérieur pouvait présenter deux démonstrations comme acquises. La source complète nomme pourtant les auteurs et donne accès à des documents : nous retirons l’affirmation selon laquelle ces éléments seraient absents. Nous distinguons la revendication d’Alpöge de sa validation et précisons que le billet de Ravi Vakil concernant Masullo signale des problèmes dans la proposition de preuve de GRH. Aucune démonstration ni indépendance des arguments n’a été vérifiée par notre rédaction. Le titre, le chapeau, le corps et les sources sont révisés sans changer l’adresse ni la date historique.",
+    "original_sha256": "652d1d22e36a104210c5671361fd476a998c24d6ed99aaefb12b733e051cb0a5",
+    "preparation": "Hermes Agent — réécriture assistée par IA ; contrôle documentaire, sans validation humaine ni certification des affirmations"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "slug": "gemini-omni-1-2-flash-15-secondes-de-video-et-30-moins-cher-ffa994",
+  "titre": "Gemini Omni 1.2 Flash : les vidéos de 15 secondes et le tarif annoncés par Google",
+  "chapo": "Dans son annonce du 5 novembre 2026, Google présente la génération native de vidéos allant jusqu’à 15 secondes et un tarif de 0,07 dollar par seconde en 720p. La baisse annoncée de 30 % compare Omni 1.2 Flash à Omni 1.1 ; elle ne mesure pas les économies réelles de chaque utilisateur.",
+  "html": "<h2 id=\"quinze-secondes-et-30-de-moins\">Une annonce précise sur la durée et le prix</h2>\n<p>Google présente <strong>Gemini Omni 1.2 Flash</strong> dans un billet daté du 5 novembre 2026. L’entreprise y annonce une génération native de vidéos allant jusqu’à <strong>15 secondes</strong>, contre 10 secondes de génération native pour Omni 1.1. Le billet sur Omni 1.1 décrit aussi des extensions successives jusqu’à 40 secondes cumulées : il ne faut donc pas confondre durée native et vidéo prolongée. Elle décrit aussi l’édition conversationnelle en plusieurs tours et une meilleure prise en compte des références. Ce sont les capacités annoncées par le fournisseur, pas les résultats d’un essai indépendant réalisé par La Communauté.</p>\n<p>Le prix indiqué est de <strong>0,07 dollar par seconde de vidéo en 720p</strong>. Google annonce une baisse de 30 % par rapport à Gemini Omni 1.1. Ce périmètre importe : il ne faut pas étendre automatiquement cette comparaison à toutes les résolutions, à tous les abonnements ou à la facture finale d’un projet. Celle-ci dépend notamment de la durée et du nombre de générations effectuées.</p>\n<p>Le texte complet de Frandroid conservé lors du contrôle éditorial précise lui aussi le passage par l’API, le 720p et le prix par seconde. Notre version antérieure affirmait à tort que la dépêche ne donnait ni résolution ni périmètre de remise. Le résumé effectivement reçu lors de la rédaction historique n’est pas disponible pour comparaison.</p>\n<h2 id=\"dix-semaines-entre-deux-versions\">Deux dates ne définissent pas une cadence permanente</h2>\n<p>L’annonce de Gemini Omni 1.1 Flash est datée du <strong>27 août 2026</strong>, celle de la version 1.2 du <strong>5 novembre 2026</strong>. Cet intervalle est de 70 jours, soit dix semaines. Il décrit cette paire d’annonces ; il ne démontre ni un calendrier régulier de sortie, ni que les tests seraient systématiquement périmés avant d’être lus.</p>\n<h2><span id=\"chez-apple-la-cadence-se-joue-en-amont\"></span><span id=\"deux-vitesses-une-meme-logique\"></span>Ce que cette correction retire</h2>\n<p>Le rapprochement avec les volumes de production du MacBook Neo 2 est retiré. La source 01net conservée rapporte une rumeur attribuée à Lanzuk et précise qu’Apple n’a communiqué aucune information à ce sujet. Nous n’avions donc pas de base pour conclure qu’Apple doublait effectivement sa production.</p>\n<p>Le constat retenu est plus limité : Google a annoncé une durée maximale et un tarif définis. Cette lecture documentaire n’établit ni la qualité effective des vidéos, ni les économies d’un usage particulier, ni la disponibilité ou les prix actuels de toutes les offres.</p>",
+  "pivot": "ffa99456628f5808",
+  "tags": [
+    "gemini",
+    "vidéo",
+    "business"
+  ],
+  "sources": [
+    {
+      "nom": "Google — annonce Omni 1.2 Flash",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/"
+    },
+    {
+      "nom": "Google — annonce Omni 1.1 Flash",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/build-with-gemini-omni-1-1-flash/"
+    },
+    {
+      "nom": "Frandroid",
+      "url": "https://www.frandroid.com/culture-tech/intelligence-artificielle/google-gemini/3312999_google-promet-des-videos-ia-plus-longues-et-30-moins-cheres-avec-gemini-omni-1-2-flash"
+    },
+    {
+      "nom": "01net",
+      "url": "https://www.01net.com/actualites/macbook-neo-2-apple-verrait-les-choses-en-grand-pour-eviter-une-nouvelle-rupture-de-stock.html"
+    }
+  ],
+  "date": "2026-11-06T08:11:53+00:00",
+  "gen": {
+    "modele": "deepseek-flash",
+    "entree": 1003,
+    "sortie": 3700
+  },
+  "correction": {
+    "date_controle": "2026-12-05T09:46:40.832724+01:00",
+    "note": "La version antérieure décrivait à tort la source complète comme dépourvue de résolution et de périmètre tarifaire. Nous précisons le tarif annoncé par Google : 0,07 dollar par seconde en 720p, avec une baisse annoncée de 30 % par rapport à Omni 1.1. Dix semaines séparent deux annonces, sans établir une cadence permanente. Le parallèle Apple est retiré : une rumeur de volumes avait été transformée en fait dans la conclusion. Le titre, le chapeau, le corps et les sources sont révisés ; l’adresse et la date de rédaction historique sont conservées.",
+    "original_sha256": "7a04601b16ea7b5b819214d21717bc27037dc004980b66fa8a2238a4a57b2a3e",
+    "preparation": "Hermes Agent — réécriture assistée par IA ; contrôle documentaire, sans validation humaine ni certification des affirmations"
+  }
+}

@@ -1,0 +1,41 @@
+{
+ "slug": "gpu-de-luxe-nvidia-en-crise-de-gouvernance-openai-a-plat-le--0b4192",
+ "titre": "GPU de luxe, Nvidia en crise de gouvernance, OpenAI à plat : le point",
+ "chapo": "11,2 millions de cartes graphiques livrées au troisième trimestre 2026, en baisse de 9,9 % : la demande liée à l'IA fait flamber les prix et le GPU devient un produit de luxe. En parallèle, Nvidia pointe un problème de gouvernance, OpenAI voit sa croissance plafonner et Alibaba publie Qwen4, un modèle qui tient sur un PC.",
+ "html": "<h2 id=\"la-carte-graphique-change-de-statut\">La carte graphique change de statut</h2>\n<p>Le cabinet <strong>Jon Peddie Research</strong> chiffre à <strong>11,2 millions</strong> le nombre de cartes graphiques pour PC fixe livrées au troisième trimestre 2026. C'est <strong>9,9 % de moins</strong> qu'au trimestre précédent.</p>\n<p>L'explication avancée par le cabinet ne tient pas à un désintérêt pour le jeu ou la création : c'est la demande liée à l'IA qui fait flamber le prix de la mémoire et des composants. Les cartes suivent la hausse des coûts, et les volumes reculent avec elle.</p>\n<p>Autrement dit, le GPU n'est plus ce composant qu'on remplace par habitude. Il devient un produit de luxe, dont le prix dépend d'un marché de la mémoire tiré par les datacenters.</p>\n<h2 id=\"nvidia-met-en-cause-ses-propres-dirigean\">Nvidia met en cause ses propres dirigeants</h2>\n<p><strong>Nvidia</strong> explique le retard de son rapport trimestriel dans un nouveau dépôt auprès de la SEC. Le groupe y pointe un problème de « tone at the top » : la société met en cause ses propres dirigeants, alors que se poursuit l'enquête visant Huang. L'aveu est consigné dans un document réglementaire, ce qui place la gouvernance de l'entreprise au centre de l'attention.</p>\n<p>Sur un autre front, le groupe <strong>INC Ransom</strong> affirme avoir dérobé 650 Go de données à Nvidia, le 3 décembre 2026 — après une revendication similaire de The Gentlemen, le 18 novembre. Nvidia n'a rien confirmé et aucun fichier n'a été authentifié. La liste publiée par INC ressemble surtout à celle d'un fournisseur. Les dépêches ne permettent pas d'établir de lien entre cette affaire et le dépôt à la SEC.</p>\n<h2 id=\"openai-50-milliards-annualises-croissanc\">OpenAI : 50 milliards annualisés, croissance à l'arrêt</h2>\n<p>D'après TechCrunch, le revenu annualisé d'<strong>OpenAI</strong> tourne autour de <strong>50 milliards de dollars</strong>, avec une croissance à l'arrêt sur le trimestre. L'entreprise signale en parallèle un problème de facturation avec ses deux nouveaux modèles frontières ; la dépêche n'en précise ni l'ampleur ni l'origine.</p>\n<p>Un point positif dans le tableau : les revenus publicitaires pourraient s'améliorer. C'est la seule inflexion à la hausse mentionnée, sur un ensemble où le reste est décrit comme stable ou bloqué.</p>\n<p>À retenir : un revenu annualisé de cette taille, mais une progression trimestrielle nulle, et un incident de facturation sur les modèles les plus récents — deux signaux qui concernent l'exécution opérationnelle plus que la technologie elle-même.</p>\n<h2 id=\"qwen4-le-format-grand-public\">Qwen4 : le format grand public</h2>\n<p><strong>Alibaba</strong> publie Qwen4, son premier modèle à poids ouverts. Il est suffisamment compact pour tourner sur un gros PC gamer ou sur un Mac. Le modèle est donc taillé pour du matériel grand public plutôt que pour des serveurs.</p>\n<p>Le positionnement tranche avec le reste de l'actualité, dominée par les coûts d'infrastructure et la pression sur les composants mémoire. Un modèle à poids ouverts qui tient sur une machine locale n'a pas les mêmes contraintes matérielles qu'un service servi depuis des datacenters.</p>\n<p>Alibaba ouvre par ailleurs sa nouvelle génération de modèles, ce qui en fait un acteur à suivre sur le terrain de l'open weights, aux côtés des laboratoires américains.</p>\n<h2>Et maintenant ?</h2>\n<p>Deux mouvements se croisent : un matériel qui renchérit sous la pression de la demande IA, avec des livraisons en recul de 9,9 % au troisième trimestre, et des modèles qui visent les machines que les particuliers possèdent déjà, à l'image de Qwen4. Entre les deux, les grands acteurs doivent répondre de leur gouvernance et de leurs revenus — Nvidia met en cause ses propres dirigeants dans un dépôt SEC, OpenAI voit sa croissance plafonner autour de 50 milliards de dollars annualisés et signale un souci de facturation.</p>",
+ "pivot": "0b419296f9867541",
+ "tags": [
+  "matériel",
+  "business",
+  "sécurité",
+  "open-source"
+ ],
+ "sources": [
+  {
+   "nom": "Frandroid",
+   "url": "https://www.frandroid.com/produits-android/hardware/cartes-graphiques/3352997_les-cartes-graphiques-sont-devenues-un-produit-de-luxe-et-les-chiffres-le-montrent"
+  },
+  {
+   "nom": "TechCrunch IA",
+   "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+  },
+  {
+   "nom": "TechCrunch IA",
+   "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+  },
+  {
+   "nom": "Frandroid",
+   "url": "https://www.frandroid.com/culture-tech/intelligence-artificielle/3352853_qwen4-alibaba-ouvre-sa-nouvelle-generation-et-elle-tient-sur-un-pc"
+  },
+  {
+   "nom": "ActuIA",
+   "url": "https://www.actuia.com/actualite/inc-ransom-affirme-avoir-vole-650-go-a-nvidia-dont-des-documents-sur-vera-rubin/"
+  }
+ ],
+ "date": "2026-12-05T06:04:01+00:00",
+ "gen": {
+  "modele": "deepseek-flash",
+  "entree": 1509,
+  "sortie": 3189
+ }
+}

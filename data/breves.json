@@ -1,5 +1,47 @@
 [
  {
+  "id": "e29d9166a894647e",
+  "slug": "llama-cpp-b13004-un-seul-matmul-pour-le-mtp-de-qwen4exp-e29d91",
+  "titre": "llama.cpp b13004 : un seul matmul pour le MTP de qwen4exp",
+  "resume": "La build b13004 de llama.cpp est publiée. Elle modifie le traitement du MTP (eh_proj) dans qwen4exp : la projection est désormais calculée en un seul matmul couvrant tous les flux et tous les jetons (PR #33702). Les compilations couvrent macOS Apple Silicon, iOS, Linux (x64, arm64, s390x), Android et Windows, avec des variantes CUDA, ROCm, Vulkan, SYCL et OpenVINO.",
+  "tags": [
+   "open-source",
+   "dev",
+   "matériel"
+  ],
+  "importance": 2,
+  "source": "llama.cpp (releases, préversions incluses)",
+  "lien_source": "https://github.com/ggml-org/llama.cpp/releases/tag/b13004",
+  "date_source": "2026-12-05T05:02:50+00:00",
+  "date_redac": "2026-12-05T06:03:41+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 892,
+   "sortie": 831
+  }
+ },
+ {
+  "id": "27a17b436c11b69d",
+  "slug": "codex-une-preversion-alpha-0-176-0-etiquetee-rust-27a17b",
+  "titre": "Codex : une préversion alpha 0.176.0 étiquetée rust",
+  "resume": "OpenAI met en ligne une préversion alpha de Codex, publiée sous l'étiquette rust-v0.176.0-alpha.16 dans les releases du dépôt. La note de version se limite à la ligne « Release 0.176.0-alpha.16 » : aucun changement n'y est détaillé. Une publication de maintenance, qui concerne le volet Rust du projet et intéresse surtout ceux qui suivent Codex version par version.",
+  "tags": [
+   "openai",
+   "dev",
+   "agents"
+  ],
+  "importance": 1,
+  "source": "Codex (releases, préversions incluses)",
+  "lien_source": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.16",
+  "date_source": "2026-12-05T04:52:58+00:00",
+  "date_redac": "2026-12-05T06:03:45+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 603,
+   "sortie": 691
+  }
+ },
+ {
   "id": "8579b197ac3b8be1",
   "slug": "codex-la-preversion-0-176-0-alpha-15-publiee-sur-github-8579b1",
   "titre": "Codex : la préversion 0.176.0-alpha.15 publiée sur GitHub",

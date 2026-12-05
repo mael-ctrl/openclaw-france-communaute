@@ -1,5 +1,89 @@
 [
  {
+  "id": "a67666a59996e47e",
+  "slug": "qwen4-le-modele-ouvert-d-alibaba-teste-face-a-openai-et-anthropic-a67666",
+  "titre": "Qwen4 : le modèle ouvert d'Alibaba testé face à OpenAI et Anthropic",
+  "resume": "Alibaba a ouvert les poids du premier modèle compact de sa génération Qwen4, taillé pour tourner en local sur un seul ordinateur. Frandroid l'a passé au crible dans son labo, face aux meilleures IA locales du moment mais aussi aux modèles fermés d'OpenAI et d'Anthropic. L'enjeu : mesurer ce qu'une IA gratuite, exécutée chez soi, peut réellement faire.",
+  "tags": [
+   "open-source",
+   "openai",
+   "claude",
+   "matériel"
+  ],
+  "importance": 3,
+  "source": "Frandroid",
+  "lien_source": "https://www.frandroid.com/culture-tech/intelligence-artificielle/3354453_qwen4-face-a-claude-opus-5-5-et-gpt-6-2-jusquou-peut-vraiment-aller-une-ia-gratuite-qui-tourne-sur-votre-ordinateur",
+  "date_source": "2026-12-05T07:31:43+00:00",
+  "date_redac": "2026-12-05T08:52:27+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 734,
+   "sortie": 584
+  }
+ },
+ {
+  "id": "48703e81418d40ce",
+  "slug": "hermes-agent-publie-la-build-canary-v0-23-6-48703e",
+  "titre": "Hermes Agent publie la build canary v0.23.6",
+  "resume": "Le dépôt Hermes Agent a publié une nouvelle build canary, taguée v0.23.6 et datée du 5 décembre 2026 à 06:45 UTC. La release est associée au commit c3b68572a62ba8173ea554d791de0bf8dbbd3735 et publiée sous l'étiquette canary.20261205T064525Z. Aucun détail fonctionnel n'accompagne cette entrée.",
+  "tags": [
+   "hermes",
+   "dev",
+   "agents"
+  ],
+  "importance": 1,
+  "source": "Hermes Agent (releases)",
+  "lien_source": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261205T064525Z-v0.23.6",
+  "date_source": "2026-12-05T06:45:27+00:00",
+  "date_redac": "2026-12-05T08:52:31+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 634,
+   "sortie": 803
+  }
+ },
+ {
+  "id": "80289722e01c9792",
+  "slug": "lawrence-lessig-denonce-deux-poids-deux-mesures-face-a-l-usage-de-l-ia-802897",
+  "titre": "Lawrence Lessig dénonce deux poids deux mesures face à l'usage de l'IA",
+  "resume": "Dans un extrait relayé par Simon Willison, Lawrence Lessig critique la stigmatisation des gens ordinaires qui recourent à l'IA pour écrire. Il souligne que les personnes influentes font déjà rédiger leurs textes et préparer leurs discours par d'autres, et que tout le monde s'en accommode. Ce privilège n'est pas accordé aux autres. Il demande donc de la cohérence : si l'on blâme les plus fragiles pour l'IA, il faut aussi blâmer les puissants pour leur personnel.",
+  "tags": [
+   "société",
+   "business"
+  ],
+  "importance": 3,
+  "source": "Simon Willison",
+  "lien_source": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+  "date_source": "2026-12-05T06:14:18+00:00",
+  "date_redac": "2026-12-05T08:52:37+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 739,
+   "sortie": 1272
+  }
+ },
+ {
+  "id": "a71c6bb530b08b5f",
+  "slug": "codex-openai-publie-la-preversion-alpha-0-176-0-alpha-16-a71c6b",
+  "titre": "Codex : OpenAI publie la préversion alpha 0.176.0-alpha.16",
+  "resume": "OpenAI a mis en ligne la version 0.176.0-alpha.16 de Codex, son outil de développement assisté par IA. Il s'agit d'une préversion alpha, publiée sur le dépôt GitHub du projet. La note de version ne précise ni les changements ni les correctifs apportés dans cette itération.",
+  "tags": [
+   "openai",
+   "dev",
+   "agents"
+  ],
+  "importance": 1,
+  "source": "Codex (releases, préversions incluses)",
+  "lien_source": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.16",
+  "date_source": "2026-12-05T06:12:38+00:00",
+  "date_redac": "2026-12-05T08:52:40+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 602,
+   "sortie": 586
+  }
+ },
+ {
   "id": "e29d9166a894647e",
   "slug": "llama-cpp-b13004-un-seul-matmul-pour-le-mtp-de-qwen4exp-e29d91",
   "titre": "llama.cpp b13004 : un seul matmul pour le MTP de qwen4exp",

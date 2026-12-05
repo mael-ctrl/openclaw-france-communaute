@@ -1,0 +1,41 @@
+{
+ "slug": "qwen4-en-local-openai-qui-plafonne-nvidia-qui-se-met-en-caus-a67666",
+ "titre": "Qwen4 en local, OpenAI qui plafonne, Nvidia qui se met en cause",
+ "chapo": "Alibaba ouvre les poids de Qwen4, un modèle assez compact pour tourner sur un seul ordinateur — que Frandroid a confronté aux modèles fermés d'OpenAI et d'Anthropic. En parallèle, OpenAI voit sa croissance caler autour de 50 milliards de dollars annualisés, et Nvidia reconnaît un problème de gouvernance dans un dépôt réglementaire.",
+ "html": "<h2 id=\"qwen4-des-poids-ouverts-un-seul-ordinate\">Qwen4 : des poids ouverts, un seul ordinateur</h2>\n<p>Alibaba a ouvert les poids du premier modèle compact de sa génération Qwen4. L'argument central est le gabarit : le modèle est taillé pour tourner en local sur une seule machine, un gros PC gamer ou un Mac, donc sur du matériel grand public plutôt que sur des serveurs. C'est le premier modèle à poids ouverts de cette génération côté Alibaba, et il arrive dans une version suffisamment compacte pour être exécuté chez soi.</p>\n<p>Ce positionnement tranche avec la logique des modèles frontières, qu'on consomme via des API sur des grappes de GPU. Un modèle qui tient sur un ordinateur personnel change la nature de l'usage : pas de facture à la requête, pas de dépendance à un fournisseur — mais des performances nécessairement bornées par la machine qui l'héberge.</p>\n<h2 id=\"le-face-a-face-avec-les-modeles-fermes\">Le face-à-face avec les modèles fermés</h2>\n<p>Frandroid a passé Qwen4 au crible dans son labo. Le protocole ne se contente pas de comparer le modèle aux autres IA locales : il le confronte aussi aux modèles fermés d'OpenAI et d'Anthropic. L'enjeu affiché est simple à formuler — mesurer ce qu'une IA gratuite, exécutée sur son propre ordinateur, peut réellement faire.</p>\n<p>Le choix de cette mise en concurrence est en soi le point intéressant. Le local n'est plus évalué entre lui, dans une catégorie à part, mais face à ce qui se fait de mieux derrière une API. C'est là que se joue la vraie question de fond : à partir de quel niveau de qualité un modèle qu'on héberge soi-même devient un substitut raisonnable, et pour quels usages.</p>\n<h2 id=\"openai-50-milliards-annualises-croissanc\">OpenAI : 50 milliards annualisés, croissance à l'arrêt</h2>\n<p>D'après TechCrunch, le revenu annualisé d'OpenAI tourne autour de 50 milliards de dollars, avec une croissance à l'arrêt sur le trimestre. L'entreprise signale en parallèle un problème de facturation avec ses deux nouveaux modèles frontières.</p>\n<p>Le tableau n'est pas uniformément gris : les revenus publicitaires, eux, pourraient s'améliorer. Mais l'ordre de grandeur mérite d'être posé. Un revenu annualisé de 50 milliards de dollars place OpenAI parmi les entreprises les plus lourdement monétisées de la tech — et le fait que ce chiffre cesse de progresser d'un trimestre à l'autre déplace la question du « combien » vers le « jusqu'où ». S'y ajoute un incident de facturation sur les deux derniers modèles frontières, ce qui n'aide pas à lire la trajectoire.</p>\n<h2 id=\"nvidia-se-met-en-cause-la-nsa-cadre-la-c\">Nvidia se met en cause, la NSA cadre la cryptographie</h2>\n<p>Nvidia explique le retard de son rapport trimestriel dans un nouveau dépôt auprès de la SEC. Le groupe y pointe un problème de « tone at the top » : la société met en cause ses propres dirigeants, alors que se poursuit l'enquête visant Huang. L'aveu, consigné dans un document réglementaire, place la gouvernance de l'entreprise au centre de l'attention — un angle inhabituel pour un fabricant de GPU dont la trajectoire boursière fait généralement consensus.</p>\n<p>Sur un autre registre institutionnel, la NSA a publié une liste d'actions concrètes après une alerte lancée par Washington et les géants de la tech, relayée par Anthropic et OpenAI. Des cryptographes y lisent, entre les lignes, quels algorithmes cryptographiques seraient menacés par l'IA et lesquels tiennent encore. Deux séquences distinctes, un même mouvement : les instances de régulation et de sécurité imposent leur calendrier à l'industrie.</p>\n<h2>Et maintenant ?</h2>\n<p>Les trois dossiers dessinent une même bascule. La capacité des modèles se déplace en partie vers le poste de travail, avec des poids ouverts qui tiennent sur un PC ou un Mac ; la monétisation, elle, cherche son palier du côté d'OpenAI ; et la gouvernance des acteurs devenus stratégiques devient un sujet aussi commenté que leurs produits. Reste une inconnue de taille : le rythme auquel un modèle local gratuit comble l'écart avec les API fermées, et ce que cela fait aux modèles économiques bâtis sur l'appel payant.</p>",
+ "pivot": "a67666a59996e47e",
+ "tags": [
+  "open-source",
+  "matériel",
+  "business",
+  "sécurité"
+ ],
+ "sources": [
+  {
+   "nom": "Frandroid",
+   "url": "https://www.frandroid.com/culture-tech/intelligence-artificielle/3354453_qwen4-face-a-claude-opus-5-5-et-gpt-6-2-jusquou-peut-vraiment-aller-une-ia-gratuite-qui-tourne-sur-votre-ordinateur"
+  },
+  {
+   "nom": "TechCrunch IA",
+   "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+  },
+  {
+   "nom": "TechCrunch IA",
+   "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+  },
+  {
+   "nom": "Frandroid",
+   "url": "https://www.frandroid.com/culture-tech/intelligence-artificielle/3352853_qwen4-alibaba-ouvre-sa-nouvelle-generation-et-elle-tient-sur-un-pc"
+  },
+  {
+   "nom": "Numerama",
+   "url": "https://www.numerama.com/cyberguerre/2390909-le-message-est-assez-clair-quand-on-lit-entre-les-lignes-apres-lalerte-relayee-par-anthropic-et-openai-des-cryptographes-deduisent-ce-que-lia-aurait-casse.html"
+  }
+ ],
+ "date": "2026-12-05T08:52:55+00:00",
+ "gen": {
+  "modele": "deepseek-flash",
+  "entree": 1539,
+  "sortie": 3018
+ }
+}

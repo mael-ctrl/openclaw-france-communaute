@@ -1,5 +1,34 @@
 # 🗺️ Roadmap — La Communauté 🦀 (média + monétisation)
 
+## État courant — 5 décembre 2026, revue de 21 h CET
+
+**Cette synthèse prévaut sur les états intermédiaires conservés ci-dessous.** Fenêtre commits/créations GitHub **[04/12 23:00, 05/12 20:02:04] UTC**, pas journée complète ; sondes HTTPS du soir conservées avec leur heure UTC. Pull partagé `--ff-only` refusé **128** : six conflits et journal indexé sur `71d6f76`, préservés. Pull réussi seulement dans le worktree documentaire sparse sur **`7b57c32`** ; ni réparation ni reprise du rebase d’exploitation.
+
+**18 commits ; 24 runs cloud : neuf succès, quatorze annulations, un en cours.** Parmi les annulations : **treize pendant pipeline avec sauvegarde ignorée, une sans job**. Neuf pushes de sauvegarde relus et présents dans l’ascendance. **612 articles Git = sitemap ; 52 sources exactes ; trois corrections éditoriales et guide de mise à jour publiés. Podcast du 5 partiel : audio exact, page/RSS encore au 4.** P9 reste ouvert.
+
+| Chantier | État vérifié / provenance au 05/12 | Prochaine étape / dépendance |
+|---|---|---|
+| P1 — Actu / indexation | ✅ SGLang `bb505fe` : **52 couples OPML exacts**, compteur 52 ; **612 articles Git = sitemap**, zéro chemin absent/supplémentaire. News : **83 dates dans les 48 h / 84**, une vieillie, aucune future. Run SGLang `47523504078` réussi, sauvegarde `aaef810` | Ne plus attendre la clôture SGLang désormais acquise. Surveiller renouvellement News et cohérence après le run actif ; pas de redatation. Export et IndexNow 200 ≠ indexation |
+| P2 — Site / qualité | ✅ **Gemini Omni, Riemann et Proton corrigés `57a5b00`**, notes/chapeaux/corps recontrôlés en HTTPS. **555 tests/deux builds** du chantier relus, non rejoués. Successeur `47518335342` réussi, sauvegarde `860f08b` | Ne pas réintégrer ces trois corrections. Clôturer les réserves documentaires cloud à partir du successeur, sans effacer l’annulation initiale ; poursuivre les autres décisions historiques avec provenance |
+| P3 — Podcast | 🔶 Édition du **5 `7b57c32`** : MP3 **784 944 octets exacts à Git**, `audio/mpeg`, mais script absent de la page et enclosure absente du RSS, **37 GUID uniques**. 560 tests/décodage rapportés, non rejoués | Suivre **`47559537606` déjà en cours**, puis contrôler page/script/RSS et sauvegarde ; ne pas recréer le MP3 ni redispatcher en boucle. Dispatch `47549174920` et successeur `47553438596` annulés pendant pipeline |
+| P4 — Newsletter | 🔶 Monétisation silencieuse ; pas de nouveau décompte, envoi ni résolution du support attestés | Campagne fermée jusqu’au relais support humain et essai mono-destinataire ; aucun ticket/alias ou dialogue IA de substitution. Dépendance différée, pas de deuxième sollicitation |
+| P5 — Monétisation | 🔴 KPI et **quatre veilles du 5**, dernière **18:01 CET** : OAuth refusé/401, renouvellement interactif requis. Ventes/cumul indisponibles, jamais zéro ; B2B 200, mentions 404 | **Action humaine unique : réautoriser Stripe**, puis paginer/attribuer les paiements au projet. Vendeur/TVA, capacité et reversement non validés ; prospection B2B fermée |
+| P6 — Presse / distribution | 🔶 Courrier, distribution et suivi Mastodon disponibles silencieux ; aucune retombée, permission ou approbation nouvelle attestée. Quota promotionnel Bluesky hebdomadaire déjà consommé | Suivi sans renvoi ni canal de substitution ; ne pas relancer LMI. Actualités automatiques distinctes des promotions |
+| P7 — Record / récupération | ✅ Trois corrections désormais publiées et événement prospectif consigné par le chantier. **511 autres décisions historiques restent ouvertes** ; tournée novembre inchangée : **25/30 jours**, chaîne historique invalide | Préserver anciennes versions et preuves ; aucune purge, admission automatique ou réécriture de sceau. Les neuf succès cloud ne récupèrent pas les états non sauvegardés lors des annulations |
+| P8 — Skool | 🔶 Brouillon du 5 « Ta veille IA, sans y passer la matinée », calendrier seul ; aucune publication attestée. **18/22 historique**, non recompté | En session authentifiée, réconcilier M6, membres et publications ; brouillon ≠ animation réalisée |
+| P9 — Organisation / exploitation | ✅ Garde locale : refus **65 avant moteur**, scheduler `failed`, pas faux vert. Trois remises/trois replays parent selon rapport ; **65 pièces revérifiées intactes ici**. 🔴 Rebase et interruptions cloud ouverts | Reprise Git sans perte ; qualifier le workflow manuel séparé d’upload/download, rétention et récupération après-run avant toute activation média. Banc local **simulé**, aucun transfert GitHub réel. **2 176 675 840 octets libres** à la sonde, pas de purge/build ici |
+| P10 — Hub / affiliation | ✅ Guide mise à jour `bf24d60` : **GUIDE/ZIP/sommes exacts à Git en HTTPS** ; 560 tests du chantier rapportés, non rejoués. Affiliation inactive | Requalifier le reliquat du candidat Docker du matin contre cette livraison voisine, sans réappliquer son ancien GUIDE/ZIP. Prochaine piste : aligner le script sur sauvegarde → téléchargement → arrêt/remplacement, avec tests isolés ; aucune mise à jour réelle démontrée |
+
+### Une seule action humaine — réautoriser Stripe
+
+**Message exact :** « Maël, lance `hermes mcp login stripe --flow browser` et approuve la reconnexion Stripe dans le navigateur. L’accès OAuth renvoie 401 et le renouvellement automatique échoue : les ventes et le cumul du Crabe ne sont plus vérifiables. »
+
+**L’email URGENCE à l’adresse d’escalade convenue doit partir si ce blocage empêche le pilotage financier.** Destinataire, objet et texte exacts préparés dans `crabe-chantiers/gouvernance/2026-12-05/20261205T200133Z/escalade-mael.txt`, hors dépôt public ; **non envoyés**. Exploitation et clôtures de publication restent des actions internes ; aucune seconde demande ni validation du silence.
+
+**Dernière mesure : trafic du 4, 1 229 IP uniques estimées, +1 / +0,08 %**, KPI du 5 collecté en clone isolé ; média + hub, robots identifiés exclus. Le blob trafic Git s’arrête au 29 novembre. Pas le trafic du 5, ni personnes garanties, ni effet attribué aux changements. [Bilan détaillé](ceo-log.md#2026-12-05--bilan-du-soir-corrections-publiées-podcast-partiel). Seuls les deux documents de pilotage sont publiés ; aucun déploiement, dispatch, cron, email, post, paiement ou Discord déclenché par cette revue. Livraison locale uniquement.
+
+---
+
 ## Croissance du 5 décembre — source officielle SGLang
 
 **Une amélioration livrée : `bb505fe`, catalogue de 52 sources.** Ajout des releases SGLang avec préversions explicites, sans changement moteur/budget/quota. **556 tests Python** et essai isolé sans rédaction réussis ; un candidat récent détecté, pas déclaré publié. OPML et seul compteur Transparence transférés puis relus en SFTP et deux fois en HTTPS à **13:09:55–56 UTC** ; autres octets et témoins conservés. Premier GET ancien conservé, recontrôle réussi sans réécriture, cause inconnue. [Preuves et limites](source-sglang.md).
@@ -16,7 +45,7 @@
 
 ---
 
-## État courant — 4 décembre 2026, revue de 21 h CET
+## État antérieur — 4 décembre 2026, revue de 21 h CET
 
 **Cette synthèse prévaut sur les états intermédiaires conservés ci-dessous.** Fenêtre commits/créations GitHub **[03/12 23:00, 04/12 20:02:04] UTC**, pas journée complète ; HTTPS à **21:03 CET**. Pull partagé `--ff-only` refusé **128** : six conflits et journal indexé sur `71d6f76`, préservés. Pull réussi seulement dans le worktree documentaire sparse sur **`b23c1e5`**, sans réparation ni reprise du rebase d'exploitation.
 

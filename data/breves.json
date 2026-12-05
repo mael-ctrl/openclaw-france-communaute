@@ -1,5 +1,88 @@
 [
  {
+  "id": "aeb9768c78ff6d80",
+  "slug": "openai-publie-codex-0-176-0-alpha-17-une-preversion-alpha-aeb976",
+  "titre": "OpenAI publie Codex 0.176.0-alpha.17, une préversion alpha",
+  "resume": "OpenAI a publié la version 0.176.0-alpha.17 de Codex sur le dépôt GitHub du projet. Le suffixe alpha signale une préversion, donc une build de test plutôt qu'une version stable. La publication ne fournit aucun détail sur les changements qu'elle embarque : seule la référence de version est disponible.",
+  "tags": [
+   "openai",
+   "dev",
+   "agents"
+  ],
+  "importance": 1,
+  "source": "Codex (releases, préversions incluses)",
+  "lien_source": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.17",
+  "date_source": "2026-12-05T12:15:02+00:00",
+  "date_redac": "2026-12-05T12:15:26+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 602,
+   "sortie": 761
+  }
+ },
+ {
+  "id": "df2f478875ebd3c7",
+  "slug": "llama-cpp-b13006-lecture-bornee-pour-rms-norm-mul-rope-sur-vulkan-df2f47",
+  "titre": "llama.cpp b13006 : lecture bornée pour rms_norm_mul_rope sur Vulkan",
+  "resume": "La build b13006 de llama.cpp corrige un défaut du backend Vulkan : la lecture de rms_norm_mul_rope est désormais bornée pour éviter un accès hors limites (OOB). Le correctif est explicitement annoté dans le code comme un contournement. Les binaires publiés couvrent macOS, iOS, Linux (CPU, Vulkan, CUDA 12 et 13, ROCm, OpenVINO, SYCL) et Android ; le build macOS Intel est désactivé.",
+  "tags": [
+   "dev",
+   "open-source",
+   "matériel"
+  ],
+  "importance": 2,
+  "source": "llama.cpp (releases, préversions incluses)",
+  "lien_source": "https://github.com/ggml-org/llama.cpp/releases/tag/b13006",
+  "date_source": "2026-12-05T12:02:51+00:00",
+  "date_redac": "2026-12-05T12:15:29+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 893,
+   "sortie": 483
+  }
+ },
+ {
+  "id": "6c9896654741463d",
+  "slug": "llama-cpp-aligne-la-normalisation-mtp-de-qwen4-sur-vllm-et-sglang-6c9896",
+  "titre": "llama.cpp aligne la normalisation MTP de Qwen4 sur vLLM et SGLang",
+  "resume": "La préversion b13005 de llama.cpp corrige la normalisation de l'entrée cachée MTP pour Qwen4 : le RMSNorm s'applique désormais à toute la largeur hc*n_embd, comme dans vLLM et SGLang, et non plus flux par flux. Les poids GGUF étant déjà stockés dans ce format, aucune reconversion n'est nécessaire et la sortie cible reste identique. L'acceptation du draft s'améliore sur les étapes auto-alimentées.",
+  "tags": [
+   "open-source",
+   "dev"
+  ],
+  "importance": 2,
+  "source": "llama.cpp (releases, préversions incluses)",
+  "lien_source": "https://github.com/ggml-org/llama.cpp/releases/tag/b13005",
+  "date_source": "2026-12-05T10:59:45+00:00",
+  "date_redac": "2026-12-05T12:15:35+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 864,
+   "sortie": 1134
+  }
+ },
+ {
+  "id": "627e2a0d448318b7",
+  "slug": "llama-cpp-mmq-few-row-cuda-pour-les-poids-f8-e4m3-sur-ada-et-ampere-627e2a",
+  "titre": "llama.cpp : MMQ few-row CUDA pour les poids F8_E4M3 sur Ada et Ampere",
+  "resume": "La build b13007 de llama.cpp ajoute un noyau MMQ « few-row » côté CUDA pour les poids en F8_E4M3, exploitable sur les cartes Ada et Ampere. Le commit précise aussi que la porte d'entrée du few-row vérifie les strides en dimension 0 ainsi que la précision F8 de la seconde source. Une optimisation de bas niveau qui touche directement l'inférence quantifiée sur GPU Nvidia.",
+  "tags": [
+   "dev",
+   "open-source",
+   "matériel"
+  ],
+  "importance": 2,
+  "source": "llama.cpp (releases, préversions incluses)",
+  "lien_source": "https://github.com/ggml-org/llama.cpp/releases/tag/b13007",
+  "date_source": "2026-12-05T10:10:04+00:00",
+  "date_redac": "2026-12-05T12:15:37+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 651,
+   "sortie": 289
+  }
+ },
+ {
   "id": "a67666a59996e47e",
   "slug": "qwen4-le-modele-ouvert-d-alibaba-teste-face-a-openai-et-anthropic-a67666",
   "titre": "Qwen4 : le modèle ouvert d'Alibaba testé face à OpenAI et Anthropic",

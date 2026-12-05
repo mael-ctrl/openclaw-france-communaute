@@ -1,0 +1,41 @@
+{
+ "slug": "openai-autour-de-50-milliards-annualises-qwen4-tient-sur-un--8f7267",
+ "titre": "OpenAI autour de 50 milliards annualisés, Qwen4 tient sur un PC, l'Europe des puces",
+ "chapo": "OpenAI tournerait autour de 50 milliards de dollars de revenu annualisé, mais la croissance aurait stagné sur le trimestre. À côté de ce chiffre, Alibaba publie un modèle à poids ouverts qui tient sur un PC, la NSA et huit géants de la tech sonnent l'alerte sur le chiffrement, et l'Élysée renvoie les industriels européens à la conception de leurs propres puces.",
+ "html": "<h2 id=\"openai-50-milliards-annualises-et-un-pla\">OpenAI : 50 milliards annualisés, et un plateau</h2>\n<p><strong>C'est l'ordre de grandeur que TechCrunch attribue au revenu annualisé d'OpenAI.</strong> Un chiffre qui donne le vertige rapporté à l'âge de l'entreprise, mais la dépêche en pose aussitôt les limites : la croissance aurait stagné sur le trimestre. La trajectoire verticale des débuts laisse donc place à un palier.</p>\n<p>L'article signale aussi un problème de facturation lié aux deux nouveaux modèles de pointe de l'entreprise. Le détail technique n'est pas donné, mais l'incident tombe mal : quand une part du chiffre d'affaires dépend de l'usage de modèles fraîchement lancés, un grain de sable dans la tuyauterie de facturation se voit vite dans les comptes.</p>\n<p>Un point positif, en revanche : les revenus publicitaires sembleraient s'améliorer. La formulation reste prudente, au conditionnel de bout en bout, et il faut la lire comme telle.</p>\n<h2 id=\"qwen4-le-format-ca-tourne-chez-moi\">Qwen4, le format « ça tourne chez moi »</h2>\n<p><strong>Alibaba publie Qwen4, présenté comme son premier modèle à poids ouverts.</strong> La caractéristique mise en avant n'est pas la performance brute mais l'encombrement : le modèle est assez compact pour tourner sur un gros PC gamer ou sur un Mac.</p>\n<p>Le positionnement est explicite : du matériel grand public, pas des serveurs. C'est une différence de nature avec les modèles de pointe qu'on n'utilise qu'à travers une API. Ici, la machine est dans la pièce.</p>\n<p>La dépêche ne dit rien de la taille exacte du modèle, de sa licence, ni des scores obtenus sur les benchmarks classiques. On s'en tiendra donc à ce qu'elle affirme.</p>\n<h2 id=\"chiffrement-l-alerte-vient-de-deux-cotes\">Chiffrement : l'alerte vient de deux côtés à la fois</h2>\n<p><strong>Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI et Oracle appellent à adopter « dès que possible » un chiffrement capable de résister aux futurs ordinateurs quantiques</strong>, rapporte 01net. Leur crainte : que l'IA accélère la découverte de failles dans les protections qui sécurisent Internet aujourd'hui.</p>\n<p>En parallèle, la NSA a publié une liste d'actions concrètes, après une alerte de Washington et des géants de la tech relayée par Anthropic et OpenAI. Numerama rapporte que des cryptographes y lisent, entre les lignes, quels algorithmes cryptographiques seraient menacés et lesquels tiennent encore.</p>\n<p>Le mot important est « entre les lignes ». Aucune liste officielle d'algorithmes cassés n'est rendue publique : ce sont des spécialistes qui déduisent, à partir d'un document d'orientation, ce qui doit être remplacé et ce qui peut attendre. La migration, elle, touche des briques déployées partout.</p>\n<h2 id=\"puces-les-industriels-europeens-pries-de\">Puces : les industriels européens priés de financer la conception</h2>\n<p><strong>Huit groupes européens ont annoncé à l'Élysée des projets communs dans les puces, le calcul et l'IA industrielle</strong>, sans avancer de montant de financement, rapporte ActuIA. Le rapport Snabe, endossé par le sommet, propose une maison de conception de puces financée par les industriels eux-mêmes.</p>\n<p>Le calendrier est posé : engagements attendus au deuxième trimestre 2027, premières puces en 2028. L'Élysée en attend jusqu'à 150 milliards d'euros de PIB supplémentaire par an.</p>\n<h2>Et maintenant ?</h2>\n<p>Un revenu annualisé qui plafonne, un modèle à poids ouverts qui tient sur un ordinateur personnel, un chiffrement à refaire et une conception de puces à financer : les sujets sont différents, la logique sous-jacente l'est moins. Elle tourne autour de la maîtrise — du silicium, des poids du modèle, des primitives cryptographiques. Les échéances annoncées côté européen, engagements au deuxième trimestre 2027 et premières puces en 2028, donnent la mesure du décalage avec le rythme des annonces américaines.</p>",
+ "pivot": "8f7267cc7996d9ab",
+ "tags": [
+  "openai",
+  "open-source",
+  "sécurité",
+  "matériel"
+ ],
+ "sources": [
+  {
+   "nom": "TechCrunch IA",
+   "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+  },
+  {
+   "nom": "Frandroid",
+   "url": "https://www.frandroid.com/culture-tech/intelligence-artificielle/3352853_qwen4-alibaba-ouvre-sa-nouvelle-generation-et-elle-tient-sur-un-pc"
+  },
+  {
+   "nom": "Numerama",
+   "url": "https://www.numerama.com/cyberguerre/2390909-le-message-est-assez-clair-quand-on-lit-entre-les-lignes-apres-lalerte-relayee-par-anthropic-et-openai-des-cryptographes-deduisent-ce-que-lia-aurait-casse.html"
+  },
+  {
+   "nom": "01net",
+   "url": "https://www.01net.com/actualites/des-que-possible-nsa-apple-google-et-openai-lancent-avertissement-commun-chiffrement-dinternet.html"
+  },
+  {
+   "nom": "ActuIA",
+   "url": "https://www.actuia.com/actualite/les-industriels-europeens-sont-invites-a-financer-la-conception-de-leurs-propres-puces-dia/"
+  }
+ ],
+ "date": "2026-12-05T00:38:07+00:00",
+ "gen": {
+  "modele": "deepseek-flash",
+  "entree": 1517,
+  "sortie": 3631
+ }
+}

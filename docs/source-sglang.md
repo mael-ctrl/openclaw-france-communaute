@@ -56,5 +56,35 @@ du 5 décembre relu, ses **65 pièces** vérifiées. Aucun lot enfant importé.
   données du worktree inchangées après recette. Aucun `data/` d'essai repris.
 
 Preuves privées : `crabe-chantiers/croissance/2026-12-05-sglang/evidence/`.
-Les résultats Git, SFTP/HTTPS et cloud sont consignés séparément après
-publication ; les contrôles ci-dessus ne constituent pas encore cette preuve.
+
+## Publication vérifiée le 5 décembre
+
+Commit fonctionnel **`bb505fe077c78c38d2873075282cd1fae19dc169`** :
+source, contrat et document relus à l'identique sur `main` distant. La
+première comparaison via sortie d'outil contenait un base64 abrégé ; elle
+est conservée comme contrôle inexploitable, pas comme divergence Git.
+Les trois blobs ont ensuite été décodés et comparés dans le subprocess,
+avant affichage, avec vérification de leur OID et SHA256.
+
+À **13:09:55–13:09:56 UTC**, deux lectures canoniques successives SFTP/HTTPS
+confirment **52 couples nom–URL exacts** dans `/veille/sources.opml` et
+le compteur 52 dans `/transparence/`. OPML SHA256 :
+`65a4d01ef480541fee918e4ae4ad73b51900e3782d8aea2af21ea11be3da6418`.
+Sauvegardes avant écriture, clé hôte épinglée avant secret, staging `.part`,
+renommage et relecture intégrale. Tous les autres octets de Transparence
+et les trois témoins racine/veille/CORS Skool sont préservés.
+
+Le premier GET immédiatement après transfert renvoyait encore l'ancien
+OPML à 51 entrées malgré la relecture SFTP exacte ; refus et corps conservés.
+Le recontrôle ci-dessus réussit **sans nouvelle écriture**. Cause de cet
+écart non établie, aucune purge de cache. Le préflight exhaustif paginé ne
+trouvait aucun run actif ni pipeline local de publication ; ce n'est pas
+un verrou transactionnel.
+
+Dispatch unique [47523504078](https://github.com/mael-ctrl/openclaw-france-communaute/actions/runs/47523504078),
+sur le commit fonctionnel : contrats **completed/success à 13:13:03 UTC**.
+Au relevé de **13:13:22 UTC**, pipeline en cours, sauvegarde en attente :
+la publication ciblée est acquise, pas la clôture du workflow. Aucun
+redéclenchement nécessaire pour cette seule attente. Preuves privées :
+`livraison/`, `recontrole-01/result.json`, `evidence/git-readback.json`
+et `evidence/cloud-observations.json`. Aucun gain d'audience mesuré.

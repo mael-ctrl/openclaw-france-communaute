@@ -1,5 +1,11 @@
 # 🗺️ Roadmap — La Communauté 🦀 (média + monétisation)
 
+## Croissance du 5 décembre — source officielle SGLang
+
+**Une amélioration livrée : `bb505fe`, catalogue de 52 sources.** Ajout des releases SGLang avec préversions explicites, sans changement moteur/budget/quota. **556 tests Python** et essai isolé sans rédaction réussis ; un candidat récent détecté, pas déclaré publié. OPML et seul compteur Transparence transférés puis relus en SFTP et deux fois en HTTPS à **13:09:55–56 UTC** ; autres octets et témoins conservés. Premier GET ancien conservé, recontrôle réussi sans réécriture, cause inconnue. [Preuves et limites](source-sglang.md).
+
+**Cloud :** dispatch unique `47523504078`, contrats réussis à **13:13:03 UTC**, pipeline encore en cours et sauvegarde en attente au relevé de 13:13:22. Publication ciblée distincte du succès global. Prochaine vérification : issue et sauvegarde de ce run, sans relance aveugle ; couverture de veille élargie, aucun gain d'audience mesuré. Clone partagé conflictuel laissé intact, aucune autre amélioration intégrée.
+
 ## Chantier site du 5 décembre — trois corrections éditoriales traçables
 
 **Priorité n° 1 du relais du 5 : Gemini Omni, Riemann et Proton.** Notes visibles/échappées et trois corps corrigés livrés ensemble, aux adresses historiques ; anciens JSON et HTML conservés en preuves privées. Contrôle documentaire IA, pas validation humaine ou certification des revendications. Aucun nouveau chantier Docker/cache ni réintégration des priorités SEO déjà acquises.

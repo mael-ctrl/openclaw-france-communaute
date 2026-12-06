@@ -1,0 +1,41 @@
+{
+ "slug": "sglang-1-0-qwen4-en-local-nvidia-en-torsion-l-infrastructure-e931ea",
+ "titre": "SGLang 1.0, Qwen4 en local, Nvidia en torsion : l'infrastructure d'abord",
+ "chapo": "SGLang passe en 1.0 et promet jusqu'à 59 % de débit en plus par GPU sur un cas DeepSeek précis. En parallèle, Alibaba ouvre les poids de Qwen4, Nvidia reconnaît un problème de gouvernance dans un dépôt à la SEC et Xpeng annonce un robot humanoïde au prix d'une voiture électrique.",
+ "html": "<h2 id=\"sglang-1-0-verrouiller-la-config-avant-d\">SGLang 1.0 : verrouiller la config avant d'aller plus vite</h2>\n<p>SGLang 1.0 consolide la série 0.5 et ouvre la branche 1.x avec des règles de compatibilité et de mise à jour plus claires. Le changement le plus visible n'est pas une nouveauté mais un durcissement : les réglages non supportés sont désormais rejetés au démarrage ou renvoyés en 4xx, les options dépréciées en 0.5 disparaissent purement et simplement, et les routes d'administration exigent leur propre clé.</p>\n<p>Pour qui fait tourner des modèles en production, la logique est lisible : une configuration invalide qui passe sans bruit se transforme plus tard en incident difficile à tracer. Ici, l'erreur remonte au moment du lancement ou de la requête, pas trois heures plus tard dans les métriques.</p>\n<p>Côté performance, le projet annonce jusqu'à <strong>59 % de débit en plus par GPU</strong> pour DeepSeek-V4.1-Flash PD sur GB300. C'est un cas d'usage précis, sur un matériel précis : le chiffre vaut comme point de mesure, pas comme promesse universelle.</p>\n<h2 id=\"qwen4-le-local-change-de-categorie\">Qwen4 : le local change de catégorie</h2>\n<p>Alibaba publie Qwen4, son premier modèle à poids ouverts, et le format retenu est celui du matériel grand public : assez compact pour tourner sur un gros PC gamer ou sur un Mac, plutôt que sur des serveurs. La nuance compte, parce qu'elle déplace la question. On ne parle plus seulement de ce qu'un modèle sait faire, mais de l'endroit où il peut le faire.</p>\n<p>Frandroid a testé cette version compacte dans son labo, face aux meilleures IA locales du moment et aux modèles fermés d'OpenAI et d'Anthropic. L'enjeu affiché est simple : mesurer ce qu'une IA gratuite, exécutée chez soi, peut réellement accomplir.</p>\n<p>Le rapprochement avec SGLang n'est pas anodin : un modèle ouvert et un moteur d'inférence ouvert avancent sur le même terrain. L'un abaisse le coût d'accès au modèle, l'autre rend son service plus efficace. Aucun des deux ne suffit seul.</p>\n<h2 id=\"nvidia-le-tone-at-the-top-inscrit-dans-u\">Nvidia : le « tone at the top » inscrit dans un document réglementaire</h2>\n<p>Nvidia explique le retard de son rapport trimestriel dans un nouveau dépôt auprès de la SEC. Le groupe y pointe un problème de « <strong>tone at the top</strong> » : la société met en cause ses propres dirigeants, alors que se poursuit l'enquête visant Huang.</p>\n<p>Ce qui retient l'attention, c'est la nature de l'aveu. Il ne s'agit pas d'une déclaration en conférence de presse ni d'un commentaire d'analyste, mais d'un document réglementaire qui place la gouvernance de l'entreprise au centre. Le calendrier financier du fournisseur de calcul le plus scruté du secteur s'en trouve décalé, et la question de la direction s'invite dans un dossier jusqu'ici surtout technique.</p>\n<h2 id=\"xpeng-iron-le-robot-humanoide-en-habits-\">Xpeng Iron : le robot humanoïde en habits de vendeur</h2>\n<p>Le constructeur chinois Xpeng compte commercialiser son robot humanoïde Iron à un prix proche de celui d'une voiture électrique, avec une production en série prévue dès janvier prochain. Avant la vente au grand public, Iron apprendra le métier de vendeur dans les boutiques de la marque en Chine.</p>\n<p>La séquence annoncée est donc : usine, boutique, puis commercialisation au printemps. Le robot ne sort pas d'un laboratoire pour aller directement chez les particuliers, il passe par un environnement connu, cadré, où les interactions sont répétables — un magasin. C'est aussi un choix de positionnement : le prix affiché rapproche l'humanoïde d'un bien de consommation durable plutôt que d'une plateforme de recherche.</p>\n<h2>Et maintenant ?</h2>\n<p>Les quatre annonces dessinent des tensions différentes. SGLang et Qwen4 poussent dans le sens d'une IA plus proche de la machine : configuration stricte, modèle compact, exécution locale. Nvidia rappelle qu'à l'autre bout de la chaîne, la gouvernance d'un fournisseur peut devenir un sujet aussi structurant que ses performances. Et Xpeng teste une hypothèse encore rare : un robot humanoïde vendu à un prix de voiture, avec un premier emploi défini — vendeur en boutique. Le matériel, le logiciel et la responsabilité des dirigeants avancent ici au même rythme, sans que l'un attende l'autre.</p>",
+ "pivot": "e931ea669a2ec677",
+ "tags": [
+  "open-source",
+  "matériel",
+  "business",
+  "robots"
+ ],
+ "sources": [
+  {
+   "nom": "SGLang (releases, préversions incluses)",
+   "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0"
+  },
+  {
+   "nom": "TechCrunch IA",
+   "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+  },
+  {
+   "nom": "Frandroid",
+   "url": "https://www.frandroid.com/culture-tech/intelligence-artificielle/3352853_qwen4-alibaba-ouvre-sa-nouvelle-generation-et-elle-tient-sur-un-pc"
+  },
+  {
+   "nom": "Journal du Geek",
+   "url": "https://www.journaldugeek.com/2026/12/05/une-voiture-electrique-ou-un-robot-humanoide-chez-xpeng-ce-sera-a-peu-pres-le-meme-prix/"
+  },
+  {
+   "nom": "Frandroid",
+   "url": "https://www.frandroid.com/culture-tech/intelligence-artificielle/3354453_qwen4-face-a-claude-opus-5-5-et-gpt-6-2-jusquou-peut-vraiment-aller-une-ia-gratuite-qui-tourne-sur-votre-ordinateur"
+  }
+ ],
+ "date": "2026-12-06T02:43:35+00:00",
+ "gen": {
+  "modele": "deepseek-flash",
+  "entree": 1568,
+  "sortie": 2836
+ }
+}

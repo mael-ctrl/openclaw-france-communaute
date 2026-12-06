@@ -2,7 +2,7 @@
 
 ## Édition du 6 décembre — audio et recette terminés
 
-Quatre sujets (entreprises IA, mélange d'experts, Metal et Hexagon), **130,560 secondes**, Denise `+8%` ; **573 tests locaux réussis**, build réel, **39 GUID uniques**. Script et sources conservés ; 37 anciens épisodes intacts. Publication cloud/HTTPS distincte de la réussite locale, à contrôler après push. Clone partagé toujours en conflit, contourné sans réparation ; capacité disque basse. [Sources, recette et relais exploitation](podcast-2026-12-06.md).
+Quatre sujets (entreprises IA, mélange d'experts, Metal et Hexagon), **130,560 secondes**, Denise `+8%` ; **573 tests locaux réussis**, build réel, **39 GUID uniques**. Script et sources conservés ; 37 anciens épisodes intacts. Commit **`69cee8a` poussé, sept fichiers distants exacts**. À 17:53 UTC, run `47680481426` en attente derrière un pipeline actif ; page/RSS sans l'épisode, MP3 404 : **mise en ligne non confirmée**, aucun échec du nouveau pipeline constaté. Clone partagé toujours en conflit, contourné sans réparation ; capacité disque basse. [Sources, recette et relais exploitation](podcast-2026-12-06.md).
 
 ## Édition du 3 décembre — recette terminée le 4
 

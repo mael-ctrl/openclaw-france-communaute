@@ -1,41 +1,51 @@
 {
- "slug": "artex-token-fraud-agents-dans-les-sms-l-ia-passe-de-la-repon-b8bbbc",
- "titre": "ARTEX, token fraud, agents dans les SMS : l'IA passe de la réponse à l'action",
- "chapo": "Le FBI alerte sur ARTEX, un outil d'IA qui pirate presque tout seul et s'appuie le plus souvent sur des modèles chinois comme DeepSeek. Au même moment, Apple plancherait sur un agent capable de piloter un Mac, et ChatPRD documente une fraude aux tokens qui vide les essais gratuits.",
- "html": "<h2 id=\"artex-l-intrusion-en-moins-de-trois-heur\">ARTEX : l'intrusion en moins de trois heures</h2>\n<p>Le FBI tire la sonnette d'alarme, rapporte 01net : partout dans le monde, des pirates mènent des cyberattaques en série à l'aide d'ARTEX, un outil d'intelligence artificielle qui pirate presque tout seul. Branché le plus souvent sur des modèles chinois comme DeepSeek, il peut prendre le contrôle d'un réseau en moins de trois heures.</p>\n<p>Ce que l'alerte met en avant, c'est le tempo. Moins de trois heures pour basculer d'une intrusion à la prise de contrôle d'un réseau : c'est le genre de délai qui rend obsolète une détection pensée pour des attaques manuelles, étalées sur des jours.</p>\n<p>Deux briques se combinent ici : un outil qui automatise l'attaque, et des modèles accessibles sur lesquels le brancher. La mention de DeepSeek indique sur quoi ARTEX tourne le plus souvent, pas nécessairement d'où viennent les attaquants. La dépêche ne précise ni les cibles, ni le nombre d'incidents recensés.</p>\n<h2 id=\"token-fraud-le-gratuit-a-un-cout\">Token fraud : le gratuit a un coût</h2>\n<p>Claire Vo dirige ChatPRD, une plateforme IA qui aide les chefs de produit à passer d'une idée à une spec. Sur YouTube, elle documente l'afflux de « token fraud » : des groupes abusent de l'essai gratuit, parfois simplement pour de l'IA gratuite, souvent pour revendre des tokens ou faire tourner des activités commerciales sur son agent. Un studio de cartes Roblox et Fortnite enchaîne ainsi essais gratuits et codes promo.</p>\n<p>Le schéma n'a rien de spectaculaire : pas d'effraction, pas de vulnérabilité exotique. Juste une incitation mal calibrée — l'essai gratuit — exploitée à l'échelle industrielle, et un service qui absorbe la facture pendant que d'autres en tirent un revenu.</p>\n<p>Pour un éditeur d'agents, la question n'est donc pas seulement technique. Elle est économique : quel volume d'usage peut-on offrir sans sponsoriser, sans le savoir, l'activité de quelqu'un d'autre ?</p>\n<h2 id=\"des-agents-qui-s-installent-dans-le-mac-\">Des agents qui s'installent : dans le Mac et dans les SMS</h2>\n<p>Selon TechCrunch, Apple travaillerait sur son propre agent IA, capable de faire tourner et de piloter un Mac. Le constructeur développerait des agents destinés à concurrencer Meta Muse, Instinct, Claude et OpenAI Dots. L'information compte moins pour le produit que pour le positionnement : elle place Apple dans la course aux agents, face aux grands laboratoires américains.</p>\n<p>Le même TechCrunch a compilé une liste des agents IA les plus notables qui peuvent vivre dans tes messages texte. Le panorama va des assistants généralistes à des agents conçus pour la famille, le voyage ou le travail. Le SMS redevient un point d'entrée parmi d'autres.</p>\n<p>Les deux mouvements pointent dans la même direction : l'agent sort de la fenêtre de chat. Il pilote une machine, s'installe dans un fil de conversation, hérite d'un contexte. Et avec l'accès vient la surface d'attaque.</p>\n<h2 id=\"la-knowledge-factory-l-agent-qui-signale\">La knowledge factory : l'agent qui signale ses trous</h2>\n<p>LangChain présente sa « knowledge factory », le dispositif qui maintient à jour les connaissances internes de ses agents. Le principe est simple à énoncer : les agents signalent eux-mêmes les informations qui leur manquent. Un agent curateur vient ensuite corriger ces lacunes en arrière-plan.</p>\n<p>C'est une réponse au problème le plus banal et le plus coûteux d'un déploiement en production — une base de connaissances qui se périme sans que personne ne s'en aperçoive. Ici, l'erreur remonte du terrain au lieu d'être attendue côté documentation.</p>\n<h2>Et maintenant ?</h2>\n<p>Mises bout à bout, ces dépêches dessinent un même déplacement : l'agent ne se contente plus de répondre, il agit. Il pilote un Mac, tient une conversation, prend un réseau en moins de trois heures, consomme des tokens qu'on peut revendre. Chaque capacité ajoutée ouvre une question concrète — qui a accès à quoi, qui paie l'usage, à quelle fraîcheur tourne la connaissance. Ce sont des questions d'ingénierie et de modèle économique bien avant d'être des questions de principe.</p>",
- "pivot": "b8bbbc3f9a58e7fe",
- "tags": [
-  "agents",
-  "sécurité",
-  "deepseek",
-  "business"
- ],
- "sources": [
-  {
-   "nom": "01net",
-   "url": "https://www.01net.com/actualites/cyberattaques-cours-monde-entier-fbi-alerte-vague-intrusions-menees-artex-redoutable-dopee-modeles-chinois.html"
+  "slug": "artex-token-fraud-agents-dans-les-sms-l-ia-passe-de-la-repon-b8bbbc",
+  "titre": "ARTEX, token fraud, agents dans les SMS : l'IA passe de la réponse à l'action",
+  "chapo": "Le FBI alerte sur l’usage malveillant d’ARTEX et décrit certaines intrusions très rapides. Les volets historiques sur les essais gratuits de ChatPRD, le projet d’agent Apple et les assistants par SMS restent distincts de cette alerte.",
+  "html": "<h2 id=\"artex-l-intrusion-en-moins-de-trois-heur\">ARTEX : certaines intrusions en moins de trois heures</h2>\n<p>Dans son alerte FLASH du 13 novembre 2026, le FBI décrit ARTEX comme une plateforme de test d’intrusion détournée pour automatiser plusieurs étapes de cyberattaques. L’agence indique que <strong>certaines intrusions</strong> sont passées du ciblage initial à un accès privilégié en moins de trois heures : ce n’est ni une durée garantie ni la mesure de toutes les attaques.</p>\n<p>Le document cite des campagnes contre des établissements financiers sud-coréens, avec des données personnelles concernant environ <strong>67 000 personnes</strong> exfiltrées, ainsi qu’une compromission liée à ConnectWise ayant entraîné des <strong>tentatives de connexion vers plus de 2 250 tenants</strong>. Ce dernier chiffre ne signifie pas que tous ces environnements ont été compromis. L’alerte détaille aussi des techniques d’accès initial : on ne peut donc pas affirmer que la source ne donne aucune cible, aucun volume ou aucun mode d’entrée.</p>\n<p>ARTEX se connecte à des modèles externes. Le FBI rapporte, en citant des analyses d’instances contrôlées par des attaquants, une prévalence des modèles chinois, notamment de la famille DeepSeek Flash. Cette observation ne permet pas de déduire à elle seule la nationalité de chaque attaquant. Les chiffres et constats restent attribués au FBI et aux recherches qu’il cite ; ils ne sont pas une mesure indépendante de ce média.</p>\n<h2 id=\"token-fraud-le-gratuit-a-un-cout\">Token fraud : le gratuit a un coût</h2>\n<p>Claire Vo dirige ChatPRD, une plateforme IA qui aide les chefs de produit à passer d'une idée à une spec. Sur YouTube, elle documente l'afflux de « token fraud » : des groupes abusent de l'essai gratuit, parfois simplement pour de l'IA gratuite, souvent pour revendre des tokens ou faire tourner des activités commerciales sur son agent. Un studio de cartes Roblox et Fortnite enchaîne ainsi essais gratuits et codes promo.</p>\n<p>Le schéma n'a rien de spectaculaire : pas d'effraction, pas de vulnérabilité exotique. Juste une incitation mal calibrée — l'essai gratuit — exploitée à l'échelle industrielle, et un service qui absorbe la facture pendant que d'autres en tirent un revenu.</p>\n<p>Pour un éditeur d'agents, la question n'est donc pas seulement technique. Elle est économique : quel volume d'usage peut-on offrir sans sponsoriser, sans le savoir, l'activité de quelqu'un d'autre ?</p>\n<h2 id=\"des-agents-qui-s-installent-dans-le-mac-\">Des agents qui s'installent : dans le Mac et dans les SMS</h2>\n<p>Selon TechCrunch, Apple travaillerait sur son propre agent IA, capable de faire tourner et de piloter un Mac. Le constructeur développerait des agents destinés à concurrencer Meta Muse, Instinct, Claude et OpenAI Dots. L'information compte moins pour le produit que pour le positionnement : elle place Apple dans la course aux agents, face aux grands laboratoires américains.</p>\n<p>Le même TechCrunch a compilé une liste des agents IA les plus notables qui peuvent vivre dans tes messages texte. Le panorama va des assistants généralistes à des agents conçus pour la famille, le voyage ou le travail. Le SMS redevient un point d'entrée parmi d'autres.</p>\n<p>Les deux mouvements pointent dans la même direction : l'agent sort de la fenêtre de chat. Il pilote une machine, s'installe dans un fil de conversation, hérite d'un contexte. Et avec l'accès vient la surface d'attaque.</p>\n<h2 id=\"la-knowledge-factory-l-agent-qui-signale\">La knowledge factory : l'agent qui signale ses trous</h2>\n<p>LangChain présente sa « knowledge factory », le dispositif qui maintient à jour les connaissances internes de ses agents. Le principe est simple à énoncer : les agents signalent eux-mêmes les informations qui leur manquent. Un agent curateur vient ensuite corriger ces lacunes en arrière-plan.</p>\n<p>C'est une réponse au problème le plus banal et le plus coûteux d'un déploiement en production — une base de connaissances qui se périme sans que personne ne s'en aperçoive. Ici, l'erreur remonte du terrain au lieu d'être attendue côté documentation.</p>\n<h2>Et maintenant ?</h2>\n<p>Ces sujets portent sur des agents qui agissent, sur les ressources qu’ils consomment et sur leurs accès. La rapidité de certaines intrusions décrites par le FBI n’établit pas à elle seule l’obsolescence de toutes les méthodes de détection. Les volets ChatPRD, Apple, SMS et LangChain sont conservés de la version historique, sans nouvelle validation dans ce contrôle ciblé.</p>",
+  "pivot": "b8bbbc3f9a58e7fe",
+  "tags": [
+    "agents",
+    "sécurité",
+    "deepseek",
+    "business"
+  ],
+  "sources": [
+    {
+      "nom": "01net",
+      "url": "https://www.01net.com/actualites/cyberattaques-cours-monde-entier-fbi-alerte-vague-intrusions-menees-artex-redoutable-dopee-modeles-chinois.html"
+    },
+    {
+      "nom": "TechCrunch IA",
+      "url": "https://techcrunch.com/2026/11/19/apple-may-be-developing-its-own-ai-agent-that-runs-your-mac/"
+    },
+    {
+      "nom": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Nov/20/token-fraud-is-here-and-its-bad/"
+    },
+    {
+      "nom": "TechCrunch IA",
+      "url": "https://techcrunch.com/2026/11/21/all-the-ai-agents-that-can-live-in-your-text-messages/"
+    },
+    {
+      "nom": "LangChain (blog officiel)",
+      "url": "https://www.langchain.com/blog/knowledge-factory"
+    },
+    {
+      "nom": "FBI — FLASH du 13 novembre 2026",
+      "url": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    }
+  ],
+  "date": "2026-11-21T18:50:11+00:00",
+  "gen": {
+    "modele": "deepseek-flash",
+    "entree": 1418,
+    "sortie": 2973
   },
-  {
-   "nom": "TechCrunch IA",
-   "url": "https://techcrunch.com/2026/11/19/apple-may-be-developing-its-own-ai-agent-that-runs-your-mac/"
-  },
-  {
-   "nom": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Nov/20/token-fraud-is-here-and-its-bad/"
-  },
-  {
-   "nom": "TechCrunch IA",
-   "url": "https://techcrunch.com/2026/11/21/all-the-ai-agents-that-can-live-in-your-text-messages/"
-  },
-  {
-   "nom": "LangChain (blog officiel)",
-   "url": "https://www.langchain.com/blog/knowledge-factory"
+  "correction": {
+    "date_controle": "2026-12-06T08:48:37.793897+00:00",
+    "note": "Correction documentaire ciblée : portée du délai inférieur à trois heures, victimes et volumes effectivement cités par le FBI. La généralisation sur l’obsolescence de la détection est retirée. Les volets ChatPRD, Apple, SMS et LangChain ne sont pas requalifiés ici.",
+    "preparation": "Réécriture ciblée préparée par IA",
+    "original_sha256": "08bdb5603211aca632ea401f919e4e8840c1193816ae58ee6e1387f3e86f363a"
   }
- ],
- "date": "2026-11-21T18:50:11+00:00",
- "gen": {
-  "modele": "deepseek-flash",
-  "entree": 1418,
-  "sortie": 2973
- }
 }

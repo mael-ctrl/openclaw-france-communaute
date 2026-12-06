@@ -1,5 +1,13 @@
 # 🗺️ Roadmap — La Communauté 🦀 (média + monétisation)
 
+## Chantier site du 6 décembre — corrections ciblées ARTEX / ChatGPT
+
+**Une intégration, six articles existants : priorité n° 1 du relais du 6.** Correction de la portée de l'alerte ARTEX et attribution du ratio de recherche ChatGPT à OpenAI, notes visibles et limites conservées. Revue IA indépendante, puis retrait de trois résidus dans deux textes. **Deux additions historiques exclues, DeepSeek inchangé** : correction ciblée d'une page existante ≠ réadmission d'un article ni validation intégrale de ses autres sujets. Aucun ancien patch Gemini/Riemann/Proton, moteur de note ou candidat Docker/P9 réintégré.
+
+**564 tests Python réussis**, rouge/vert ; deux builds isolés : **5 931 fichiers identiques**, **828 sources préservées**, 614 articles. **144 359 références scannées, zéro erreur** ; douze parcours sans JS avec vraies couvertures, notes et ancres à 390/1280 px. Six anciens corps publics exacts aux JSON, deux sources primaires reconsultées. [Dossier, preuves et limites](corrections-editoriales-2026-12-06.md). **Après push refusé pour avance cloud : rebase ciblé sur `adcd463`, 564 tests rejoués, deux builds de 5 945 fichiers identiques / 829 sources préservées / 615 articles ; les six HTML et couvertures restent identiques.** **Au commit : intégration testée, publication/cloud/HTTPS restant à constater.** Pull partagé refusé, conflits préservés ; pull réussi seulement dans le worktree sur `79f75fa`. Une copie de recette, aucune purge des anciens lots ; P9 et les réadmissions restent distincts.
+
+---
+
 ## État courant — 5 décembre 2026, revue de 21 h CET
 
 **Cette synthèse prévaut sur les états intermédiaires conservés ci-dessous.** Fenêtre commits/créations GitHub **[04/12 23:00, 05/12 20:02:04] UTC**, pas journée complète ; sondes HTTPS du soir conservées avec leur heure UTC. Pull partagé `--ff-only` refusé **128** : six conflits et journal indexé sur `71d6f76`, préservés. Pull réussi seulement dans le worktree documentaire sparse sur **`7b57c32`** ; ni réparation ni reprise du rebase d’exploitation.

@@ -1,5 +1,129 @@
 [
  {
+  "id": "3ab41b75592ca9ea",
+  "slug": "llama-cpp-b13034-correctif-msvc-et-binaires-pour-toutes-les-plateforme-3ab41b",
+  "titre": "llama.cpp b13034 : correctif MSVC et binaires pour toutes les plateformes",
+  "resume": "La révision b13034 de llama.cpp corrige un build MSVC sur test-mtmd-model (PR #33811) et publie une matrice de binaires très large : macOS et iOS (Apple Silicon arm64, Intel x64, XCFramework), Linux (x64 et arm64 CPU, s390x, Vulkan, CUDA 12.8 et 13.5, ROCm 10.0, OpenVINO, SYCL FP32/FP16), Android et Windows, avec un volet Snapdragon couvrant CPU, GPU Adreno et NPU Hexagon. Le build macOS arm64 avec KleidiAI est désactivé. Pour les développeurs, ces artefacts conditionnent l'accès au moteur d'inférence sur GPU et accélérateurs variés.",
+  "tags": [
+   "open-source",
+   "dev",
+   "matériel"
+  ],
+  "importance": 2,
+  "source": "llama.cpp (releases, préversions incluses)",
+  "lien_source": "https://github.com/ggml-org/llama.cpp/releases/tag/b13034",
+  "date_source": "2026-12-06T19:16:19+00:00",
+  "date_redac": "2026-12-06T19:59:03+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 892,
+   "sortie": 721
+  }
+ },
+ {
+  "id": "ee57d8561179912f",
+  "slug": "apple-envisagerait-un-app-store-dedie-aux-agents-ia-ee57d8",
+  "titre": "Apple envisagerait un App Store dédié aux agents IA",
+  "resume": "Apple travaille à transformer Siri en un chatbot IA pleinement agentique et à l'intégrer à des services tiers. Des rumeurs évoquaient une section dédiée à ces extensions dans l'App Store. Selon Bloomberg et Mark Gurman, la firme pourrait aller plus loin. L'enjeu : garder la main sur la façon dont les agents se greffent aux services de l'iPhone.",
+  "tags": [
+   "agents",
+   "business"
+  ],
+  "importance": 3,
+  "source": "The Verge IA",
+  "lien_source": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+  "date_source": "2026-12-06T19:11:59+00:00",
+  "date_redac": "2026-12-06T19:59:07+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 652,
+   "sortie": 837
+  }
+ },
+ {
+  "id": "58ae3e3d731a1005",
+  "slug": "llama-cpp-le-backend-cuda-gere-enfin-les-slots-ignores-id-1-58ae3e",
+  "titre": "llama.cpp : le backend CUDA gère enfin les slots ignorés (id -1)",
+  "resume": "La build b13033 de llama.cpp aligne le backend CUDA : un slot d'id -1 est désormais ignoré dans MUL_MAT_ID (ligne nulle) et ADD_ID (copie de src0). CUDA ne le faisait pas, d'où l'exclusion de ces cas dans test-backend-ops ; tous les chemins le font et l'exclusion est levée. Le patch plafonne aussi les blocs de mise à zéro à un par SM et ajoute un test à 600 tokens.",
+  "tags": [
+   "dev",
+   "open-source",
+   "matériel"
+  ],
+  "importance": 2,
+  "source": "llama.cpp (releases, préversions incluses)",
+  "lien_source": "https://github.com/ggml-org/llama.cpp/releases/tag/b13033",
+  "date_source": "2026-12-06T18:56:22+00:00",
+  "date_redac": "2026-12-06T19:59:11+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 830,
+   "sortie": 1025
+  }
+ },
+ {
+  "id": "6a952cf5b78be2da",
+  "slug": "codex-publie-la-preversion-0-176-0-alpha-26-6a952c",
+  "titre": "Codex publie la préversion 0.176.0-alpha.26",
+  "resume": "Le dépôt openai/codex publie la préversion 0.176.0-alpha.26, taguée rust-v0.176.0-alpha.26 sur GitHub, datée du 6 décembre 2026. Il s'agit d'une version alpha du projet. L'extrait disponible ne précise pas les changements apportés : la numérotation renvoie surtout au rythme des sorties du dépôt, pas à une annonce produit.",
+  "tags": [
+   "openai",
+   "dev",
+   "agents"
+  ],
+  "importance": 1,
+  "source": "Codex (releases, préversions incluses)",
+  "lien_source": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.26",
+  "date_source": "2026-12-06T18:35:08+00:00",
+  "date_redac": "2026-12-06T19:59:16+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 602,
+   "sortie": 874
+  }
+ },
+ {
+  "id": "c018aee8bd32bc7b",
+  "slug": "llama-cpp-le-backend-hip-bascule-warp-prefix-inclusive-sum-sur-dpp-c018ae",
+  "titre": "llama.cpp : le backend HIP bascule warp_prefix_inclusive_sum sur DPP",
+  "resume": "La build b13035 de llama.cpp modifie le backend HIP de ggml-cuda : warp_prefix_inclusive_sum passe par une implémentation DPP, et l'encodage de la permutation identité DPP est corrigé. Le commit ajoute aussi une assertion sur la largeur du prefix sum de warp. Travail coécrit par uvos, avec l'assistance de ChatGPT.",
+  "tags": [
+   "open-source",
+   "dev",
+   "matériel"
+  ],
+  "importance": 2,
+  "source": "llama.cpp (releases, préversions incluses)",
+  "lien_source": "https://github.com/ggml-org/llama.cpp/releases/tag/b13035",
+  "date_source": "2026-12-06T17:30:23+00:00",
+  "date_redac": "2026-12-06T19:59:19+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 730,
+   "sortie": 425
+  }
+ },
+ {
+  "id": "ecc496a6f7d3781c",
+  "slug": "le-patron-de-pangram-son-detecteur-de-textes-ia-n-est-pas-infaillible-ecc496",
+  "titre": "Le patron de Pangram : son détecteur de textes IA n'est pas infaillible",
+  "resume": "Max Spero, PDG de la startup Pangram, juge qu'il ne faut pas prétendre que son détecteur de textes générés par IA est « infaillible ». Traiter l'outil comme tel serait une erreur, selon lui. La mise en garde vient donc du dirigeant de l'entreprise elle-même.",
+  "tags": [
+   "société",
+   "recherche"
+  ],
+  "importance": 2,
+  "source": "TechCrunch IA",
+  "lien_source": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+  "date_source": "2026-12-06T16:32:36+00:00",
+  "date_redac": "2026-12-06T19:59:23+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 636,
+   "sortie": 821
+  }
+ },
+ {
   "id": "fefa1c758a8bfda7",
   "slug": "llama-cpp-quantifications-mixtes-dans-le-mul-mat-nx-fusionne-du-backen-fefa1c",
   "titre": "llama.cpp : quantifications mixtes dans le MUL_MAT_NX fusionné du backend Hexagon",

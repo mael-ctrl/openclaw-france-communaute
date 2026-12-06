@@ -1,5 +1,9 @@
 # Podcast : rendre les audios existants découvrables et abonnables
 
+## Édition du 6 décembre — audio et recette terminés
+
+Quatre sujets (entreprises IA, mélange d'experts, Metal et Hexagon), **130,560 secondes**, Denise `+8%` ; **573 tests locaux réussis**, build réel, **39 GUID uniques**. Script et sources conservés ; 37 anciens épisodes intacts. Publication cloud/HTTPS distincte de la réussite locale, à contrôler après push. Clone partagé toujours en conflit, contourné sans réparation ; capacité disque basse. [Sources, recette et relais exploitation](podcast-2026-12-06.md).
+
 ## Édition du 3 décembre — recette terminée le 4
 
 Quatre sujets (mesure des IA, Pillsbury, climat et Codex alpha), **136,128 secondes**, Denise `+8%` ; **538 tests locaux réussis**, puis 20 contrats ciblés après rebase et nouveau build, **36 GUID uniques**. Script et sources relus, 34 anciens épisodes conservés. Commit **`6f8b290` poussé, sept fichiers distants exacts**. Run `47293949568` encore en attente le 4 à 08:06 UTC, MP3 absent et page/RSS sans l'épisode : **publication non confirmée**. Clone partagé toujours en conflit, contourné sans réparation. [Sources, recette et relais exploitation](podcast-2026-12-03.md).

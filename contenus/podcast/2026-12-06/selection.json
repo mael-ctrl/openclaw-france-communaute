@@ -1,0 +1,175 @@
+{
+  "sha": "3495629c596a1a4b10c43623f42fa84f8cf7a57d",
+  "observed_at": "2026-12-06T17:31:13.395674+00:00",
+  "breves": [
+    {
+      "id": "c847424f7f6cf0e3",
+      "slug": "insta360-luna-pro-ecran-detachable-et-duel-avec-la-dji-osmo-pocket-4-c84742",
+      "titre": "Insta360 Luna Pro : écran détachable et duel avec la DJI Osmo Pocket 4",
+      "resume": "Insta360 décline sa formule Luna avec la Luna Pro, un modèle à objectif unique qui vient concurrencer la DJI Osmo Pocket 4. La marque avait déjà frappé avec la Luna Ultra, à double capteur et écran détachable. La Luna Pro garde l'écran détachable et se place, selon le test de Frandroid, au coude-à-coude avec la Pocket 4.",
+      "tags": [
+        "matériel",
+        "business"
+      ],
+      "importance": 2,
+      "source": "Frandroid",
+      "lien_source": "https://www.frandroid.com/marques/insta360/3352727_jai-teste-linsta360-luna-pro-au-coude-a-coude-avec-la-pocket-4-lecran-detachable-en-plus",
+      "date_source": "2026-12-06T13:00:00+00:00",
+      "date_redac": "2026-12-06T15:19:21+00:00",
+      "gen": {
+        "modele": "deepseek-flash",
+        "entree": 708,
+        "sortie": 738
+      }
+    },
+    {
+      "id": "d7a079c4b86a683b",
+      "slug": "mixture-of-experts-l-architecture-qui-fait-grossir-les-ia-sans-explose-d7a079",
+      "titre": "Mixture of experts : l'architecture qui fait grossir les IA sans exploser les coûts",
+      "resume": "La plupart des grands modèles d'IA à poids ouverts s'appuient aujourd'hui sur une architecture dite « mixture of experts », de Mistral à DeepSeek en passant par OpenAI. Le principe : faire grossir un modèle sans que son coût de calcul augmente dans les mêmes proportions. Un levier central, alors que la taille des modèles pèse directement sur les factures de calcul.",
+      "tags": [
+        "mistral",
+        "deepseek",
+        "openai",
+        "recherche"
+      ],
+      "importance": 3,
+      "source": "Numerama",
+      "lien_source": "https://www.numerama.com/tech/2392041-elle-fait-tourner-des-ia-geantes-sans-faire-exploser-la-facture-cest-quoi-une-mixture-of-experts.html",
+      "date_source": "2026-12-06T13:01:00+00:00",
+      "date_redac": "2026-12-06T15:19:17+00:00",
+      "gen": {
+        "modele": "deepseek-flash",
+        "entree": 678,
+        "sortie": 420
+      }
+    },
+    {
+      "id": "f85f6a74b3988524",
+      "slug": "llama-cpp-b13028-correctif-metal-pour-le-buffer-kv-quantifie-f85f6a",
+      "titre": "llama.cpp b13028 : correctif Metal pour le buffer KV quantifié",
+      "resume": "La version b13028 de llama.cpp corrige, dans le backend Metal, le dimensionnement du buffer supplémentaire alloué aux kv_rows de Flash Attention lorsque le cache KV est quantifié. Le correctif concerne macOS et iOS. La publication s'accompagne des builds habituels : macOS Apple Silicon, Linux (CPU, Vulkan, CUDA 12 et 13, ROCm, OpenVINO, SYCL), Android et Windows.",
+      "tags": [
+        "open-source",
+        "dev",
+        "matériel"
+      ],
+      "importance": 2,
+      "source": "llama.cpp (releases, préversions incluses)",
+      "lien_source": "https://github.com/ggml-org/llama.cpp/releases/tag/b13028",
+      "date_source": "2026-12-06T13:16:41+00:00",
+      "date_redac": "2026-12-06T15:19:15+00:00",
+      "gen": {
+        "modele": "deepseek-flash",
+        "entree": 886,
+        "sortie": 492
+      }
+    },
+    {
+      "id": "8b61e99a817c04c0",
+      "slug": "llama-cpp-b13029-bda-desactive-pour-moltenvk-sur-le-backend-vulkan-8b61e9",
+      "titre": "llama.cpp b13029 : BDA désactivé pour MoltenVK sur le backend Vulkan",
+      "resume": "Le build b13029 de llama.cpp modifie le backend Vulkan : BDA est désactivé pour MoltenVK. La correction touche ggml-vulkan.cpp et est coécrite par Ruben Ortlam. La publication liste aussi les compilations habituelles, de macOS Apple Silicon et Intel à iOS, Linux x64 et arm64 (CPU, Vulkan, CUDA 12 et 13, ROCm 10.0, OpenVINO, SYCL), s390x, Snapdragon (CPU, Adreno, Hexagon) et Android.",
+      "tags": [
+        "open-source",
+        "dev",
+        "matériel"
+      ],
+      "importance": 2,
+      "source": "llama.cpp (releases, préversions incluses)",
+      "lien_source": "https://github.com/ggml-org/llama.cpp/releases/tag/b13029",
+      "date_source": "2026-12-06T13:37:43+00:00",
+      "date_redac": "2026-12-06T15:19:12+00:00",
+      "gen": {
+        "modele": "deepseek-flash",
+        "entree": 899,
+        "sortie": 1094
+      }
+    },
+    {
+      "id": "9ba0f46421fb3ee3",
+      "slug": "llama-cpp-ajoute-le-support-natif-f8-e4m3-sur-metal-avec-de-gros-gains-9ba0f4",
+      "titre": "llama.cpp ajoute le support natif F8_E4M3 sur Metal, avec de gros gains",
+      "resume": "La préversion b13030 de llama.cpp intègre la déquantification et les kernels F8_E4M3 dans le backend Metal, pour MUL_MAT, MUL_MAT_ID, GET_ROWS, CPY, ADD et FLASH_ATTN_EXT. Conséquence directe : le modèle Qwen3.8-27B-NVFP4 tourne entièrement sur Metal, avec des découpes de graphe qui passent de 290 à 2. Le traitement du prompt bondit de 4,5 à environ 340 t/s et la génération d'environ 3 à 25 t/s. Les suites de tests du backend valident l'ensemble des opérations concernées.",
+      "tags": [
+        "dev",
+        "open-source",
+        "matériel"
+      ],
+      "importance": 3,
+      "source": "llama.cpp (releases, préversions incluses)",
+      "lien_source": "https://github.com/ggml-org/llama.cpp/releases/tag/b13030",
+      "date_source": "2026-12-06T13:56:17+00:00",
+      "date_redac": "2026-12-06T15:19:06+00:00",
+      "gen": {
+        "modele": "deepseek-flash",
+        "entree": 909,
+        "sortie": 505
+      }
+    },
+    {
+      "id": "fefa1c758a8bfda7",
+      "slug": "llama-cpp-quantifications-mixtes-dans-le-mul-mat-nx-fusionne-du-backen-fefa1c",
+      "titre": "llama.cpp : quantifications mixtes dans le MUL_MAT_NX fusionné du backend Hexagon",
+      "resume": "La version b13032 de llama.cpp apporte une nouveauté côté backend Hexagon : la prise en charge des types de quantification mixtes dans l'opération MUL_MAT_NX fusionnée. Cette multiplication matricielle peut donc combiner plusieurs formats de quantification au sein d'un même calcul. Le changement est référencé sous la pull request #33861 dans le dépôt ggml-org/llama.cpp.",
+      "tags": [
+        "open-source",
+        "dev",
+        "matériel"
+      ],
+      "importance": 2,
+      "source": "llama.cpp (releases, préversions incluses)",
+      "lien_source": "https://github.com/ggml-org/llama.cpp/releases/tag/b13032",
+      "date_source": "2026-12-06T14:53:35+00:00",
+      "date_redac": "2026-12-06T15:19:04+00:00",
+      "gen": {
+        "modele": "deepseek-flash",
+        "entree": 602,
+        "sortie": 555
+      }
+    },
+    {
+      "id": "a2be1641fa1a63f5",
+      "slug": "codex-la-preversion-0-176-0-alpha-25-publiee-sur-github-a2be16",
+      "titre": "Codex : la préversion 0.176.0-alpha.25 publiée sur GitHub",
+      "resume": "OpenAI met en ligne la préversion 0.176.0-alpha.25 de Codex sur son dépôt GitHub, datée du 6 décembre 2026. La note de version tient en une ligne : seul le numéro de release est indiqué, sans aucun détail sur le contenu ni sur les changements apportés. La publication est identifiée par le tag rust-v0.176.0-alpha.25, dans la série des versions alpha de l'outil.",
+      "tags": [
+        "openai",
+        "dev",
+        "agents"
+      ],
+      "importance": 1,
+      "source": "Codex (releases, préversions incluses)",
+      "lien_source": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.25",
+      "date_source": "2026-12-06T07:37:08+00:00",
+      "date_redac": "2026-12-06T09:25:47+00:00",
+      "gen": {
+        "modele": "deepseek-flash",
+        "entree": 602,
+        "sortie": 660
+      }
+    },
+    {
+      "id": "1dacc3ca6c5fbf48",
+      "slug": "claude-gpt-et-gemini-15-000-dollars-77-heures-zero-benefice-1dacc3",
+      "titre": "Claude, GPT et Gemini : 15 000 dollars, 77 heures, zéro bénéfice",
+      "resume": "Andon Labs a confié 15 000 dollars bien réels à trois des meilleurs modèles du moment — Claude, GPT et Gemini — avec une seule mission : monter des entreprises rentables en 77 heures. À l'arrivée, aucune des quinze sociétés créées n'a dégagé le moindre centime de bénéfice. Et c'est le modèle le plus passif qui remporte la mise. Un test concret de ce que les agents savent réellement produire en économie réelle.",
+      "tags": [
+        "claude",
+        "gemini",
+        "agents",
+        "business"
+      ],
+      "importance": 3,
+      "source": "Frandroid",
+      "lien_source": "https://www.frandroid.com/culture-tech/intelligence-artificielle/3354559_claude-gpt-et-gemini-avaient-15-000-dollars-et-77-heures-pour-devenir-millionnaires",
+      "date_source": "2026-12-06T08:20:38+00:00",
+      "date_redac": "2026-12-06T09:25:43+00:00",
+      "gen": {
+        "modele": "deepseek-flash",
+        "entree": 702,
+        "sortie": 600
+      }
+    }
+  ]
+}

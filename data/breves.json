@@ -1,5 +1,130 @@
 [
  {
+  "id": "4ac3a04f4a3fb27f",
+  "slug": "openai-codex-publie-la-preversion-rust-v0-176-0-alpha-23-4ac3a0",
+  "titre": "OpenAI Codex publie la préversion rust v0.176.0-alpha.23",
+  "resume": "Le dépôt GitHub d'OpenAI Codex met en ligne la préversion rust-v0.176.0-alpha.23. La publication porte le numéro 0.176.0-alpha.23 et reste dans le canal alpha du projet, donc en amont d'une version stable. L'extrait associé se limite à ce numéro de version, sans note de changement détaillée.",
+  "tags": [
+   "openai",
+   "dev",
+   "agents"
+  ],
+  "importance": 1,
+  "source": "Codex (releases, préversions incluses)",
+  "lien_source": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.23",
+  "date_source": "2026-12-06T01:28:32+00:00",
+  "date_redac": "2026-12-06T01:42:09+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 603,
+   "sortie": 664
+  }
+ },
+ {
+  "id": "013d64b36f8e795e",
+  "slug": "gemini-cli-une-nightly-v0-73-0-publiee-le-6-decembre-013d64",
+  "titre": "Gemini CLI : une nightly v0.73.0 publiée le 6 décembre",
+  "resume": "Google a mis en ligne une nouvelle préversion de Gemini CLI, l'outil en ligne de commande associé à Gemini : la v0.73.0-nightly.20261206.g8ba1fdb29, publiée le 6 décembre 2026 à 01:17 UTC. La note de version se limite à un renvoi vers le changelog complet, qui compare cette nightly à celle de la veille, la v0.73.0-nightly.20261205.g8ba1fdb29.",
+  "tags": [
+   "gemini",
+   "dev",
+   "open-source"
+  ],
+  "importance": 1,
+  "source": "Gemini CLI (releases, préversions incluses)",
+  "lien_source": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261206.g8ba1fdb29",
+  "date_source": "2026-12-06T01:17:42+00:00",
+  "date_redac": "2026-12-06T01:42:12+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 659,
+   "sortie": 665
+  }
+ },
+ {
+  "id": "c9d4f3d585244366",
+  "slug": "codex-publie-la-preversion-0-176-0-alpha-22-c9d4f3",
+  "titre": "Codex publie la préversion 0.176.0-alpha.22",
+  "resume": "OpenAI met en ligne une nouvelle préversion de Codex, numérotée 0.176.0-alpha.22, sur le dépôt GitHub du projet. Le tag publié, rust-v0.176.0-alpha.22, correspond à une alpha : elle précède donc la version stable et s'adresse aux utilisateurs qui suivent les builds intermédiaires. L'extrait de la release ne détaille aucun changement.",
+  "tags": [
+   "openai",
+   "dev"
+  ],
+  "importance": 1,
+  "source": "Codex (releases, préversions incluses)",
+  "lien_source": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.22",
+  "date_source": "2026-12-06T01:02:37+00:00",
+  "date_redac": "2026-12-06T01:42:16+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 602,
+   "sortie": 584
+  }
+ },
+ {
+  "id": "4f1aa084b7ff4f43",
+  "slug": "langflow-met-en-ligne-la-preversion-nightly-v1-14-0-dev49-4f1aa0",
+  "titre": "Langflow met en ligne la préversion nightly v1.14.0.dev49",
+  "resume": "Langflow a publié la version v1.14.0.dev49, une préversion de développement diffusée sous l'étiquette nightly. Le suffixe « dev » et le canal « nightly » signalent une construction automatique intermédiaire, pas une release stable du projet. Elle s'adresse donc en priorité à ceux qui suivent ou testent les changements en cours du projet.",
+  "tags": [
+   "open-source",
+   "dev"
+  ],
+  "importance": 1,
+  "source": "Langflow (releases, préversions incluses)",
+  "lien_source": "https://github.com/langflow-ai/langflow/releases/tag/v1.14.0.dev49",
+  "date_source": "2026-12-06T00:26:23+00:00",
+  "date_redac": "2026-12-06T01:42:19+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 600,
+   "sortie": 529
+  }
+ },
+ {
+  "id": "7fe635bc9e5ae707",
+  "slug": "openclaw-2026-10-35-correctifs-de-securite-pour-la-branche-extended-st-7fe635",
+  "titre": "OpenClaw 2026.10.35 : correctifs de sécurité pour la branche extended-stable",
+  "resume": "OpenClaw publie la version 2026.10.35, un correctif de sa branche extended-stable, l'équivalent maison du LTS. Cette mouture reprend le OpenClaw de fin octobre 2026 et y ajoute des mises à jour de sécurité critiques, des correctifs de fiabilité et de performance, ainsi que le support de nouveaux modèles. Le patch met à jour le Gateway et les plugins npm officiels depuis la 2026.10.34, images Docker du Gateway incluses, mais sans version native. Côté correctifs : Doctor ne redémarre plus le Gateway en pleine mise à jour, et les Gateway sains passent la vérification après un changement de protocole ou via Tailscale Serve ou Funnel.",
+  "tags": [
+   "openclaw",
+   "sécurité",
+   "open-source",
+   "dev"
+  ],
+  "importance": 2,
+  "source": "OpenClaw (releases)",
+  "lien_source": "https://github.com/openclaw/openclaw/releases/tag/v2026.10.35",
+  "date_source": "2026-12-06T00:11:19+00:00",
+  "date_redac": "2026-12-06T01:42:21+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 794,
+   "sortie": 475
+  }
+ },
+ {
+  "id": "99553678b431dd00",
+  "slug": "datasette-agent-un-assistant-ia-pour-explorer-les-donnees-sqlite-995536",
+  "titre": "Datasette Agent, un assistant IA pour explorer les données SQLite",
+  "resume": "Simon Willison présente Datasette Agent, un assistant IA pour analyser et explorer les données d'une base SQLite. La démo, publiée pour le jour 4 du calendrier de l'avent Datasette, montre son intégration à Datasette Charts : l'agent peut annoter un graphique pour expliquer une rupture dans les données. Une instance de prévisualisation est ouverte sur agent.datasette.io, avec connexion GitHub pour limiter les abus.",
+  "tags": [
+   "agents",
+   "dev",
+   "open-source"
+  ],
+  "importance": 2,
+  "source": "Simon Willison",
+  "lien_source": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+  "date_source": "2026-12-05T23:57:34+00:00",
+  "date_redac": "2026-12-06T01:42:24+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 763,
+   "sortie": 706
+  }
+ },
+ {
   "id": "9f99e04ea194cc43",
   "slug": "llama-cpp-b13016-un-correctif-de-build-pour-x86-sans-avx-9f99e0",
   "titre": "llama.cpp b13016 : un correctif de build pour x86 sans AVX",

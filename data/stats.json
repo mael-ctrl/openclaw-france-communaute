@@ -1,14 +1,14 @@
 {
- "runs": 554,
- "items_collectes": 6151,
- "breves_publiees": 2266,
- "articles_publies": 430,
- "tokens_entree": 2295682,
- "tokens_sortie": 3114753,
+ "runs": 555,
+ "items_collectes": 6177,
+ "breves_publiees": 2272,
+ "articles_publies": 431,
+ "tokens_entree": 2301211,
+ "tokens_sortie": 3122164,
  "premier_run": "2026-09-29T21:22:15+00:00",
- "dernier_run": "2026-12-05T16:24:54+00:00",
+ "dernier_run": "2026-12-06T01:42:42+00:00",
  "solde": {
-  "total": "78.60",
+  "total": "78.54",
   "devise": "USD",
   "disponible": true
  },
@@ -35,12 +35,8 @@
   }
  ],
  "solde_initial": "91.66",
- "depense_usd": 13.06,
+ "depense_usd": 13.12,
  "historique_solde": [
-  [
-   "2026-10-03T07:23:32+00:00",
-   "88.48"
-  ],
   [
    "2026-10-03T07:38:20+00:00",
    "88.43"
@@ -2036,13 +2032,17 @@
   [
    "2026-12-05T16:24:10+00:00",
    "78.60"
+  ],
+  [
+   "2026-12-06T01:42:06+00:00",
+   "78.54"
   ]
  ],
  "mode_budget": "normal",
- "depense_mois_usd": 0.76,
+ "depense_mois_usd": 0.82,
  "archive_tentatives": {
-  "jour": "2026-12-05",
+  "jour": "2026-12-06",
   "n": 1
  },
- "derniere_archive": "2026-12-05"
+ "derniere_archive": "2026-12-06"
 }

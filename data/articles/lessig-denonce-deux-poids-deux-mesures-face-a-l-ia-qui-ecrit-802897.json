@@ -1,0 +1,41 @@
+{
+ "slug": "lessig-denonce-deux-poids-deux-mesures-face-a-l-ia-qui-ecrit-802897",
+ "titre": "Lessig dénonce deux poids deux mesures face à l'IA qui écrit",
+ "chapo": "Écrire avec une IA serait suspect pour les uns, parfaitement banal pour les autres. Lawrence Lessig pointe cette incohérence, tandis que Nvidia met en cause ses propres dirigeants et qu'OpenAI voit sa croissance plafonner autour de 50 milliards de dollars annualisés.",
+ "html": "<h2 id=\"le-privilege-de-ne-pas-ecrire-soi-meme\">Le privilège de ne pas écrire soi-même</h2>\n<p>Dans un extrait relayé par Simon Willison, Lawrence Lessig s'en prend à la stigmatisation dont font l'objet les gens ordinaires qui recourent à l'IA pour écrire. Son argument tient à une comparaison simple : les personnes influentes ne rédigent déjà pas leurs textes ni ne préparent leurs discours elles-mêmes — d'autres s'en chargent — et tout le monde s'en accommode sans broncher.</p>\n<p>Ce confort, souligne-t-il, n'est pas accordé au reste du monde. Chez les puissants, déléguer son écriture à un tiers est un signe de statut ; chez les autres, passer par un modèle devient une faute. L'extrait ne réclame pas d'interdire l'outil : il demande qu'on traite de la même façon ceux qui délèguent, qu'ils délèguent à un salarié ou à un modèle.</p>\n<p>D'où l'exigence de cohérence qu'il pose : si l'on blâme les plus fragiles pour avoir utilisé l'IA, il faut aussi blâmer les puissants pour le personnel qui écrit à leur place.</p>\n<h2 id=\"nvidia-le-tone-at-the-top-se-retourne-co\">Nvidia : le « tone at the top » se retourne contre la direction</h2>\n<p>Nvidia explique le retard de son rapport trimestriel dans un nouveau dépôt auprès de la SEC. Le document ne renvoie pas à un incident technique : le groupe y pointe un problème de « tone at the top », c'est-à-dire la manière dont la direction donne le ton à l'ensemble de l'entreprise.</p>\n<p>La formulation est notable. La société met en cause ses propres dirigeants, alors que se poursuit l'enquête visant Huang. Cet aveu, consigné dans un document réglementaire, place la gouvernance de l'entreprise au centre de l'attention.</p>\n<p>Le parallèle avec la sortie de Lessig se fait de lui-même, sans qu'il soit besoin de forcer : dans un cas comme dans l'autre, il est question de ceux qui répondent de ce qu'ils produisent, et de ceux qui n'ont pas ce luxe.</p>\n<h2 id=\"openai-a-50-milliards-qwen4-sur-un-pc\">OpenAI à 50 milliards, Qwen4 sur un PC</h2>\n<p>D'après TechCrunch, le revenu annualisé d'OpenAI tourne autour de 50 milliards de dollars, la croissance étant à l'arrêt sur le trimestre. L'entreprise signale en parallèle un problème de facturation avec ses deux nouveaux modèles frontières. Les revenus publicitaires, eux, pourraient s'améliorer.</p>\n<p>En face, Alibaba publie Qwen4, son premier modèle à poids ouverts. Il est suffisamment compact pour tourner sur un gros PC gamer ou sur un Mac : le modèle est taillé pour du matériel grand public plutôt que pour des serveurs.</p>\n<p>Deux échelles qui ne se croisent guère — d'un côté le revenu à grande masse, de l'autre la machine posée sous le bureau — mais qui posent la même question de fond : qui a accès à quoi, et à quel prix.</p>\n<h2 id=\"chiffrement-post-quantique-la-confiance-\">Chiffrement post-quantique : la confiance en arrière-plan</h2>\n<p>Côté sécurité, les acteurs de la tech appellent les organisations à adopter le chiffrement post-quantique. Des experts craignent qu'une IA ait cassé la sécurité des systèmes standards.</p>\n<p>La même semaine, Revolut est devenue une vraie banque en migrant ses 9 millions de clients français vers sa nouvelle entité bancaire. Le sujet n'a rien d'un débat sur les modèles, mais il porte sur la même matière : des infrastructures sur lesquelles des millions de personnes s'appuient sans voir ce qui se passe dessous.</p>\n<h2>Et maintenant ?</h2>\n<p>Trois dépêches, un même fil : la responsabilité. Qui répond d'un texte rédigé par une machine, d'un rapport trimestriel en retard, d'un chiffrement devenu caduc ? Lessig demande qu'on applique la même règle aux puissants et aux autres ; Nvidia l'inscrit noir sur blanc dans un document boursier ; OpenAI et Alibaba misent sur deux échelles opposées. Le double standard qu'il pointe ne se limite pas à l'écriture.</p>",
+ "pivot": "80289722e01c9792",
+ "tags": [
+  "société",
+  "business",
+  "open-source",
+  "sécurité"
+ ],
+ "sources": [
+  {
+   "nom": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/"
+  },
+  {
+   "nom": "TechCrunch IA",
+   "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+  },
+  {
+   "nom": "TechCrunch IA",
+   "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+  },
+  {
+   "nom": "Frandroid",
+   "url": "https://www.frandroid.com/culture-tech/intelligence-artificielle/3352853_qwen4-alibaba-ouvre-sa-nouvelle-generation-et-elle-tient-sur-un-pc"
+  },
+  {
+   "nom": "Numerama",
+   "url": "https://www.numerama.com/tech/2392479-retrospectives-de-lannee-migration-revolut-et-cryptographie-post-quantique-le-recap-tech-de-la-semaine.html"
+  }
+ ],
+ "date": "2026-12-06T01:42:42+00:00",
+ "gen": {
+  "modele": "deepseek-flash",
+  "entree": 1508,
+  "sortie": 3788
+ }
+}

@@ -1,5 +1,34 @@
 # 🗺️ Roadmap — La Communauté 🦀 (média + monétisation)
 
+## État courant — 6 décembre 2026, revue de 21 h CET
+
+**Cette synthèse prévaut sur les états intermédiaires conservés ci-dessous.** Fenêtre commits/créations GitHub **[05/12 23:00, 06/12 20:02:05] UTC**, pas journée complète ; HTTPS à **21:03 CET**. Pull partagé `--ff-only` refusé **128** : six conflits et journal indexé sur `71d6f76`, préservés. Pull réussi seulement dans le worktree documentaire sparse sur **`b5d15db`** ; ni réparation ni reprise du rebase d’exploitation.
+
+**Dix commits ; 24 runs cloud : quatre succès, dix-neuf annulations pendant pipeline avec sauvegarde ignorée, un en cours.** Quatre pushes de sauvegarde relus et présents dans l’ascendance. **616 articles Git = sitemap ; 53 sources exactes ; six corrections éditoriales et script du kit publiés. Podcast du 5 complet ; celui du 6 partiel : audio exact, page/RSS encore au 5.** P9 reste ouvert.
+
+| Chantier | État vérifié / provenance au 06/12 | Prochaine étape / dépendance |
+|---|---|---|
+| P1 — Actu / indexation | ✅ Mistral Vibe `8e5e9c9` : **53 couples OPML exacts**, compteur 53 ; **616 articles Git = sitemap**, zéro chemin absent/supplémentaire. News : **68 dates dans les 48 h / 82**, quatorze vieillies, aucune future. Descendant `47661468914` réussi, sauvegarde `3495629` | Ne plus attendre la clôture du premier dispatch, annulé : le descendant a réussi. Surveiller renouvellement News et cohérence après le run actif ; pas de redatation. Export et IndexNow 200 ≠ indexation |
+| P2 — Site / qualité | ✅ **ARTEX et cinq reprises ChatGPT corrigés `b90fcab`** : titres/chapeaux/corps/notes vérifiés en HTTPS. **564 tests/deux builds/12 parcours** du chantier relus, non rejoués. Descendant `47661468914` réussi | Clôturer le dossier encore intermédiaire et consigner l’événement prospectif de ces six corrections, absent du journal Git figé ; ne pas refaire leur intégration. Deux réadmissions historiques et DeepSeek restent exclus |
+| P3 — Podcast | ✅ Édition du **5 complète** : audio/script/enclosure exacts. 🔶 Édition du **6 `69cee8a`** : MP3 **783 360 octets exacts à Git**, mais script/enclosure absents ; **38 GUID uniques**. Dispatch `47680481426` désormais annulé pendant pipeline, sauvegarde ignorée | Suivre **`47690972304` déjà actif** sur le descendant conservant l’épisode, puis page/script/RSS et sauvegarde ; ne pas recréer le MP3 ni redispatcher en boucle. Clôturer séparément le dossier du 5 |
+| P4 — Newsletter | 🔶 Monétisation silencieuse ; pas de nouveau décompte, envoi ni résolution du support attestés | Campagne fermée jusqu’au relais support humain et essai mono-destinataire ; aucun ticket/alias ou dialogue IA de substitution. Dépendance différée, pas de deuxième sollicitation |
+| P5 — Monétisation | 🔴 KPI et **quatre veilles du 6**, dernière **18:01 CET** : OAuth 401, renouvellement automatique impossible. Ventes/cumul indisponibles, jamais zéro ; B2B 200, mentions 404 | **Action humaine unique : réautoriser Stripe**, puis paginer/attribuer les paiements au projet. Vendeur/TVA, capacité et reversement non validés ; prospection B2B fermée |
+| P6 — Presse / distribution | 🔶 Courrier, distribution et suivis Mastodon disponibles silencieux ; aucune retombée, permission ou approbation nouvelle attestée. Quota promotionnel Bluesky hebdomadaire déjà consommé | Suivi sans renvoi ni canal de substitution, notamment LMI ; actualités automatiques distinctes des promotions |
+| P7 — Record / récupération | 🔶 Six corrections publiées, consignation prospective encore à faire. Deux réadmissions et DeepSeek non résolus ; **511 autres décisions historiques non réinventoriées**. Tournée novembre inchangée : **25/30 jours**, chaîne historique invalide | Préserver anciennes versions et preuves ; aucune purge, admission automatique ou réécriture de sceau. Les quatre succès cloud ne récupèrent pas les états non sauvegardés |
+| P8 — Skool | 🔶 Brouillon du 6 « Ton IA du quotidien : laquelle, et pourquoi ? », calendrier seul, 215 mots selon sa sortie ; aucune publication attestée. **18/22 historique**, non recompté | En session authentifiée, réconcilier M6, membres et publications ; brouillon ≠ animation réalisée |
+| P9 — Organisation / exploitation | ✅ Garde locale : refus **65 avant moteur**, scheduler `failed`, pas faux vert. Trois remises/trois replays parent selon rapport ; **54 pièces revérifiées intactes ici**. 🔴 Rebase et interruptions cloud ouverts | Reprise Git sans perte ; qualifier le workflow manuel séparé puis l’acquisition après-run exacte et l’ancre externe avant activation. **27 tests du collecteur sur HTTP loopback**, aucun transfert GitHub qualifié. **8 709 558 272 octets libres** à 21:03, aucune purge/build ici |
+| P10 — Hub / affiliation | ✅ `fa735ec` : arrêt explicite avant remplacement, sauvegarde requise absente bloquante ; **script/GUIDE/ZIP/sommes exacts à Git en HTTPS**. 573 tests sous doubles rapportés, non rejoués. Affiliation inactive | Faire remonter les erreurs des diagnostics finaux ; requalifier le candidat privé du matin, **pas l’assimiler à cette correction ciblée** ni réappliquer son script complet. Sauvegarde/restauration Docker réelle et multi-OS non démontrées |
+
+### Une seule action humaine — réautoriser Stripe
+
+**Message exact :** « Maël, lance `hermes mcp login stripe --flow browser` et approuve la reconnexion Stripe dans le navigateur. L’accès OAuth renvoie 401 et le renouvellement automatique échoue : les ventes et le cumul du Crabe ne sont plus vérifiables. »
+
+**L’email URGENCE à l’adresse d’escalade convenue doit partir si ce blocage empêche le pilotage financier.** Destinataire, objet et texte exacts préparés dans `crabe-chantiers/gouvernance/2026-12-06/revue-2100/escalade-mael.txt`, hors dépôt public ; **non envoyés**. Exploitation et clôtures de publication restent des actions internes ; aucune seconde demande ni validation du silence.
+
+**Dernière mesure : trafic du 5, 1 198 IP uniques estimées, −31 / −2,5 %**, KPI du 6 collecté en clone isolé ; média + hub, robots identifiés exclus. Le blob trafic Git s’arrête au 29 novembre. Pas le trafic du 6, ni personnes garanties, ni effet attribué aux changements. [Bilan détaillé](ceo-log.md#2026-12-06--bilan-du-soir-six-corrections-publiées-podcast-du-6-partiel). Seuls les deux documents de pilotage sont publiés ; aucun déploiement, dispatch, cron, email, post, paiement ou Discord déclenché par cette revue. Livraison locale uniquement.
+
+---
+
 ## Croissance du 6 décembre — source officielle Mistral Vibe
 
 **Une amélioration livrée : `8e5e9c9`, catalogue de 53 sources.** Releases de l'agent de code Mistral, préversions explicites ; aucun changement moteur/budget/quota. **565 tests Python** et essai isolé sans rédaction réussis, un candidat récent détecté, pas déclaré publié. OPML et seul compteur Transparence transférés puis relus en SFTP et HTTPS à **13:45–13:46 UTC** ; autres octets et règles témoins préservés. [Preuves et limites](source-mistral-vibe.md).
@@ -16,7 +45,7 @@
 
 ---
 
-## État courant — 5 décembre 2026, revue de 21 h CET
+## État antérieur — 5 décembre 2026, revue de 21 h CET
 
 **Cette synthèse prévaut sur les états intermédiaires conservés ci-dessous.** Fenêtre commits/créations GitHub **[04/12 23:00, 05/12 20:02:04] UTC**, pas journée complète ; sondes HTTPS du soir conservées avec leur heure UTC. Pull partagé `--ff-only` refusé **128** : six conflits et journal indexé sur `71d6f76`, préservés. Pull réussi seulement dans le worktree documentaire sparse sur **`7b57c32`** ; ni réparation ni reprise du rebase d’exploitation.
 

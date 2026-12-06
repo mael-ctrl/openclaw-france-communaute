@@ -1,11 +1,11 @@
 #!/usr/bin/env bash
 # =============================================================================
-#  Kit OpenClaw France — scripts/mise-a-jour.sh                 (version 1.0)
+#  Kit OpenClaw France — scripts/mise-a-jour.sh                 (version 1.1)
 # -----------------------------------------------------------------------------
 #  Rôle : mettre à jour OpenClaw proprement, dans cet ordre :
 #      1. sauvegarde de sécurité (recommandée par la doc officielle avant
 #         toute mise à jour importante) ;
-#      2. mise à jour via la méthode officielle ;
+#      2. mise à jour via la méthode officielle (Docker : pull → stop → up) ;
 #      3. vérifications (version, diagnostic, passerelle).
 #
 #  Utilisation :
@@ -100,6 +100,10 @@ detecter_mode() {
 # -----------------------------------------------------------------------------
 detecter_mode
 info "Méthode détectée : $MODE"
+if [ "$MODE" = docker ]; then
+  avis "Docker : la passerelle sera arrêtée avant son remplacement."
+  avis "Vérifiez la cible, les fichiers Compose et la sauvegarde : GUIDE.md, section 6."
+fi
 
 if [ "$CONFIRMATION" -eq 1 ]; then
   printf 'Mettre à jour OpenClaw maintenant ? [o/N] '
@@ -113,12 +117,16 @@ if [ "$CONFIRMATION" -eq 1 ]; then
 fi
 
 # --- 1. Sauvegarde de sécurité -------------------------------------------------
-if [ "$FAIRE_SAUVEGARDE" -eq 1 ] && [ -f "$RACINE/scripts/sauvegarde.sh" ]; then
+if [ "$FAIRE_SAUVEGARDE" -eq 1 ]; then
+  if [ ! -f "$RACINE/scripts/sauvegarde.sh" ]; then
+    erreur "Sauvegarde demandée mais scripts/sauvegarde.sh est absent : mise à jour annulée."
+    exit 1
+  fi
   info "Sauvegarde de sécurité avant mise à jour…"
-  bash "$RACINE/scripts/sauvegarde.sh"
+  MODE="$MODE" bash "$RACINE/scripts/sauvegarde.sh"
   ok "Sauvegarde effectuée."
 else
-  avis "Pas de sauvegarde automatique (désactivée ou script absent)."
+  avis "Pas de sauvegarde automatique (FAIRE_SAUVEGARDE=0)."
   avis "Rappel : la doc officielle recommande une sauvegarde avant toute mise à jour."
 fi
 
@@ -132,6 +140,7 @@ case "$MODE" in
     info "Mise à jour des images Docker officielles…"
     ( cd "$RACINE" && \
       docker compose pull openclaw-gateway openclaw-cli && \
+      docker compose stop openclaw-gateway && \
       docker compose up -d openclaw-gateway )
     ;;
 esac

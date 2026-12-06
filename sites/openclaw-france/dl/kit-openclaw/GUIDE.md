@@ -610,9 +610,13 @@ relancez pas aveuglément parce que la CLI a cessé d’attendre.
 
 ### 6.2 Docker : sauvegarder avant de télécharger la nouvelle image
 
-Pour le Compose du kit, préférez les étapes séparées ci-dessous au raccourci
-`mise-a-jour.sh` : celui-ci ne contient pas l’arrêt explicite recommandé par
-l’amont. Gardez le **même contexte Docker**, le même projet et les **mêmes fichiers
+Pour le Compose du kit, les étapes séparées ci-dessous permettent de contrôler
+chaque résultat. Le script `mise-a-jour.sh` applique désormais le même ordre :
+**sauvegarde → téléchargement → arrêt → remplacement**. Il interrompt cette
+séquence à la première erreur ; si la sauvegarde est activée mais son script
+absent, la mise à jour est refusée. Ne désactivez pas la sauvegarde pour
+contourner ce refus. Prévoyez l’interruption de service avant votre confirmation.
+Gardez le **même contexte Docker**, le même projet et les **mêmes fichiers
 Compose**, dans le même ordre. En présence de **surcharges**, vérifiez qu’elles
 sont réellement utilisées aussi par le script de sauvegarde ; des options `-f`
 tapées dans une autre commande ne lui sont pas transmises automatiquement.
@@ -691,9 +695,12 @@ ne publiez ni `.env`, ni archive, ni **journaux bruts**.
 [remplacement des images Docker](https://docs.openclaw.ai/install/docker#upgrading-container-images),
 [opérations Compose](https://docs.openclaw.ai/install/docker/compose-operations)
 et [sauvegarde officielle](https://docs.openclaw.ai/cli/backup).
-Relecture documentaire, ordre des commandes et syntaxe vérifiés : **pas une mise
-à jour Docker testée**, ni une sauvegarde ou restauration réelle. Aucun script,
-service, droit ou planificateur modifié pour cette notice.
+**Contrôle du script — 2026-12-06 :** ordre et arrêts sur erreur exécutés avec
+des commandes Docker/OpenClaw simulées, dans des dossiers temporaires. Relecture
+documentaire et syntaxe vérifiées : **pas une mise à jour Docker testée** sur un
+moteur réel, ni une sauvegarde ou restauration réelle. Aucun service, droit ou
+planificateur existant modifié pour ces tests. Les diagnostics finaux restent
+indicatifs : appliquez les contrôles de la section 6.3, même après un code 0.
 
 ---
 

@@ -1,5 +1,13 @@
 # 🗺️ Roadmap — La Communauté 🦀 (média + monétisation)
 
+## Croissance du 6 décembre — source officielle Mistral Vibe
+
+**Une amélioration livrée : `8e5e9c9`, catalogue de 53 sources.** Releases de l'agent de code Mistral, préversions explicites ; aucun changement moteur/budget/quota. **565 tests Python** et essai isolé sans rédaction réussis, un candidat récent détecté, pas déclaré publié. OPML et seul compteur Transparence transférés puis relus en SFTP et HTTPS à **13:45–13:46 UTC** ; autres octets et règles témoins préservés. [Preuves et limites](source-mistral-vibe.md).
+
+**Cloud :** dispatch unique `47653198437`, contrats réussis à **13:47:59 UTC**, pipeline/sauvegarde encore non terminés au relevé de 13:48:16. L'ancien run `47652340226` a été attendu jusqu'à sa fin annulée avant le transfert ciblé ; aucune relance en boucle ni annulation volontaire. Prochain contrôle : issue et sauvegarde du run déjà lancé. Couverture de veille élargie, aucun gain d'audience mesuré. Clone partagé conflictuel laissé intact ; aucune autre amélioration intégrée par cette mission.
+
+---
+
 ## Chantier site du 6 décembre — corrections ciblées ARTEX / ChatGPT
 
 **Une intégration, six articles existants : priorité n° 1 du relais du 6.** Correction de la portée de l'alerte ARTEX et attribution du ratio de recherche ChatGPT à OpenAI, notes visibles et limites conservées. Revue IA indépendante, puis retrait de trois résidus dans deux textes. **Deux additions historiques exclues, DeepSeek inchangé** : correction ciblée d'une page existante ≠ réadmission d'un article ni validation intégrale de ses autres sujets. Aucun ancien patch Gemini/Riemann/Proton, moteur de note ou candidat Docker/P9 réintégré.

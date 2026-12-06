@@ -53,3 +53,32 @@ qualification, rouge/vert, suite, essai et `validation.json`. Une seule copie
 de recette séquentielle, aucun ancien lot purgé. Ces contrôles ne sont pas
 une preuve de publication ; celle-ci exige encore les blobs distants et
 les lectures HTTPS de l'OPML et du compteur.
+
+## Publication vérifiée à 13:46 UTC
+
+Commit de l'amélioration **`8e5e9c9083299030e02199f91bec4f79c873c951`** :
+les trois blobs ont été relus identiques sur `main` distant. Dispatch unique
+`47653198437`, d'abord en attente ; aucun run relancé ni annulé par la mission.
+L'ancien run `47652340226` s'est terminé annulé pendant le pipeline, avec
+sauvegarde sautée. La livraison ciblée a attendu sa fin, puis contrôlé les
+listes paginées de tous les statuts actifs : seul le nouveau catalogue
+était encore actif. Ce contrôle n'est pas un verrou transactionnel.
+
+À **13:45:47 UTC**, transfert SFTP des deux seules cibles, clé hôte épinglée
+avant le secret, sauvegardes et préimages exactes, fichiers temporaires puis
+renommage, relectures SFTP et deux lectures HTTPS exactes. Recontrôle
+indépendant en lecture seule à **13:46:08–09 UTC** :
+
+- `/veille/sources.opml` : **53 couples nom-URL exacts**, 6 697 octets,
+  SHA256 `92093ded865ace9d5a7b4e212bc757d3c27a5f4221df9f1c5f3507a667ac493f` ;
+- `/transparence/` : **seul compteur passé de 52 à 53**, 44 949 octets,
+  SHA256 `329a9220c9439bea5988ce015c8caf649ce646252a1e27ff90c76dc68f4124a0`.
+
+Autres octets/statistiques de Transparence, règles racine, règles de veille
+et CORS Skool conservés. Preuves privées : `livraison/preflight.json`,
+`livraison/https-result.json` et `recontrole-01/result.json`. Aucun autre
+contenu du site ni donnée de recette transféré. Les contrats cloud ont
+réussi à **13:47:59 UTC**. Le cloud reste en cours au relevé de 13:48:16 :
+cette publication ciblée ne vaut pas clôture du pipeline ou
+sauvegarde d'état réussie. Prochain contrôle : issue du run déjà lancé,
+sans nouveau dispatch ; aucune brève Mistral ni hausse de trafic déduite.

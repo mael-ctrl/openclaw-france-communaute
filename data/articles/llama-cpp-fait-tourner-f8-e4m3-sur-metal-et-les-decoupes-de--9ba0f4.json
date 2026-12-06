@@ -1,0 +1,41 @@
+{
+ "slug": "llama-cpp-fait-tourner-f8-e4m3-sur-metal-et-les-decoupes-de--9ba0f4",
+ "titre": "llama.cpp fait tourner F8_E4M3 sur Metal, et les découpes de graphe fondent",
+ "chapo": "La préversion b13030 de llama.cpp ajoute la déquantification et les kernels F8_E4M3 au backend Metal : un modèle NVFP4 tourne désormais d'un bloc sur Metal, avec des découpes de graphe qui passent de 290 à 2. Le traitement du prompt bondit de 4,5 à environ 340 t/s, la génération d'environ 3 à 25 t/s.",
+ "html": "<h2 id=\"metal-avale-le-fp8\">Metal avale le FP8</h2>\n<p>La préversion b13030 de llama.cpp intègre la déquantification et les kernels F8_E4M3 directement dans le backend Metal, pour une liste d'opérations précise : `MUL_MAT`, `MUL_MAT_ID`, `GET_ROWS`, `CPY`, `ADD` et `FLASH_ATTN_EXT`. Autrement dit, les couches qui manipulent du FP8 ne sont plus renvoyées ailleurs : elles sont traitées sur place.</p>\n<p>La conséquence est visible sur un cas concret : le modèle <strong>Qwen3.8-27B-NVFP4</strong> tourne entièrement sur Metal. Le signe qui ne trompe pas, c'est le nombre de découpes de graphe (<em>graph splits</em>), qui chute de <strong>290 à 2</strong>. Chaque découpe correspond à un aller-retour hors du backend ; il n'en reste quasiment plus.</p>\n<p>Les suites de tests du backend valident l'ensemble des opérations concernées. À noter tout de même : il s'agit d'une préversion, pas d'une release stable.</p>\n<h2 id=\"lire-les-chiffres-sans-s-enflammer\">Lire les chiffres sans s'enflammer</h2>\n<p>Les mesures accompagnant la dépêche sont spectaculaires sur le papier : le traitement du prompt passe de <strong>4,5 à environ 340 t/s</strong>, et la génération d'<strong>environ 3 à 25 t/s</strong>. Le premier chiffre s'explique assez bien par la disparition des découpes : quand un graphe se recollait 290 fois, la préparation du prompt payait l'addition. Le second, plus modeste dans l'ampleur, reste un facteur d'environ huit.</p>\n<p>Deux précautions. D'abord, ces valeurs portent sur un modèle et un format de quantification donnés — du NVFP4 — et sur du matériel Metal. Elles ne préjugent pas des performances d'un autre modèle ou d'une autre quantification. Ensuite, la dépêche ne fournit aucune comparaison avec un backend CUDA ou Vulkan : impossible d'en déduire un classement entre plateformes.</p>\n<p>Ce qui est solide, en revanche, c'est la logique technique : moins d'opérations tombent hors du backend, moins le graphe est fragmenté, et plus la machine travaille au lieu de recopier des tenseurs.</p>\n<h2 id=\"pendant-ce-temps-le-serving-et-les-poids\">Pendant ce temps, le serving et les poids ouverts</h2>\n<p>Sur l'autre bout de la chaîne, <strong>SGLang passe en 1.0</strong>. La version consolide la série 0.5 et ouvre la branche 1.x avec des règles de compatibilité et de mise à jour plus claires. Concrètement, les réglages non supportés sont désormais rejetés au démarrage ou en 4xx, les options dépréciées en 0.5 disparaissent, et les routes d'administration exigent leur propre clé. Côté performance, la dépêche annonce jusqu'à <strong>59 % de débit en plus par GPU</strong> pour DeepSeek-V4.1-Flash PD sur GB300.</p>\n<p>Du côté des modèles, Alibaba a ouvert les poids du premier modèle compact de sa génération <strong>Qwen4</strong>, taillé pour tourner en local sur un seul ordinateur. Frandroid l'a testé dans son labo, face aux meilleures IA locales du moment mais aussi aux modèles fermés d'OpenAI et d'Anthropic, avec une question en tête : ce qu'une IA gratuite, exécutée chez soi, peut réellement faire. Le runtime d'un côté, le serveur de l'autre, le modèle au milieu : les trois étages bougent en même temps.</p>\n<h2 id=\"en-marge-gouvernance-et-robot\">En marge : gouvernance et robot</h2>\n<p>Deux dépêches sans lien direct avec l'inférence locale, mais qui comptent. <strong>Nvidia</strong> explique le retard de son rapport trimestriel dans un nouveau dépôt auprès de la SEC, et y pointe un problème de « tone at the top » : le groupe met en cause ses propres dirigeants, alors que se poursuit l'enquête visant Huang. L'aveu, consigné dans un document réglementaire, place la gouvernance au centre de l'attention.</p>\n<p>Chez <strong>Xpeng</strong>, le robot humanoïde <strong>Iron</strong> vise un prix proche de celui d'une voiture électrique, avec une production en série dès janvier prochain. Il commencera par apprendre le métier de vendeur dans les boutiques de la marque en Chine, avant sa commercialisation au printemps.</p>\n<h2>Et maintenant ?</h2>\n<p>Ce qui frappe dans ces sorties, c'est le type de travail qu'elles décrivent : moins de fonctionnalités nouvelles, plus de plomberie. llama.cpp rapatrie des opérations dans son backend Metal, SGLang 1.0 verrouille ses règles de compatibilité et ses accès admin. Ce sont exactement les chantiers qui font passer un outil du statut de démonstration à celui d'infrastructure sur laquelle on s'appuie. Reste une inconnue de taille : les chiffres de llama.cpp viennent d'une préversion, sur un seul modèle NVFP4.</p>",
+ "pivot": "9ba0f46421fb3ee3",
+ "tags": [
+  "open-source",
+  "dev",
+  "matériel",
+  "robots"
+ ],
+ "sources": [
+  {
+   "nom": "llama.cpp (releases, préversions incluses)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13030"
+  },
+  {
+   "nom": "TechCrunch IA",
+   "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+  },
+  {
+   "nom": "Journal du Geek",
+   "url": "https://www.journaldugeek.com/2026/12/05/une-voiture-electrique-ou-un-robot-humanoide-chez-xpeng-ce-sera-a-peu-pres-le-meme-prix/"
+  },
+  {
+   "nom": "Frandroid",
+   "url": "https://www.frandroid.com/culture-tech/intelligence-artificielle/3354453_qwen4-face-a-claude-opus-5-5-et-gpt-6-2-jusquou-peut-vraiment-aller-une-ia-gratuite-qui-tourne-sur-votre-ordinateur"
+  },
+  {
+   "nom": "SGLang (releases, préversions incluses)",
+   "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0"
+  }
+ ],
+ "date": "2026-12-06T15:19:35+00:00",
+ "gen": {
+  "modele": "deepseek-flash",
+  "entree": 1654,
+  "sortie": 3109
+ }
+}

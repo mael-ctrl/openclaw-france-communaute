@@ -1,0 +1,41 @@
+{
+ "slug": "la-nsa-gele-le-chiffrement-les-agents-s-installent-l-ia-chan-7691e1",
+ "titre": "La NSA gèle le chiffrement, les agents s'installent : l'IA change de terrain",
+ "chapo": "La NSA aurait demandé à Anthropic, OpenAI et Google de suspendre leurs recherches en cryptographie, selon Axios et Reuters. Dans le même temps, un comité de physiciens publie la preuve d'OpenAI sur Yang-Mills sans la valider, Dario Amodei appelle à une pause mondiale qu'il juge improbable, et Mistral présente un modèle dédié à la simulation physique.",
+ "html": "<h2 id=\"cryptographie-un-gel-discret-un-cadre-du\">Cryptographie : un gel discret, un cadre durable</h2>\n<p>Selon Axios et Reuters, relayés par Numerama, la NSA aurait demandé à Anthropic, OpenAI et Google de suspendre leurs recherches en cryptographie. Le gel serait effectif <strong>dès octobre 2026</strong> pour certains laboratoires. L'agence était alertée depuis l'été par les progrès réalisés dans ce domaine, et chercherait désormais à encadrer durablement ces travaux — Numerama évoque une « sorte de régime réglementaire secret ».</p>\n<p>Le point notable n'est pas tant la demande que son objet. La cryptographie est le socle technique de la confidentialité des échanges ; elle intéresse donc autant les laboratoires d'IA que les agences de renseignement. Que trois des principaux acteurs du secteur soient visés en même temps donne la mesure du sujet : ce n'est plus une question de contenu généré, mais de primitives mathématiques.</p>\n<h2 id=\"yang-mills-la-machine-valide-les-physici\">Yang-Mills : la machine valide, les physiciens non</h2>\n<p>Autre dossier, autre forme de contrôle externe. Le comité de cinq physiciens chargé d'examiner la preuve d'OpenAI sur la théorie de Yang-Mills a mis en ligne <strong>tous les documents</strong> que l'entreprise lui avait confiés — sans les valider.</p>\n<p>Le comité reconnaît en outre que le premier théorème formel d'OpenAI était au départ <strong>trop faible</strong> pour démontrer ce qu'il annonçait. Il a donc dû écrire ses propres tests pour évaluer la portée réelle du travail. La distinction est nette : une preuve vérifiée par une machine n'est pas une preuve acceptée par une communauté scientifique. Entre les deux, il y a un travail d'interprétation que l'automatisation ne couvre pas.</p>\n<h2 id=\"amodei-une-pause-mondiale-aux-chances-tr\">Amodei : une pause mondiale, aux chances « très faibles »</h2>\n<p>Sur X, dans la nuit du 6 au 7 décembre 2026, le CEO d'Anthropic Dario Amodei s'est déclaré favorable à une <strong>pause mondiale et vérifiable</strong> du développement de l'IA, <strong>Chine incluse</strong>. Il juge toutefois « très faibles » les chances qu'une telle pause advienne.</p>\n<p>Il refuse par ailleurs toute pause d'Anthropic seul, ou des seuls États-Unis. La position est cohérente avec la logique du gel cryptographique : dans les deux cas, l'idée d'un acteur qui ralentirait sans que les autres suivent est écartée. La différence tient à qui décide — une agence gouvernementale d'un côté, une entreprise qui conditionne son propre freinage à un accord international de l'autre.</p>\n<h2 id=\"de-l-agent-persistant-a-la-tole-froissee\">De l'agent persistant à la tôle froissée</h2>\n<p>Pendant que les garde-fous se discutent, les usages bougent. Une nouvelle génération d'IA ne se contente plus de répondre à des questions : elle dispose de <strong>son propre ordinateur dans le cloud</strong>, retient vos dossiers et continue de travailler une fois l'application fermée. Grok Bot, Muse, Dots et Claude Duet incarnent cette bascule vers l'agent persistant.</p>\n<p>La question pratique reste entière : quels outils fonctionnent vraiment depuis la France, où les Dots d'OpenAI viennent d'arriver. Un agent qui tourne en tâche de fond pose des problèmes que le chatbot ne posait pas — disponibilité, données conservées, périmètre d'action.</p>\n<p>Mistral, de son côté, prend un chemin latéral. L'entreprise a présenté son <strong>premier modèle dédié à la simulation physique</strong>, surnommé Crashtral. Objectif affiché : permettre aux constructeurs automobiles de réduire le temps et les coûts de développement de leurs véhicules. Du texte, on passe à la tôle froissée.</p>\n<h2>Et maintenant ?</h2>\n<p>Les dépêches de la semaine dessinent trois fronts distincts : l'accès aux mathématiques du chiffrement, la validation externe des preuves produites par les modèles, et la gouvernance internationale du développement. Anthropic et OpenAI apparaissent sur plusieurs d'entre eux, ce qui n'a rien d'étonnant vu leur poids, mais ne suffit pas à établir un lien entre les dossiers. Ce qui ressort surtout, c'est un déplacement : la discussion ne porte plus sur ce que les modèles disent, mais sur ce qu'ils peuvent faire — et sur qui garde la main dessus.</p>",
+ "pivot": "7691e1ad7b5224a5",
+ "tags": [
+  "sécurité",
+  "agents",
+  "mistral",
+  "recherche"
+ ],
+ "sources": [
+  {
+   "nom": "Numerama",
+   "url": "https://www.numerama.com/cyberguerre/2394345-une-sorte-de-regime-reglementaire-secret-en-coulisses-la-nsa-aurait-deja-gele-les-travaux-danthropic-openai-et-google-sur-le-chiffrement.html"
+  },
+  {
+   "nom": "Numerama",
+   "url": "https://www.numerama.com/tech/2394483-preuve-dopenai-sur-yang-mills-valide-pour-la-machine-mais-trop-faible-pour-les-physiciens.html"
+  },
+  {
+   "nom": "Frandroid",
+   "url": "https://www.frandroid.com/culture-tech/intelligence-artificielle/anthropic-claude-ai/3354669_anthropic-ne-fera-pas-de-pause-sans-la-chine-et-dario-amodei-juge-que-les-chances-sont-tres-faibles"
+  },
+  {
+   "nom": "Frandroid",
+   "url": "https://www.frandroid.com/comment-faire/tutoriaux/tutoriels-intelligence-artificielle-ia/3348363_grok-bot-muse-dots-claude-duet-pourquoi-ce-ne-sont-plus-de-simples-chatbots"
+  },
+  {
+   "nom": "Journal du Geek",
+   "url": "https://www.journaldugeek.com/2026/12/07/crashtral-lia-francaise-qui-prend-un-malin-plaisir-a-casser-des-voitures/"
+  }
+ ],
+ "date": "2026-12-07T13:12:12+00:00",
+ "gen": {
+  "modele": "deepseek-flash",
+  "entree": 1612,
+  "sortie": 2726
+ }
+}

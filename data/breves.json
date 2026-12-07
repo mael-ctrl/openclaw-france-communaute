@@ -1,5 +1,129 @@
 [
  {
+  "id": "08365fea1269279f",
+  "slug": "codex-0-176-0-alpha-34-une-preversion-alpha-publiee-sur-github-08365f",
+  "titre": "Codex 0.176.0-alpha.34 : une préversion alpha publiée sur GitHub",
+  "resume": "La version 0.176.0-alpha.34 de Codex est disponible sur le dépôt GitHub openai/codex, sous le tag rust-v0.176.0-alpha.34. Le numéro indique une préversion alpha. La note de version se limite à la mention « Release 0.176.0-alpha.34 » : aucun détail sur les changements, correctifs ou fonctionnalités n'est fourni.",
+  "tags": [
+   "openai",
+   "dev",
+   "agents"
+  ],
+  "importance": 1,
+  "source": "Codex (releases, préversions incluses)",
+  "lien_source": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.34",
+  "date_source": "2026-12-07T13:05:51+00:00",
+  "date_redac": "2026-12-07T13:11:37+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 602,
+   "sortie": 703
+  }
+ },
+ {
+  "id": "089f6ccb3d8dcff7",
+  "slug": "openai-publie-codex-en-preversion-0-176-0-alpha-35-089f6c",
+  "titre": "OpenAI publie Codex en préversion 0.176.0-alpha.35",
+  "resume": "OpenAI a mis en ligne la préversion 0.176.0-alpha.35 de Codex, publiée sur le dépôt GitHub du projet sous l'étiquette rust-v0.176.0-alpha.35. Il s'agit d'une version alpha, donc par nature instable et destinée aux tests. L'extrait de la release ne précise ni les changements ni les correctifs apportés : seule la référence de version est communiquée.",
+  "tags": [
+   "openai",
+   "dev",
+   "agents"
+  ],
+  "importance": 1,
+  "source": "Codex (releases, préversions incluses)",
+  "lien_source": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.35",
+  "date_source": "2026-12-07T13:03:48+00:00",
+  "date_redac": "2026-12-07T13:11:42+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 603,
+   "sortie": 679
+  }
+ },
+ {
+  "id": "1a8a4f4c76e7a451",
+  "slug": "yang-mills-les-physiciens-publient-la-preuve-d-openai-sans-la-valider-1a8a4f",
+  "titre": "Yang-Mills : les physiciens publient la preuve d'OpenAI sans la valider",
+  "resume": "Le comité de cinq physiciens chargé d'examiner la preuve d'OpenAI sur la théorie de Yang-Mills a mis en ligne tous les documents que l'entreprise lui avait confiés, sans les valider. Il reconnaît aussi que le premier théorème formel d'OpenAI était au départ trop faible pour démontrer ce qu'il annonçait, ce qui l'a obligé à écrire ses propres tests.",
+  "tags": [
+   "openai",
+   "recherche"
+  ],
+  "importance": 3,
+  "source": "Numerama",
+  "lien_source": "https://www.numerama.com/tech/2394483-preuve-dopenai-sur-yang-mills-valide-pour-la-machine-mais-trop-faible-pour-les-physiciens.html",
+  "date_source": "2026-12-07T12:31:00+00:00",
+  "date_redac": "2026-12-07T13:11:45+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 728,
+   "sortie": 477
+  }
+ },
+ {
+  "id": "8013f7571cfb5b2a",
+  "slug": "hollywood-et-l-ia-l-opacite-des-studios-nourrit-la-paranoia-8013f7",
+  "titre": "Hollywood et l'IA : l'opacité des studios nourrit la paranoïa",
+  "resume": "De plus en plus de productions hollywoodiennes recourent à l'IA, mais une partie du public refuse tout divertissement contenant des éléments générés par machine. Résultat : beaucoup de studios préfèrent ne pas dire quand ils utilisent la technologie. Cette opacité alimente un climat de paranoïa où l'on croit voir de l'IA partout, y compris là où il n'y en a pas.",
+  "tags": [
+   "société",
+   "business"
+  ],
+  "importance": 3,
+  "source": "The Verge IA",
+  "lien_source": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+  "date_source": "2026-12-07T12:30:00+00:00",
+  "date_redac": "2026-12-07T13:11:49+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 654,
+   "sortie": 467
+  }
+ },
+ {
+  "id": "a7aedd649a5ca312",
+  "slug": "llama-cpp-b13045-menage-dans-les-macros-fa-types-des-noyaux-metal-a7aedd",
+  "titre": "llama.cpp b13045 : ménage dans les macros FA_TYPES des noyaux Metal",
+  "resume": "La build b13045 de llama.cpp retire les macros FA_TYPES, FA_TYPES_BF et FA_TYPES_F32 là où elles n'étaient jamais référencées dans les noyaux Metal. fa_f16.metal, fa_vec_f16.metal, fa_vec_f8_e4m3.metal et les fa_vec_q*.metal perdent leur FA_TYPES_F32 ; fa_f32.metal perd FA_TYPES_BF ; fa_f8_e4m3.metal et les fa_q*.metal perdent les deux. Du ménage de code sans effet fonctionnel annoncé, qui allège la maintenance du backend GPU d'Apple.",
+  "tags": [
+   "dev",
+   "open-source",
+   "matériel"
+  ],
+  "importance": 1,
+  "source": "llama.cpp (releases, préversions incluses)",
+  "lien_source": "https://github.com/ggml-org/llama.cpp/releases/tag/b13045",
+  "date_source": "2026-12-07T12:05:06+00:00",
+  "date_redac": "2026-12-07T13:11:54+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 910,
+   "sortie": 1121
+  }
+ },
+ {
+  "id": "7691e1ad7b5224a5",
+  "slug": "la-nsa-aurait-gele-les-travaux-sur-le-chiffrement-d-anthropic-openai-e-7691e1",
+  "titre": "La NSA aurait gelé les travaux sur le chiffrement d'Anthropic, OpenAI et Google",
+  "resume": "Selon Axios et Reuters, la NSA aurait demandé à Anthropic, OpenAI et Google de suspendre leurs recherches en cryptographie, dès octobre 2026 pour certains laboratoires. L'agence était alertée depuis l'été des progrès réalisés et voudrait désormais encadrer durablement ces travaux. Numerama parle d'une « sorte de régime réglementaire secret ».",
+  "tags": [
+   "openai",
+   "recherche",
+   "sécurité"
+  ],
+  "importance": 4,
+  "source": "Numerama",
+  "lien_source": "https://www.numerama.com/cyberguerre/2394345-une-sorte-de-regime-reglementaire-secret-en-coulisses-la-nsa-aurait-deja-gele-les-travaux-danthropic-openai-et-google-sur-le-chiffrement.html",
+  "date_source": "2026-12-07T11:23:03+00:00",
+  "date_redac": "2026-12-07T13:11:58+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 713,
+   "sortie": 526
+  }
+ },
+ {
   "id": "71a858998dae3780",
   "slug": "dario-amodei-pour-une-pause-mondiale-de-l-ia-incluant-la-chine-71a858",
   "titre": "Dario Amodei pour une pause mondiale de l'IA incluant la Chine",

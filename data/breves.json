@@ -1,5 +1,27 @@
 [
  {
+  "id": "9a8564a7ee25faf9",
+  "slug": "meta-lance-muse-en-france-un-agent-ia-sans-abonnement-payant-9a8564",
+  "titre": "Meta lance Muse en France, un agent IA sans abonnement payant",
+  "resume": "Meta lance Muse en France, quelques jours après OpenAI. Le service prend la forme d'un assistant qui envoie des messages et utilise vos applications à votre place. Il peut accéder à vos mails, iMessage ou WhatsApp sans passer par des connecteurs MCP, et reste joignable directement via WhatsApp. Muse fonctionne sans abonnement payant, ce qui lui donne plusieurs avantages sur la concurrence.",
+  "tags": [
+   "meta",
+   "agents",
+   "france",
+   "business"
+  ],
+  "importance": 4,
+  "source": "Numerama",
+  "lien_source": "https://www.numerama.com/tech/2394503-meta-lance-muse-en-france-on-a-teste-lagent-ia-qui-impressionne-les-etats-unis.html",
+  "date_source": "2026-12-07T14:00:15+00:00",
+  "date_redac": "2026-12-07T14:06:56+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 704,
+   "sortie": 499
+  }
+ },
+ {
   "id": "08365fea1269279f",
   "slug": "codex-0-176-0-alpha-34-une-preversion-alpha-publiee-sur-github-08365f",
   "titre": "Codex 0.176.0-alpha.34 : une préversion alpha publiée sur GitHub",
@@ -39,6 +61,26 @@
    "modele": "deepseek-flash",
    "entree": 603,
    "sortie": 679
+  }
+ },
+ {
+  "id": "d51d5a130a02e319",
+  "slug": "qiz-security-leve-19-millions-de-dollars-pour-renforcer-le-chiffrement-d51d5a",
+  "titre": "QIZ Security lève 19 millions de dollars pour renforcer le chiffrement",
+  "resume": "QIZ Security annonce une levée de 19 millions de dollars en série A. La startup s'attaque à un volet omniprésent mais souvent négligé de la sécurité en ligne : le chiffrement. L'opération intervient dans un contexte d'anxiété autour des questions de cybersécurité.",
+  "tags": [
+   "sécurité",
+   "business"
+  ],
+  "importance": 2,
+  "source": "TechCrunch IA",
+  "lien_source": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+  "date_source": "2026-12-07T13:00:00+00:00",
+  "date_redac": "2026-12-07T14:06:59+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 632,
+   "sortie": 352
   }
  },
  {
@@ -492,6 +534,27 @@
    "modele": "deepseek-flash",
    "entree": 602,
    "sortie": 651
+  }
+ },
+ {
+  "id": "033055249215c366",
+  "slug": "vllm-un-moteur-en-veille-ne-laisse-plus-que-3-mib-par-gpu-033055",
+  "titre": "vLLM : un moteur en veille ne laisse plus que 3 MiB par GPU",
+  "resume": "Un moteur vLLM en veille n'occupe plus que 3 MiB par GPU, contre 16 730 MiB auparavant. Le passage en veille prend 3 à 6 secondes, et le réveil 4 à 7 secondes après le premier cycle, sans changement de précision. Le travail a été mené avec NVIDIA et Alibaba Cloud. Le GPU reste ainsi disponible pour une autre charge, comme l'entraînement, entre deux phases d'inférence.",
+  "tags": [
+   "open-source",
+   "dev",
+   "matériel"
+  ],
+  "importance": 3,
+  "source": "vLLM (blog officiel)",
+  "lien_source": "https://vllm.ai/blog/2026-12-07-sleep-whole-gpu",
+  "date_source": "2026-12-07T00:00:00+00:00",
+  "date_redac": "2026-12-07T14:07:02+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 650,
+   "sortie": 501
   }
  },
  {

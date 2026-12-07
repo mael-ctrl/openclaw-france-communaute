@@ -1,0 +1,67 @@
+{
+  "slug": "artex-nginx-commission-europeenne-l-ia-deja-aux-deux-bouts-d-b8bbbc",
+  "titre": "ARTEX et NGINX : ce que les sources rapportent sur les usages offensifs et défensifs de l’IA",
+  "chapo": "L’alerte du FBI, le reportage sur la Commission et les travaux sur NGINX décrivent des situations différentes. Cette relecture distingue tentatives et compromissions, attribution journalistique et recherche déclarée, puis précise les limites des annonces Nvidia et OpenClaw.",
+  "html": "<h2 id=\"artex-l-intrusion-en-moins-de-trois-heur\">ARTEX : une alerte du FBI, des situations à distinguer</h2>\n<p>Dans son alerte du 13 novembre 2026, le <strong>FBI</strong> décrit ARTEX comme un cadre de test d’intrusion agentique détourné pour automatiser plusieurs étapes de cyberattaques. L’agence évoque des campagnes mondiales visant notamment la finance, les administrations, la technologie et la santé. Dans les instances contrôlées par des attaquants analysées dans ses sources, elle rapporte une prédominance des modèles chinois, notamment de la famille DeepSeek Flash. Ce constat ne décrit pas tous les utilisateurs d’ARTEX.</p>\n<p>L’alerte indique que <strong>certaines intrusions</strong> sont passées du ciblage initial à un accès privilégié en moins de trois heures. Ce n’est ni le délai de toute attaque ni la preuve d’une prise de contrôle complète de chaque réseau. Elle mentionne des données personnelles concernant environ 67 000 personnes dans des attaques contre des établissements financiers sud-coréens, ainsi que des <strong>tentatives de connexion vers plus de 2 250 tenants</strong> en aval d’une compromission de chaîne d’approvisionnement. Ce dernier chiffre n’est pas un nombre de compromissions réussies.</p>\n<p>Contrairement à notre ancienne rédaction, l’alerte donne donc des secteurs, des volumes et des modes d’accès observés. Elle cite notamment l’exploitation de défauts d’authentification et l’usage d’identifiants compromis. Nous rapportons les éléments de ce document, fondé lui-même sur plusieurs travaux cités ; nous n’avons pas audité les incidents.</p>\n<h2 id=\"bruxelles-privee-de-sa-plateforme-de-pai\">Commission européenne : un rapprochement rapporté, pas une enquête certifiée</h2>\n<p>Dans son reportage du <strong>19 novembre 2026</strong>, Politico rapporte, d’après un responsable européen anonyme, que le CERT-EU a détecté l’usage d’ARTEX par des attaquants ayant visé la Commission. Le porte-parole Thomas Regnier confirme au média une campagne ciblant certains systèmes, sans détailler publiquement cette attribution technique dans la citation reproduite. Numerama relaie le rapprochement avec ARTEX : notre ancienne affirmation selon laquelle les sources ne faisaient aucun lien était donc incorrecte.</p>\n<p>Politico décrit des perturbations de plus de dix jours, mais précise que Sysper, l’outil RH, et MyPMO avaient été rétablis plus tôt dans la semaine, avec une nouvelle panne brève de Sysper la veille de son reportage. Les salaires étaient, selon les agents interrogés, largement arrivés comme d’habitude ; certaines saisies de temps ou demandes de congés restaient difficiles. Il ne faut pas transformer cela en Commission entièrement hors service ou en interruption générale du versement des salaires.</p>\n<p>À la date du reportage, l’éventuelle compromission de données personnelles restait en cours d’investigation selon la source européenne citée. Cette attribution journalistique n’est pas un rapport technique public du CERT-EU, ni une conclusion actualisée sur l’issue de l’enquête.</p>\n<h2 id=\"nginx-l-ia-trouve-ce-qui-dormait-depuis-\">NGINX : deux failles HTTP/2 d’âges différents</h2>\n<p>Wiz décrit deux vulnérabilités d’exécution de code à distance sans authentification : <strong>CVE-2026-123007</strong> et <strong>CVE-2026-123633</strong>, évaluées à 9,2 en CVSS 4.0. La première remonte à NGINX 1.9.5, en 2015 ; la seconde était présente depuis près de six ans, selon Wiz. Notre ancienne formule « deux failles cachées depuis onze ans » confondait leurs anciennetés.</p>\n<p>Les deux nécessitent <strong>HTTP/2 activé</strong>, avec des conditions supplémentaires distinctes : traitement en reverse proxy et raréfaction des connexions disponibles pour CVE-2026-123633 ; Wiz rapporte aussi une démonstration de CVE-2026-123007 sur du contenu statique servi en HTTPS sur système 64 bits. Les avis NGINX indiquent les versions NGINX OSS corrigeant ces deux failles : 1.30.7+ et 1.31.9+. Le chiffre de plus de 225 millions de sites utilisant NGINX, avancé par Wiz et repris par Numerama, ne compte pas les sites effectivement vulnérables.</p>\n<p>Wiz dit avoir utilisé son outil d’analyse assistée par IA pour découvrir les failles, puis des modèles pour en valider l’impact ; le billet mentionne aussi quatre autres équipes ayant effectué des découvertes indépendantes. Cette déclaration documente une méthode de recherche revendiquée, pas une mesure indépendante d’une supériorité générale de l’IA.</p>\n<h2 id=\"pendant-ce-temps-dans-les-tuyaux\">Nvidia et OpenClaw : deux annonces de maintenance</h2>\n<p>Frandroid rapporte le 21 novembre que les pilotes GeForce 621.14 et 621.24 provoquaient chez certains utilisateurs des écritures excessives au repos. Frandroid cite un témoignage faisant état de <strong>près de 30 Go par heure</strong>, non vérifié ici : ce n’est pas une moyenne établie sur tous les PC. La fiche de support Nvidia du hotfix <strong>621.35</strong>, consultée lors de ce contrôle et affichant une mise à jour le 24 novembre, indique corriger des écritures excessives du fichier nvlog.nvlgstg en arrière-plan, incident 7116722.</p>\n<p>Cette fiche actuelle ne prouve pas son texte exact au jour de notre rédaction historique, et le correctif annoncé n’est pas une garantie mesurée sur chaque configuration. Nvidia qualifie ses hotfix de versions bêta, facultatives et fournies en l’état, avec un contrôle qualité abrégé ; il présente l’attente de la prochaine version certifiée WHQL comme l’option la plus sûre. Nous retirons donc l’injonction générale à installer 621.35. Aucun pilote n’a été installé ou testé pour cet article.</p>\n<p>Les notes officielles d’<strong>OpenClaw v2026.11.6</strong>, consultées lors du contrôle du 7 décembre 2026, annoncent 406 commits, 386 pull requests et 157 contributeurs. Elle dit présenter le même contenu sous deux formats : notes pour les personnes, changelog Markdown pour les agents et outils, et remercie les contributeurs nommément. Ces nombres et cette description sont ceux du projet, non un recomptage indépendant ; ils ne démontrent pas que des agents lisent effectivement les notes « à la place » des humains. L’API de la publication affiche le 19 novembre 2026 comme date de publication : le nom de version n’est pas une date à déduire.</p>\n<h2>Et maintenant ?</h2>\n<p>Ces cinq sujets rapprochent des usages offensifs et défensifs déclarés de l’IA et deux annonces de maintenance. Ils ne démontrent ni une accélération uniforme de toutes les attaques ni une efficacité universelle des correctifs. Les sources primaires, les informations rapportées par des journalistes et notre analyse sont distinguées ci-dessus ; les dates et les limites font partie de la lecture.</p>\n",
+  "pivot": "b8bbbc3f9a58e7fe",
+  "tags": [
+    "sécurité",
+    "agents",
+    "deepseek",
+    "open-source"
+  ],
+  "sources": [
+    {
+      "nom": "01net",
+      "url": "https://www.01net.com/actualites/cyberattaques-cours-monde-entier-fbi-alerte-vague-intrusions-menees-artex-redoutable-dopee-modeles-chinois.html"
+    },
+    {
+      "nom": "Numerama",
+      "url": "https://www.numerama.com/cyberguerre/2378643-une-immense-cyberattaque-frappe-la-commission-europeenne-larme-des-hackers-est-un-outil-ia-qui-a-echappe-a-son-propre-createur.html"
+    },
+    {
+      "nom": "Frandroid",
+      "url": "https://www.frandroid.com/marques/nvidia/3333757_jusqua-30-go-par-heure-sur-le-ssd-nvidia-corrige-enfin-ses-pilotes-geforce-voici-les-pilotes-a-telecharger"
+    },
+    {
+      "nom": "Numerama",
+      "url": "https://www.numerama.com/cyberguerre/2378467-critiques-et-cachees-depuis-11-ans-lia-deterre-deux-failles-dans-nginx-le-serveur-de-225-millions-de-sites.html"
+    },
+    {
+      "nom": "OpenClaw (releases)",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.6"
+    },
+    {
+      "nom": "FBI — alerte ARTEX",
+      "url": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    },
+    {
+      "nom": "Politico — reportage du 19 novembre",
+      "url": "https://www.politico.eu/newsletter/brussels-playbook/cyberattack-hits-the-commission/"
+    },
+    {
+      "nom": "Wiz Research — NGINX",
+      "url": "https://www.wiz.io/blog/nginx-http2-rce-vulnerabilities"
+    },
+    {
+      "nom": "NGINX — avis de sécurité",
+      "url": "https://nginx.org/en/security_advisories.html"
+    },
+    {
+      "nom": "Nvidia — fiche hotfix 621.35",
+      "url": "https://nvidia.custhelp.com/app/answers/detail/a_id/5940/~/geforce-hotfix-display-driver-version-621.35"
+    }
+  ],
+  "date": "2026-11-21T08:11:39+00:00",
+  "gen": {
+    "modele": "deepseek-flash",
+    "entree": 1571,
+    "sortie": 3621
+  },
+  "correction": {
+    "date_controle": "2026-12-07T08:59:50+00:00",
+    "note": "Réécriture documentaire effectuée par IA des cinq sujets : portée de l’alerte ARTEX, rapprochement Commission attribué, anciennetés et conditions NGINX distinctes, mesure Nvidia rapportée et hotfix facultatif, chiffres OpenClaw attribués. Les sources consultées lors du contrôle du 7 décembre 2026 ou capturées le 6 décembre ne prouvent pas toutes leur contenu exact au jour de la rédaction initiale. Enquêtes, mesures et logiciels non audités ni testés ici.",
+    "original_sha256": "9781f865daef9d5991c5adc007132f2706e7d06641e9a5748c92993c9194a38b",
+    "preparation": "Correction documentaire contrôlée par IA — ni audit technique ni validation humaine"
+  }
+}

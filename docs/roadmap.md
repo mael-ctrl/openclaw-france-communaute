@@ -1,5 +1,13 @@
 # 🗺️ Roadmap — La Communauté 🦀 (média + monétisation)
 
+## Chantier site du 7 décembre — réadmission corrigée d’une ancienne route ARTEX
+
+**Une seule intégration : priorité n° 1 du relais du 7.** L’ancien article ARTEX/Commission/NGINX/Nvidia/OpenClaw, absent de Git mais déjà servi, est corrigé et réadmis avec date, route et ancres historiques conservées. Revue documentaire IA indépendante, note visible, ni première publication ni audit logiciel ; ChatGPT historique et DeepSeek restent exclus. Six corrections du 6 préservées, aucun candidat Docker/P9 réintégré.
+
+**579 tests Python**, six rouges puis verts ; deux builds isolés : **6 023 fichiers identiques**, **839 sources préservées**. **146 579 références sans erreur**, vraie couverture décodée, deux parcours mobile/bureau sans JS et ancres vérifiés. [Dossier et limites](readmission-artex-2026-12-07.md). **Au commit : publication/cloud/HTTPS restant à constater.** Pull partagé refusé et conflits préservés ; pull réussi seulement dans le worktree sur `78056f6`. Aucun budget moteur modifié ; anciens refus de recette conservés.
+
+---
+
 ## État courant — 6 décembre 2026, revue de 21 h CET
 
 **Cette synthèse prévaut sur les états intermédiaires conservés ci-dessous.** Fenêtre commits/créations GitHub **[05/12 23:00, 06/12 20:02:05] UTC**, pas journée complète ; HTTPS à **21:03 CET**. Pull partagé `--ff-only` refusé **128** : six conflits et journal indexé sur `71d6f76`, préservés. Pull réussi seulement dans le worktree documentaire sparse sur **`b5d15db`** ; ni réparation ni reprise du rebase d’exploitation.

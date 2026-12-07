@@ -1,5 +1,110 @@
 [
  {
+  "id": "b91a4863a94b2170",
+  "slug": "langflow-met-en-ligne-la-nightly-v1-14-0-dev51-b91a48",
+  "titre": "Langflow met en ligne la nightly v1.14.0.dev51",
+  "resume": "Langflow publie la version de développement v1.14.0.dev51, une nightly build rattachée au cycle 1.14.0. Il s'agit d'une préversion : elle n'a pas le statut d'une release stable et vise donc les testeurs et contributeurs qui suivent le projet au plus près du code. La publication est référencée sur le dépôt GitHub de Langflow, qui inclut ces préversions dans son flux de sorties.",
+  "tags": [
+   "dev",
+   "open-source",
+   "agents"
+  ],
+  "importance": 1,
+  "source": "Langflow (releases, préversions incluses)",
+  "lien_source": "https://github.com/langflow-ai/langflow/releases/tag/v1.14.0.dev51",
+  "date_source": "2026-12-07T00:26:00+00:00",
+  "date_redac": "2026-12-07T00:34:54+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 600,
+   "sortie": 550
+  }
+ },
+ {
+  "id": "5afd83e82e5b9f83",
+  "slug": "llama-cpp-b13041-correctif-pour-le-marqueur-media-perdu-par-les-templa-5afd83",
+  "titre": "llama.cpp b13041 : correctif pour le marqueur média perdu par les templates du serveur",
+  "resume": "La build b13041 de llama.cpp corrige un bug côté serveur : les templates laissaient tomber le marqueur média (correctif #33933). La publication liste aussi les artefacts habituels, de macOS Apple Silicon à Windows arm64, en passant par Linux x64 avec CUDA 12 et 13, ROCm, Vulkan, OpenVINO ou SYCL. S'y ajoutent des builds Snapdragon (CPU, GPU Adreno, NPU Hexagon) et Android arm64. Un correctif ciblé, mais sur une brique que beaucoup de déploiements locaux utilisent au quotidien.",
+  "tags": [
+   "open-source",
+   "dev",
+   "matériel"
+  ],
+  "importance": 2,
+  "source": "llama.cpp (releases, préversions incluses)",
+  "lien_source": "https://github.com/ggml-org/llama.cpp/releases/tag/b13041",
+  "date_source": "2026-12-07T00:14:40+00:00",
+  "date_redac": "2026-12-07T00:34:57+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 885,
+   "sortie": 524
+  }
+ },
+ {
+  "id": "5db465a38ec212b1",
+  "slug": "codex-0-176-0-alpha-28-openai-publie-une-nouvelle-preversion-alpha-5db465",
+  "titre": "Codex 0.176.0-alpha.28 : OpenAI publie une nouvelle préversion alpha",
+  "resume": "OpenAI met en ligne la préversion 0.176.0-alpha.28 de Codex, publiée sur le dépôt GitHub du projet. La note de version ne contient que le numéro de version, sans aucun détail sur les changements apportés. Aucune information publique n'accompagne donc cette itération, qui s'inscrit dans le rythme rapproché des publications alpha de Codex.",
+  "tags": [
+   "openai",
+   "dev",
+   "agents"
+  ],
+  "importance": 1,
+  "source": "Codex (releases, préversions incluses)",
+  "lien_source": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.28",
+  "date_source": "2026-12-07T00:05:27+00:00",
+  "date_redac": "2026-12-07T00:35:01+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 602,
+   "sortie": 651
+  }
+ },
+ {
+  "id": "fd22928296c4b6dc",
+  "slug": "llama-cpp-b13040-le-serveur-gere-les-outils-nommes-pour-anthropic-fd2292",
+  "titre": "llama.cpp b13040 : le serveur gère les outils nommés pour Anthropic",
+  "resume": "La version b13040 de llama.cpp ajoute au serveur la prise en charge des outils nommés pour Anthropic (PR #33931) : le serveur peut donc présenter des outils identifiés par un nom à cette API. La livraison reste par ailleurs classique côté binaires : macOS Apple Silicon, Linux (x64, arm64, s390x), Vulkan, CUDA 12 et 13, ROCm, OpenVINO, SYCL, Android et Windows.",
+  "tags": [
+   "open-source",
+   "dev",
+   "agents"
+  ],
+  "importance": 2,
+  "source": "llama.cpp (releases, préversions incluses)",
+  "lien_source": "https://github.com/ggml-org/llama.cpp/releases/tag/b13040",
+  "date_source": "2026-12-06T23:56:13+00:00",
+  "date_redac": "2026-12-07T00:35:05+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 886,
+   "sortie": 823
+  }
+ },
+ {
+  "id": "dd2c91607141266f",
+  "slug": "llama-cpp-b13039-une-premiere-couche-de-compatibilite-xmx-pour-sycl-dd2c91",
+  "titre": "llama.cpp b13039 : une première couche de compatibilité XMX pour SYCL",
+  "resume": "La build b13039 de llama.cpp, publiée le 6 décembre 2026, embarque le premier de quatre volets consacrés à l'activation de XMX : une couche de compatibilité (PR #32728). La livraison comprend aussi les binaires habituels : macOS Apple Silicon, Linux (CPU, Vulkan, CUDA 12 et 13, ROCm 10.0, OpenVINO, SYCL FP32 et FP16), Android et Windows, plus des cibles Snapdragon et s390x. La variante macOS arm64 avec KleidiAI est désactivée.",
+  "tags": [
+   "dev",
+   "open-source",
+   "matériel"
+  ],
+  "importance": 2,
+  "source": "llama.cpp (releases, préversions incluses)",
+  "lien_source": "https://github.com/ggml-org/llama.cpp/releases/tag/b13039",
+  "date_source": "2026-12-06T23:37:16+00:00",
+  "date_redac": "2026-12-07T00:35:09+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 891,
+   "sortie": 858
+  }
+ },
+ {
   "id": "3ab41b75592ca9ea",
   "slug": "llama-cpp-b13034-correctif-msvc-et-binaires-pour-toutes-les-plateforme-3ab41b",
   "titre": "llama.cpp b13034 : correctif MSVC et binaires pour toutes les plateformes",

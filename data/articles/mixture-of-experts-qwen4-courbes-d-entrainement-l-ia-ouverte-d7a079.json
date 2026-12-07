@@ -1,0 +1,41 @@
+{
+ "slug": "mixture-of-experts-qwen4-courbes-d-entrainement-l-ia-ouverte-d7a079",
+ "titre": "Mixture of experts, Qwen4, courbes d'entraînement : l'IA ouverte avance",
+ "chapo": "Faire grossir un modèle sans faire exploser la facture de calcul : c'est le rôle de la mixture of experts, devenue l'architecture de référence des grands modèles à poids ouverts. En parallèle, Alibaba ouvre Qwen4 pour un seul ordinateur et Anthropic publie sa courbe de préentraînement, sans le moindre chiffre.",
+ "html": "<h2 id=\"la-mixture-of-experts-une-affaire-de-fac\">La mixture of experts, une affaire de facture</h2>\n<p>La plupart des grands modèles d'IA à poids ouverts reposent aujourd'hui sur une architecture dite « mixture of experts ». La liste est large : Mistral, DeepSeek, mais aussi OpenAI. Le principe tient en une phrase : faire grossir un modèle sans que son coût de calcul augmente dans les mêmes proportions.</p>\n<p>L'enjeu n'est pas théorique. La taille des modèles pèse directement sur les factures de calcul, et donc sur ce qu'il est économiquement possible d'entraîner puis de faire tourner. La mixture of experts agit comme un levier central dans cet arbitrage entre capacité et budget.</p>\n<p>Reste que l'architecture ne dit rien, à elle seule, de la qualité d'un modèle. Elle décrit une manière de construire, pas une garantie de résultat — un point que les annonces de releases ont tendance à gommer.</p>\n<h2 id=\"qwen4-le-local-passe-sur-le-banc-d-essai\">Qwen4 : le local passe sur le banc d'essai</h2>\n<p>Alibaba a ouvert les poids du premier modèle compact de sa génération Qwen4. Le modèle est taillé pour tourner en local sur un seul ordinateur, ce qui le place dans une catégorie bien précise : celle des IA gratuites, exécutées chez soi, sans passer par une API.</p>\n<p>Frandroid l'a passé au crible dans son labo, face aux meilleures IA locales du moment, mais aussi face aux modèles fermés d'OpenAI et d'Anthropic. L'objectif affiché est de mesurer ce qu'une IA gratuite, exécutée sur sa propre machine, peut réellement faire.</p>\n<p>Le protocole de comparaison a donc deux étages : la concurrence entre modèles ouverts conçus pour le local, et la confrontation avec les modèles fermés qui restent la référence commerciale. C'est là que se joue la vraie question du poids ouvert : non pas exister, mais tenir la distance sur des tâches concrètes.</p>\n<h2 id=\"anthropic-publie-sa-courbe-et-rien-d-aut\">Anthropic publie sa courbe, et rien d'autre</h2>\n<p>Selon Latent Space, Anthropic rejoint OpenAI et MAI en publiant à son tour sa courbe de préentraînement. Les trois acteurs rendent donc publique une même catégorie de données sur l'entraînement de leurs modèles — un mouvement de transparence qui concerne désormais plusieurs laboratoires de premier plan.</p>\n<p>Le billet, daté du 4 décembre 2026, ne détaille toutefois ni les chiffres ni la méthode. Il se résume à cette annonce et à une question en forme de clin d'œil.</p>\n<p>Autrement dit, la catégorie de donnée est publiée, pas son contenu. Publier une courbe sans valeurs mesurables laisse intacte la question de ce qu'elle démontre réellement, et de ce qu'un lecteur extérieur peut en vérifier.</p>\n<h2 id=\"detecteurs-et-preversions-ne-pas-surlire\">Détecteurs et préversions : ne pas surlire</h2>\n<p>Max Spero, PDG de la startup Pangram, juge qu'il ne faut pas prétendre que son détecteur de textes générés par IA est « infaillible ». Traiter l'outil comme tel serait une erreur, selon lui. La mise en garde vient donc du dirigeant de l'entreprise elle-même, ce qui n'est pas le moindre de ses intérêts.</p>\n<p>Même prudence du côté des releases. OpenAI a mis en ligne la version 0.176.0-alpha.23 de Codex sur le dépôt GitHub du projet, sous le tag rust-v0.176.0-alpha.23, avec une publication datée du 6 décembre 2026. Il s'agit d'une préversion alpha : une version de test, pas une release stable. L'annonce ne détaille pas le contenu des changements.</p>\n<p>Deux cas, une même discipline : un numéro de version et un outil de détection ne valent que par ce qu'on accepte d'en dire. Ni l'un ni l'autre ne s'auto-certifie.</p>\n<h2>Et maintenant ?</h2>\n<p>Les signaux de cette semaine pointent dans des directions différentes mais convergent sur un point : l'IA ouverte se juge sur des coûts et des mesures, pas sur des étiquettes. Une architecture comme la mixture of experts rend l'échelle soutenable, un modèle compact comme Qwen4 rend le local testable, et la publication d'une courbe de préentraînement ne vaut que si les chiffres suivent. Entre-temps, les préversions continuent de sortir et les dirigeants eux-mêmes rappellent les limites de leurs outils.</p>",
+ "pivot": "d7a079c4b86a683b",
+ "tags": [
+  "open-source",
+  "openai",
+  "mistral",
+  "recherche"
+ ],
+ "sources": [
+  {
+   "nom": "Numerama",
+   "url": "https://www.numerama.com/tech/2392041-elle-fait-tourner-des-ia-geantes-sans-faire-exploser-la-facture-cest-quoi-une-mixture-of-experts.html"
+  },
+  {
+   "nom": "Frandroid",
+   "url": "https://www.frandroid.com/culture-tech/intelligence-artificielle/3354453_qwen4-face-a-claude-opus-5-5-et-gpt-6-2-jusquou-peut-vraiment-aller-une-ia-gratuite-qui-tourne-sur-votre-ordinateur"
+  },
+  {
+   "nom": "Latent Space",
+   "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/"
+  },
+  {
+   "nom": "TechCrunch IA",
+   "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
+  },
+  {
+   "nom": "Codex (releases, préversions incluses)",
+   "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.23"
+  }
+ ],
+ "date": "2026-12-07T00:35:21+00:00",
+ "gen": {
+  "modele": "deepseek-flash",
+  "entree": 1570,
+  "sortie": 2463
+ }
+}

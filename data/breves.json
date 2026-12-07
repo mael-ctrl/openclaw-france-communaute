@@ -1,5 +1,126 @@
 [
  {
+  "id": "6dda485e50f33502",
+  "slug": "hp-prevoit-une-acceleration-du-marche-des-pc-ia-d-ici-au-second-semest-6dda48",
+  "titre": "HP prévoit une accélération du marché des PC IA d'ici au second semestre 2027",
+  "resume": "Ketan Patel, président de la division Personal Systems de HP, assure auprès de L'Usine Digitale que le marché des PC IA va connaître une « véritable accélération » d'ici au second semestre 2027. Il rappelle que l'essor de l'IA générative a surtout été porté par les acteurs du cloud jusqu'à présent, ce qui ouvre un relais de croissance pour les constructeurs de PC.",
+  "tags": [
+   "business",
+   "matériel"
+  ],
+  "importance": 2,
+  "source": "L'Usine Digitale",
+  "lien_source": "https://www.usine-digitale.fr/hardware/constructeurs-it/hp-inc/le-marche-des-pc-ia-va-connaitre-une-veritable-acceleration-dici-au-second-semestre-2027-assure-ketan-patel-president-de-la-division-personal-systems-chez-hp.BA6RRWJAWNG45K2ZKXKFKVXKW4.html",
+  "date_source": "2026-12-07T05:00:01+00:00",
+  "date_redac": "2026-12-07T05:15:27+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 728,
+   "sortie": 540
+  }
+ },
+ {
+  "id": "6afc66d94b7663a6",
+  "slug": "llama-cpp-b13043-correctif-des-schemas-oneof-anyof-et-nouvelles-builds-6afc66",
+  "titre": "llama.cpp b13043 : correctif des schémas oneOf/anyOf et nouvelles builds",
+  "resume": "La build b13043 de llama.cpp corrige un point dans le module common : les propriétés sont désormais préservées lorsque oneOf ou anyOf partagent la racine d'un schéma. Le correctif, co-signé par Marko Kranjcic, touche la gestion des schémas JSON côté outillage. La release s'accompagne des binaires habituels : macOS Apple Silicon (dont une variante KleidiAI désactivée), Ubuntu x64 et arm64 en CPU, Vulkan, CUDA 12.8 et 13.5, ROCm 10.0, OpenVINO, SYCL, s390x ainsi qu'Android et Snapdragon.",
+  "tags": [
+   "open-source",
+   "dev"
+  ],
+  "importance": 2,
+  "source": "llama.cpp (releases, préversions incluses)",
+  "lien_source": "https://github.com/ggml-org/llama.cpp/releases/tag/b13043",
+  "date_source": "2026-12-07T04:47:41+00:00",
+  "date_redac": "2026-12-07T05:15:31+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 888,
+   "sortie": 447
+  }
+ },
+ {
+  "id": "c6e984bca5b8d6fa",
+  "slug": "codex-publie-la-preversion-0-176-0-alpha-30-c6e984",
+  "titre": "Codex publie la préversion 0.176.0-alpha.30",
+  "resume": "OpenAI met en ligne la préversion 0.176.0-alpha.30 de Codex sur le dépôt GitHub du projet. La note de publication ne contient que le numéro de version : aucun changement, correctif ou nouveauté n'y est détaillé. La release est identifiée par le tag rust-v0.176.0-alpha.30, accessible depuis le dépôt.",
+  "tags": [
+   "dev",
+   "openai"
+  ],
+  "importance": 1,
+  "source": "Codex (releases, préversions incluses)",
+  "lien_source": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.30",
+  "date_source": "2026-12-07T04:32:22+00:00",
+  "date_redac": "2026-12-07T05:15:36+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 602,
+   "sortie": 919
+  }
+ },
+ {
+  "id": "d8fc914419470db9",
+  "slug": "llama-cpp-b13042-les-experts-hotes-epingles-quand-le-cache-moe-est-act-d8fc91",
+  "titre": "llama.cpp b13042 : les experts hôtes épinglés quand le cache MoE est actif",
+  "resume": "La build b13042 de llama.cpp apporte un changement ciblé : les experts hôtes sont épinglés lorsque le cache MoE est activé via l'option -lm auto (PR #33612). La publication embarque les binaires macOS, iOS, Linux (x64, arm64, s390x) et Android, avec les variantes CUDA 12 et 13, ROCm, Vulkan, SYCL, OpenVINO et Snapdragon (CPU, Adreno, Hexagon). KleidiAI reste désactivé sur macOS arm64.",
+  "tags": [
+   "open-source",
+   "dev",
+   "matériel"
+  ],
+  "importance": 2,
+  "source": "llama.cpp (releases, préversions incluses)",
+  "lien_source": "https://github.com/ggml-org/llama.cpp/releases/tag/b13042",
+  "date_source": "2026-12-07T03:17:09+00:00",
+  "date_redac": "2026-12-07T05:15:41+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 881,
+   "sortie": 1199
+  }
+ },
+ {
+  "id": "9fc55ab1688d65f2",
+  "slug": "codex-la-preversion-alpha-0-176-0-alpha-29-publiee-sur-github-9fc55a",
+  "titre": "Codex : la préversion alpha 0.176.0-alpha.29 publiée sur GitHub",
+  "resume": "OpenAI a mis en ligne une nouvelle préversion de Codex, l'outil de génération de code du modèle du même nom, numérotée 0.176.0-alpha.29 et publiée sur GitHub le 7 décembre 2026. La note de version se limite à ce numéro : aucun détail sur les changements n'est fourni. Le tag de publication est préfixé rust-v.",
+  "tags": [
+   "openai",
+   "dev"
+  ],
+  "importance": 1,
+  "source": "Codex (releases, préversions incluses)",
+  "lien_source": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.29",
+  "date_source": "2026-12-07T02:14:16+00:00",
+  "date_redac": "2026-12-07T05:15:45+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 602,
+   "sortie": 611
+  }
+ },
+ {
+  "id": "5a174c47d4e72f2a",
+  "slug": "gemini-cli-une-nightly-v0-73-0-publiee-sans-notes-detaillees-5a174c",
+  "titre": "Gemini CLI : une nightly v0.73.0 publiée sans notes détaillées",
+  "resume": "Gemini CLI publie une nouvelle préversion nightly, estampillée v0.73.0-nightly.20261207.g8ba1fdb29. Le changelog complet se limite à une comparaison avec la nightly de la veille, v0.73.0-nightly.20261206.g8ba1fdb29. Aucun détail fonctionnel n'accompagne cette publication.",
+  "tags": [
+   "gemini",
+   "dev"
+  ],
+  "importance": 1,
+  "source": "Gemini CLI (releases, préversions incluses)",
+  "lien_source": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261207.g8ba1fdb29",
+  "date_source": "2026-12-07T01:17:52+00:00",
+  "date_redac": "2026-12-07T05:15:48+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 659,
+   "sortie": 559
+  }
+ },
+ {
   "id": "b91a4863a94b2170",
   "slug": "langflow-met-en-ligne-la-nightly-v1-14-0-dev51-b91a48",
   "titre": "Langflow met en ligne la nightly v1.14.0.dev51",

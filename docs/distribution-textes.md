@@ -253,6 +253,16 @@ de soumettre. Ne pas faire passer l'agent pour un humain.
 
 ## Journal d'exécution (à tenir à jour, une ligne par action)
 
+### Contrôle de distribution du 08/12 — aucun nouvel envoi
+
+- Trois plans, journal entier et registre presse relus ; clone partagé en conflits laissé intact, clone sparse isolé hors Bureau, `git pull --ff-only` répété sur `8d4ba1ca549358b84c05b328174bb78931fc9237`. Aucun nouveau message, compte, aperçu soumis, post ou paiement ; aucun quota de campagne consommé par cette mission.
+- **Uneed prioritaire :** permission du 05/10 relue en IMAP UID 14 ; conditions et soumission/connexion HTTPS 200. Parcours vu au navigateur : compte requis pour sauvegarder, aucun identifiant Uneed au coffre. Le navigateur fonctionne cette fois ; aucun verrou de profil reconduit, aucune demande interactive ni contournement de l'accès sécurisé.
+- IMAP readonly `BODY.PEEK`, **47 messages** depuis le 30/09 dans l'unique dossier listé INBOX, en-têtes et corps plain/HTML : aucune nouvelle invitation JDH, réponse humaine LinuxFr, approbation piaille ou réponse NewslettersBox retrouvée ; aucune copie d'envoi du jour. jlai.lu interdit toujours publicité et publications entièrement générées par IA dans la communauté technologie ; DataNewsletters montre toujours un mot de passe obligatoire, sans identifiant au coffre. Aucun accès sécurisé aux autres forums établi, aucune sollicitation de substitution.
+- **Piaille : état d'approbation non vérifiable.** Une seule tentative de connexion avec le secret enregistré, rempli par le coffre, renvoie « Adresse de courriel ou mot de passe invalide. » ; identifiant attendu contrôlé. Pas de nouvel essai, réinitialisation, confirmation renvoyée ni compte créé. Ce refus ne prouve ni rejet de candidature ni suppression du compte ; l'ancien état « en attente » n'est pas reconfirmé.
+- Bluesky : 100 records PDS relus à **10:22:28 UTC**, couvrant depuis le 01/12 ; 24 publications depuis le lundi 07, dont **12 le jour local 08/12**, toutes vers brèves/articles automatiques. Pas de promotion distincte, mais plafond quotidien déjà atteint : aucun post ajouté. Règles relues ; partage du 01/12 sans réponse au contrôle. Aucun gain d'audience déduit.
+- **Addendum à l'envoi IT for Business du 07/12 :** notre copie est désormais retrouvée en INBOX UID 47. Relecture ciblée du **08/12 à 10:24:22 UTC** : From, To, Reply-To, objet, Date, Message-ID et corps identiques aux octets SMTP sérialisés conservés. Les contrôles négatifs du 07 restent inchangés ; aucune cause ni heure d'apparition déduite. Cela confirme notre copie, **pas la réception chez la destinataire, une réponse ou un partenariat**. Aucun renvoi ni second canal.
+- Preuves privées : `crabe-chantiers/distribution/2026-12-08/`. Seul ce journal change dans le dépôt ; registre d'envois et preuves historiques préservés. Workflows relus sans déclenchement sur push documentaire, aucun dispatch ni Discord.
+
 ### Contrôle du hub du 08/12 — aucune nouvelle distribution
 
 - Git synchronisé, journal, registre presse et vague-3 relus ; PDS public en HTTPS

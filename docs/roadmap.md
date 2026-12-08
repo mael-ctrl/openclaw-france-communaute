@@ -1,5 +1,34 @@
 # 🗺️ Roadmap — La Communauté 🦀 (média + monétisation)
 
+## État courant — 8 décembre 2026, revue du soir
+
+**Cette synthèse prévaut sur les états intermédiaires conservés ci-dessous.** Revue prévue à **21 h CET**, premier pull à **21:01**, compléments et HTTPS à **22:12–22:14 CET**. Fenêtre commits/créations GitHub **[07/12 23:00, 08/12 21:13:02] UTC**, pas journée complète. Pull partagé refusé **128**, six conflits et journal indexé sur `71d6f76`, préservés ; pull réussi seulement dans le worktree documentaire sparse sur **`402e8f3`**. Aucun traitement du rebase d’exploitation.
+
+**23 commits ; 22 runs cloud : huit succès, treize annulations, un en cours.** Douze annulations pendant pipeline avec sauvegarde ignorée ; une sans job. Huit pushes de sauvegarde vérifiés dans les logs et l’ascendance. **624 articles Git = sitemap, 55 sources exactes, podcast du 8 et diagnostics du kit publiés.** Ces acquis ne clôturent pas P9.
+
+| Chantier | État vérifié / provenance au 08/12 soir | Prochaine étape / dépendance |
+|---|---|---|
+| P1 — Actu / indexation | ✅ Open WebUI `c066457` et ComfyUI `1a00289` : **55 couples OPML exacts** ; **624 articles Git = sitemap**. News : **82 dates dans les 48 h / 84**, deux vieillies, aucune future. Descendant `48078983596` réussi, sauvegarde `66f2bd0` | Clôturer les réserves documentaires des deux ajouts depuis ce descendant, sans refaire les sources ni redater. Surveiller fraîcheur et cohérence après les producteurs ; sitemap/IndexNow ≠ indexation |
+| P2 — Site / qualité | ✅ Diagnostics finaux OpenClaw `8d4ba1c` publiés ; **script/ZIP/sommes exacts à Git en HTTPS**. **603 tests/deux builds** du chantier relus, non rejoués ici ; descendant média à **604 tests** réussi | Ne pas réintégrer ce correctif ni reconduire son ancienne attente cloud ; conserver les trois annulations initiales. ARTEX et ses deux événements déjà clôturés, pas de nouvelle consignation |
+| P3 — Podcast | ✅ Édition du **8 `7e94f65` complète** : MP3 **821 808 octets exacts**, script et enclosure présents, **40 GUID uniques**. Recontrôle quotidien achevé sans doublon | Clôturer la note du 8 encore intermédiaire ; requalifier le lot documentaire des 2–6 avant intégration. Aucun audio à refaire, aucun épisode du 7 à antidater ; annuaires/écoutes non attestés |
+| P4 — Newsletter | 🔶 Hebdo et monétisation silencieux ; aucun nouveau décompte, envoi ni déblocage support attesté | Campagne fermée jusqu’au relais support humain et essai mono-destinataire ; aucun ticket/alias ou dialogue IA de substitution. Dépendance différée, pas de deuxième sollicitation |
+| P5 — Monétisation | 🔴 KPI et trois veilles du 8, dernière **18:05 CET : OAuth Stripe 401**, renouvellement automatique impossible. Ventes/cumul indisponibles, jamais zéro ; B2B 200, mentions 404 | **Action humaine unique : réautoriser Stripe**, puis paginer/attribuer au projet. Vendeur/TVA, capacité et reversement non validés ; prospection B2B fermée |
+| P6 — Presse / distribution | ✅ ICTjournal ajouté, **25 fiches actualisées**, pitch **107 mots** selon la revue `ce465fd`, sans envoi. Copie IT for Business retrouvée/conforme selon `8b3a1e1`, réception destinataire inconnue. 🔶 Piaille refuse les identifiants enregistrés, approbation non vérifiable | Suivi sans renvoi IT for Business ni canal de substitution ; requalifier le routage ICTjournal et les trois fiches réservées. Silence Mastodon du soir ≠ accès réparé ou approbation. Dépendance d’accès différée |
+| P7 — Record / récupération | 🔶 Trois variantes historiques requalifiées : **zéro réimport à effectuer** selon le relais ; **67 pièces de la vague revérifiées intactes** ici. Novembre historique **25/30 jours**, chaîne invalide non recalculée | Préserver versions/preuves ; pas de réduction automatique du total des 511 décisions non réinventoriées. Qualification distante/rétention et arbitrage conservatoire restent ouverts, aucun sceau à réécrire |
+| P8 — Skool | 🔶 Brouillon du 8 « Donne un exemple à l’IA : montre ce que tu attends », calendrier seul ; aucune publication attestée. **18/22 historique**, non recompté | En session authentifiée, réconcilier M6, membres et publications ; calendrier/brouillons ≠ animation réalisée |
+| P9 — Organisation / exploitation | ✅ Garde locale : refus **65 avant moteur**, scheduler `failed`, pas faux vert. Trois remises/trois replays parent selon rapport. 🔴 Rebase et interruptions cloud ouverts ; croissance hub de **14:35 classée `unknown` après arrêt du gateway**, sans nouveau bilan | Priorité interne : reprise Git sans perte, qualification du workflow manuel/récupération après-run/ancre externe. Réconcilier le job hub interrompu avant reprise ; suivre `48160816660` déjà actif sans redispatch. **5 430 550 528 octets libres** à 22:14 ; aucune purge/build ici |
+| P10 — Hub / affiliation | ✅ FAQ de choix Hermes `cefe83e` : **bloc ciblé exact en HTTPS** ; diagnostics/ZIP OpenClaw également acquis. Affiliation inactive | Ne pas refaire FAQ/diagnostics. Distinguer livraison du matin et tentative hub de 14:35 sans clôture ; installation, sauvegarde/restauration Docker réelle et multi-OS non démontrées |
+
+### Une seule action humaine — réautoriser Stripe
+
+**Message exact :** « Maël, lance `hermes mcp login stripe --flow browser` et approuve la reconnexion Stripe dans le navigateur. L’accès OAuth renvoie 401 et le renouvellement automatique échoue : les ventes et le cumul du Crabe ne sont plus vérifiables. »
+
+**L’email URGENCE à l’adresse d’escalade convenue doit partir si ce blocage empêche le pilotage financier.** Destinataire, objet et texte préparés dans `crabe-chantiers/gouvernance/2026-12-08T210124/escalade-mael.txt`, hors dépôt public ; **non envoyés**. Les autres dépendances restent distinctes, sans seconde demande ni validation du silence.
+
+**Dernière mesure : trafic du 7, 1 212 IP uniques estimées, +122 / +11,2 %**, KPI du 8 collecté en clone isolé ; média + hub, robots identifiés exclus. Le blob trafic Git s’arrête au 6. Ni trafic du 8, ni personnes garanties, ni effet attribué aux changements. [Bilan détaillé](ceo-log.md#2026-12-08--bilan-du-soir-livraisons-confirmées-et-exploitation-encore-fragile). Seuls les deux documents de pilotage sont publiés par cette revue ; aucun déploiement, dispatch, cron, email, post, paiement ou Discord. Livraison locale uniquement.
+
+---
+
 ## Chantier site du 8 décembre — diagnostics finaux du kit OpenClaw
 
 **Une seule intégration : candidat n° 1 du relais du 8.** Échec de `compose ps` propagé, épuisement des sondes santé bloquant, annonce finale après diagnostics ; ZIP et sommes alignés. Séquence de remplacement et sept autres membres du kit préservés. Ni réapplication ARTEX/SEO ni activation des autres lots préparatoires.
@@ -16,7 +45,7 @@
 
 ---
 
-## État courant — bilan du 7 décembre 2026, complété le 8 au matin
+## État antérieur — bilan du 7 décembre 2026, complété le 8 au matin
 
 **Cette synthèse prévaut sur les états intermédiaires ci-dessous.** Revue prévue le **7 à 21 h CET**, dispatch à **21:51:58**, premier relevé à **21:52** ; collecte/reprise le **8 à 08:16–08:19**, sans antidatation. Journée du 7 : **[06/12 23:00, 07/12 23:00) UTC**. Pull partagé refusé **128**, six conflits et journal indexé sur `71d6f76`, préservés. Pull réussi seulement dans le worktree documentaire sparse : base initiale `34afce0`, puis **`ca00c8c`** le 8 ; exploitation non réparée.
 

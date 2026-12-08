@@ -1,5 +1,108 @@
 [
  {
+  "id": "62813921de0f09f8",
+  "slug": "openclaw-publie-la-version-2026-12-6-de-son-projet-628139",
+  "titre": "OpenClaw publie la version 2026.12.6 de son projet",
+  "resume": "OpenClaw annonce la sortie de la version 2026.12.6, publiée sur GitHub le 8 décembre 2026. La note de version ne précise ni les changements ni les correctifs apportés : l'extrait se limite au numéro de version. Le détail du contenu est donc à consulter directement dans le dépôt.",
+  "tags": [
+   "openclaw",
+   "open-source",
+   "dev"
+  ],
+  "importance": 2,
+  "source": "OpenClaw (releases)",
+  "lien_source": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.6",
+  "date_source": "2026-12-08T19:02:09+00:00",
+  "date_redac": "2026-12-08T19:12:51+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 593,
+   "sortie": 576
+  }
+ },
+ {
+  "id": "2dde523165bfc7df",
+  "slug": "openclaw-explicite-le-blocage-du-patching-quand-une-ecriture-est-refus-2dde52",
+  "titre": "OpenClaw explicite le blocage du patching quand une écriture est refusée",
+  "resume": "OpenClaw publie une release corrective référencée « fix: explain when denied write blocks patching », datée du 8 décembre 2026. Le correctif porte sur le cas où une écriture refusée bloque le patching, et vise à l'expliquer. La modification est co-signée par daniel-lxs. Un point de détail pour les développeurs qui suivent la gestion des permissions d'écriture de l'outil.",
+  "tags": [
+   "openclaw",
+   "dev",
+   "open-source"
+  ],
+  "importance": 1,
+  "source": "OpenClaw (releases)",
+  "lien_source": "https://github.com/openclaw/openclaw/releases/tag/release-publish%2Fd91cf4bdd095-1796756563",
+  "date_source": "2026-12-08T18:39:43+00:00",
+  "date_redac": "2026-12-08T19:12:56+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 637,
+   "sortie": 834
+  }
+ },
+ {
+  "id": "0369a5cbc205b65f",
+  "slug": "comfyui-publie-la-version-v0-47-5-sur-github-0369a5",
+  "titre": "ComfyUI publie la version v0.47.5 sur GitHub",
+  "resume": "Le projet ComfyUI met en ligne la version v0.47.5, disponible dans le flux de releases de son dépôt GitHub. L'extrait transmis ne précise ni les changements ni les correctifs qu'elle contient. Ce même flux suit également les préversions du projet, publiées avant les versions stables.",
+  "tags": [
+   "open-source",
+   "dev"
+  ],
+  "importance": 2,
+  "source": "ComfyUI (releases, préversions incluses)",
+  "lien_source": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.5",
+  "date_source": "2026-12-08T18:29:54+00:00",
+  "date_redac": "2026-12-08T19:13:00+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 598,
+   "sortie": 531
+  }
+ },
+ {
+  "id": "f57480a84ef085d9",
+  "slug": "nano-banana-3-debarque-gratuitement-sur-gemini-pour-retoucher-des-imag-f57480",
+  "titre": "Nano Banana 3 débarque gratuitement sur Gemini pour retoucher des images",
+  "resume": "Google lance Nano Banana 3 gratuitement dans l'application Gemini. Cette nouvelle version permet des modifications très précises sur les objets d'une image, sans affecter le reste. Elle sait aussi générer des images avec un fond transparent, une option pratique pour créer des logos ou des icônes.",
+  "tags": [
+   "gemini",
+   "openai"
+  ],
+  "importance": 3,
+  "source": "Journal du Geek",
+  "lien_source": "https://www.journaldugeek.com/2026/12/08/nano-banana-3-debarque-gratuitement-sur-gemini-modifier-une-image-avec-lia-na-jamais-ete-aussi-simple/",
+  "date_source": "2026-12-08T18:22:13+00:00",
+  "date_redac": "2026-12-08T19:13:01+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 707,
+   "sortie": 102
+  }
+ },
+ {
+  "id": "4a71b7416ee784ed",
+  "slug": "jensen-huang-admet-la-contrebande-de-puces-nvidia-vers-la-chine-l-acti-4a71b7",
+  "titre": "Jensen Huang admet la contrebande de puces Nvidia vers la Chine, l'action -46 %",
+  "resume": "Six semaines après les révélations du New York Times, Jensen Huang a reconnu devant le Sénat américain que des puces Nvidia passaient en contrebande vers la Chine. Le groupe n'a pas pu publier son rapport trimestriel à temps, et un actionnaire attaque son conseil d'administration en justice. L'action perd 46 %.",
+  "tags": [
+   "business",
+   "matériel",
+   "sécurité"
+  ],
+  "importance": 4,
+  "source": "Journal du Geek",
+  "lien_source": "https://www.journaldugeek.com/2026/12/08/jensen-huang-reconnait-que-des-puces-sont-passees-en-chine-illegalement-le-scandale-nvidia-saggrave-laction-perd-46/",
+  "date_source": "2026-12-08T18:16:07+00:00",
+  "date_redac": "2026-12-08T19:13:04+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 728,
+   "sortie": 450
+  }
+ },
+ {
   "id": "67661b12a7f7f95f",
   "slug": "quiver-lance-un-lecteur-d-actualites-qui-trie-les-contenus-par-sujet-g-67661b",
   "titre": "Quiver lance un lecteur d'actualités qui trie les contenus par sujet grâce à l'IA",
@@ -366,6 +469,28 @@
    "modele": "deepseek-flash",
    "entree": 891,
    "sortie": 704
+  }
+ },
+ {
+  "id": "728a74ca6bebc945",
+  "slug": "perplexity-s-appuie-sur-les-modeles-gpt-6-et-sur-codex-d-openai-728a74",
+  "titre": "Perplexity s'appuie sur les modèles GPT-6 et sur Codex d'OpenAI",
+  "resume": "OpenAI consacre une étude de cas à Perplexity. Côté produit, la recherche IA s'appuie sur les modèles GPT-6 Astra et GPT-6 Sol pour permettre aux utilisateurs de mener à bien des tâches complexes. Côté ingénierie, les équipes de Perplexity développent leurs logiciels avec Codex et Daybreak.",
+  "tags": [
+   "openai",
+   "recherche",
+   "dev",
+   "business"
+  ],
+  "importance": 3,
+  "source": "OpenAI",
+  "lien_source": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+  "date_source": "2026-12-08T08:00:00+00:00",
+  "date_redac": "2026-12-08T19:13:08+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 618,
+   "sortie": 766
   }
  },
  {

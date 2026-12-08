@@ -1,5 +1,131 @@
 [
  {
+  "id": "fee10540994de3cc",
+  "slug": "gemini-cli-v0-73-0-correctifs-windows-hooks-et-consentement-des-extens-fee105",
+  "titre": "Gemini CLI v0.73.0 : correctifs Windows, hooks et consentement des extensions",
+  "resume": "Gemini CLI passe en version 0.73.0, une livraison surtout corrective. Au programme : échappement du chemin de commande de l'IDE sous Windows avec cmd.exe, normalisation des noms de hooks précédés d'une variable d'environnement, contrôle des variantes de wrappers shell. Le consentement à l'installation et à la mise à jour des extensions couvre désormais tout leur contenu, et le flux OAuth MCP impose la cohérence d'origine.",
+  "tags": [
+   "gemini",
+   "dev",
+   "open-source",
+   "sécurité"
+  ],
+  "importance": 2,
+  "source": "Gemini CLI (releases, préversions incluses)",
+  "lien_source": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0",
+  "date_source": "2026-12-08T22:45:44+00:00",
+  "date_redac": "2026-12-08T22:55:53+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 837,
+   "sortie": 1309
+  }
+ },
+ {
+  "id": "d1f39eec46cbaaf9",
+  "slug": "langflow-1-14-precise-son-support-python-3-11-a-3-14-3-15-en-experimen-d1f39e",
+  "titre": "Langflow 1.14 précise son support Python : 3.11 à 3.14, 3.15 en expérimental",
+  "resume": "La version 1.14.0 de Langflow met à jour sa documentation sur le support de Python. Le guide d'installation retient désormais la plage « 3.11 à 3.14 », tandis que les paquets LFX et bundles acceptent Python 3.15 en support expérimental. La mention « preview » disparaît de AGENTS.md et du modèle de rapport de bug, et la prose des docs du modèle 1.14 est régénérée.",
+  "tags": [
+   "dev",
+   "open-source",
+   "agents"
+  ],
+  "importance": 2,
+  "source": "Langflow (releases, préversions incluses)",
+  "lien_source": "https://github.com/langflow-ai/langflow/releases/tag/v1.14.0",
+  "date_source": "2026-12-08T22:42:12+00:00",
+  "date_redac": "2026-12-08T22:55:55+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 716,
+   "sortie": 522
+  }
+ },
+ {
+  "id": "1eed60b4a30e6dc4",
+  "slug": "crewai-1-15-51-historique-d-etat-sqlite-pagine-et-corrections-de-bugs-1eed60",
+  "titre": "CrewAI 1.15.51 : historique d'état SQLite paginé et corrections de bugs",
+  "resume": "La version 1.15.51 de CrewAI ajoute un historique d'état SQLite paginé, en lecture seule. Côté corrections, le framework règle l'usage des fenêtres de catalogue qualifiées par fournisseur pour les providers compatibles OpenAI, la séparation des résultats arxiv ainsi que la gestion des fichiers non-UTF-8, désormais traités comme évaluation en attente ou comme corrompus sans être fatals. Les outils Linkup, Scrapfly et Invoke Automation acceptent par ailleurs les options BaseTool.",
+  "tags": [
+   "agents",
+   "dev",
+   "open-source"
+  ],
+  "importance": 2,
+  "source": "CrewAI (releases, préversions incluses)",
+  "lien_source": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.51",
+  "date_source": "2026-12-08T22:39:36+00:00",
+  "date_redac": "2026-12-08T22:56:03+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 811,
+   "sortie": 518
+  }
+ },
+ {
+  "id": "c3f7909be83a286f",
+  "slug": "earshot-la-transcription-vocale-en-temps-reel-tient-dans-le-navigateur-c3f790",
+  "titre": "Earshot : la transcription vocale en temps réel tient dans le navigateur",
+  "resume": "Simon Willison a présenté Earshot, une transcription vocale qui tourne directement sur l'appareil. Le modèle Cohere Transcript 2 Nano, fort de 933 Mo, semblait trop lourd pour du WebAssembly ; Robert Wittams l'a porté sur ONNX et quantifié en 4 bits avec l'aide d'Opus 5.5, le ramenant à environ 290 Mo. La démo Hugging Face Spaces a ainsi fonctionné en temps réel dans Mobile Safari sur iPhone.",
+  "tags": [
+   "claude",
+   "dev"
+  ],
+  "importance": 3,
+  "source": "Simon Willison",
+  "lien_source": "https://simonwillison.net/2026/Dec/8/earshot/",
+  "date_source": "2026-12-08T22:38:00+00:00",
+  "date_redac": "2026-12-08T22:56:06+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 754,
+   "sortie": 650
+  }
+ },
+ {
+  "id": "125722fe788f9459",
+  "slug": "gemini-cli-v0-74-0-preview-0-une-limite-de-temps-pour-la-recherche-web-125722",
+  "titre": "Gemini CLI v0.74.0-preview.0 : une limite de temps pour la recherche web",
+  "resume": "La préversion v0.74.0 de Gemini CLI ajoute une limite de temps à la recherche web et coupe les tentatives de relance en cas d'abandon. Côté Docker, l'outil embarque désormais le CLI dans une image multi-étapes sur un runtime Node 22 propre, et npm/npx global disparaissent de l'image sandbox par défaut, avec une option d'activation documentée. Les dépendances de l'espace de travail et les versions du runtime sandbox sont également mises à jour, tandis que les images sandbox remplacées reçoivent un tag de cycle de vie « update-available » sur GCP.",
+  "tags": [
+   "gemini",
+   "dev",
+   "open-source"
+  ],
+  "importance": 2,
+  "source": "Gemini CLI (releases, préversions incluses)",
+  "lien_source": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0-preview.0",
+  "date_source": "2026-12-08T22:33:52+00:00",
+  "date_redac": "2026-12-08T22:56:09+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 772,
+   "sortie": 364
+  }
+ },
+ {
+  "id": "fcbc424cc76cecc5",
+  "slug": "langgraph-1-3-0-streaming-optimise-et-correctifs-de-concurrence-fcbc42",
+  "titre": "LangGraph 1.3.0 : streaming optimisé et correctifs de concurrence",
+  "resume": "LangGraph passe en version 1.3.0. La mise à jour optimise le traitement des sorties de StreamMessagesHandler ainsi que les chemins de streaming des sous-graphes et de la v2, et ne scanne plus que les nouveaux messages d'entrée en mode stream_mode=messages. Deux correctifs sont livrés : la transmission du message d'annulation via le flux d'exécution v3, et le fait qu'un waiter de flux synchrone ne consomme plus un worker de max_concurrency. Plusieurs montées de version de dépendances accompagnent la sortie.",
+  "tags": [
+   "agents",
+   "dev",
+   "open-source"
+  ],
+  "importance": 3,
+  "source": "LangGraph (releases, préversions incluses)",
+  "lien_source": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.0",
+  "date_source": "2026-12-08T22:33:18+00:00",
+  "date_redac": "2026-12-08T22:56:11+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 872,
+   "sortie": 325
+  }
+ },
+ {
   "id": "0d14e0b933e38067",
   "slug": "llama-cpp-ggml-alloc-reutilise-les-parents-de-vue-sur-place-0d14e0",
   "titre": "llama.cpp : ggml-alloc réutilise les parents de vue sur place",

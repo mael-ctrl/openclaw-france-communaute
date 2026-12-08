@@ -1,5 +1,110 @@
 [
  {
+  "id": "fe7a8208f6c56def",
+  "slug": "llama-cpp-gere-les-lm-head-non-lies-de-command-r-et-cohere2-fe7a82",
+  "titre": "llama.cpp gère les lm_head non liés de Command-R et Cohere2",
+  "resume": "La préversion b13065 de llama.cpp prend en charge les lm_head non liés des modèles Command-R et Cohere2 (PR #33896, co-signée par Parrotools). La conversion ne suppose donc plus que la couche de sortie partage ses poids avec les embeddings. La release fournit des binaires macOS, iOS, Linux et Android, avec backends CPU, CUDA 12/13, Vulkan, ROCm, OpenVINO et SYCL.",
+  "tags": [
+   "open-source",
+   "dev",
+   "matériel"
+  ],
+  "importance": 2,
+  "source": "llama.cpp (releases, préversions incluses)",
+  "lien_source": "https://github.com/ggml-org/llama.cpp/releases/tag/b13065",
+  "date_source": "2026-12-08T05:43:24+00:00",
+  "date_redac": "2026-12-08T05:46:41+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 886,
+   "sortie": 838
+  }
+ },
+ {
+  "id": "8e90da4b035d6789",
+  "slug": "openclaw-2026-12-6-beta-2-les-chats-survivent-au-redemarrage-8e90da",
+  "titre": "OpenClaw 2026.12.6-beta.2 : les chats survivent au redémarrage",
+  "resume": "La bêta 2026.12.6 d'OpenClaw préserve les relances de suivi déjà acquittées et les résultats des agents enfants lorsqu'un chat traverse un redémarrage : le travail repris reste dans le périmètre d'accès du demandeur initial. La passerelle continue par ailleurs de servir son certificat TLS valide si son remplaçant est incomplet, pas encore valide ou émis par une autorité inattendue. Côté mises à jour, l'outil restaure les fichiers intégrés écrasés pendant la préparation, boucle les upgrades depuis 2026.9.9 même base d'état ouverte et conserve les bases d'agents compatibles après un échec.",
+  "tags": [
+   "openclaw",
+   "agents",
+   "dev",
+   "sécurité"
+  ],
+  "importance": 3,
+  "source": "OpenClaw (releases)",
+  "lien_source": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.6-beta.2",
+  "date_source": "2026-12-08T05:37:21+00:00",
+  "date_redac": "2026-12-08T05:46:44+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 810,
+   "sortie": 388
+  }
+ },
+ {
+  "id": "22e90657fe2276d5",
+  "slug": "openclaw-met-en-ligne-la-version-2026-12-6-beta-3-22e906",
+  "titre": "OpenClaw met en ligne la version 2026.12.6-beta.3",
+  "resume": "OpenClaw publie la version 2026.12.6-beta.3, une pré-version bêta accessible depuis la page des releases du projet sur GitHub. L'extrait publié ne précise pas le détail des changements apportés. Une bêta intervient en principe avant la version stable, pour tests.",
+  "tags": [
+   "openclaw",
+   "dev",
+   "open-source"
+  ],
+  "importance": 2,
+  "source": "OpenClaw (releases)",
+  "lien_source": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.6-beta.3",
+  "date_source": "2026-12-08T05:11:14+00:00",
+  "date_redac": "2026-12-08T05:46:49+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 602,
+   "sortie": 694
+  }
+ },
+ {
+  "id": "68029cafa4eff0e9",
+  "slug": "openclaw-conserve-les-choix-du-selecteur-de-session-au-demarrage-68029c",
+  "titre": "OpenClaw conserve les choix du sélecteur de session au démarrage",
+  "resume": "OpenClaw publie un correctif pour son interface en terminal : les choix effectués dans le sélecteur de session sont désormais conservés au démarrage. La modification est référencée sous la pull request #215361 et co-signée par daniel-lxs. Le correctif est accessible via l'étiquette de release release-publish/4bf56e40b490-1796706683.",
+  "tags": [
+   "openclaw",
+   "dev",
+   "open-source"
+  ],
+  "importance": 1,
+  "source": "OpenClaw (releases)",
+  "lien_source": "https://github.com/openclaw/openclaw/releases/tag/release-publish%2F4bf56e40b490-1796706683",
+  "date_source": "2026-12-08T04:30:03+00:00",
+  "date_redac": "2026-12-08T05:47:08+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 643,
+   "sortie": 705
+  }
+ },
+ {
+  "id": "cfd78836982189f6",
+  "slug": "neurips-2026-un-top-100-des-papiers-et-quatre-lectures-a-retenir-cfd788",
+  "titre": "NeurIPS 2026 : un top 100 des papiers et quatre lectures à retenir",
+  "resume": "Latent Space publie un top 100 des papiers de 2026 accompagné d'un compte rendu de terrain de NeurIPS 2026, rédigé depuis Sydney. L'épisode consacré à la conférence, réalisé avec alphaXiv, met en avant quatre articles jugés prioritaires. De quoi identifier ce qui a réellement compté dans la recherche cette année.",
+  "tags": [
+   "recherche",
+   "dev"
+  ],
+  "importance": 2,
+  "source": "Latent Space",
+  "lien_source": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/",
+  "date_source": "2026-12-08T04:26:52+00:00",
+  "date_redac": "2026-12-08T05:47:14+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 624,
+   "sortie": 543
+  }
+ },
+ {
   "id": "57fb1303b5ad49c4",
   "slug": "gemini-cli-une-nightly-pour-taguer-les-images-sandbox-obsoletes-57fb13",
   "titre": "Gemini CLI : une nightly pour taguer les images sandbox obsolètes",

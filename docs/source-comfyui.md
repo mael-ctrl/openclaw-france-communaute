@@ -54,5 +54,27 @@ zéro erreur**, collecte complète dans les budgets existants.
 
 Preuves privées : `crabe-chantiers/croissance/2026-12-08-comfyui/`
 (`qualification/`, rouge/vert, suite, essai, `links.json`, `validation.json`).
-La recette locale ne constitue pas une preuve de livraison ; le contrôle
-HTTPS/OPML et le statut du cloud seront consignés après publication.
+## Livraison vérifiée à 13:28 UTC
+
+Commit d'ajout **`1a00289e11acec764c707ae33992fa78f2fb32cb`**, trois blobs
+relus identiques sur `origin/main`. Dispatch unique **`48070454274`**,
+relevé sur ce SHA. Le run précédent `48062235953` est terminé **annulé**
+après entrée dans le pipeline : ce n'est pas une simple annulation en file,
+ni une sauvegarde réussie. Aucune annulation déclenchée par cette mission.
+
+Préflight paginé des cinq statuts actifs : seul le nouveau catalogue actif,
+aucun pipeline local de production détecté. Ce relevé n'est pas un verrou.
+Clé hôte épinglée avant secret, préimages sauvegardées et exactes : publication
+SFTP des **deux seules cibles** par `.part` puis renommage et relecture :
+
+- `/veille/sources.opml` : **55 couples nom-URL exacts**, **6 980 octets**,
+  SHA256 `502be2b708cf88f7637edf66209229953e172a98b9d949e7b044d2d090d4cbe8` ;
+- `/transparence/` : **seul compteur passé de 54 à 55**, **42 579 octets**,
+  SHA256 `291a33f599b777eb145a2ac7d14cb7e3a5c30537ae45f26f5c2861fa49d6c26a`.
+
+Relectures SFTP exactes puis **deux lectures HTTPS identiques** à
+**13:28:38 UTC** ; autres octets de Transparence et trois témoins
+(`.htaccess` racine, veille, CORS Skool) préservés. Preuves privées :
+`livraison/preflight.json`, `sftp-result.json`, `https-result.json` et corps.
+Aucun contenu de recette transféré. Le cloud est encore en cours : cette
+livraison ciblée ne clôt ni son pipeline ni sa sauvegarde d'état.

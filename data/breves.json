@@ -1,5 +1,131 @@
 [
  {
+  "id": "ba654d327583badc",
+  "slug": "bouygues-telecom-booste-sa-5g-avec-un-ordonnanceur-ia-d-ericsson-ba654d",
+  "titre": "Bouygues Telecom booste sa 5G avec un ordonnanceur IA d'Ericsson",
+  "resume": "Bouygues Telecom a eu recours à la technologie « AI-native Scheduler for Link Adaptation » d'Ericsson pour augmenter le débit descendant moyen de ses abonnés 5G. Le gain est obtenu sans ajouter de nouvelle antenne au réseau. Une illustration concrète de l'IA utilisée pour optimiser une infrastructure mobile déjà en place.",
+  "tags": [
+   "business",
+   "france",
+   "matériel"
+  ],
+  "importance": 2,
+  "source": "Frandroid",
+  "lien_source": "https://www.frandroid.com/marques/bouygues-telecom/3355353_bouygues-telecom-a-trouve-comment-booster-sa-5g-avec-lia",
+  "date_source": "2026-12-08T07:09:03+00:00",
+  "date_redac": "2026-12-08T07:11:45+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 662,
+   "sortie": 400
+  }
+ },
+ {
+  "id": "ad157491c3a530e1",
+  "slug": "llama-cpp-b13068-les-experts-deja-epingles-evitent-les-lectures-direct-ad1574",
+  "titre": "llama.cpp b13068 : les experts déjà épinglés évitent les lectures directes",
+  "resume": "La préversion b13068 de llama.cpp corrige un comportement du moteur : les experts déjà épinglés en mémoire ne sont plus récupérés via des entrées/sorties directes. La logique d'épinglage est par ailleurs déplacée vers llama-moe-cache. La livraison inclut les builds habituels pour macOS Apple Silicon, iOS XCFramework, Linux (CPU, Vulkan, CUDA 12 et 13, ROCm 10.0, OpenVINO, SYCL) et Android arm64.",
+  "tags": [
+   "dev",
+   "open-source",
+   "matériel"
+  ],
+  "importance": 2,
+  "source": "llama.cpp (releases, préversions incluses)",
+  "lien_source": "https://github.com/ggml-org/llama.cpp/releases/tag/b13068",
+  "date_source": "2026-12-08T07:05:34+00:00",
+  "date_redac": "2026-12-08T07:11:48+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 881,
+   "sortie": 293
+  }
+ },
+ {
+  "id": "97a75a145429f321",
+  "slug": "apple-ouvrirait-son-ecran-homeview-a-chatgpt-claude-et-gemini-97a75a",
+  "titre": "Apple ouvrirait son écran HomeView à ChatGPT, Claude et Gemini",
+  "resume": "Selon Frandroid, l'écran connecté HomeView d'Apple devrait accueillir ChatGPT, Claude et Gemini avec iOS 27.3, permettant de discuter à voix haute depuis sa cuisine. Une ouverture inédite face à Google et Amazon. L'appareil reste toutefois absent du marché européen.",
+  "tags": [
+   "chatgpt",
+   "claude",
+   "gemini",
+   "matériel"
+  ],
+  "importance": 3,
+  "source": "Frandroid",
+  "lien_source": "https://www.frandroid.com/os/ios/3356411_contre-toute-attente-apple-va-laisser-chatgpt-et-gemini-sinstaller-sur-son-ecran-homeview",
+  "date_source": "2026-12-08T07:00:00+00:00",
+  "date_redac": "2026-12-08T07:11:50+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 687,
+   "sortie": 117
+  }
+ },
+ {
+  "id": "5f1a4c0bdda485aa",
+  "slug": "hermes-agent-publie-une-version-canary-v0-23-6-5f1a4c",
+  "titre": "Hermes Agent publie une version canary v0.23.6",
+  "resume": "Le dépôt hermes-agent de NousResearch a publié une version canary étiquetée v0.23.6, datée du 8 décembre 2026. La release pointe vers le commit 9b18c57 et porte le canal « canary », utilisé pour les builds de test en amont. Aucune note de version détaillant le contenu des changements n'accompagne cette publication.",
+  "tags": [
+   "hermes",
+   "agents",
+   "dev",
+   "open-source"
+  ],
+  "importance": 1,
+  "source": "Hermes Agent (releases)",
+  "lien_source": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261208T064730Z-v0.23.6",
+  "date_source": "2026-12-08T06:47:32+00:00",
+  "date_redac": "2026-12-08T07:11:53+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 637,
+   "sortie": 455
+  }
+ },
+ {
+  "id": "1aafbba82ab52110",
+  "slug": "llama-cpp-b13067-corrige-le-routage-des-experts-de-grovemoe-1aafbb",
+  "titre": "llama.cpp b13067 corrige le routage des experts de Grovemoe",
+  "resume": "La révision b13067 de llama.cpp corrige l'entrée des experts et les poids de routage de Grovemoe, et valide les groupes en préservant le top-k adjugate (commit #33071). Les notes de version mentionnent l'assistance de Claude Code et de Codex. Les binaires couvrent macOS, iOS, Linux (x64, arm64, s390x) avec Vulkan, CUDA 12/13, ROCm 10.0, OpenVINO et SYCL, plus Snapdragon (CPU, Adreno, Hexagon).",
+  "tags": [
+   "open-source",
+   "dev"
+  ],
+  "importance": 2,
+  "source": "llama.cpp (releases, préversions incluses)",
+  "lien_source": "https://github.com/ggml-org/llama.cpp/releases/tag/b13067",
+  "date_source": "2026-12-08T06:47:16+00:00",
+  "date_redac": "2026-12-08T07:12:00+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 879,
+   "sortie": 1231
+  }
+ },
+ {
+  "id": "58fdeb2f266dbf14",
+  "slug": "google-chercherait-a-integrer-la-publicite-dans-gemini-selon-une-offre-58fdeb",
+  "titre": "Google chercherait à intégrer la publicité dans Gemini, selon une offre d'emploi",
+  "resume": "Google DeepMind a publié fin novembre 2026 une offre d'emploi pour un directeur d'ingénierie chargé de « apporter la publicité dans l'application Gemini ». En janvier, Google affirmait pourtant n'avoir aucun projet de ce genre. L'offre a depuis été supprimée, mais elle trahit un virage : la monétisation de l'assistant, jusqu'ici gratuite et sans publicité.",
+  "tags": [
+   "gemini",
+   "business"
+  ],
+  "importance": 3,
+  "source": "Frandroid",
+  "lien_source": "https://www.frandroid.com/marques/google/3356471_google-disait-non-a-la-pub-dans-gemini-une-offre-demploi-supprimee-trahit-son-virage",
+  "date_source": "2026-12-08T06:44:45+00:00",
+  "date_redac": "2026-12-08T07:12:04+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 684,
+   "sortie": 529
+  }
+ },
+ {
   "id": "fe7a8208f6c56def",
   "slug": "llama-cpp-gere-les-lm-head-non-lies-de-command-r-et-cohere2-fe7a82",
   "titre": "llama.cpp gère les lm_head non liés de Command-R et Cohere2",

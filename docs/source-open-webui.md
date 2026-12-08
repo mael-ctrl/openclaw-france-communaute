@@ -55,6 +55,42 @@ tiers constatés durant l'essai sont conservés sans correction hors périmètre
 
 Preuves privées sous `crabe-chantiers/croissance/2026-12-08-open-webui/` :
 qualification, rouge/vert, suite, essai et `validation.json`. Une seule copie
-de recette séquentielle, aucun ancien lot purgé. Ces contrôles locaux ne
-prouvent pas la publication : les blobs distants et l'OPML/compteur HTTPS
-restent à relire après livraison.
+de recette séquentielle, aucun ancien lot purgé. Ces contrôles locaux sont
+distincts de la publication vérifiée ci-dessous.
+
+## Publication vérifiée le 8 décembre à 07:52 UTC
+
+Commit de l'amélioration **`c066457f5420d2fe370f76acfaa8a3433b8f5516`** :
+les trois blobs ont été relus identiques sur `main` distant après rebase du
+seul commit, avec uniquement des compléments de gouvernance entre les bases.
+Dispatch unique **`48011643723`**, sans nouvelle relance ni annulation par
+la mission. L'ancien run `48007971657` a été attendu jusqu'à sa réussite à
+**07:51:14 UTC**, pipeline et sauvegarde compris.
+
+Préflight à **07:52:01 UTC** : listes paginées des cinq statuts actifs,
+totaux contrôlés, seul le nouveau catalogue encore actif ; aucun moteur
+local de production détecté. Ce contrôle n'est pas un verrou transactionnel.
+Clé hôte épinglée avant le secret, sauvegardes des cibles et préimages exactes,
+transfert des deux seuls fichiers par `.part` puis renommage atomique :
+
+- `/veille/sources.opml` : **54 couples nom-URL exacts**, **6 842 octets**,
+  SHA256 `0a06134a1723c361eae359c9412496d214577fbc944c662ea3fb6004a641eea6` ;
+- `/transparence/` : **seul compteur passé de 53 à 54**, **42 579 octets**,
+  SHA256 `32778f23727e5620e367b6efdb0122ad17d5f7d4decdd16b979412a109a5140a`.
+
+Relectures SFTP exactes, deux lectures HTTPS puis recontrôle indépendant
+SFTP/HTTPS à **07:52:21 UTC**, sans écart. Autres octets/statistiques de
+Transparence, règles racine/veille et CORS Skool conservés. Preuves privées :
+`livraison/preflight.json`, `livraison/https-result.json` et
+`recontrole-01/result.json`. Aucun autre contenu ni donnée de recette transféré.
+
+Le cloud était encore aux contrats au relevé de **07:53 UTC** : cette
+livraison ciblée ne vaut pas clôture du pipeline ou sauvegarde de son état.
+La sauvegarde réussie de l'ancien run reste distincte. Aucune brève Open
+WebUI publiée ni hausse de trafic n'est déduite de l'ajout du flux.
+
+**Complément à 07:55:36 UTC : contrats cloud réussis à 07:55:16**, pipeline
+en cours et sauvegarde encore en attente. Aucun nouveau dispatch. Le pull
+de clôture récupère aussi une évolution voisine du hub sans la réappliquer ;
+les 580 tests ci-dessus décrivent bien notre recette figée, pas une nouvelle
+suite sur tous les changements voisins.

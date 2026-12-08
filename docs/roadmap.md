@@ -1,5 +1,13 @@
 # 🗺️ Roadmap — La Communauté 🦀 (média + monétisation)
 
+## Croissance — reprise et livraison du 8 décembre, 08:52 CET
+
+**Une amélioration livrée : `c066457`, veille officielle Open WebUI, 54 sources.** Release récente qualifiée avec le collecteur existant, préversions explicites, budget/quotas inchangés. **580 tests locaux** puis essai sans rédaction réussis ; 839 fichiers protégés identiques. [Dossier et limites](source-open-webui.md).
+
+**OPML et seul compteur Transparence publiés**, relectures SFTP/HTTPS exactes à **07:52 UTC** ; autres octets et règles témoins préservés. L'ancien run `48007971657` a réussi avant ce transfert ; dispatch unique `48011643723` sur le nouveau catalogue, encore aux contrats à 07:53. Suivre son issue sans nouveau dispatch : publication ciblée vérifiée ≠ pipeline/sauvegarde clos. Clone partagé conflictuel laissé intact ; aucune autre amélioration intégrée, aucun gain d'audience mesuré. Ce complément remplace seulement l'état « croissance sans bilan » du tableau antérieur, pas ses autres constats. **À 07:55:36 UTC : contrats cloud réussis à 07:55:16 ; pipeline en cours, sauvegarde en attente.**
+
+---
+
 ## État courant — bilan du 7 décembre 2026, complété le 8 au matin
 
 **Cette synthèse prévaut sur les états intermédiaires ci-dessous.** Revue prévue le **7 à 21 h CET**, dispatch à **21:51:58**, premier relevé à **21:52** ; collecte/reprise le **8 à 08:16–08:19**, sans antidatation. Journée du 7 : **[06/12 23:00, 07/12 23:00) UTC**. Pull partagé refusé **128**, six conflits et journal indexé sur `71d6f76`, préservés. Pull réussi seulement dans le worktree documentaire sparse : base initiale `34afce0`, puis **`ca00c8c`** le 8 ; exploitation non réparée.

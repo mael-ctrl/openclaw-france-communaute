@@ -1,5 +1,110 @@
 [
  {
+  "id": "57fb1303b5ad49c4",
+  "slug": "gemini-cli-une-nightly-pour-taguer-les-images-sandbox-obsoletes-57fb13",
+  "titre": "Gemini CLI : une nightly pour taguer les images sandbox obsolètes",
+  "resume": "La version nightly de Gemini CLI passe en v0.73.0-nightly.20261208, avec une seule modification listée : une tâche de maintenance côté GCP. La contribution, signée DavidAPierce (PR #30629), ajoute des tags de cycle de vie « update-available » aux images sandbox remplacées. Du travail d'infrastructure discret, qui touche l'outil en ligne de commande Gemini.",
+  "tags": [
+   "gemini",
+   "dev",
+   "open-source"
+  ],
+  "importance": 1,
+  "source": "Gemini CLI (releases, préversions incluses)",
+  "lien_source": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261208.g1de1add13",
+  "date_source": "2026-12-08T01:25:09+00:00",
+  "date_redac": "2026-12-08T02:40:19+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 685,
+   "sortie": 614
+  }
+ },
+ {
+  "id": "a499dd52189627b0",
+  "slug": "codex-openai-publie-la-preversion-0-176-0-alpha-38-a499dd",
+  "titre": "Codex : OpenAI publie la préversion 0.176.0-alpha.38",
+  "resume": "OpenAI a mis en ligne la version 0.176.0-alpha.38 de Codex, une préversion alpha publiée sur le dépôt GitHub du projet. La note de version se limite au numéro de publication, sans indiquer les changements apportés. Elle confirme en revanche le rythme de sorties rapprochées du projet, y compris sur ses canaux de préversion.",
+  "tags": [
+   "openai",
+   "dev",
+   "agents"
+  ],
+  "importance": 2,
+  "source": "Codex (releases, préversions incluses)",
+  "lien_source": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.38",
+  "date_source": "2026-12-08T01:17:11+00:00",
+  "date_redac": "2026-12-08T02:40:22+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 602,
+   "sortie": 406
+  }
+ },
+ {
+  "id": "68791417b58de95b",
+  "slug": "langflow-publie-la-preversion-nightly-v1-14-0-dev52-687914",
+  "titre": "Langflow publie la préversion nightly v1.14.0.dev52",
+  "resume": "Langflow met en ligne la version v1.14.0.dev52, une préversion nightly de développement, disponible sur le dépôt GitHub du projet. Elle appartient à la branche 1.14.0 et ne correspond donc pas à une version stable. Ce type de build permet de suivre l'évolution du code au jour le jour, à réserver aux environnements de test.",
+  "tags": [
+   "dev",
+   "open-source"
+  ],
+  "importance": 1,
+  "source": "Langflow (releases, préversions incluses)",
+  "lien_source": "https://github.com/langflow-ai/langflow/releases/tag/v1.14.0.dev52",
+  "date_source": "2026-12-08T00:24:02+00:00",
+  "date_redac": "2026-12-08T02:40:26+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 600,
+   "sortie": 600
+  }
+ },
+ {
+  "id": "167af3b709aed319",
+  "slug": "llm-raisonnement-et-endpoints-openai-la-demo-de-simon-willison-167af3",
+  "titre": "LLM : raisonnement et endpoints OpenAI, la démo de Simon Willison",
+  "resume": "Pour le jour 7 de son calendrier de l'Avent, Simon Willison consacre sa vidéo à LLM et à deux fonctionnalités arrivées dans la version 0.32 en août. Le support du raisonnement : les tokens s'affichent en gris sur la sortie d'erreur, sont journalisés et exposés via l'API Python. Et la commande llm openai endpoint, qui lance un prompt contre n'importe quelle API compatible OpenAI, sans installer LLM grâce à uvx.",
+  "tags": [
+   "dev",
+   "open-source",
+   "openai"
+  ],
+  "importance": 2,
+  "source": "Simon Willison",
+  "lien_source": "https://simonwillison.net/2026/Dec/7/llm/",
+  "date_source": "2026-12-07T23:57:32+00:00",
+  "date_redac": "2026-12-08T02:40:32+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 802,
+   "sortie": 1135
+  }
+ },
+ {
+  "id": "e9f05fa3a2f0ea32",
+  "slug": "hermes-agent-publie-une-build-canary-estampillee-v0-23-6-e9f05f",
+  "titre": "Hermes Agent publie une build canary estampillée v0.23.6",
+  "resume": "Le dépôt Hermes Agent, porté par NousResearch, a publié le 7 décembre 2026 une build canary estampillée v0.23.6. Le tag porte l'horodatage 20261207T235023Z et le commit 22c90dc. L'extrait transmis ne contient ni notes de version ni description des changements : impossible de savoir ce que cette build modifie. Le canal canary sert de pré-publication en amont des versions stables.",
+  "tags": [
+   "hermes",
+   "agents",
+   "dev",
+   "open-source"
+  ],
+  "importance": 1,
+  "source": "Hermes Agent (releases)",
+  "lien_source": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261207T235023Z-v0.23.6",
+  "date_source": "2026-12-07T23:50:25+00:00",
+  "date_redac": "2026-12-08T02:40:38+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 632,
+   "sortie": 1006
+  }
+ },
+ {
   "id": "4df3b466157ffc39",
   "slug": "codex-openai-publie-la-preversion-alpha-0-176-0-alpha-38-4df3b4",
   "titre": "Codex : OpenAI publie la préversion alpha 0.176.0-alpha.38",
@@ -60,6 +165,27 @@
    "modele": "deepseek-flash",
    "entree": 658,
    "sortie": 432
+  }
+ },
+ {
+  "id": "8d96a8a5c2915038",
+  "slug": "multiply-labs-applique-la-robotique-a-la-therapie-cellulaire-personnal-8d96a8",
+  "titre": "Multiply Labs applique la robotique à la thérapie cellulaire personnalisée",
+  "resume": "Fred Parietti, de Multiply Labs, travaille à appliquer la robotique à la thérapie cellulaire personnalisée. Le contraste est net : une production classique peut sortir cinq millions de comprimés identiques, alors qu'un lot de thérapie cellulaire est destiné à un seul patient. D'où la question posée : comment retrouver l'économie de la production de masse quand le lot vaut 1 ?",
+  "tags": [
+   "robots",
+   "business",
+   "recherche"
+  ],
+  "importance": 3,
+  "source": "Latent Space",
+  "lien_source": "https://latent.space/p/multiply/",
+  "date_source": "2026-12-07T22:44:03+00:00",
+  "date_redac": "2026-12-08T02:40:48+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 665,
+   "sortie": 404
   }
  },
  {

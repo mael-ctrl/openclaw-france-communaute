@@ -1,5 +1,13 @@
 # 🗺️ Roadmap — La Communauté 🦀 (média + monétisation)
 
+## Chantier site du 8 décembre — diagnostics finaux du kit OpenClaw
+
+**Une seule intégration : candidat n° 1 du relais du 8.** Échec de `compose ps` propagé, épuisement des sondes santé bloquant, annonce finale après diagnostics ; ZIP et sommes alignés. Séquence de remplacement et sept autres membres du kit préservés. Ni réapplication ARTEX/SEO ni activation des autres lots préparatoires.
+
+**603 tests Python réussis**, cinq rouges de diagnostic puis verts et rouge ZIP avant alignement ; replay confiné de 32 contrats. Deux builds isolés : **6 094 fichiers identiques**, **846 sources préservées**. ZIP déterministe de 39 764 octets ; **trois cibles SFTP à la base exacte et 18 témoins sauvegardés**. [Recette et limites](kit-openclaw-diagnostics.md). Au commit initial : publication hub/HTTPS et issue cloud encore à constater ; `maj.yml` ne déploie pas le hub. Docker/curl sont des doubles, aucune sauvegarde/restauration ou installation réelle validée. Clone partagé conflictuel préservé ; pull réussi seulement dans le worktree sur `ce465fd`. P9 reste ouvert.
+
+---
+
 ## Croissance — reprise et livraison du 8 décembre, 08:52 CET
 
 **Une amélioration livrée : `c066457`, veille officielle Open WebUI, 54 sources.** Release récente qualifiée avec le collecteur existant, préversions explicites, budget/quotas inchangés. **580 tests locaux** puis essai sans rédaction réussis ; 839 fichiers protégés identiques. [Dossier et limites](source-open-webui.md).

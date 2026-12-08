@@ -144,7 +144,6 @@ case "$MODE" in
       docker compose up -d openclaw-gateway )
     ;;
 esac
-ok "Mise à jour terminée."
 
 # --- 3. Vérifications ----------------------------------------------------------
 echo
@@ -156,7 +155,7 @@ case "$MODE" in
     openclaw gateway status || avis "Statut de la passerelle indisponible — voir « Dépannage » dans GUIDE.md."
     ;;
   docker)
-    ( cd "$RACINE" && docker compose ps ) || true
+    ( cd "$RACINE" && docker compose ps )
     PORT_TEST="${OPENCLAW_GATEWAY_PORT:-}"
     if [ -z "$PORT_TEST" ] && [ -f "$RACINE/.env" ]; then
       PORT_TEST="$(grep -E '^OPENCLAW_GATEWAY_PORT=' "$RACINE/.env" | head -n 1 | cut -d= -f2 | tr -d ' ' || true)"
@@ -176,12 +175,14 @@ case "$MODE" in
     if [ "$sante" -eq 1 ]; then
       ok "La passerelle répond. 🎉"
     else
-      avis "Pas de réponse après 60 s. Affichez les journaux :"
+      erreur "Pas de réponse après 60 s. Affichez les journaux :"
       avis "   cd $RACINE && docker compose logs -f openclaw-gateway"
+      exit 1
     fi
     ;;
 esac
 
+ok "Mise à jour terminée."
 cat <<'SUITE'
 
 ──────────────────────────────────────────────────────────────

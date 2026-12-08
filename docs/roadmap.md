@@ -1,5 +1,34 @@
 # 🗺️ Roadmap — La Communauté 🦀 (média + monétisation)
 
+## État courant — bilan du 7 décembre 2026, complété le 8 au matin
+
+**Cette synthèse prévaut sur les états intermédiaires ci-dessous.** Revue prévue le **7 à 21 h CET**, dispatch à **21:51:58**, premier relevé à **21:52** ; collecte/reprise le **8 à 08:16–08:19**, sans antidatation. Journée du 7 : **[06/12 23:00, 07/12 23:00) UTC**. Pull partagé refusé **128**, six conflits et journal indexé sur `71d6f76`, préservés. Pull réussi seulement dans le worktree documentaire sparse : base initiale `34afce0`, puis **`ca00c8c`** le 8 ; exploitation non réparée.
+
+**Le 7 : neuf commits, dix-neuf runs cloud — six succès, treize annulations pendant pipeline avec sauvegarde ignorée.** Six pushes de sauvegarde relus dans l’ascendance. Complément du 8 jusqu’à **07:16:40 UTC** : cinq runs, trois succès, une annulation, un en cours. **ARTEX historique corrigé et réadmis confirmé ; podcast du 6 désormais complet.** Au contrôle HTTPS du **8 à 08:18 CET** : **624 articles Git = sitemap, 53 sources exactes, 73 dates News dans les 48 h**, aucune future. Cela ne clôt ni P9 ni la dette éditoriale historique.
+
+| Chantier | État vérifié / provenance | Prochaine étape / dépendance au 08/12 matin |
+|---|---|---|
+| P1 — Actu / indexation | ✅ Catalogue public conforme au SHA `ca00c8c` : **624 articles**, **53 couples OPML exacts**, News frais. Trafic Git enfin actualisé jusqu’au 6 par `db01b95`. 🔶 Croissance du 7 encore `running`, sans bilan final | Réconcilier la tentative en cours avant reprise ; aucune nouvelle source du 7 attestée. Surveiller les producteurs sans refaire Mistral Vibe ni redater. Sitemap/IndexNow ≠ indexation |
+| P2 — Site / qualité | ✅ **Réadmission ARTEX `fac96cc` publiée** : titre/chapeau/corps/note et ancres rapprochés de Git en HTTPS. Descendant `47827014746` réussi, sauvegarde `d3bde46`. **579 tests/deux builds/deux parcours** du chantier relus, non rejoués ici | Clôturer le dossier encore intermédiaire et engager l’événement prospectif après déduplication ; ne pas réintégrer ARTEX. Chantier encore `running` : publication vérifiée ≠ exécution cron clôturée. Six corrections du 6 : addendum préparé, événement toujours absent de la base figée |
+| P3 — Podcast | ✅ Édition du **6 complète** : MP3 **783 360 octets exacts**, script et enclosure présents, **39 GUID uniques**. 🔶 Job du 7 encore `running`, aucun épisode du 7 dans l’index figé | Réconcilier le job du 7 avant reprise ; ne pas recréer le 6 ni redispatcher en boucle. Clôturer les réserves anciennes à partir des preuves acquises |
+| P4 — Newsletter | 🔶 Monétisation du 7 terminée silencieusement le **8 à 08:12** ; aucun nouveau décompte, envoi ni déblocage support attesté | Campagne fermée jusqu’au relais support humain et essai mono-destinataire ; aucun ticket/alias ou dialogue IA de substitution. Dépendance différée, pas de deuxième sollicitation |
+| P5 — Monétisation | 🔴 KPI/hebdo, trois sorties de veille du 7 puis **08/12 08:15 : OAuth Stripe 401**, renouvellement automatique impossible. Ventes/cumul indisponibles, jamais zéro ; B2B 200, mentions 404 | **Action humaine unique : réautoriser Stripe**, puis paginer/attribuer au projet. Vendeur/TVA, capacité et reversement non validés ; prospection B2B fermée |
+| P6 — Presse / distribution | ✅ **IT for Business `78056f6`** : proposition éditoriale IA déclarée, SMTP accepté selon le registre ; copie IMAP et livraison destinataire non confirmées. Courrier/distribution silencieux, concurrence `no_change` ; dernier suivi Mastodon encore `running` | Quota du 7 consommé : suivi sans renvoi ni second canal IT for Business. Aucune réponse, approbation Mastodon ou partenariat déduits |
+| P7 — Record / récupération | 🔶 Une route historique réadmise ; ChatGPT historique et DeepSeek restent exclus, **511 autres décisions non réinventoriées**. Événements prospectifs des six corrections et de la réadmission absents du journal figé. Tournée novembre historique : **25/30 jours**, chaîne invalide non recalculée | Préserver anciennes versions et preuves, consigner sans antidater ni réécrire les sceaux. Les succès cloud ne récupèrent pas les états des runs interrompus ; récupération distante durable encore à qualifier |
+| P8 — Skool | 🔶 Brouillon du 7 « Par où démarrer : choisis ton premier kit gratuit » et deux textes hebdo préparés, aucune publication attestée. **18/22 historique**, non recompté | En session authentifiée, réconcilier M6, membres et publications ; calendrier/brouillons ≠ animation réalisée |
+| P9 — Organisation / exploitation | ✅ Garde locale : refus **65 avant moteur**, scheduler en échec, pas faux vert. Trois remises/trois replays parent selon rapport ; **50 pièces revérifiées intactes ici**. 🔴 Rebase et interruptions cloud ouverts | Priorité interne : reprise Git sans perte, diagnostic des jobs encore `running` sans relance aveugle ; qualifier workflow manuel/récupération après-run/ancre externe avant activation. **5 302 562 816 octets libres** le 8 à 08:19 ; aucune purge/build ici |
+| P10 — Hub / affiliation | 🔶 Correctif privé de diagnostics Docker : **27/28 tests**, échec attendu script/ZIP, `integration_ready:false`. Procédure publiée le 6 non réappliquée ; affiliation inactive | Requalifier les préimages, aligner ZIP/sommes puis rejouer les contrats avant publication. Aucun kit complet validé, sauvegarde/restauration Docker réelle ou multi-OS démontrée |
+
+### Une seule action humaine — réautoriser Stripe
+
+**Message exact :** « Maël, lance `hermes mcp login stripe --flow browser` et approuve la reconnexion Stripe dans le navigateur. L’accès OAuth renvoie 401 et le renouvellement automatique échoue : les ventes et le cumul du Crabe ne sont plus vérifiables. »
+
+**L’email URGENCE à l’adresse d’escalade convenue doit partir si ce blocage empêche le pilotage financier.** Destinataire, objet et texte préparés dans `crabe-chantiers/gouvernance/2026-12-07/revue-2152/escalade-mael.txt`, hors dépôt public ; **non envoyés**. Les reprises et clôtures de publication restent des actions internes ; aucune seconde demande ni validation du silence.
+
+**Mesure du 6 : 1 090 IP uniques estimées, −108 / −9,0 %**, désormais aussi sauvegardée dans Git. Média + hub, robots identifiés exclus ; ni trafic du 7/8 ni personnes garanties. Hebdo 30/11–06/12 : **1 075 IP/jour en moyenne selon son rapport**, pas nombre de lecteurs. [Bilan détaillé](ceo-log.md#2026-12-07--bilan-du-soir-complété-le-8--artex-publié-exploitation-à-fiabiliser). Seuls les deux documents de pilotage sont publiés par cette revue ; aucun déploiement, dispatch, cron, email, post, paiement ou Discord. Livraison locale uniquement.
+
+---
+
 ## Chantier site du 7 décembre — réadmission corrigée d’une ancienne route ARTEX
 
 **Une seule intégration : priorité n° 1 du relais du 7.** L’ancien article ARTEX/Commission/NGINX/Nvidia/OpenClaw, absent de Git mais déjà servi, est corrigé et réadmis avec date, route et ancres historiques conservées. Revue documentaire IA indépendante, note visible, ni première publication ni audit logiciel ; ChatGPT historique et DeepSeek restent exclus. Six corrections du 6 préservées, aucun candidat Docker/P9 réintégré.
@@ -8,7 +37,7 @@
 
 ---
 
-## État courant — 6 décembre 2026, revue de 21 h CET
+## État antérieur — 6 décembre 2026, revue de 21 h CET
 
 **Cette synthèse prévaut sur les états intermédiaires conservés ci-dessous.** Fenêtre commits/créations GitHub **[05/12 23:00, 06/12 20:02:05] UTC**, pas journée complète ; HTTPS à **21:03 CET**. Pull partagé `--ff-only` refusé **128** : six conflits et journal indexé sur `71d6f76`, préservés. Pull réussi seulement dans le worktree documentaire sparse sur **`b5d15db`** ; ni réparation ni reprise du rebase d’exploitation.
 

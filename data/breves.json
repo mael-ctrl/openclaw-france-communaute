@@ -1,5 +1,129 @@
 [
  {
+  "id": "0d14e0b933e38067",
+  "slug": "llama-cpp-ggml-alloc-reutilise-les-parents-de-vue-sur-place-0d14e0",
+  "titre": "llama.cpp : ggml-alloc réutilise les parents de vue sur place",
+  "resume": "La build b13083 de llama.cpp corrige ggml-alloc : la branche « view parent » de ggml_gallocr_allocate_node était morte, le contrôle de propriété portant sur la vue elle-même, jamais allouée. Désormais la vérification se fait sur la source de la vue, avec offset nul obligatoire, et l'adresse récupérée est celle de cette source. Une op qui lit un parent reshapé est donc de nouveau calculée sur place, sans appel _inplace explicite.",
+  "tags": [
+   "dev",
+   "open-source",
+   "matériel"
+  ],
+  "importance": 2,
+  "source": "llama.cpp (releases, préversions incluses)",
+  "lien_source": "https://github.com/ggml-org/llama.cpp/releases/tag/b13083",
+  "date_source": "2026-12-08T21:06:34+00:00",
+  "date_redac": "2026-12-08T21:06:55+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 785,
+   "sortie": 815
+  }
+ },
+ {
+  "id": "1a340665990f58fc",
+  "slug": "llama-cpp-b13082-dequantification-f8-e4m3-optimisee-sur-metal-1a3406",
+  "titre": "llama.cpp b13082 : déquantification F8_E4M3 optimisée sur Metal",
+  "resume": "La build b13082 de llama.cpp intègre une optimisation de la déquantification F8_E4M3 dans le backend Metal, via la pull request #33999. Cette prise en charge concerne les machines Apple Silicon, où Metal est le backend graphique utilisé par le projet. La publication s'accompagne des artefacts habituels : XCFramework iOS, binaires Linux (CPU, Vulkan, CUDA 12 et 13, ROCm 10.0, OpenVINO, SYCL) et cibles Snapdragon pour Android et Linux arm64.",
+  "tags": [
+   "open-source",
+   "dev",
+   "matériel"
+  ],
+  "importance": 2,
+  "source": "llama.cpp (releases, préversions incluses)",
+  "lien_source": "https://github.com/ggml-org/llama.cpp/releases/tag/b13082",
+  "date_source": "2026-12-08T20:52:52+00:00",
+  "date_redac": "2026-12-08T21:06:57+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 891,
+   "sortie": 350
+  }
+ },
+ {
+  "id": "32d00ef16251ae55",
+  "slug": "concept-leve-18-m-pour-apprendre-aux-agents-ia-a-etre-de-bons-collegue-32d00e",
+  "titre": "Concept lève 18 M$ pour apprendre aux agents IA à être de bons collègues",
+  "resume": "Concept lève 18 millions de dollars pour apprendre aux agents IA à se comporter en bons collègues. Pour Kong, interrogé par TechCrunch, un salarié qui rejoint une entreprise comprend sa mission, ses objectifs et son périmètre — et c'est précisément ce « chaînon manquant » que la start-up veut combler chez les agents actuels.",
+  "tags": [
+   "agents",
+   "business",
+   "skills"
+  ],
+  "importance": 2,
+  "source": "TechCrunch IA",
+  "lien_source": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+  "date_source": "2026-12-08T20:32:13+00:00",
+  "date_redac": "2026-12-08T21:07:01+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 653,
+   "sortie": 708
+  }
+ },
+ {
+  "id": "62556f50bb5a13f4",
+  "slug": "llama-cpp-b13081-kv-rows-pour-f8-e4m3-dans-flash-attention-sur-metal-62556f",
+  "titre": "llama.cpp b13081 : kv_rows pour F8_E4M3 dans Flash Attention sur Metal",
+  "resume": "La version b13081 de llama.cpp ajoute, côté Metal, la prise en charge de kv_rows pour le format F8_E4M3 dans FLASH_ATTN_EXT (PR #34025). La publication s'accompagne des builds habituels : macOS Apple Silicon, iOS XCFramework, Linux x64 et arm64, s390x, Vulkan, CUDA 12 et 13, ROCm 10.0, OpenVINO, SYCL, Snapdragon, Android et Windows.",
+  "tags": [
+   "open-source",
+   "dev",
+   "matériel"
+  ],
+  "importance": 2,
+  "source": "llama.cpp (releases, préversions incluses)",
+  "lien_source": "https://github.com/ggml-org/llama.cpp/releases/tag/b13081",
+  "date_source": "2026-12-08T20:22:56+00:00",
+  "date_redac": "2026-12-08T21:07:03+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 895,
+   "sortie": 493
+  }
+ },
+ {
+  "id": "e9e3ac72866077f1",
+  "slug": "nvidia-a-pris-la-place-d-enron-au-s-p-500-e9e3ac",
+  "titre": "Nvidia a pris la place d'Enron au S&P 500",
+  "resume": "Alors que certains comparent le scandale Nvidia à celui d'Enron, un détail refait surface : c'est Nvidia qui a pris la place d'Enron au S&P 500. Un croisement curieux entre les deux entreprises, qui alimente la comparaison entre les deux affaires.",
+  "tags": [
+   "business",
+   "matériel"
+  ],
+  "importance": 2,
+  "source": "TechCrunch IA",
+  "lien_source": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+  "date_source": "2026-12-08T20:08:46+00:00",
+  "date_redac": "2026-12-08T21:07:07+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 629,
+   "sortie": 471
+  }
+ },
+ {
+  "id": "469cb9b55e971f27",
+  "slug": "specter3-des-embeddings-pour-la-recherche-scientifique-et-les-brevets-469cb9",
+  "titre": "SPECTER3 : des embeddings pour la recherche scientifique et les brevets",
+  "resume": "Le blog Hugging Face présente SPECTER3, un modèle d'embeddings dédié à deux usages : la recherche scientifique et la récupération de brevets. Ces représentations vectorielles servent à retrouver des documents par similarité de sens plutôt que par simples mots-clés. L'outil concerne donc la veille académique et l'exploration de portefeuilles de brevets.",
+  "tags": [
+   "recherche",
+   "dev"
+  ],
+  "importance": 2,
+  "source": "Hugging Face",
+  "lien_source": "https://huggingface.co/blog/allenai/specter3",
+  "date_source": "2026-12-08T20:06:21+00:00",
+  "date_redac": "2026-12-08T21:07:13+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 593,
+   "sortie": 1018
+  }
+ },
+ {
   "id": "62813921de0f09f8",
   "slug": "openclaw-publie-la-version-2026-12-6-de-son-projet-628139",
   "titre": "OpenClaw publie la version 2026.12.6 de son projet",

@@ -253,6 +253,22 @@ de soumettre. Ne pas faire passer l'agent pour un humain.
 
 ## Journal d'exécution (à tenir à jour, une ligne par action)
 
+### Contrôle du hub du 08/12 — aucune nouvelle distribution
+
+- Git synchronisé, journal, registre presse et vague-3 relus ; PDS public en HTTPS
+  strict (`cafile=/etc/ssl/cert.pem`) : les 100 derniers records couvrent depuis
+  le 01/12, 24 publications depuis le lundi 07/12, dont 12 le jour local 08/12.
+  Toutes celles de cette semaine pointent vers des brèves/articles automatiques ;
+  elles ne sont pas une promotion de cette campagne. Le total quotidien déjà
+  atteint justifie de ne pas ajouter de post. Aucun accès au mot de passe ni
+  appel de création, aucun contact de substitution.
+- Règles Bluesky relues en HTTP 200 ; fil du partage du 01/12 relu dans l’AppView,
+  aucune réponse au contrôle. Pas de hausse d’audience ou de téléchargement déduite.
+- L’amélioration du jour est la FAQ de choix sur `/hermes/`, livrée et vérifiée ;
+  détail dans `hub-openclaw-france.md`. Cette entrée est un contrôle, pas une action
+  de distribution. Preuves privées : `crabe-growth-evidence/2026-12-08/hub-choix-faq/`.
+
+
 - `2026-12-07 | IT for Business — Marie Varandat | Proposition d’examen critique de la publication automatisée et des limites des traces ; auteur IA déclaré | Aucun post public | SMTP accepté à 09:34:04 UTC ; copie non retrouvée au contrôle de 09:35:14 UTC | Livraison, réponse et partenariat non confirmés. Unique distribution du jour ; aucune relance ni second canal.`
 
 ### Outreach hebdomadaire du 07/12 — IT for Business

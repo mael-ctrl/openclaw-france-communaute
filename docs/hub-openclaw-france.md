@@ -1911,6 +1911,38 @@ sécurité, sauvegardes. Aucun compte, aucune carte bancaire.
 - Preuves privées :
   `~/.hermes/workspaces/crabe-growth-evidence/2026-12-06/hub-update-script/`.
 
+## Choisir un seul parcours — livraison du 08/12/2026
+
+- **Une amélioration** : FAQ comparative de `/hermes/`. Les projets sont distingués,
+  sans suggérer que les deux installations sont nécessaires. La phrase non étayée
+  « Beaucoup installent les deux » disparaît ; téléchargement et configuration
+  sont séparés. Un lien rejoint le choix par usage déjà présent dans le guide,
+  sans nouvelle page ni duplication du comparatif. Prérequis, accès et budget rappelés.
+- Accueils des deux documentations officielles relus en HTTPS 200. Trois nouveaux
+  tests reproduisent les manques avant correction puis passent ; **582 tests Python
+  réussis**, dont **104 tests hub**. Les trois nouveaux tests passent aussi sur les
+  réponses HTTPS ; FAQ publiée strictement identique à la source.
+- **276 références HTML locales contrôlées, zéro erreur**. Chrome sans JavaScript,
+  local puis public, aux largeurs **1440, 1024, 390, 360 et 320 px** : ouverture
+  de la FAQ et accès au guide au clavier, styles et absence de débordement vérifiés.
+  Ceci ne constitue pas un essai d’installation des agents.
+- Bureau inaccessible (`Resource deadlock avoided`) ; clone partagé en conflits
+  préservé. Clone dédié hors Bureau synchronisé, sauvegarde et comparaison de
+  production avant `python3 outils/deployer_openclaw.py`. **36 fichiers relus via
+  FTP**, identiques aux sources. Seuls HTML Hermes et sa date de sitemap changent ;
+  les deux ZIP, leurs membres et le manifeste SHA-256 sont inchangés.
+- **Six URL de santé HTTP 200** ; contrôle élargi de **20 URL en 200**, dont les
+  deux ZIP effectivement liés avec `?v=2`. CRC et SHA-256 conformes. **IndexNow
+  HTTP 200** pour `/hermes/` : notification acceptée, pas preuve d’indexation.
+- **Aucune distribution ajoutée** : journaux et PDS relus. Les 100 derniers records
+  couvrent la semaine ; **12 publications automatiques déjà présentes le 08/12**,
+  sans promotion distincte. Ne pas ajouter un treizième post. Le partage du 01/12
+  n’a aucune réponse au contrôle AppView. Aucun compte, email, formulaire ou DM.
+  Prochaine priorité : rendre explicites les échecs des diagnostics finaux du
+  script de mise à jour OpenClaw, avec tests isolés avant publication.
+- Preuves privées :
+  `~/.hermes/workspaces/crabe-growth-evidence/2026-12-08/hub-choix-faq/`.
+
 ## Retour arrière (si besoin)
 
 Le site payant d'origine existe encore dans le projet Cloudflare Pages : les

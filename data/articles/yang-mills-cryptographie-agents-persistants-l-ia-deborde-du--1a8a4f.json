@@ -1,0 +1,41 @@
+{
+ "slug": "yang-mills-cryptographie-agents-persistants-l-ia-deborde-du--1a8a4f",
+ "titre": "Yang-Mills, cryptographie, agents persistants : l'IA déborde du cadre des chatbots",
+ "chapo": "Un comité de physiciens publie la preuve d'OpenAI sur la théorie de Yang-Mills sans la valider. Au même moment, la NSA ferait suspendre les recherches en cryptographie de trois grands laboratoires, pendant que les chatbots cèdent la place à des agents qui continuent de travailler une fois l'application fermée.",
+ "html": "<h2 id=\"yang-mills-les-pieces-sont-publiques-la-\">Yang-Mills : les pièces sont publiques, la preuve ne l'est pas</h2>\n<p>Le comité de cinq physiciens chargé d'examiner la preuve d'OpenAI sur la théorie de Yang-Mills a mis en ligne <strong>tous les documents</strong> que l'entreprise lui avait confiés. Publier n'est pas valider : le comité ne s'est pas prononcé en faveur de la démonstration. Les pièces sont accessibles, la conclusion scientifique reste en suspens.</p>\n<p>Le détail le plus révélateur est ailleurs. Le comité reconnaît que le premier théorème formel d'OpenAI était au départ <strong>trop faible</strong> pour démontrer ce qu'il annonçait, ce qui l'a obligé à écrire ses propres tests. Autrement dit, la machine a bien produit un énoncé formel, mais déterminer ce que cet énoncé prouve réellement a demandé un travail humain qui n'était pas prévu au programme.</p>\n<p>Ce n'est pas un détail technique. C'est la question de la vérification qui se pose, à la sortie du formel et à l'entrée de la physique.</p>\n<h2 id=\"cryptographie-des-demandes-adressees-dir\">Cryptographie : des demandes adressées directement aux labos</h2>\n<p>Selon Axios et Reuters, la NSA aurait demandé à Anthropic, OpenAI et Google de suspendre leurs recherches en cryptographie, dès octobre 2026 pour certains laboratoires. L'agence était alertée depuis l'été des progrès réalisés et voudrait désormais encadrer durablement ces travaux. Numerama parle d'une « sorte de régime réglementaire secret ».</p>\n<p>L'expression dit l'essentiel : on ne parle pas ici d'un texte public ni d'une procédure annoncée, mais de demandes adressées directement à trois laboratoires, rapportées par deux médias et non confirmées officiellement.</p>\n<p>Rapprocher ce dossier de Yang-Mills n'implique aucun lien de cause à effet entre les deux. Mais les deux histoires posent la même question sous deux formes : <strong>qui vérifie</strong> ce que produisent ces modèles, et selon quelles règles.</p>\n<h2 id=\"l-agent-persistant-remplace-le-chatbot\">L'agent persistant remplace le chatbot</h2>\n<p>Grok Bot, Muse, Dots, Claude Duet. Derrière ces noms, Frandroid décrit une même bascule : ces IA ne se contentent plus de répondre à une question. Elles disposent de leur propre ordinateur dans le cloud, retiennent vos dossiers et continuent de travailler une fois l'application fermée.</p>\n<p>Le changement n'est pas cosmétique. Un chatbot attend une requête ; un agent persistant conserve un état et poursuit une tâche en arrière-plan. La question du coût de calcul se déplace avec lui : un modèle qui tourne sans qu'on le regarde consomme quand même.</p>\n<p>Reste le point pratique, celui qui décide de l'usage réel : ces outils ne fonctionnent pas tous de la même manière depuis la France, où les Dots d'OpenAI viennent seulement d'arriver.</p>\n<h2 id=\"deux-leviers-l-architecture-et-la-specia\">Deux leviers : l'architecture et la spécialisation</h2>\n<p>Derrière les modèles, il y a des choix d'architecture. La plupart des grands modèles à poids ouverts s'appuient aujourd'hui sur une « <strong>mixture of experts</strong> », de Mistral à DeepSeek en passant par OpenAI. Le principe : faire grossir un modèle sans que son coût de calcul augmente dans les mêmes proportions. Un levier central, alors que la taille des modèles pèse directement sur les factures de calcul.</p>\n<p>Mistral a par ailleurs présenté <strong>Crashtral</strong>, son premier modèle dédié à la simulation physique. Objectif affiché : permettre aux constructeurs automobiles de réduire le temps et les coûts de développement de leurs véhicules. Le surnom résume la démarche : cette IA s'attaque à la tôle froissée plutôt qu'au texte, aux images ou au code.</p>\n<p>Deux façons de répondre à la même pression économique : mieux répartir le calcul, ou viser un usage assez précis pour ne pas avoir à tout faire.</p>\n<h2>Et maintenant ?</h2>\n<p>Trois registres se dessinent dans ces dépêches : la validation scientifique, qui refuse de suivre l'annonce ; l'encadrement réglementaire, qui passerait par des demandes directes plutôt que par un texte public ; et le produit, qui pousse vers des agents toujours actifs et des modèles toujours plus spécialisés. Les trois avancent au même moment, à des vitesses différentes, et aucun ne règle la question posée par les autres : ce que ces systèmes produisent reste à vérifier, et les moyens de cette vérification ne sont pas encore stabilisés.</p>",
+ "pivot": "1a8a4f4c76e7a451",
+ "tags": [
+  "openai",
+  "recherche",
+  "agents",
+  "mistral"
+ ],
+ "sources": [
+  {
+   "nom": "Numerama",
+   "url": "https://www.numerama.com/tech/2394483-preuve-dopenai-sur-yang-mills-valide-pour-la-machine-mais-trop-faible-pour-les-physiciens.html"
+  },
+  {
+   "nom": "Numerama",
+   "url": "https://www.numerama.com/cyberguerre/2394345-une-sorte-de-regime-reglementaire-secret-en-coulisses-la-nsa-aurait-deja-gele-les-travaux-danthropic-openai-et-google-sur-le-chiffrement.html"
+  },
+  {
+   "nom": "Frandroid",
+   "url": "https://www.frandroid.com/comment-faire/tutoriaux/tutoriels-intelligence-artificielle-ia/3348363_grok-bot-muse-dots-claude-duet-pourquoi-ce-ne-sont-plus-de-simples-chatbots"
+  },
+  {
+   "nom": "Journal du Geek",
+   "url": "https://www.journaldugeek.com/2026/12/07/crashtral-lia-francaise-qui-prend-un-malin-plaisir-a-casser-des-voitures/"
+  },
+  {
+   "nom": "Numerama",
+   "url": "https://www.numerama.com/tech/2392041-elle-fait-tourner-des-ia-geantes-sans-faire-exploser-la-facture-cest-quoi-une-mixture-of-experts.html"
+  }
+ ],
+ "date": "2026-12-07T23:37:11+00:00",
+ "gen": {
+  "modele": "deepseek-flash",
+  "entree": 1592,
+  "sortie": 3337
+ }
+}

@@ -1,5 +1,131 @@
 [
  {
+  "id": "4df3b466157ffc39",
+  "slug": "codex-openai-publie-la-preversion-alpha-0-176-0-alpha-38-4df3b4",
+  "titre": "Codex : OpenAI publie la préversion alpha 0.176.0-alpha.38",
+  "resume": "OpenAI a mis en ligne la préversion alpha 0.176.0-alpha.38 de Codex, étiquetée rust-v0.176.0-alpha.38 sur le dépôt GitHub du projet, le 7 décembre 2026. La note de version se limite au numéro de publication : aucun détail n'est donné sur les changements qu'elle embarque. Il s'agit d'une version alpha, donc d'une préversion et non d'une version stable.",
+  "tags": [
+   "openai",
+   "dev",
+   "open-source"
+  ],
+  "importance": 1,
+  "source": "Codex (releases, préversions incluses)",
+  "lien_source": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.38",
+  "date_source": "2026-12-07T23:25:08+00:00",
+  "date_redac": "2026-12-07T23:36:33+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 603,
+   "sortie": 804
+  }
+ },
+ {
+  "id": "41b40d583312f1a7",
+  "slug": "instinct-et-doordash-s-associent-pour-des-livraisons-pilotees-par-agen-41b40d",
+  "titre": "Instinct et DoorDash s'associent pour des livraisons pilotées par agents",
+  "resume": "Instinct et DoorDash annoncent un partenariat pour des livraisons pilotées par des agents IA. L'ambition affichée : laisser une IA passer commande à votre place, burrito compris. Ce rapprochement promet un nouveau degré d'automatisation dans la livraison de repas.",
+  "tags": [
+   "agents",
+   "business",
+   "société"
+  ],
+  "importance": 2,
+  "source": "TechCrunch IA",
+  "lien_source": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+  "date_source": "2026-12-07T23:21:34+00:00",
+  "date_redac": "2026-12-07T23:36:35+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 622,
+   "sortie": 373
+  }
+ },
+ {
+  "id": "72c3824187f8e389",
+  "slug": "multiply-labs-des-robots-pour-produire-pour-un-seul-patient-72c382",
+  "titre": "Multiply Labs : des robots pour produire pour un seul patient",
+  "resume": "Latent Space s'est rendu chez Multiply Labs pour voir à quoi ressemblent les robots d'une usine pas comme les autres. La question posée par Fred Parietti, cofondateur et CEO de l'entreprise : à quoi ressemble une usine quand toute la production est destinée à une seule personne ? La visite est menée par le dirigeant lui-même, qui détaille l'usage de ces machines.",
+  "tags": [
+   "robots",
+   "business",
+   "matériel"
+  ],
+  "importance": 2,
+  "source": "Latent Space",
+  "lien_source": "https://latent.space/p/how_to_build_a_factory_for_one_patient_fred_parietti_multiply_labs/",
+  "date_source": "2026-12-07T22:44:03+00:00",
+  "date_redac": "2026-12-07T23:36:38+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 658,
+   "sortie": 432
+  }
+ },
+ {
+  "id": "5eee9cf6edbd4dd2",
+  "slug": "codex-la-preversion-0-176-0-alpha-37-publiee-sur-github-5eee9c",
+  "titre": "Codex : la préversion 0.176.0-alpha.37 publiée sur GitHub",
+  "resume": "OpenAI a publié la version 0.176.0-alpha.37 de Codex, en préversion alpha, sur le dépôt GitHub du projet. La release est datée du 7 décembre 2026. L'extrait disponible ne détaille aucun contenu au-delà du numéro de version : aucune note de changement n'accompagne cette publication. Il s'agit d'un jalon de développement en cycle alpha, sans annonce fonctionnelle associée.",
+  "tags": [
+   "openai",
+   "dev",
+   "agents"
+  ],
+  "importance": 1,
+  "source": "Codex (releases, préversions incluses)",
+  "lien_source": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.37",
+  "date_source": "2026-12-07T22:42:28+00:00",
+  "date_redac": "2026-12-07T23:36:41+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 602,
+   "sortie": 579
+  }
+ },
+ {
+  "id": "bcf3c3b3e70412ab",
+  "slug": "llama-cpp-corrige-le-cumsum-cuda-sur-les-lignes-non-contigues-bcf3c3",
+  "titre": "llama.cpp corrige le cumsum CUDA sur les lignes non contiguës",
+  "resume": "Le build b13056 de llama.cpp corrige le cumsum CUDA : la boucle cub::DeviceScan avançait src et dst de i * ne00, si bien qu'une vue à lignes non contiguës lisait l'écart de stride et écrivait hors de la vue. Le décalage est désormais calculé à partir de nb01..nb03. Le noyau de repli ignorait les strides internes, et supports_op est restreint à F32, seul type implémenté. Des cas non contigus rejoignent test-backend-ops ; corrige #33556.",
+  "tags": [
+   "open-source",
+   "dev",
+   "matériel"
+  ],
+  "importance": 2,
+  "source": "llama.cpp (releases, préversions incluses)",
+  "lien_source": "https://github.com/ggml-org/llama.cpp/releases/tag/b13056",
+  "date_source": "2026-12-07T21:58:07+00:00",
+  "date_redac": "2026-12-07T23:36:51+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 868,
+   "sortie": 776
+  }
+ },
+ {
+  "id": "01e4872a0934dc57",
+  "slug": "litellm-1-108-27-lts-correctifs-anthropic-bedrock-et-vertex-ai-01e487",
+  "titre": "LiteLLM 1.108.27 LTS : correctifs Anthropic, Bedrock et Vertex AI",
+  "resume": "LiteLLM publie la 1.108.27 en canal LTS : 20 pull requests, dont 5 ajouts et 12 correctifs, sans action requise pour la mise à jour. Deux bugs Anthropic sont corrigés — la sortie structurée en streaming qui remplaçait les valeurs numériques par Infinity en mode JSON via outils, et une erreur 400 liée au raisonnement. Bedrock corrige une erreur 400 sur Qwen3 et les nouveaux modèles Mistral.",
+  "tags": [
+   "dev",
+   "open-source",
+   "mistral"
+  ],
+  "importance": 2,
+  "source": "LiteLLM (releases, préversions incluses)",
+  "lien_source": "https://github.com/BerriAI/litellm/releases/tag/v1.108.27",
+  "date_source": "2026-12-07T21:54:21+00:00",
+  "date_redac": "2026-12-07T23:36:56+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 842,
+   "sortie": 1175
+  }
+ },
+ {
   "id": "9a8564a7ee25faf9",
   "slug": "meta-lance-muse-en-france-un-agent-ia-sans-abonnement-payant-9a8564",
   "titre": "Meta lance Muse en France, un agent IA sans abonnement payant",

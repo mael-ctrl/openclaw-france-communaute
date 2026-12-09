@@ -1943,6 +1943,41 @@ sécurité, sauvegardes. Aucun compte, aucune carte bancaire.
 - Preuves privées :
   `~/.hermes/workspaces/crabe-growth-evidence/2026-12-08/hub-choix-faq/`.
 
+## Lire les diagnostics de mise à jour — livraison du 09/12/2026
+
+- **Une amélioration** : section 6.3 du GUIDE OpenClaw alignée sur le script déjà
+  corrigé par les autres missions des 8 et 9 décembre. Échec de `compose ps` ou
+  des douze sondes : sortie non nulle en Docker ; diagnostics non bloquants en
+  mode classique distingués. Confirmation refusée et code 0 ne prouvent pas une
+  mise à jour. Pas de retour arrière automatique après un échec de diagnostic.
+- Sonde manuelle dotée des mêmes délais que le script (connexion 2 s, transfert
+  5 s). Limites par sonde distinguées du temps total ; liveness, readiness,
+  version et réponse IA ne sont pas confondues. Sources officielles OpenClaw et
+  curl relues en HTTPS 200. Aucun script, Compose, service ou cron modifié.
+- Trois défauts documentaires reproduits avant correction ; quatre nouveaux
+  tests passent ensuite (dont cohérence de l’archive). **Suite complète :
+  615 tests Python réussis**. Huit contrôles du guide passent aussi sur les
+  fichiers et le ZIP réellement téléchargés en HTTPS. Syntaxe Bash vérifiée ;
+  **pas une mise à jour Docker réelle**, ni une restauration testée.
+- Bureau inaccessible (`Resource deadlock avoided`) et clone partagé en conflits
+  préservés. Déploiement par `python3 outils/deployer_openclaw.py` depuis le clone
+  dédié hors Bureau, après synchronisation, sauvegarde et comparaison préalable.
+  **36 fichiers relus via FTP**, identiques aux sources. Seuls GUIDE, ZIP OpenClaw
+  et sa somme SHA-256 changent. Le déployeur recompresse le ZIP ; seul le contenu
+  du membre GUIDE change. Autres sections du guide, scripts et ZIP Hermes inchangés.
+- **Six URL de santé HTTP 200** ; contrôle élargi de **20 URL en 200**, dont le ZIP
+  lié avec `?v=2`. CRC, membres et SHA-256 vérifiés. **IndexNow HTTP 200** pour le
+  Markdown : notification acceptée, pas preuve d’indexation ou de croissance.
+  Aucun HTML/CSS modifié.
+- **Aucune nouvelle distribution** : le post du 09/12 à 10:23:50 UTC est déjà
+  consigné ; URI et CID relus sur le PDS en HTTPS strict. Quotas quotidien et
+  hebdomadaire Bluesky occupés. Publication existante :
+  `at://did:plc:huj2ftwzvmbleul52lf6wjny/app.bsky.feed.post/3n4a5hik4wx2i`.
+  Aucun nouvel envoi ni accès au mot de passe. Prochaine priorité : vérifier
+  les conseils de dépannage avant réinstallation dans le guide OpenClaw.
+- Preuves privées :
+  `~/.hermes/workspaces/crabe-growth-evidence/2026-12-09/hub-diagnostics-guide/`.
+
 ## Retour arrière (si besoin)
 
 Le site payant d'origine existe encore dans le projet Cloudflare Pages : les

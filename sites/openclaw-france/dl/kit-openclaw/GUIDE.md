@@ -674,16 +674,40 @@ Pour le port hôte par défaut du kit, sur la machine qui héberge la passerelle
 
 ```bash
 docker compose ps
-curl -fsS http://127.0.0.1:18789/healthz
+curl -fsS --connect-timeout 2 --max-time 5 http://127.0.0.1:18789/healthz
 ```
 
 Adaptez l’URL au **port hôte** réellement publié ; un contexte Docker distant
 ne transforme pas votre `127.0.0.1` local en celui du serveur. Relisez l’état,
 les erreurs et la version réellement exécutée, pas seulement le tag configuré.
 `/healthz` confirme la vie du service, **pas une réponse du modèle**, ni la fin
-de toutes les opérations de plugins. Vérifiez ensuite votre accès privé au
-tableau de bord et un essai limité (section 2.4), sans ouvrir le port public.
+de toutes les opérations de plugins. Il ne valide pas non plus la disponibilité
+complète (**readiness**) ou la version installée. Vérifiez ensuite votre accès
+privé au tableau de bord et un essai limité (section 2.4), sans ouvrir le port public.
 
+**Délais par sonde, pas pour toute la mise à jour.** La commande ci-dessus utilise
+les mêmes options que le script : **2 secondes** au maximum pour établir la
+connexion, **5 secondes** au maximum pour le transfert entier, connexion comprise.
+Ces limites concernent chaque appel de curl ; elles ne bornent **pas la durée totale**
+de la sauvegarde, du téléchargement des images, des commandes Docker ou des pauses.
+Le contrôle manuel ci-dessus fait une seule tentative ; le script en prévoit
+jusqu’à **12 tentatives**, avec des pauses entre les sondes et après la dernière
+sonde en échec. Il ne promet pas une mise à jour terminée en une minute.
+
+**Ce que signifie la sortie du script actuel :**
+
+- En **mode Docker**, un échec de `docker compose ps` ou l’échec des **12 tentatives**
+  de santé provoque un **code de sortie non nul**. Le message « Mise à jour terminée »
+  apparaît seulement après ces contrôles ; il ne remplace pas la vérification d’usage.
+- En **mode classique**, les diagnostics de version, `doctor` et de passerelle
+  restent **non bloquants** : suivez les vérifications de la section 6.1.
+- Une **confirmation refusée** arrête le script sans mise à jour et avec un
+  **code 0**. Lisez donc aussi le message affiché et les étapes réellement exécutées,
+  plutôt que d’assimiler tout code 0 à une installation mise à jour.
+
+Un échec de diagnostic **n’est pas un retour arrière automatique** : le conteneur
+peut être **déjà remplacé** et ses données migrées. **Ne relancez pas** la mise à
+jour en boucle pour obtenir un message de succès ; identifiez la cause d’abord.
 En cas d’échec, conservez l’archive et l’ancienne image, puis consultez la
 procédure officielle de récupération. Ne purgez pas les images et ne réinjectez
 pas une sauvegarde dans les données actives au hasard : une ancienne version
@@ -699,8 +723,16 @@ et [sauvegarde officielle](https://docs.openclaw.ai/cli/backup).
 des commandes Docker/OpenClaw simulées, dans des dossiers temporaires. Relecture
 documentaire et syntaxe vérifiées : **pas une mise à jour Docker testée** sur un
 moteur réel, ni une sauvegarde ou restauration réelle. Aucun service, droit ou
-planificateur existant modifié pour ces tests. Les diagnostics finaux restent
-indicatifs : appliquez les contrôles de la section 6.3, même après un code 0.
+planificateur existant modifié pour ces tests.
+
+**Alignement du guide — 2026-12-09 :** comportement relu dans le script distribué
+après les corrections de diagnostics et de délais. Références :
+[sondes de santé OpenClaw](https://docs.openclaw.ai/gateway/health),
+[délai de connexion curl](https://curl.se/docs/manpage.html#--connect-timeout) et
+[durée maximale du transfert](https://curl.se/docs/manpage.html#--max-time).
+Cette explication distingue les deux modes ; elle ne prouve ni disponibilité
+complète, ni restauration réussie. Appliquez les contrôles d’usage même après
+un diagnostic sans erreur.
 
 ---
 

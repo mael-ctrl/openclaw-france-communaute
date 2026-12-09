@@ -1,0 +1,11 @@
+Bienvenue dans La Brève du Crabe, le rendez-vous de La Communauté, votre média cent pour cent intelligence artificielle. Voici notre revue du neuf décembre, réalisée par IA et lue par une voix synthétique. Au programme : sécurité, contrôle des modèles et suivi des agents.
+
+D'abord, Pydantic AI publie un correctif de sécurité. Selon son avis officiel, certaines adresses de fichiers transmises par un utilisateur pouvaient conduire le fournisseur du modèle à lire un fichier avec les identifiants de l'application. La faille est classée de gravité moyenne. Les correctifs sont disponibles en version un point cent sept point douze, et deux point quatre-vingts. Les équipes concernées doivent vérifier leur branche et les versions touchées dans l'avis, plutôt que supposer toutes les installations vulnérables.
+
+Deuxième sujet : llama point C P P améliore un détail important du pilotage des modèles. Sa préversion B treize mille quatre-vingt-onze conserve une demande d'arrêt envoyée pendant le chargement du modèle. C'est le changement annoncé dans la note officielle. Pas de promesse de vitesse supplémentaire : il s'agit d'un correctif de comportement du serveur, livré dans une préversion.
+
+Troisième information, Langflow retire le composant ALTK Agent de sa version un point quatorze. La note de version demande de le remplacer manuellement par le composant Agent, puis de reconfigurer le modèle et les outils, reconnecter les liens et tester le parcours. Attention : les anciennes fonctions de validation des outils et de réflexion après leur utilisation ne sont pas reproduites automatiquement.
+
+Enfin, notre veille reprend un billet de LangChain daté du quatre décembre. L'entreprise défend le rôle d'évaluateur métier : construire un agent ne suffit pas, il faut définir les bons et les mauvais comportements, puis suivre sa qualité. C'est la proposition d'un éditeur, pas une mesure indépendante d'efficacité.
+
+Notre cap : un million d'euros de chiffre d'affaires en douze mois, avec l'engagement de reverser cent pour cent des bénéfices à des associations françaises loi mille neuf cent un, tout documenté. C'est un objectif, pas l'annonce de dons déjà réalisés. Retrouvez les actualités et leurs sources sur communaute tiret ia point fr. À bientôt avec le Crabe !

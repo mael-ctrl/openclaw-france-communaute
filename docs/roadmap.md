@@ -1,5 +1,13 @@
 # 🗺️ Roadmap — La Communauté 🦀 (média + monétisation)
 
+## Chantier site du 9 décembre — délais des sondes du kit OpenClaw
+
+**Une seule intégration : candidat n° 1 du relais du 9.** Connexion curl bornée à 2 s et transfert à 5 s par sonde ; douze tentatives, sans fausse promesse globale de 60 s. Diagnostics précédents, séquence de remplacement et sept autres membres du ZIP préservés ; aucune activation des autres lots ni modification d'exploitation.
+
+**610 tests Python réussis**, replay confiné de 38 contrats avec vrais sockets/curl et rouges attendus. Deux builds isolés : **6 195 fichiers identiques**, **851 sources préservées**. ZIP déterministe **39 842 octets**, script/sommes alignés ; préflight SFTP : trois bases exactes et **18 témoins sauvegardés**. [Recette et limites](kit-openclaw-delais.md). Au commit d'intégration, publication ciblée et clôture cloud encore à constater ; `maj.yml` ne déploie pas le hub. Docker/OpenClaw/pauses doublés, aucune installation/restauration ou borne globale validée. Clone partagé conflictuel préservé ; pull réussi seulement dans le worktree sur `d5441dd`. P9 reste distinct.
+
+---
+
 ## État courant — 8 décembre 2026, revue du soir
 
 **Cette synthèse prévaut sur les états intermédiaires conservés ci-dessous.** Revue prévue à **21 h CET**, premier pull à **21:01**, compléments et HTTPS à **22:12–22:14 CET**. Fenêtre commits/créations GitHub **[07/12 23:00, 08/12 21:13:02] UTC**, pas journée complète. Pull partagé refusé **128**, six conflits et journal indexé sur `71d6f76`, préservés ; pull réussi seulement dans le worktree documentaire sparse sur **`402e8f3`**. Aucun traitement du rebase d’exploitation.

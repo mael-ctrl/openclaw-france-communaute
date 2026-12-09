@@ -8,10 +8,10 @@ CLI fermé sur les trois préimages publiées et le script candidat exact.
 import argparse, binascii, hashlib, io, json, shutil, struct, zipfile
 from pathlib import Path
 TARGET='scripts/mise-a-jour.sh'
-ZIP_SHA='5bb993a0d68396c70b15d27f7caa9dc70809b188be19c805418d86794208d6ff'
-SUMS_SHA='d73119a2e9834c9dd24e9d26c60da2df32985cea7ff21a49eb6854d7aa315df8'
-OLD_SCRIPT_SHA='df2890375434d2d736907fc4f6c5aea348e0fe1e85bda07454405893f6a94ef3'
-SCRIPT_SHA='03e3b0866b45ceb3581b5d3d3ae7c83d87f10970710e435c7f9eb171b661bdab'
+ZIP_SHA='e9f9b0a8cfb3ea8af9cfb5684048aac04cd03bf1d9608cf7b222e57481fa3b08'
+SUMS_SHA='3198583ad30852ef5eb6a3a2a3e723191934f956e5b9bd11379cc5e3732dc072'
+OLD_SCRIPT_SHA='03e3b0866b45ceb3581b5d3d3ae7c83d87f10970710e435c7f9eb171b661bdab'
+SCRIPT_SHA='2fa0a2ae9295bbdfb42fbeda74d4511ded6185e9f1501fa1901ce2187c517388'
 def digest(data):return hashlib.sha256(data).hexdigest()
 def check(ok,msg):
     if not ok: raise ValueError(msg)

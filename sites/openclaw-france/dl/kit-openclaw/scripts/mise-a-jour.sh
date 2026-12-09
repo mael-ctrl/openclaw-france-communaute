@@ -161,11 +161,11 @@ case "$MODE" in
       PORT_TEST="$(grep -E '^OPENCLAW_GATEWAY_PORT=' "$RACINE/.env" | head -n 1 | cut -d= -f2 | tr -d ' ' || true)"
     fi
     PORT_TEST="${PORT_TEST:-18789}"
-    info "Test de santé sur http://127.0.0.1:${PORT_TEST}/healthz (jusqu'à 60 s)…"
+    info "Test de santé sur http://127.0.0.1:${PORT_TEST}/healthz (12 tentatives, connexion 2 s, total 5 s par sonde)…"
     sante=0
     i=1
     while [ "$i" -le 12 ]; do
-      if curl -fsS "http://127.0.0.1:${PORT_TEST}/healthz" >/dev/null 2>&1; then
+      if curl -fsS --connect-timeout 2 --max-time 5 "http://127.0.0.1:${PORT_TEST}/healthz" >/dev/null 2>&1; then
         sante=1
         break
       fi
@@ -175,7 +175,7 @@ case "$MODE" in
     if [ "$sante" -eq 1 ]; then
       ok "La passerelle répond. 🎉"
     else
-      erreur "Pas de réponse après 60 s. Affichez les journaux :"
+      erreur "Pas de réponse après 12 tentatives. Affichez les journaux :"
       avis "   cd $RACINE && docker compose logs -f openclaw-gateway"
       exit 1
     fi

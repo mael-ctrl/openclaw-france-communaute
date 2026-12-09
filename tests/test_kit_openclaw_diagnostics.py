@@ -31,7 +31,7 @@ rc = 0
 stage = "unexpected"
 if name == "docker":
     stage = next((k for k, v in allowed.items() if args == v), "unexpected")
-elif name == "curl" and len(args) == 2 and args[0] == "-fsS" and re.fullmatch(r"http://127\.0\.0\.1:[0-9]+/healthz", args[1]):
+elif name == "curl" and args[:-1] == ["-fsS", "--connect-timeout", "2", "--max-time", "5"] and re.fullmatch(r"http://127\.0\.0\.1:[0-9]+/healthz", args[-1]):
     stage = "health"
     counter = Path(os.environ["TEST_CALLS"]).with_suffix(".count")
     count = int(counter.read_text()) + 1 if counter.exists() else 1
@@ -130,7 +130,7 @@ class DockerDiagnosticsTest(unittest.TestCase):
         run, calls = self.run_script(failures=12)
         self.assertEqual(run.returncode, 1, run.stdout + run.stderr)
         self.assertEqual(self.stages(calls), ["backup", "pull", "stop", "up", "ps"] + ["health", "sleep"] * 12)
-        self.assertIn("Pas de réponse après 60 s", run.stdout + run.stderr)
+        self.assertIn("Pas de réponse après 12 tentatives", run.stdout + run.stderr)
         self.assertIn("docker compose logs -f openclaw-gateway", run.stdout + run.stderr)
         self.assertNotIn("Mise à jour terminée.", run.stdout)
         self.assertNotIn("C'est fini.", run.stdout)
@@ -171,17 +171,17 @@ class DockerDiagnosticsTest(unittest.TestCase):
     def test_environment_port_precedes_dotenv(self):
         run, calls = self.run_script(port="23456", envfile="OPENCLAW_GATEWAY_PORT=34567\n")
         self.assertEqual(run.returncode, 0, run.stderr)
-        self.assertEqual(calls[-1]["args"], ["-fsS", "http://127.0.0.1:23456/healthz"])
+        self.assertEqual(calls[-1]["args"], ["-fsS", "--connect-timeout", "2", "--max-time", "5", "http://127.0.0.1:23456/healthz"])
 
     def test_dotenv_port_and_space_handling_preserved(self):
         run, calls = self.run_script(envfile="OPENCLAW_GATEWAY_PORT= 34567 \n")
         self.assertEqual(run.returncode, 0, run.stderr)
-        self.assertEqual(calls[-1]["args"], ["-fsS", "http://127.0.0.1:34567/healthz"])
+        self.assertEqual(calls[-1]["args"], ["-fsS", "--connect-timeout", "2", "--max-time", "5", "http://127.0.0.1:34567/healthz"])
 
     def test_default_port_when_dotenv_has_no_port(self):
         run, calls = self.run_script(envfile="# configuration synthétique sans port\n")
         self.assertEqual(run.returncode, 0, run.stderr)
-        self.assertEqual(calls[-1]["args"], ["-fsS", "http://127.0.0.1:18789/healthz"])
+        self.assertEqual(calls[-1]["args"], ["-fsS", "--connect-timeout", "2", "--max-time", "5", "http://127.0.0.1:18789/healthz"])
 
     def test_invalid_mode_is_refused_before_any_command(self):
         run, calls = self.run_script(mode="invalide")

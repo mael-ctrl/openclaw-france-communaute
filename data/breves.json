@@ -1,5 +1,111 @@
 [
  {
+  "id": "42259068c4967258",
+  "slug": "langflow-publie-la-nightly-v1-15-0-dev1-sur-github-422590",
+  "titre": "Langflow publie la nightly v1.15.0.dev1 sur GitHub",
+  "resume": "Langflow met en ligne la préversion nightly v1.15.0.dev1 sur son dépôt GitHub, datée du 9 décembre 2026. Il s'agit d'un build de développement rattaché à la branche 1.15.0, publié en amont de la version stable. L'extrait ne précise pas les changements embarqués. Ces nightly restent des versions de test, distinctes d'une release officielle.",
+  "tags": [
+   "dev",
+   "open-source",
+   "agents"
+  ],
+  "importance": 1,
+  "source": "Langflow (releases, préversions incluses)",
+  "lien_source": "https://github.com/langflow-ai/langflow/releases/tag/v1.15.0.dev1",
+  "date_source": "2026-12-09T05:04:05+00:00",
+  "date_redac": "2026-12-09T05:08:45+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 600,
+   "sortie": 829
+  }
+ },
+ {
+  "id": "a269052420ccc449",
+  "slug": "langchain-le-citizen-evaluator-l-autre-moitie-du-citizen-developer-a26905",
+  "titre": "LangChain : le « Citizen Evaluator », l'autre moitié du Citizen Developer",
+  "resume": "LangChain revient sur les conditions de mise en production des agents par les PME. Pour le blog officiel de l'entreprise, le rôle de « Citizen Developer » ne suffit pas : il faut aussi un « Citizen Evaluator », chargé d'évaluer et d'améliorer le comportement des agents dans la durée. Le dispositif interne se complète ainsi d'une fonction dédiée au suivi de la qualité.",
+  "tags": [
+   "agents",
+   "business",
+   "dev"
+  ],
+  "importance": 2,
+  "source": "LangChain (blog officiel)",
+  "lien_source": "https://www.langchain.com/blog/citizen-evaluator-developer",
+  "date_source": "2026-12-09T05:04:01+00:00",
+  "date_redac": "2026-12-09T05:08:49+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 612,
+   "sortie": 422
+  }
+ },
+ {
+  "id": "4d199603824e5b4c",
+  "slug": "llama-cpp-b13093-le-support-des-types-se-complete-cote-sycl-xmx-2-4-4d1996",
+  "titre": "llama.cpp b13093 : le support des types se complète côté SYCL (XMX 2/4)",
+  "resume": "La révision b13093 de llama.cpp intègre la deuxième des quatre étapes d'activation du XMX sur le backend SYCL, avec la prise en charge complète des types (PR #32730). La compilation couvre désormais SYCL en FP32 et FP16 sur Ubuntu x64, aux côtés des variantes CUDA 12 et 13, ROCm 10.0, Vulkan, OpenVINO et des cibles Snapdragon (CPU, Adreno, Hexagon). Le build macOS Intel est désactivé, tout comme la variante Apple Silicon avec KleidiAI.",
+  "tags": [
+   "open-source",
+   "dev",
+   "matériel"
+  ],
+  "importance": 2,
+  "source": "llama.cpp (releases, préversions incluses)",
+  "lien_source": "https://github.com/ggml-org/llama.cpp/releases/tag/b13093",
+  "date_source": "2026-12-09T04:33:23+00:00",
+  "date_redac": "2026-12-09T05:08:52+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 888,
+   "sortie": 342
+  }
+ },
+ {
+  "id": "b24653a543628e34",
+  "slug": "pydantic-ai-corrige-une-faille-de-lecture-de-fichiers-via-url-fournie--b24653",
+  "titre": "Pydantic AI corrige une faille de lecture de fichiers via URL fournie par le client",
+  "resume": "La version 1.107.12 de Pydantic AI colmate une faille de sécurité de sévérité moyenne, référencée GHSA-hhg5-78fg-8wp7 (CVE-2026-148247). Une URL de fichier soumise par un client et pointant vers le stockage du fournisseur de modèle, type Gemini Files API ou Cloud Storage, franchissait sanitize_messages et les adaptateurs d'interface : le fournisseur lisait alors ce fichier avec les identifiants de l'application. Les versions 1.106.0 à 1.107.11 et 2.0.0b6 à 2.79.0 sont concernées, ainsi que pydantic-ai-harness 0.65.0 à 0.79.0. Le correctif est livré en 1.107.12 sur la v1 et en 2.80.0 sur la v2.",
+  "tags": [
+   "sécurité",
+   "dev",
+   "open-source",
+   "agents"
+  ],
+  "importance": 3,
+  "source": "Pydantic AI (releases, préversions incluses)",
+  "lien_source": "https://github.com/pydantic/pydantic-ai/releases/tag/v1.107.12",
+  "date_source": "2026-12-09T04:05:24+00:00",
+  "date_redac": "2026-12-09T05:08:55+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 785,
+   "sortie": 527
+  }
+ },
+ {
+  "id": "e73d59494e36fd06",
+  "slug": "llama-cpp-b13091-une-demande-d-arret-est-conservee-pendant-le-chargeme-e73d59",
+  "titre": "llama.cpp b13091 : une demande d'arrêt est conservée pendant le chargement du modèle",
+  "resume": "La préversion b13091 de llama.cpp corrige un point du serveur : une demande d'arrêt formulée pendant le chargement du modèle est désormais conservée (#33901). La note de version mentionne l'assistance de Claude Opus 5.5. Les binaires couvrent macOS Apple Silicon, Linux (CPU, Vulkan, CUDA 12 et 13, ROCm 10.0, OpenVINO, SYCL), Android et Windows.",
+  "tags": [
+   "open-source",
+   "dev",
+   "claude"
+  ],
+  "importance": 2,
+  "source": "llama.cpp (releases, préversions incluses)",
+  "lien_source": "https://github.com/ggml-org/llama.cpp/releases/tag/b13091",
+  "date_source": "2026-12-09T04:01:36+00:00",
+  "date_redac": "2026-12-09T05:09:14+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 888,
+   "sortie": 687
+  }
+ },
+ {
   "id": "08396b355384af27",
   "slug": "codex-la-preversion-0-176-0-alpha-45-est-publiee-08396b",
   "titre": "Codex : la préversion 0.176.0-alpha.45 est publiée",

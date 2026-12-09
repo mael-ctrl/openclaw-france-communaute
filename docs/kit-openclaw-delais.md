@@ -27,4 +27,16 @@ Docker, OpenClaw et les pauses sont doublés. Ni installation, sauvegarde/restau
 
 Au commit d'intégration, publication SFTP/HTTPS et issue cloud restent à constater. **`maj.yml` publie le média, pas le hub** : son résultat ne remplace pas la relecture du script, du ZIP canonique, du ZIP réellement lié avec sa query et des sommes. Les conflits du clone partagé et la fiabilité des transferts média restent distincts.
 
+## Publication vérifiée et issue cloud
+
+**Commit `34583be0a6b92cf5c80f3a8a019e93d084211b5e` poussé, huit fichiers relus sur GitHub.** À **09:56:55 UTC**, les trois cibles sont publiées par SFTP : script **7 572 octets**, ZIP **39 842 octets**, sommes **164 octets**. `.part`, relecture, renommage puis relecture exacte pour chaque cible ; **18 témoins inchangés**. Une nouvelle session SFTP confirme l'ensemble, sans réécriture.
+
+**Trois recettes HTTPS**, terminées à **09:58, 10:05 et 10:44 UTC**, comportent chacune **14 réponses** : 11 ressources distribuées exactes à Git, accueil et page OpenClaw 200, plus le ZIP exact à l'URL réellement liée **`/dl/kit-openclaw.zip?v=2`**. Les huit membres sont téléchargés individuellement, scripts compris. **38 contrats réussissent sur les octets publics à chaque recette**, avec le vrai transport curl loopback ; pas sur une projection reconstruite depuis Git.
+
+Le dispatch unique [**48275950548**](https://github.com/mael-ctrl/openclaw-france-communaute/actions/runs/48275950548) a réussi les **610 tests sous Linux en 212,485 s**, puis a été **annulé pendant pipeline à la limite officielle de 45 minutes**, fin **10:41:51 UTC**. **3 100 lignes de transfert dans le seul groupe pipeline**, mais aucun déploiement complet ni sauvegarde d'état : étape de consignation **ignorée**. Annotation explicite du dépassement et logs complets conservés ; l'expiration des watchers locaux est distincte de cette conclusion GitHub.
+
+Le successeur automatique **`48283525887`** sur **`5fdded4`** conserve les six cibles fonctionnelles, ascendance et postimages vérifiées ; encore en cours au contrôle de clôture. **Aucun redispatch, annulation volontaire ou modification d'exploitation**. Publication du hub acquise, clôture cloud média non acquise ; P9 demeure à traiter séparément. Le contrôle HTTPS final est postérieur à l'annulation du premier run et confirme toujours les ressources du kit. Les contrats Linux ne valident pas Docker ou une restauration réels.
+
+La livraison voisine `5fdded4` ne touche que la distribution documentaire ; pull `--ff-only` réussi dans le worktree avant clôture. HEAD, statut et les sept fichiers protégés du clone partagé restent identiques aux captures initiales. Aucun import de données de recette, aucun sceau réécrit.
+
 Preuves privées : `crabe-chantiers/hub-hermes/2026-12-09-integration-delais/` ; replay scellé d'intégration : `hub-hermes/2026-12-09-vague-0930-delais/replay-integration-1045/`. Une seule intégration fonctionnelle ; livraison locale uniquement.

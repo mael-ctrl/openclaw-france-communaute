@@ -55,3 +55,35 @@ Preuves privées : `crabe-chantiers/croissance/2026-12-09/`
 (`qualification/`, rouge/vert, suite, essai, `links.json`, `validation.json`).
 La recette locale ne prouve pas encore la livraison : contrôler séparément
 les blobs distants, le workflow puis les deux projections HTTPS.
+
+## Livraison vérifiée à 13:33 UTC
+
+Commit d'ajout **`3f99859b0adc7161e50006e0e3308252f6f40aa8`**, trois blobs
+relus identiques sur `origin/main`. Dispatch unique **`48309324374`**,
+ensuite annulé sans job et remplacé par **`48312266681`** au même SHA.
+Aucun nouveau dispatch ni annulation volontaire de cette mission.
+
+Le run précédent **`48305164120`** est terminé **annulé** à 13:32 UTC,
+après entrée dans le pipeline ; sauvegarde sautée. Ce n'est pas une simple
+annulation en file ni une livraison cloud complète. Les cinq watchers bornés
+et la réponse 404 de l'accès aux logs alors en cours restent conservés.
+
+Préflight paginé des cinq statuts actifs après cette fin : seul le nouveau
+catalogue actif, aucun pipeline local de production détecté. Ce relevé n'est
+pas un verrou. Clé hôte épinglée avant secret, préimages sauvegardées et
+exactes : SFTP des **deux seules cibles** par `.part` puis renommage et
+relecture exacte :
+
+- `/veille/sources.opml` : **56 couples nom-URL exacts**, **7 128 octets**,
+  SHA256 `efb99f11eb3cb99f2e91f377c36c985a5d76a2ad2bea1140ea3e6023fc8db49b` ;
+- `/transparence/` : **seul compteur passé de 55 à 56**, **42 898 octets**,
+  SHA256 `b2874afa16eb360077193f4eec951a2e5b21090221080e110c734b8274c41987`.
+
+La première comparaison HTTPS a refusé une différence, conservée dans
+`livraison/https-0-opml.body` ; sa cause n'est pas établie. **Aucune réécriture**
+après ce refus : deux nouvelles paires SFTP/HTTPS à **13:33:33 UTC** sont
+exactes pour les deux cibles, statuts 200 et témoins (`.htaccess` racine,
+veille, CORS Skool) intacts. Preuves : `livraison/preflight.json`,
+`sftp-result.json`, corps initiaux et `recontrole-01/result.json`.
+Aucun contenu de recette transféré. Le cloud successeur est encore en cours :
+cette publication ciblée ne clôt ni son pipeline ni sa sauvegarde d'état.

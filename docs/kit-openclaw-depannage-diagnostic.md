@@ -30,7 +30,9 @@ Preuves privées : `crabe-chantiers/site-quotidien/2026-12-10/` ; lot préparato
 
 ## Publication
 
-Au commit initial : correction et recette complètes ; transfert ciblé, relectures SFTP/HTTPS et suivi du dispatch média restent à confirmer. `maj.yml` ne déploie pas le hub : sa réussite éventuelle ne remplacerait pas la vérification des trois fichiers publics, du ZIP canonique et de l’URL réellement liée.
+**Hub publié le 10 décembre à 09:55:15 UTC**, commit `c2f625e0fa30f7321b130df49ed3fd4569fe8c99`. Six fichiers GitHub relus octet pour octet ; transfert SFTP ciblé des trois ressources par `.part` puis renommage et relecture exacte, **18 témoins préservés**. Deux recettes HTTPS achevées à **09:56:55 puis 10:05:13 UTC**, chacune avec **14 réponses**, **11 ressources exactes**, ZIP canonique et URL réellement liée exacts ; **43 contrats réussis sur les corps publics capturés** à chaque passage. Les huit membres individuels du kit sont inclus, pas seulement le ZIP. Relecture SFTP séparée également conforme.
+
+**Dispatch unique `48519516270` créé à 09:55:04 UTC**, au commit du correctif. Au contrôle du **10:02:19 UTC**, il reste `pending`, sans job démarré ; le run précédent `48518853816` occupait le groupe de concurrence lors du relevé exhaustif. **Publication du hub vérifiée, clôture cloud média non acquise** : aucun résultat de contrats cloud, pipeline ou sauvegarde n’est déduit de cette file. `maj.yml` ne déploie pas le hub. Aucun run actif annulé, aucun redispatch en boucle ni modification d’exploitation pour accélérer la file.
 
 ## Limites
 

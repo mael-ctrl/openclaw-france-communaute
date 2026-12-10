@@ -59,3 +59,34 @@ Preuves privées : `crabe-chantiers/croissance/2026-12-10/` — `qualification/`
 `rouge.log`, `vert.log`, `suite.log`, `essai.log`, `liens.json`,
 `validation.json`. Cette recette ne prouve pas encore la livraison : contrôler
 séparément les blobs distants, le workflow et les projections HTTPS.
+
+## Livraison vérifiée à 13:43 UTC
+
+Commit d'ajout **`913e58b9fa06127ff90b339416efa372f24a4d27`**, trois blobs
+relus identiques sur `origin/main`. Dispatch unique **`48553249388`** ; aucun
+nouveau dispatch ni annulation volontaire de cette mission.
+
+Le run précédent **`48551018676`**, sur l'ancien catalogue, s'est terminé
+**annulé** à **13:42:49 UTC**, après entrée dans le pipeline ; consignation
+sautée. Sa clôture n'est pas une sauvegarde réussie. Les watchers bornés et
+leurs relevés sont conservés. Un appel combinant deux watchers a dépassé
+l'enveloppe du terminal : absence de watcher local survivant puis statut
+GitHub relus, sans en déduire un échec du workflow.
+
+Après cette clôture, inventaire paginé des cinq statuts actifs : seul le run
+sur le nouveau catalogue était actif. Aucun pipeline local de production
+détecté ; ce contrôle n'est pas un verrou transactionnel. Préimages SFTP et
+HTTPS identiques au préflight, clé hôte épinglée avant le secret, sauvegardes
+privées puis `.part` et renommage des **deux seules cibles** :
+
+- `/veille/sources.opml` : **57 couples nom-URL exacts**, **7 258 octets**,
+  SHA256 `e20100584752fde3e9cad8cf1a7defc4fdc0b3738ce42482c98f7914c1db2463` ;
+- `/transparence/` : **seul compteur passé de 56 à 57**, **42 581 octets**,
+  SHA256 `4b6bf1f8fb50d1519b4a4b9eee2752304e19d6a3324bdd7fd1d1a8b4fab6afcb`.
+
+Relectures SFTP exactes puis **deux paires HTTPS canoniques exactes**, statuts
+200, achevées à **13:43:43 UTC**. Témoins `.htaccess` racine, veille et CORS
+Skool inchangés. Aucun contenu de recette transféré. Preuves privées :
+`livraison/preflight.json`, `sftp-result.json`, `https-result.json` et corps.
+Le nouveau workflow est encore en cours à ce relevé : publication ciblée
+vérifiée, pas clôture de son pipeline ni de sa sauvegarde d'état.

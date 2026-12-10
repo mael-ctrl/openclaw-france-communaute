@@ -1978,6 +1978,38 @@ sécurité, sauvegardes. Aucun compte, aucune carte bancaire.
 - Preuves privées :
   `~/.hermes/workspaces/crabe-growth-evidence/2026-12-09/hub-diagnostics-guide/`.
 
+## Triage : collecte sans lancement de réparation — livraison du 10/12/2026
+
+- **Une amélioration** : début de la section 7 du GUIDE OpenClaw. La commande
+  proposée devient `openclaw triage --non-interactive` ; le lancement interactif
+  sans confirmation est distingué de la collecte. Suppression de la garantie
+  infondée selon laquelle le diagnostic ne quitterait pas la machine sans accord.
+  Permissions, modifications possibles, fournisseur distant et coûts sont explicités.
+- Fichiers créés dans `logs/support/`, chemins absolus, relecture avant partage et
+  absence de preuve de réparation sont expliqués. Tableau de dépannage livré
+  séparément ce matin et sections suivantes conservés. Référence officielle
+  triage relue en HTTPS 200, ainsi que doctor et dépannage ; syntaxe Bash vérifiée.
+  **Aucun agent de réparation lancé**, aucune installation réelle testée ni modifiée.
+- Trois défauts documentaires reproduits avant correction ; quatre nouveaux tests
+  passent ensuite. **Suite complète : 621 tests Python réussis**. Les quatre
+  nouveaux tests passent aussi sur le Markdown et le ZIP téléchargés en HTTPS.
+- Bureau inaccessible (`Resource deadlock avoided`) et clone partagé en conflits
+  préservés. Déploiement par `python3 outils/deployer_openclaw.py` depuis le clone
+  dédié hors Bureau synchronisé, après sauvegarde et comparaison préalable.
+  **36 fichiers relus via FTP**, identiques aux sources. Seuls GUIDE, ZIP OpenClaw
+  et sa somme SHA-256 changent ; seul le contenu du membre GUIDE est modifié dans
+  le ZIP recompressé par le déployeur. ZIP Hermes inchangé octet pour octet.
+- **Six URL de santé HTTP 200** ; contrôle élargi de **20 URL en 200**, dont les
+  téléchargements avec `?v=2`. CRC, membres et SHA-256 vérifiés. **IndexNow HTTP
+  200** pour le Markdown : notification acceptée, pas preuve d’indexation.
+  Aucun HTML/CSS, script de kit, Compose, service ni cron modifié.
+- **Aucune nouvelle distribution** : la promotion Bluesky du 09/12 et son CID
+  ont été relus sur le PDS en HTTPS strict ; quota hebdomadaire déjà occupé.
+  Aucun post, contact ni relance ajouté. Prochaine priorité : vérifier le conseil
+  de dépannage Node.js trop ancien, sans nouvelle promotion Bluesky cette semaine.
+- Preuves privées :
+  `~/.hermes/workspaces/crabe-growth-evidence/2026-12-10/hub-triage-confidentialite/`.
+
 ## Retour arrière (si besoin)
 
 Le site payant d'origine existe encore dans le projet Cloudflare Pages : les

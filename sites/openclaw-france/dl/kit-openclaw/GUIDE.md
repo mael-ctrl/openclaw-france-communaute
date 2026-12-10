@@ -738,17 +738,47 @@ un diagnostic sans erreur.
 
 ## 7. Dépannage de base
 
-Quatre commandes officielles à connaître :
+**Distinguez diagnostic et réparation.** Les commandes ci-dessous visent une
+installation classique, sur la bonne machine avec le même compte et le même profil.
+Ne lancez pas une seconde installation sur l’hôte pour dépanner Docker : utilisez
+les contrôles Compose du tableau ci-dessous, notamment si la passerelle est arrêtée.
+Lisez les effets de chaque commande plutôt que d’exécuter tout le bloc à la suite.
 
 ```bash
-openclaw doctor            # diagnostic de la configuration
-openclaw triage            # diagnostic complet, et résumé exploitable si vous demandez de l'aide
-openclaw gateway status    # la passerelle tourne-t-elle ?
-openclaw logs --follow     # journaux en direct (Ctrl+C pour quitter)
+openclaw doctor                    # diagnostic et réparations guidées : lire les propositions
+openclaw triage --non-interactive  # prépare les diagnostics sans lancer un agent
+openclaw gateway status            # état de la passerelle et de sa connexion
+openclaw logs --follow             # journaux en direct (Ctrl+C pour quitter)
 ```
 
-Le message `openclaw triage` ne quitte **pas** votre machine sans votre accord :
-secrets, jetons et journaux bruts en sont exclus.
+**Pour collecter sans lancer d’agent**, conservez explicitement
+`--non-interactive` ; `--json` est un autre mode de collecte sans lancement.
+**Ne retirez pas l’option pour contourner une erreur** : vérifiez la version et
+la documentation si elle n’est pas reconnue. Cette collecte écrit un prompt et
+une archive dans `logs/support/` du dossier d’état ; « sans réparation » ne veut
+pas dire « sans fichier créé ». Les chemins affichés restent ceux de votre
+installation. Un dossier de diagnostic créé **ne prouve pas** que la panne est résolue.
+
+**Attention à `openclaw triage` sans option** : dans un terminal interactif, il
+peut démarrer un **agent de code sans confirmation de lancement**, avec son
+compte et ses **permissions existantes**, pour tenter une réparation. Cet agent
+peut **modifier des fichiers** et utiliser un **fournisseur distant**, avec des
+**coûts** et un traitement de données selon sa configuration. Un agent lancé sur
+votre machine ne garantit donc pas que le diagnostic y reste. Ne lancez pas de
+réparation avant d’avoir vérifié l’agent, son modèle, ses accès et vos sauvegardes.
+
+La documentation décrit une archive expurgée des secrets, jetons, contenus bruts
+de conversations et journaux bruts ; ce n’est **pas une garantie d’anonymat de toute la sortie**.
+Les chemins absolus des fichiers de support et les commandes de reprise restent
+nécessaires au fonctionnement. **Relisez** le prompt, les chemins et l’extrait
+utile avant tout partage ; **ne publiez pas** `.env`, l’archive complète ou des
+journaux bruts. N’exécutez pas une commande de reprise simplement parce qu’elle
+est affichée : elle peut lancer l’agent qui effectuera des changements.
+
+**Source et limites — 2026-12-10 :**
+[référence officielle de triage](https://docs.openclaw.ai/cli/triage), relue pour
+ces modes et leurs effets. Vérification documentaire et syntaxique uniquement :
+**pas un test de réparation réel**, aucun agent de réparation lancé pour cette notice.
 
 **Les soucis les plus fréquents :**
 
@@ -762,8 +792,9 @@ secrets, jetons et journaux bruts en sont exclus.
 | Le tableau de bord refuse la connexion | Distinguez authentification et demande d’appairage ; suivez la section 7.1 avant toute approbation. |
 | L'IA ne répond pas | Vérifiez la clé du fournisseur dans `.env` / `openclaw configure`, puis `openclaw doctor`. |
 
-Toujours bloqué ? `openclaw triage` prépare un résumé propre, et la communauté
-est là (section 9). Ne forcez pas des commandes au hasard sur un serveur.
+Toujours bloqué ? Décrivez l’étape, la version et l’erreur masquée à la communauté
+(section 9), après relecture de vos diagnostics. Ne forcez pas une réparation
+ni des commandes au hasard sur un serveur.
 
 
 ### 7.1 Tableau de bord : vérifier la demande avant d’approuver

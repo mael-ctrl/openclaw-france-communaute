@@ -755,7 +755,7 @@ secrets, jetons et journaux bruts en sont exclus.
 | Symptôme | À essayer |
 | --- | --- |
 | `openclaw: command not found` | Ouvrez un nouveau terminal ; vérifiez `node -v`, `npm prefix -g`, `echo $PATH` (doc officielle : « Node.js troubleshooting »). |
-| La passerelle ne tourne pas | `openclaw gateway install` puis `openclaw gateway restart`. En Docker : `docker compose up -d openclaw-gateway` puis `docker compose logs -f openclaw-gateway`. |
+| La passerelle ne tourne pas | **Diagnostiquez avant de réinstaller ou redémarrer.** Sur la bonne machine, avec le même compte et le même profil : installation classique, `openclaw gateway status` puis `openclaw logs --follow` (Ctrl+C pour quitter) ; Docker, depuis le dossier du kit avec les mêmes fichiers Compose et le même contexte, `docker compose ps --all` puis `docker compose logs --tail 50 openclaw-gateway`. Lisez l’état et l’erreur avant toute modification ; conservez les données et masquez les secrets avant de partager un extrait. |
 | Node.js trop ancien | Relancez l'installateur officiel : il met Node à jour (`bash scripts/install.sh`). |
 | Le port 18789 est occupé | Changez `OPENCLAW_GATEWAY_PORT` dans `.env` (Docker) ou `gateway.port` dans la configuration. |
 | Docker : erreurs de permission (EACCES) | Identifiez le chemin, le montage et l’identité concernés ; suivez la section 7.2 avant de modifier des droits. |

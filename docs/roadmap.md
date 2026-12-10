@@ -1,5 +1,13 @@
 # 🗺️ Roadmap — La Communauté 🦀 (média + monétisation)
 
+## Chantier site du 10 décembre — diagnostic avant réinstallation
+
+**Une seule intégration : candidat n° 1 du relais du 10.** Le conseil de dépannage du GUIDE OpenClaw commence désormais par l’état/journaux, sur le même compte/profil/contexte, avant toute modification. Page publique, README, scripts et diagnostics/délais déjà publiés préservés ; GUIDE/ZIP/sommes alignés. Aucun autre lot ni mécanisme d’exploitation activé.
+
+**616 tests Python réussis**, rouge/vert du nouveau contrat et replay confiné de 12 contrats ; deux builds isolés : **6 196 fichiers identiques**, **854 sources préservées**. ZIP déterministe **67 421 octets**, sept autres membres inchangés ; préflight SFTP : trois bases exactes et **18 témoins sauvegardés**. [Recette et limites](kit-openclaw-depannage-diagnostic.md). **Au commit initial : publication ciblée et cloud à confirmer**, sans les assimiler : `maj.yml` ne déploie pas le hub. Clone partagé conflictuel préservé ; pull réussi seulement dans le worktree sur `acb5461`. P9 et installation/restauration réelles restent ouverts.
+
+---
+
 ## État courant — bilan du 9 décembre 2026, complété le 10 au matin
 
 **Cette synthèse prévaut sur les états intermédiaires conservés ci-dessous.** Revue prévue le **9 à 21 h CET**, premier pull à **21:00:27** ; reprise des collectes le **10 à 06:56–07:01**, HTTPS à **07:00**, sans antidatation. Journée principale **[08/12 23:00, 09/12 23:00) UTC** ; complément GitHub jusqu’au **10/12 05:57:23 UTC**. Pull partagé refusé **128**, six conflits et journal indexé sur `71d6f76`, préservés ; pull réussi seulement dans le worktree documentaire sparse sur **`39ea34c`**. Aucun traitement du rebase d’exploitation.

@@ -63,3 +63,35 @@ La recette locale ne prouve pas la livraison : contrôler séparément les blobs
 distants, le workflow et les projections HTTPS. Le run précédent
 `48799821370` publie encore l'ancien catalogue au relevé de 14:24 UTC ; aucun
 repli ciblé ne doit le devancer.
+
+## Livraison vérifiée à 14:58 UTC
+
+Commit d'ajout **`6416901b2be0dbaff14a3d3e528125c974a3d812`**, trois blobs
+relus sur `origin/main`. Le rebase a conservé la livraison voisine du guide/ZIP
+OpenClaw `a454158` : aucune modification moteur ou catalogue par ce voisin.
+**632 tests Python réussis sur la base combinée**, **1 327 fichiers suivis
+identiques avant/après suite**. Le résultat initial de 628 tests reste celui
+de la première base, sans remplacement de ses preuves.
+
+Dispatch unique **`48802149242`** sur le commit d'ajout. L'ancien run
+**`48799821370`** s'est terminé **annulé à 14:57:36 UTC**, pendant pipeline,
+consignation sautée ; ce n'est pas une sauvegarde réussie. Aucun run annulé
+volontairement par cette mission, aucune relance supplémentaire.
+
+Après clôture de l'ancien run : inventaire paginé des cinq statuts actifs,
+contrôle des catalogues de chaque tête, absence de producteur local détecté.
+Ce contrôle ponctuel n'est pas un verrou transactionnel. Préimages SFTP et
+HTTPS conformes au catalogue parent ; clé hôte épinglée avant secret,
+sauvegardes privées, puis `.part` et renommage des **deux seules cibles** :
+
+- `/veille/sources.opml` : **58 couples nom-URL exacts**, **7 407 octets**,
+  SHA256 `620e5f1e97297fe0e0c41b9b61eb90a8db8b51d6749b8e9516da63f263006357` ;
+- `/transparence/` : **seul compteur passé de 57 à 58**, **42 581 octets**,
+  SHA256 `fe8dd3d080c23546465b21d555d04e45ef7e3df605350fd20a2aeba4a1804304`.
+
+Relectures SFTP exactes puis **deux paires HTTPS canoniques exactes**, statuts
+200, achevées à **14:58:32 UTC**. Témoins `.htaccess` racine, veille et CORS
+Skool inchangés. Aucun état de recette transféré. Preuves privées :
+`livraison/preflight.json`, `sftp-result.json`, `https-result.json` et corps.
+Le nouveau workflow est encore en cours à ce relevé : publication ciblée
+vérifiée, pas clôture de son pipeline ni de sa sauvegarde d'état.

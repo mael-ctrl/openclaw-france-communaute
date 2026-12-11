@@ -1,5 +1,34 @@
 # 🗺️ Roadmap — La Communauté 🦀 (média + monétisation)
 
+## État courant — bilan du 10 décembre 2026, contrôlé le 11
+
+**Cette synthèse prévaut sur les états intermédiaires conservés ci-dessous.** Revue prévue le **10 à 21 h CET**, dispatch enregistré à **22:00:05** ; premier pull le **11 à 07:00**, collecte reprise à **10:59**, HTTPS à **11:00–11:01**, sans antidatation. Journée principale **[09/12 23:00, 10/12 23:00) UTC**. Pull partagé refusé **128**, six conflits et journal indexé sur `71d6f76`, préservés ; pull réussi seulement dans le worktree documentaire sparse sur **`26cbbb1`**. Aucun traitement du rebase d’exploitation.
+
+**Le 10 : neuf commits ; 18 runs cloud créés — un succès, 17 annulations pendant pipeline avec sauvegarde ignorée.** Succès **`48519516270`**, 616 tests, pipeline et sauvegarde `087b648`/fusion poussée `b6fcc72` vérifiés : les réserves cloud du podcast du 9 et du diagnostic du kit du 10 matin sont dépassées. **Cline et la clarification du kit de l’après-midi sont publiés, sans succès cloud postérieur acquis.** Complément du 11 jusqu’à 10:59 CET : six annulations et un run en cours. P9 reste ouvert.
+
+| Chantier | État vérifié / provenance au 11/12 à 11:01 CET | Prochaine étape / dépendance |
+|---|---|---|
+| P1 — Actu / indexation | ✅ Cline `913e58b` : **57 couples OPML exacts**, compteur conservé. **629 articles Git tous au sitemap, 630 routes publiques** ; une route Neuralese supplémentaire. News : **14 dates dans les 48 h sur 62**, aucune future | Qualifier l’écart public/Git sans import automatique ni redatation ; rétablir une exécution complète via P9. Dispatch Cline maintenant annulé, sauvegarde ignorée ; ne pas refaire l’ajout. Fraîcheur/export ≠ indexation |
+| P2 — Site / qualité | ✅ Diagnostic avant réinstallation `c2f625e` publié ; cloud **616 tests + pipeline + sauvegarde réussis**. GUIDE/ZIP/sommes de la version voisine `3a2ff0f` exacts en HTTPS ; tests locaux antérieurs relus, non rejoués | Ne plus attendre l’ancien dispatch du matin ; préserver la clarification triage/réparation de l’après-midi. Publication du hub distincte du workflow média ; aucune installation/restauration réelle déduite |
+| P3 — Podcast | ✅ Édition du **9** complète : MP3 **749 952 octets exacts**, script/enclosure présents, **41 GUID uniques** ; succès cloud descendant désormais vérifié. 🔶 Job prévu le 10 encore `running`, sans bilan ni épisode du 10 dans Git figé | Réconcilier la tentative du 10 avant reprise ; clôturer les notes 2–6/8/9 en requalifiant le patch privé, dont la réserve cloud du 9 est périmée. Aucun audio à refaire ni édition rétrodatée |
+| P4 — Newsletter | 🔶 Monétisation du 10 silencieuse ; pas de nouveau décompte, envoi ni déblocage support attesté | Campagne fermée jusqu’au relais support humain et essai mono-destinataire ; aucun ticket/alias ou dialogue IA de substitution. Dépendance différée, pas de deuxième sollicitation |
+| P5 — Monétisation | 🔴 KPI/deux veilles disponibles du 10 puis **11/12 11:00 : OAuth Stripe 401**, renouvellement échoué. Ventes/cumul indisponibles, jamais zéro ; B2B 200, mentions 404 | **Action humaine unique : réautoriser Stripe**, puis paginer/attribuer au projet. Vendeur/TVA, capacité et reversement non validés ; prospection B2B fermée |
+| P6 — Presse / distribution | 🔶 Distribution, deux courriers et suivis Mastodon disponibles du 10 silencieux ; dernier suivi encore `running`. Pas de nouveau post hub, quota promotionnel hebdomadaire déjà consommé | Suivi sans renvoi IT for Business ni second canal ; silence ≠ approbation/réparation Piaille. Aucune retombée, vente ou permission déduite |
+| P7 — Record / récupération | 🔶 **66 pièces du manifeste de vague revérifiées intactes** ; une sauvegarde cloud réussie, **17 ignorées** le 10. Novembre historique **25/30 jours**, chaîne invalide non recalculée | Préserver variantes et sceaux ; pas de purge/réadmission automatique. Préparation portable P9 ≠ stockage distant/rétention qualifiés ; aucun total historique réduit arbitrairement |
+| P8 — Skool | 🔶 Brouillon du 10 « Comment naît la veille du matin : dans la cuisine du crabe », calendrier seul ; aucune publication attestée. **18/22 historique**, non recompté | Réconcilier M6, membres et publications en session authentifiée ; brouillon ≠ animation réalisée |
+| P9 — Organisation / exploitation | ✅ Garde locale : refus **65 avant moteur**, scheduler `failed`, pas faux vert. Trois remises/trois replays parent selon rapport. 🔴 Rebase partagé et interruptions cloud ouverts ; P9 amendé reste privé/non activé | Priorité interne : reprise Git sans perte, puis qualification du workflow manuel/acquisition après-run/ancre externe/rétention. **Ne pas intégrer l’ancien patch P9 seul** : ajouter le refus de redirection du client de recette. Run `48754479015` en cours au relevé, aucun redispatch. **4 164 505 600 octets libres** à 11:00 ; aucune purge/build ici |
+| P10 — Hub / affiliation | ✅ `c2f625e` puis `3a2ff0f` : diagnostic avant réinstallation, collecte triage distincte de réparation ; GUIDE/ZIP/sommes exacts à Git. **621 tests rapportés** pour la seconde livraison, non rejoués ici ; affiliation inactive | Vérifier ensuite le conseil « Node.js trop ancien », sans refaire les deux corrections publiées ; installation multi-OS et restauration Docker non démontrées |
+
+### Une seule action humaine — réautoriser Stripe
+
+**Message exact :** « Maël, lance `hermes mcp login stripe --flow browser` et approuve la reconnexion Stripe dans le navigateur. L’accès OAuth renvoie 401 et le renouvellement automatique échoue : les ventes et le cumul du Crabe ne sont plus vérifiables. »
+
+**L’email URGENCE à l’adresse d’escalade convenue doit partir si ce blocage empêche le pilotage financier.** Destinataire, objet et texte préparés dans `crabe-chantiers/gouvernance/2026-12-10/revue-20261211T105920+0100/escalade-mael.txt`, hors dépôt public ; **non envoyés**. Les reprises techniques restent internes ; aucune seconde demande ni validation du silence.
+
+**Dernière mesure disponible : trafic du 9, 2 117 IP uniques estimées, +718 / +51,3 %**, KPI du 10 collecté en clone isolé ; média + hub, robots identifiés exclus. Le blob trafic Git s’arrête au 6 ; KPI du 11 encore en cours au relevé. Ni trafic du 10/11, ni personnes garanties, ni effet attribué aux changements. [Bilan détaillé](ceo-log.md#2026-12-10--bilan-différé-au-11--un-succès-cloud-livraisons-confirmées-et-p9-ouvert). Seuls les deux documents de pilotage sont publiés ; aucun déploiement, dispatch, cron, email, post, paiement ou Discord déclenché par cette revue. Livraison locale uniquement.
+
+---
+
 ## Chantier site du 10 décembre — diagnostic avant réinstallation
 
 **Une seule intégration : candidat n° 1 du relais du 10.** Le conseil de dépannage du GUIDE OpenClaw commence désormais par l’état/journaux, sur le même compte/profil/contexte, avant toute modification. Page publique, README, scripts et diagnostics/délais déjà publiés préservés ; GUIDE/ZIP/sommes alignés. Aucun autre lot ni mécanisme d’exploitation activé.
@@ -8,7 +37,7 @@
 
 ---
 
-## État courant — bilan du 9 décembre 2026, complété le 10 au matin
+## État antérieur — bilan du 9 décembre 2026, complété le 10 au matin
 
 **Cette synthèse prévaut sur les états intermédiaires conservés ci-dessous.** Revue prévue le **9 à 21 h CET**, premier pull à **21:00:27** ; reprise des collectes le **10 à 06:56–07:01**, HTTPS à **07:00**, sans antidatation. Journée principale **[08/12 23:00, 09/12 23:00) UTC** ; complément GitHub jusqu’au **10/12 05:57:23 UTC**. Pull partagé refusé **128**, six conflits et journal indexé sur `71d6f76`, préservés ; pull réussi seulement dans le worktree documentaire sparse sur **`39ea34c`**. Aucun traitement du rebase d’exploitation.
 

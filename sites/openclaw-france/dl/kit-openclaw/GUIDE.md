@@ -786,7 +786,7 @@ ces modes et leurs effets. Vérification documentaire et syntaxique uniquement :
 | --- | --- |
 | `openclaw: command not found` | Ouvrez un nouveau terminal ; vérifiez `node -v`, `npm prefix -g`, `echo $PATH` (doc officielle : « Node.js troubleshooting »). |
 | La passerelle ne tourne pas | **Diagnostiquez avant de réinstaller ou redémarrer.** Sur la bonne machine, avec le même compte et le même profil : installation classique, `openclaw gateway status` puis `openclaw logs --follow` (Ctrl+C pour quitter) ; Docker, depuis le dossier du kit avec les mêmes fichiers Compose et le même contexte, `docker compose ps --all` puis `docker compose logs --tail 50 openclaw-gateway`. Lisez l’état et l’erreur avant toute modification ; conservez les données et masquez les secrets avant de partager un extrait. |
-| Node.js trop ancien | Relancez l'installateur officiel : il met Node à jour (`bash scripts/install.sh`). |
+| Node.js trop ancien | Identifiez le runtime réellement utilisé avant de réinstaller : terminal, service et Docker peuvent différer. Suivez la section 7.3. |
 | Le port 18789 est occupé | Changez `OPENCLAW_GATEWAY_PORT` dans `.env` (Docker) ou `gateway.port` dans la configuration. |
 | Docker : erreurs de permission (EACCES) | Identifiez le chemin, le montage et l’identité concernés ; suivez la section 7.2 avant de modifier des droits. |
 | Le tableau de bord refuse la connexion | Distinguez authentification et demande d’appairage ; suivez la section 7.1 avant toute approbation. |
@@ -960,6 +960,56 @@ ni une sortie complète de `docker inspect` ou `docker compose config`.
 et [commande Compose exec](https://docs.docker.com/reference/cli/docker/compose/exec/).
 Relecture documentaire, syntaxe et contenu du kit vérifiés : **pas une réparation
 Docker testée**, aucune permission ni installation active modifiée pour cette notice.
+
+---
+
+### 7.3 Node.js : identifier le runtime avant de réinstaller
+
+Une erreur Node ne justifie pas une réinstallation complète. Sur la **bonne
+machine**, avec le **même compte** que votre installation classique, dans un
+terminal **macOS/Linux** (ou Linux sous WSL2), relevez version et exécutable :
+
+```bash
+node -v
+node -p process.execPath
+```
+
+Comparez-les aux [versions et correctifs recommandés par OpenClaw](https://docs.openclaw.ai/install/node).
+La compatibilité dépend aussi de la bibliothèque **SQLite** liée : un numéro de
+version seul ne suffit pas. Si Node manque, identifiez votre méthode
+existante (gestionnaire de versions, paquet système ou runtime privé) avant
+d’en ajouter une autre. Le **Node de votre terminal** peut différer de celui du
+**service** de passerelle ; changer de version dans le shell ne prouve pas que
+le service utilise ce nouvel exécutable.
+
+**Docker : examinez le conteneur, pas le Node de l’hôte.** Depuis le dossier du
+kit, avec les **mêmes fichiers Compose** et le même contexte Docker, seulement
+si cette passerelle est **déjà démarrée** :
+
+```bash
+docker compose exec -T openclaw-gateway node -v
+```
+
+Si elle ne démarre pas, revenez au diagnostic de la section 7 ; ne créez pas
+un autre conteneur pour ce contrôle. Mettre Node à jour sur l’hôte ne modifie
+pas celui de l’image. **Ne lancez pas** le script d’installation classique
+sur l’hôte pour corriger le runtime du conteneur.
+
+**Avant de corriger**, préservez une **sauvegarde** et choisissez la procédure
+officielle correspondant à votre installation. `bash scripts/install.sh`
+**installe aussi OpenClaw** et peut lancer l’**onboarding** : ce n’est pas une
+commande de mise à jour de Node seul. Ne supprimez ni données ni configuration
+pour contourner l’erreur. Après correction, relisez version et chemin dans le
+contexte concerné, puis vérifiez la passerelle selon la section 2.4 ou 3.5.
+Un numéro de version compatible **ne prouve pas** une réponse du modèle.
+Pour le support, **ne publiez pas** de chemins privés ni de journaux bruts.
+
+**Sources et limites — 2026-12-11 :**
+[Node.js](https://docs.openclaw.ai/install/node),
+[installateur officiel](https://docs.openclaw.ai/install) et
+[parcours Docker](https://docs.openclaw.ai/install/docker).
+Relecture documentaire et syntaxe des commandes vérifiées : **pas une mise à
+niveau Node testée**, aucune installation active modifiée pour cette notice.
 
 ---
 

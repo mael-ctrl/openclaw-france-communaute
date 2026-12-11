@@ -2010,6 +2010,36 @@ sécurité, sauvegardes. Aucun compte, aucune carte bancaire.
 - Preuves privées :
   `~/.hermes/workspaces/crabe-growth-evidence/2026-12-10/hub-triage-confidentialite/`.
 
+## Dépannage Node sans réinstallation réflexe — livraison du 11/12/2026
+
+- **Une amélioration** : conseil « Node.js trop ancien » et section 7.3 du GUIDE
+  OpenClaw. Identifier version et exécutable, distinguer terminal/service et
+  runtime du conteneur, consulter les correctifs et contraintes SQLite amont.
+  Le script du kit installe aussi OpenClaw et peut lancer l’onboarding : il
+  n’est plus présenté comme une simple mise à jour Node. Sauvegarde avant
+  correction, vérification après et limites des contrôles explicites.
+- Trois documentations officielles relues en HTTPS 200 (Node, installation,
+  Docker). Trois défauts reproduits avant correction ; quatre tests de
+  régression passent ensuite, dont cohérence du ZIP. **631 tests Python réussis**.
+  Les quatre nouveaux tests passent aussi sur le Markdown et le ZIP réellement
+  téléchargés. Syntaxe des quatre scripts Bash inchangés vérifiée ; **pas une
+  installation ni une mise à niveau Node/Docker réelle**.
+- `git status` du Bureau bloqué jusqu’au délai de 60 s ; clone partagé en
+  conflits préservé. Clone dédié hors Bureau propre puis synchronisé, sauvegarde
+  et comparaison préalables à `python3 outils/deployer_openclaw.py`.
+  **36 fichiers relus via FTP**, identiques après envoi. Seuls GUIDE, ZIP OpenClaw
+  et sa somme SHA-256 changent ; seul le contenu du membre GUIDE est modifié.
+  ZIP Hermes inchangé. Aucun HTML/CSS, script de kit, service ni cron modifié.
+- **Six URL de santé HTTP 200** ; contrôle élargi de **20 URL en 200**, dont
+  les ZIP avec `?v=2`. CRC, membres et SHA-256 conformes. **IndexNow HTTP 200**
+  pour le Markdown : notification acceptée, pas preuve d’indexation ou de trafic.
+- **Aucune nouvelle distribution** : journal synchronisé et promotion Bluesky du
+  09/12 relue sur le PDS en HTTPS strict, URI/CID conformes. Quota hebdomadaire
+  déjà occupé ; aucun nouveau post, contact ni relance. Prochaine priorité :
+  vérifier le conseil de dépannage du port 18789 occupé.
+- Preuves privées :
+  `~/.hermes/workspaces/crabe-growth-evidence/2026-12-11/hub-node-depannage/`.
+
 ## Retour arrière (si besoin)
 
 Le site payant d'origine existe encore dans le projet Cloudflare Pages : les

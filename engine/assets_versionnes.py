@@ -1,4 +1,4 @@
-"""URL immuables des CSS/JS locaux et du favicon chargés par les gabarits.
+"""URL immuables des CSS/JS, du favicon et de l'image de partage générique.
 
 Les originaux restent copiés pour les anciennes pages. Aucun alias serveur :
 une empreinte désigne les octets exacts, jamais la dernière version du fichier.
@@ -10,7 +10,7 @@ import os
 import config
 import couvertures
 
-NOMS = ("app.js", "pack-copie.js", "b2b-demo.css", "favicon.svg")
+NOMS = ("app.js", "pack-copie.js", "b2b-demo.css", "favicon.svg", "og-crabe.png")
 # Date technique fixe des fichiers immuables ; aucune date éditoriale changée.
 MTIME = 946684800
 

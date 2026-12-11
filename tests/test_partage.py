@@ -38,7 +38,7 @@ class ApercuPartageTest(unittest.TestCase):
         for html in pages:
             meta = Metadonnees(html).valeurs
             self.assertEqual(meta.get("og:image"),
-                             [config.URL_SITE + "/assets/og-crabe.png"])
+                             [config.URL_SITE + construction.assets_versionnes.url("og-crabe.png")])
             self.assertEqual(meta.get("og:image:type"), ["image/png"])
             self.assertEqual(meta.get("og:image:width"), ["1200"])
             self.assertEqual(meta.get("og:image:height"), ["630"])

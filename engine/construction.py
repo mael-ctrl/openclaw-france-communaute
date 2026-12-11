@@ -166,7 +166,7 @@ def carte_article(a):
 def page(titre, description, contenu, chemin_canonique, section="", extra_head="", robots="index,follow,max-image-preview:large", type_og="website", couverture=None):
     t = f"{ech(titre)} — {config.NOM_SITE}" if titre else f"{config.NOM_SITE} — {config.SLOGAN}"
     url_canonique = config.URL_SITE + chemin_canonique
-    image = couverture or {"path": "/assets/og-crabe.png", "type": "image/png", "width": 1200,
+    image = couverture or {"path": assets_versionnes.url("og-crabe.png"), "type": "image/png", "width": 1200,
                            "height": 630, "alt": "La Communauté — actualité IA en français, avec Le Crabe devant son ordinateur."}
     nav = ""
     for cle, libelle, cible in [("accueil", "Accueil", "/"), ("actus", "Actus", "/actus/"),

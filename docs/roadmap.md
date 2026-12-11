@@ -1,5 +1,15 @@
 # 🗺️ Roadmap — La Communauté 🦀 (média + monétisation)
 
+## Chantier site du 11 décembre — image de partage générique versionnée
+
+**Une seule intégration : reliquat SEO #7**, URL du PNG générique liée au SHA-256 de ses octets et cache annuel ciblé. Couvertures éditoriales et fonctionnalités déjà livrées non refaites ; illustration, originaux, textes, dates et podcast préservés. Ni spéculation/prérendu, ni nouvelle dépendance, ni activation P9.
+
+**627 tests Python et huit Node réussis** ; deux builds isolés : **6 171 fichiers identiques**, **38 HTML ne changeant que l'URL générique**, une règle cache modifiée, un PNG ajouté ; **856 sources préservées**. **45 requêtes Apache réel** et essai sans rédaction/transfert réussis ; collecte tierce partielle consignée. [Contrat, réemploi et preuves](og-generique-versionnee.md). **Au commit initial : publication SFTP/HTTPS et clôture cloud à confirmer.** Préflight exact, 14 témoins sauvegardés ; clone partagé conflictuel laissé intact, pull réussi uniquement dans le worktree isolé sur `26cbbb1`.
+
+**Continuité du 10 :** le dispatch `48519516270`, auparavant en attente, est désormais `completed/success` ; pipeline et consignation réussis, fin **10/12 à 11:21:28 UTC** selon API relue. Son ancien état est conservé ci-dessous, pas reconduit comme blocage courant. Le kit n'est pas réintégré.
+
+---
+
 ## État courant — bilan du 10 décembre 2026, contrôlé le 11
 
 **Cette synthèse prévaut sur les états intermédiaires conservés ci-dessous.** Revue prévue le **10 à 21 h CET**, dispatch enregistré à **22:00:05** ; premier pull le **11 à 07:00**, collecte reprise à **10:59**, HTTPS à **11:00–11:01**, sans antidatation. Journée principale **[09/12 23:00, 10/12 23:00) UTC**. Pull partagé refusé **128**, six conflits et journal indexé sur `71d6f76`, préservés ; pull réussi seulement dans le worktree documentaire sparse sur **`26cbbb1`**. Aucun traitement du rebase d’exploitation.

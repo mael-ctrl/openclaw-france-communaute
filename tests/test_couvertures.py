@@ -51,7 +51,7 @@ def build_isole(breves, articles):
         (root / "assets").mkdir()
         # Le gabarit intègre désormais sa CSS : la fixture en fournit la source.
         (root / "assets/style.css").write_bytes((ROOT / "assets/style.css").read_bytes())
-        for nom in ("app.js", "pack-copie.js", "b2b-demo.css", "favicon.svg"):
+        for nom in ("app.js", "pack-copie.js", "b2b-demo.css", "favicon.svg", "og-crabe.png"):
             (root / "assets" / nom).write_bytes((ROOT / "assets" / nom).read_bytes())
         (root / "breves.json").write_text(json.dumps(breves))
         for i, a in enumerate(articles):
@@ -193,7 +193,7 @@ class CouverturesTest(unittest.TestCase):
             for fichier in ("index.html", "actus/index.html", "articles/index.html", "404.html", "b2b/index.html"):
                 page = HTML((root / "site" / fichier).read_text())
                 self.assertEqual(page.meta("og:type"), ["website"])
-                self.assertEqual(page.meta("og:image"), [con.config.URL_SITE + "/assets/og-crabe.png"])
+                self.assertEqual(page.meta("og:image"), [con.config.URL_SITE + con.assets_versionnes.url("og-crabe.png")])
                 self.assertFalse(page.news)
 
     def test_build_refuse_collisions_avant_pages_et_liens_symboliques(self):

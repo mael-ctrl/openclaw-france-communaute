@@ -26,6 +26,7 @@ class AssetsVersionnesTests(unittest.TestCase):
             assets = Path(tmp)
             (assets / "style.css").write_bytes((config.DOSSIER_ASSETS / "style.css").read_bytes())
             (assets / "favicon.svg").write_bytes((config.DOSSIER_ASSETS / "favicon.svg").read_bytes())
+            (assets / "og-crabe.png").write_bytes((config.DOSSIER_ASSETS / "og-crabe.png").read_bytes())
             source = assets / "app.js"
             with patch.object(config, "DOSSIER_ASSETS", assets):
                 for data in (b"console.log('v1');\n", b"console.log('v2');\n"):

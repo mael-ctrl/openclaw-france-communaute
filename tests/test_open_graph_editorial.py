@@ -79,7 +79,7 @@ class OpenGraphEditorialTest(unittest.TestCase):
         self.assertEqual(meta.valeurs("og:description"), [titre])
         self.assertNotIn("<script>alert(1)</script>", contenu)
         self.assertEqual(meta.valeurs("og:image"),
-                         [construction.config.URL_SITE + "/assets/og-crabe.png"])
+                         [construction.config.URL_SITE + construction.assets_versionnes.url("og-crabe.png")])
 
 
 if __name__ == "__main__":

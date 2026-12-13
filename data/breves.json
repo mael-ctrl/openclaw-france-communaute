@@ -1,5 +1,131 @@
 [
  {
+  "id": "379f9a2a7201d239",
+  "slug": "litellm-v1-113-4-registre-de-depenses-sur-un-pod-image-fips-durcie-379f9a",
+  "titre": "LiteLLM v1.113.4 : registre de dépenses sur un pod, image FIPS durcie",
+  "resume": "LiteLLM publie la 1.113.4 : six pull requests, sans action requise pour la mise à jour. La livraison du registre de dépenses tourne désormais sur un seul pod à la fois, et LITELLM_ACCOUNTING_DELIVERY_ENABLED=false permet d'en exclure un. Côté déploiement, fips_mode suit maintenant le build : l'image FIPS l'applique toujours, les réglages fips_mode sont ignorés, et les jetons de session et d'état MCP sont scellés dans le module FIPS.",
+  "tags": [
+   "dev",
+   "open-source",
+   "sécurité"
+  ],
+  "importance": 2,
+  "source": "LiteLLM (releases, préversions incluses)",
+  "lien_source": "https://github.com/BerriAI/litellm/releases/tag/v1.113.4",
+  "date_source": "2026-12-13T04:22:59+00:00",
+  "date_redac": "2026-12-13T05:07:43+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 824,
+   "sortie": 1463
+  }
+ },
+ {
+  "id": "50ded79e4c01e052",
+  "slug": "litellm-v1-112-6-la-livraison-du-registre-de-depenses-passe-a-un-seul--50ded7",
+  "titre": "LiteLLM v1.112.6 : la livraison du registre de dépenses passe à un seul pod",
+  "resume": "La version 1.112.6 de LiteLLM paraît avec trois pull requests, dont une seule modifie le comportement : la livraison du registre de dépenses (spend ledger) s'exécute désormais sur un pod à la fois. Définir LITELLM_ACCOUNTING_DELIVERY_ENABLED=false permet d'exclure un pod de cette tâche. Aucune action n'est requise pour migrer. La note de version rappelle aussi la commande cosign permettant de vérifier la signature des images publiées sur ghcr.io et docker.io.",
+  "tags": [
+   "dev",
+   "open-source",
+   "sécurité"
+  ],
+  "importance": 2,
+  "source": "LiteLLM (releases, préversions incluses)",
+  "lien_source": "https://github.com/BerriAI/litellm/releases/tag/v1.112.6",
+  "date_source": "2026-12-13T03:37:07+00:00",
+  "date_redac": "2026-12-13T05:07:45+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 756,
+   "sortie": 418
+  }
+ },
+ {
+  "id": "478b0d730c4c89c6",
+  "slug": "litellm-1-108-31-lts-un-correctif-bedrock-et-des-images-signees-478b0d",
+  "titre": "LiteLLM 1.108.31 LTS : un correctif Bedrock et des images signées",
+  "resume": "LiteLLM sort la version 1.108.31 en LTS, avec deux pull requests dont un correctif. Il concerne AWS Bedrock : les modèles de chat OpenAI hébergés sur Bedrock perdaient leurs marqueurs prompt_cache_breakpoint quand drop_params était activé. Aucune action n'est requise pour la mise à jour. Le tag lts pointe toujours vers la dernière version LTS, et les images publiées sont vérifiables avec cosign.",
+  "tags": [
+   "dev",
+   "open-source",
+   "sécurité"
+  ],
+  "importance": 2,
+  "source": "LiteLLM (releases, préversions incluses)",
+  "lien_source": "https://github.com/BerriAI/litellm/releases/tag/v1.108.31",
+  "date_source": "2026-12-13T03:14:59+00:00",
+  "date_redac": "2026-12-13T05:07:48+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 789,
+   "sortie": 461
+  }
+ },
+ {
+  "id": "71453712b6c09d83",
+  "slug": "llama-cpp-un-build-ggml-hexagon-stub-pour-tester-le-cote-hote-714537",
+  "titre": "llama.cpp : un build GGML_HEXAGON_STUB pour tester le côté hôte",
+  "resume": "La révision b13235 de llama.cpp ajoute la prise en charge d'un build GGML_HEXAGON_STUB. Cette variante de compilation est dédiée aux tests de la partie hôte (host-side) du backend Hexagon de ggml. Elle concerne donc le travail de développement et de validation mené autour de ce backend, plutôt que l'usage courant du projet.",
+  "tags": [
+   "open-source",
+   "dev",
+   "matériel"
+  ],
+  "importance": 1,
+  "source": "llama.cpp (releases, préversions incluses)",
+  "lien_source": "https://github.com/ggml-org/llama.cpp/releases/tag/b13235",
+  "date_source": "2026-12-13T02:39:20+00:00",
+  "date_redac": "2026-12-13T05:07:53+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 601,
+   "sortie": 786
+  }
+ },
+ {
+  "id": "7cdeb4993328f2dc",
+  "slug": "gemini-cli-une-nightly-v0-75-0-publiee-dans-la-nuit-du-13-decembre-7cdeb4",
+  "titre": "Gemini CLI : une nightly v0.75.0 publiée dans la nuit du 13 décembre",
+  "resume": "Gemini CLI publie une nouvelle préversion nightly, estampillée v0.75.0-nightly.20261213.g2ecf9dce4. Elle succède à la compilation de la veille, v0.75.0-nightly.20261212.g2ecf9dce4, et le changelog complet accessible depuis la page de la release liste les changements entre les deux. L'extrait ne précise pas le contenu de ces modifications.",
+  "tags": [
+   "gemini",
+   "dev",
+   "open-source"
+  ],
+  "importance": 1,
+  "source": "Gemini CLI (releases, préversions incluses)",
+  "lien_source": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261213.g2ecf9dce4",
+  "date_source": "2026-12-13T01:28:47+00:00",
+  "date_redac": "2026-12-13T05:07:57+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 663,
+   "sortie": 940
+  }
+ },
+ {
+  "id": "6cca071ba7276de4",
+  "slug": "langflow-publie-la-preversion-nightly-v1-15-0-dev4-6cca07",
+  "titre": "Langflow publie la préversion nightly v1.15.0.dev4",
+  "resume": "Langflow met en ligne la build nightly v1.15.0.dev4, datée du 13 décembre 2026, sur le dépôt GitHub du projet. Il s'agit d'une préversion estampillée dev4, donc d'une version de développement et non d'une release stable. L'extrait publié ne détaille pas les changements apportés : rien n'indique pour l'instant quelles fonctions de cette branche 1.15.0 seront conservées.",
+  "tags": [
+   "dev",
+   "open-source",
+   "agents"
+  ],
+  "importance": 1,
+  "source": "Langflow (releases, préversions incluses)",
+  "lien_source": "https://github.com/langflow-ai/langflow/releases/tag/v1.15.0.dev4",
+  "date_source": "2026-12-13T00:30:52+00:00",
+  "date_redac": "2026-12-13T05:08:01+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 600,
+   "sortie": 606
+  }
+ },
+ {
   "id": "88549ecc2601c527",
   "slug": "fastmcp-3-4-15-les-proxys-authentifies-ne-relaient-plus-le-jeton-clien-88549e",
   "titre": "FastMCP 3.4.15 : les proxys authentifiés ne relaient plus le jeton client",

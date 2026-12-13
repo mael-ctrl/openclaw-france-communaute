@@ -1,5 +1,132 @@
 [
  {
+  "id": "88549ecc2601c527",
+  "slug": "fastmcp-3-4-15-les-proxys-authentifies-ne-relaient-plus-le-jeton-clien-88549e",
+  "titre": "FastMCP 3.4.15 : les proxys authentifiés ne relaient plus le jeton client",
+  "resume": "FastMCP publie la version 3.4.15 : un proxy 3.x qui authentifie ses appelants ne transmet plus l'en-tête Authorization du client au serveur backend. Les backends qui s'appuyaient sur ce jeton doivent désormais recevoir leurs propres identifiants, via auth ou headers sur le transport backend du proxy. Les proxys sans authentification, eux, continuent de le transmettre. Le correctif est signé zzstoatzz et kanywst.",
+  "tags": [
+   "dev",
+   "open-source",
+   "sécurité"
+  ],
+  "importance": 2,
+  "source": "FastMCP (releases, préversions incluses)",
+  "lien_source": "https://github.com/PrefectHQ/fastmcp/releases/tag/v3.4.15",
+  "date_source": "2026-12-12T23:17:34+00:00",
+  "date_redac": "2026-12-12T23:34:05+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 715,
+   "sortie": 805
+  }
+ },
+ {
+  "id": "2d84f7f446395867",
+  "slug": "codex-0-177-4-une-version-intermediaire-de-plus-pour-l-outil-de-code-d-2d84f7",
+  "titre": "Codex 0.177.4 : une version intermédiaire de plus pour l'outil de code d'OpenAI",
+  "resume": "Codex passe en version 0.177.4, publiée sur le dépôt openai/codex. La note de version ne contient qu'un lien vers le changelog complet, qui couvre les changements entre la 0.177.3 et la 0.177.4 : aucun détail fonctionnel n'est fourni dans l'extrait. Les deux numéros se suivent, et la page de releases inclut les préversions.",
+  "tags": [
+   "openai",
+   "dev",
+   "agents"
+  ],
+  "importance": 1,
+  "source": "Codex (releases, préversions incluses)",
+  "lien_source": "https://github.com/openai/codex/releases/tag/rust-v0.177.4",
+  "date_source": "2026-12-12T22:01:05+00:00",
+  "date_redac": "2026-12-12T23:34:10+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 609,
+   "sortie": 1042
+  }
+ },
+ {
+  "id": "cf482db5657ec954",
+  "slug": "hermes-agent-canary-builds-macos-et-windows-valides-transcription-gemi-cf482d",
+  "titre": "Hermes Agent canary : builds macOS et Windows validés, transcription Gemini",
+  "resume": "Hermes Agent publie une version canary (canary.20261212T203744Z-v1.0.3) datée du 12 décembre 2026. Les tests d'installation et de conversation passent sur les trois paquets : macOS DMG + ZIP (arm64), Windows MSIX (arm64) et Windows MSIX (x64). Côté nouveautés, Gemini Transcribe 1 devient un fournisseur de transcription audio intégré, et un volet compression est mentionné pour le CLI, le TUI et le desktop.",
+  "tags": [
+   "hermes",
+   "agents",
+   "dev",
+   "gemini"
+  ],
+  "importance": 2,
+  "source": "Hermes Agent (releases)",
+  "lien_source": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261212T203744Z-v1.0.3",
+  "date_source": "2026-12-12T21:14:24+00:00",
+  "date_redac": "2026-12-12T23:34:15+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 848,
+   "sortie": 1314
+  }
+ },
+ {
+  "id": "5c2edadc321ecc6e",
+  "slug": "openclaw-2026-12-12-beta-2-gpt-6-3-astra-via-le-runtime-codex-integre-5c2eda",
+  "titre": "OpenClaw 2026.12.12-beta.2 : GPT-6.3 Astra via le runtime Codex intégré",
+  "resume": "La bêta 2026.12.12 d'OpenClaw permet d'utiliser GPT-6.3 Astra avec le runtime Codex fourni et d'activer le raisonnement persistant sur les routes compatibles, en conservant les réglages de contexte et de vitesse pris en charge par Astra. Les chats et agents dont le choix d'accès enregistré est incompatible peuvent basculer vers un accès compatible, sans élévation automatique de privilèges ni sauvegarde d'un choix trompeur lors d'un changement de runtime. La reprise de conversation maintient en attente les réponses partiellement confirmées et relance les suivis acquittés même si la Gateway est occupée pendant un redémarrage progressif.",
+  "tags": [
+   "openclaw",
+   "dev",
+   "agents"
+  ],
+  "importance": 3,
+  "source": "OpenClaw (releases)",
+  "lien_source": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.12-beta.2",
+  "date_source": "2026-12-12T21:04:23+00:00",
+  "date_redac": "2026-12-12T23:34:17+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 820,
+   "sortie": 456
+  }
+ },
+ {
+  "id": "51591ad9207fe0dc",
+  "slug": "google-aurait-suspendu-son-travail-avec-mercor-start-up-de-l-etiquetag-51591a",
+  "titre": "Google aurait suspendu son travail avec Mercor, start-up de l'étiquetage de données",
+  "resume": "TechCrunch rapporte que Google pourrait avoir mis en pause son travail avec Mercor, une start-up spécialisée dans l'étiquetage de données. Cette information serait, en apparence, sans lien avec les accusations portant sur les activités de Mercor en Chine.",
+  "tags": [
+   "business",
+   "société"
+  ],
+  "importance": 2,
+  "source": "TechCrunch IA",
+  "lien_source": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+  "date_source": "2026-12-12T20:50:56+00:00",
+  "date_redac": "2026-12-12T23:34:21+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 609,
+   "sortie": 1102
+  }
+ },
+ {
+  "id": "da32f1a579313203",
+  "slug": "hermes-agent-v1-0-3-un-correctif-qui-cumule-372-pull-requests-da32f1",
+  "titre": "Hermes Agent v1.0.3 : un correctif qui cumule 372 pull requests",
+  "resume": "La version 1.0.3 de Hermes Agent, publiée le 12 décembre 2026, est une release de correction qui regroupe environ 372 pull requests fusionnées depuis la v1.0.2. Elle est déclinée en version stable pour tous les canaux : applications de bureau (macOS, Windows, Linux AppImage), application Microsoft Store, CLI, Docker et Hermes Cloud. Les notes détaillées de cette fenêtre accompagneront la v1.1.0. Sur Windows, la mise à jour intégrée échoue tant que le gateway tourne en arrière-plan (erreur 0x80073D02) ; à partir de cette version, elle arrête elle-même le gateway.",
+  "tags": [
+   "hermes",
+   "agents",
+   "dev",
+   "open-source"
+  ],
+  "importance": 2,
+  "source": "Hermes Agent (releases)",
+  "lien_source": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.3",
+  "date_source": "2026-12-12T20:35:40+00:00",
+  "date_redac": "2026-12-12T23:34:23+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 833,
+   "sortie": 447
+  }
+ },
+ {
   "id": "6fa491a0429c0eaf",
   "slug": "llama-cpp-b13141-une-copie-hote-des-poids-par-split-dans-ggml-6fa491",
   "titre": "llama.cpp b13141 : une copie hôte des poids par split dans ggml",

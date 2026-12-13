@@ -1,0 +1,41 @@
+{
+ "slug": "openclaw-branche-gpt-6-3-astra-sur-codex-fastmcp-verrouille--5c2eda",
+ "titre": "OpenClaw branche GPT-6.3 Astra sur Codex, FastMCP verrouille ses proxys",
+ "chapo": "OpenClaw passe en bêta 2026.12.12 avec GPT-6.3 Astra derrière le runtime Codex fourni, et retouche la mécanique de reprise de conversation. Le même jour, FastMCP ferme une transmission de jeton dans ses proxys authentifiés, Hermes Agent empile 372 pull requests dans sa 1.0.3 et Codex publie une 0.177.4 sans détail.",
+ "html": "<h2 id=\"astra-dans-openclaw-le-runtime-codex-com\">Astra dans OpenClaw : le runtime Codex comme porte d'entrée</h2>\n<p>La bêta 2026.12.12 d'OpenClaw permet d'utiliser <strong>GPT-6.3 Astra</strong> avec le runtime Codex fourni par le projet. Le changement ne se limite pas à un nouveau nom de modèle dans un sélecteur : il ouvre le raisonnement persistant sur les routes compatibles, en conservant les réglages de contexte et de vitesse pris en charge par Astra.</p>\n<p>Deux points de bascule sont documentés. D'abord, les chats et agents dont le choix d'accès enregistré est incompatible avec la nouvelle configuration peuvent basculer vers un accès compatible, <strong>sans élévation automatique de privilèges</strong>. Ensuite, ce basculement ne sauvegarde pas un choix trompeur lors d'un changement de runtime : l'ancienne préférence ne survit pas silencieusement à une migration.</p>\n<p>Pour qui fait tourner des agents au quotidien, la garantie compte autant que le modèle : changer de runtime ne doit ni élargir les droits par accident, ni laisser croire à une configuration qui n'est plus active.</p>\n<h2 id=\"reprise-de-conversation-ce-que-la-beta-m\">Reprise de conversation : ce que la bêta met en attente</h2>\n<p>La même bêta touche la reprise de conversation. Le comportement décrit est précis : les réponses partiellement confirmées restent en attente, et les suivis déjà acquittés sont relancés même si la Gateway est occupée pendant un redémarrage progressif.</p>\n<p>Autrement dit, un redémarrage qui s'étale dans le temps ne fait plus disparaître les échanges en cours de validation. Les suivis acquittés repartent, les réponses incomplètes patientent au lieu d'être considérées comme acquises.</p>\n<p>C'est de la plomberie, mais c'est celle qui décide si un agent reprend son fil ou repart de zéro après un redémarrage.</p>\n<h2 id=\"fastmcp-3-4-15-le-jeton-du-client-s-arre\">FastMCP 3.4.15 : le jeton du client s'arrête à la porte</h2>\n<p>FastMCP publie la version 3.4.15, et le changement cassera des chaînes existantes : un proxy 3.x qui authentifie ses appelants <strong>ne transmet plus l'en-tête `Authorization` du client</strong> au serveur backend.</p>\n<p>Conséquence directe pour les backends qui s'appuyaient sur ce jeton : ils doivent désormais recevoir leurs propres identifiants, via `auth` ou `headers` sur le transport backend du proxy. Les proxys sans authentification, eux, continuent de transmettre l'en-tête comme avant — le correctif cible bien le cas où le proxy valide lui-même ses appelants.</p>\n<p>Le correctif est signé zzstoatzz et kanywst.</p>\n<h2 id=\"hermes-agent-une-canary-validee-une-1-0-\">Hermes Agent : une canary validée, une 1.0.3 à 372 pull requests</h2>\n<p>Hermes Agent publie une version canary (`canary.20261212T203744Z-v1.0.3`) datée du 12 décembre 2026. Les tests d'installation et de conversation passent sur les trois paquets : macOS DMG + ZIP (arm64), Windows MSIX (arm64) et Windows MSIX (x64). Côté nouveautés, <strong>Gemini Transcribe 1</strong> devient un fournisseur de transcription audio intégré, et un volet compression est mentionné pour le CLI, le TUI et le desktop.</p>\n<p>La version stable 1.0.3, publiée le même jour, est une release de correction qui regroupe environ <strong>372 pull requests</strong> fusionnées depuis la v1.0.2. Elle est déclinée pour tous les canaux : applications de bureau (macOS, Windows, Linux AppImage), application Microsoft Store, CLI, Docker et Hermes Cloud. Les notes détaillées de cette fenêtre accompagneront la v1.1.0.</p>\n<p>Un détail Windows à retenir : la mise à jour intégrée échouait tant que le gateway tournait en arrière-plan (erreur 0x80073D02). À partir de cette version, elle arrête elle-même le gateway.</p>\n<p>En regard, Codex 0.177.4 est publiée sur le dépôt openai/codex avec une note qui ne contient qu'un lien vers le changelog complet, couvrant les changements entre la 0.177.3 et la 0.177.4. Aucun détail fonctionnel dans l'extrait.</p>\n<h2>Et maintenant ?</h2>\n<p>Trois des quatre dépêches portent sur des versions correctives ou des bêtas : OpenClaw ajuste ses chemins d'accès et sa reprise de conversation, FastMCP ferme une transmission de jeton, Hermes Agent consolide 372 pull requests et Codex ne documente rien hors changelog. Le modèle — GPT-6.3 Astra — est bien annoncé, mais l'essentiel de ce qui est publié ce 12 décembre concerne les conditions dans lesquelles il est appelé : quels droits, quels identifiants, quel fil de conversation survit à un redémarrage.</p>",
+ "pivot": "5c2edadc321ecc6e",
+ "tags": [
+  "openclaw",
+  "agents",
+  "open-source",
+  "sécurité"
+ ],
+ "sources": [
+  {
+   "nom": "OpenClaw (releases)",
+   "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.12-beta.2"
+  },
+  {
+   "nom": "FastMCP (releases, préversions incluses)",
+   "url": "https://github.com/PrefectHQ/fastmcp/releases/tag/v3.4.15"
+  },
+  {
+   "nom": "Hermes Agent (releases)",
+   "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261212T203744Z-v1.0.3"
+  },
+  {
+   "nom": "Hermes Agent (releases)",
+   "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.3"
+  },
+  {
+   "nom": "Codex (releases, préversions incluses)",
+   "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.4"
+  }
+ ],
+ "date": "2026-12-12T23:34:35+00:00",
+ "gen": {
+  "modele": "deepseek-flash",
+  "entree": 1699,
+  "sortie": 3398
+ }
+}

@@ -4,7 +4,9 @@
 
 **Relais n° 1 du rapport du 14 : un seul correctif, dans le prolongement du banc déjà intégré.** Le lecteur hors réseau refuse désormais tout autre workflow avant restauration ; cinq tests ajoutés. Aucun réimport des 25 additions, aucune activation de production ni intégration des autres lots.
 
-**704 tests Python réussis**, quatre rouges attendus reproduits puis **67 contrats P9 verts**. Deux builds isolés : **6 253 fichiers identiques**, **866 sources préservées** ; patch préparé et postimages exacts. [Périmètre et preuves](p9-identite-lecteur.md). Pull partagé toujours refusé, conflits préservés ; pull réussi seulement dans le worktree sur `091bd75`. **Au commit initial : push, cloud et recette HTTPS finale à vérifier.**
+**704 tests Python réussis**, quatre rouges attendus reproduits puis **67 contrats P9 verts**. Deux builds isolés : **6 253 fichiers identiques**, **866 sources préservées** ; patch préparé et postimages exacts. [Périmètre et preuves](p9-identite-lecteur.md). Pull partagé toujours refusé, conflits préservés ; pull réussi seulement dans le worktree sur `091bd75`. **Code publié `7e2bfd4`, quatre blobs distants vérifiés. Cloud `49259352255` : 704 tests réussis, puis dépassement des 45 minutes, annulation pendant transfert et consignation ignorée. Même issue pour le successeur `49271406804` ; annotations GitHub explicites.**
+
+**Recette HTTPS du 14 à 11:55 UTC après les deux arrêts : 12 réponses 200**, podcast/robots/OPML exactement identiques au build ; marqueur public stable mais encore daté **08:00:04 UTC**. Ces sondes ne prouvent pas la publication complète ni une sauvegarde. **Clôture opérationnelle bloquée**, pas « déploiement réussi » : priorité interne au dépassement de durée et à la sauvegarde interrompue, sans troisième relance aveugle ni activation du banc. Aucun autre chantier intégré.
 
 **Continuité :** le précédent run `49249700798` est maintenant **annulé pendant pipeline**, consignation ignorée ; les contrats ont réussi. L'ancien état « en cours » n'est plus courant. Aucun dispatch du banc manuel : upload/download réel, rétention et reprise Git restent ouverts, sans promesse de sauvegarde acquise.
 

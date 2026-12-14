@@ -36,6 +36,18 @@ Preuves privées : `crabe-chantiers/site/2026-12-14-p9-identite/` — préflight
 
 Le run précédent **`49249700798` est désormais `completed/cancelled`** : contrats réussis, pipeline annulé à **09:45:59 UTC**, consignation ignorée. Les logs montrent des transferts en cours puis l'annulation, au voisinage de la borne de job de 45 minutes. Il ne faut plus le présenter comme en cours, ni en déduire une sauvegarde réussie. Les preuves intermédiaires sont conservées.
 
-**Au commit initial de cette garde : code et builds validés localement ; push, contrôle cloud et HTTPS après déploiement restent à vérifier.** Seul le workflow média ordinaire `maj.yml` est dans le périmètre de dispatch ; pas le banc de qualification.
+**Au commit initial de cette garde : code et builds validés localement ; push, contrôle cloud et HTTPS après déploiement restaient à vérifier.** Seul le workflow média ordinaire `maj.yml` est dans le périmètre de dispatch ; pas le banc de qualification.
+
+### Résultat final observé le 14 décembre, 11:55–11:56 UTC
+
+- **Code publié `7e2bfd41e4c74d946242362aa70365fa85c73ca3`**, les quatre blobs distants relus exactement ; toujours présents après les runs. Le push et le dispatch sont confirmés, pas seulement demandés.
+- **Run `49259352255`** sur ce commit : **704 tests Linux réussis en 293,921 s**, puis annulation pendant transfert à **10:40:41 UTC** ; consignation ignorée. L'annotation officielle du check-run précise : `The job has exceeded the maximum execution time of 45m0s`. Le journal de transfert ne va pas jusqu'à un bilan de déploiement réussi.
+- **Successeur `49271406804`**, observé sur le même commit et non déclenché par cette mission : contrats réussis, pipeline annulé à **11:48:47 UTC**, consignation ignorée ; même annotation de durée maximale. Il n'est ni encore en attente ni une sauvegarde réussie. Aucun troisième dispatch par ce chantier.
+- **HTTPS après ces arrêts : 12 réponses 200**, XML parsés ; `/podcast/`, `/robots.txt` et `/veille/sources.opml` exactement identiques au build local. Marqueur aux deux bornes identique, mais daté **14/12 08:00:04 UTC**, donc antérieur à ces runs. Aucun SHA déployé n'est déduit de ce seul marqueur ni des trois corps exacts.
+- Le workflow de qualification n'a toujours aucun run `workflow_dispatch` dans le relevé complet : son unique run listé reste le rejet `push/failure` historique. Aucun transfert/rétention qualifié par substitution.
+- Un appel de suivi local groupant deux fenêtres a dépassé le délai de l'outil ; les sorties partielles restent conservées, état GitHub relu séparément. Cette expiration locale n'a pas servi à conclure à l'annulation : seules l'API finale et ses annotations la prouvent.
+
+**Intégration du code et contrats acquis ; clôture opérationnelle bloquée par le déploiement inachevé et l'absence de consignation cloud.** Priorité suivante : traiter ce dépassement et la conservation des données, séparément, sans multiplier des relances identiques ni augmenter implicitement les plafonds. Les conflits du clone partagé restent préservés. Le complément documentaire ne redéclenche pas de déploiement.
+
 
 Même avec contrats cloud verts et site HTTP 200, **transfert réel du banc, acquisition indépendante après run, rétention, coordination des écrivains et reprise du rebase restent non qualifiés ; activation production fermée**. Cette garde n'est ni une sauvegarde durable ni une clôture globale de P9.

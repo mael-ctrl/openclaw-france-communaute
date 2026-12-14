@@ -13,7 +13,7 @@ Cette arborescence est un **banc synthétique**, pas le moteur du média. `activ
 - `http_double.py` : serveur HTTP de recette exclusivement loopback, credential/IDs/signatures factices. Jamais une source d'identifiants de qualification réelle.
 - `contracts/` : `action.yml`, licences MIT et pins des actions ; aucune dépendance Python externe, aucun exécutable upstream.
 
-Python ≥3.9 (recette macOS 3.9.6). Bash est requis par la validation. Le collecteur réel futur exige `gh` déjà installé/configuré dans le **HOME courant** ; son environnement est réduit à HOME/GH_CONFIG_DIR/PATH/SSL_CERT_FILE, sans hériter de jeton/proxy. TLS stdlib utilise `/etc/ssl/cert.pem` : disponibilité de ce fichier à qualifier sur un autre système.
+Python ≥3.9 (recette macOS 3.9.6). Bash est requis par la validation. Le collecteur réel futur exige `gh` déjà installé/configuré dans le **HOME courant** ; son environnement est réduit à HOME/GH_CONFIG_DIR/PATH/SSL_CERT_FILE, sans hériter de jeton/proxy. TLS stdlib conserve la vérification du certificat et du nom d’hôte : `SSL_CERT_FILE` explicite est respecté (chemin invalide refusé), sinon racines système ; le repli `/etc/ssl/cert.pem` n’est sélectionné que sur macOS s’il existe. L’environnement de `gh` ne fabrique pas de chemin de CA pour Linux. Le garde de remise reste strict sur tous les corps ; ses tests inspectent une projection des sources livrées, sans les `__pycache__` produits par les imports de la recette.
 
 ## Contrats locaux découvrables
 

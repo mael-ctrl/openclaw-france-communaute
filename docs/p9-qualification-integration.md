@@ -50,6 +50,14 @@ La [documentation officielle des contextes](https://docs.github.com/en/actions/r
 
 Nouveau contrat reproduit rouge les deux jobs, puis vert : **58 tests P9**. Suite complète après correction : **695 tests, 323,705 s, OK**. Build réel corrigé exact au même build de base : **6 239 fichiers, 864 sources préservées**. Les premiers échecs et les recettes précédentes sont conservés. Le code final diffère donc explicitement du lot préparatoire sur le workflow, son empreinte, le validateur et la notice, avec un test supplémentaire.
 
+## Refus Linux conservé et portabilité du banc
+
+Le workflow est désormais enregistré sous son vrai nom **« P9 synthetic portable artifact qualification ONLY »** (API relue après `55f1b18`). Il n’a pas été dispatché. En revanche, le contrôle média **`49243695151`** échoue avant pipeline : **695 tests, deux échecs et une erreur**, transfert et sauvegarde ignorés. Deux causes reproduites localement : chemin de CA macOS forcé sur Linux ; garde des sources appliqué aux `.pyc` générés par la découverte ordinaire. Les premiers succès locaux avec `-B` ne couvraient pas ce second cas.
+
+Correction ciblée : racines système sur Linux, surcharge CA explicite respectée et refusée si invalide, repli macOS seulement sur macOS ; aucun désarmement TLS. Le garde de remise **ne change pas** : le test lui présente les sources livrées sans caches d’import, et un test complémentaire vérifie encore le refus d’un `.pyc` contenant un chemin privé. L’environnement de `gh` n’invente plus de surcharge CA.
+
+Après les rouges conservés : **`python3 -m unittest discover -s tests` sans `-B`, 699 tests, 320,004 s, OK**. Build réel à horloge commune toujours exact aux **6 239 fichiers**, **864 sources préservées**. La validation Linux finale doit être relue dans un nouveau run média ; elle ne qualifie pas les actions de transfert du banc.
+
 ## Publication et limites
 
 **Au commit initial : intégration testée ; push, enregistrement distant, pipeline média et recette HTTPS encore à confirmer.** Seul `maj.yml` sera dispatché dans cette mission, comme contrôle ordinaire demandé. Le nouveau workflow de qualification **ne sera pas dispatché**.

@@ -14,13 +14,17 @@ API='https://api.github.com'
 PREFIX='/repos/'+REPO+'/actions'
 WORKFLOW='.github/workflows/qualification-artifacts.yml'
 MAX_API=1_000_000;MAX_LOG=4_000_000;MAX_ZIP=2_100_000
-GH_ENV={'HOME':str(Path.home()),'GH_CONFIG_DIR':os.environ.get('GH_CONFIG_DIR',str(Path.home()/'.config/gh')),'PATH':os.environ.get('PATH','/usr/bin:/bin'),'SSL_CERT_FILE':os.environ.get('SSL_CERT_FILE','/etc/ssl/cert.pem'),'GH_PROMPT_DISABLED':'1'}
+GH_ENV={'HOME':str(Path.home()),'GH_CONFIG_DIR':os.environ.get('GH_CONFIG_DIR',str(Path.home()/'.config/gh')),'PATH':os.environ.get('PATH','/usr/bin:/bin'),'GH_PROMPT_DISABLED':'1'}
+if os.environ.get('SSL_CERT_FILE'):GH_ENV['SSL_CERT_FILE']=os.environ['SSL_CERT_FILE']
 def utc():return datetime.now(timezone.utc).isoformat().replace('+00:00','Z')
 def encoded(v):return (json.dumps(v,sort_keys=True,separators=(',',':'))+'\n').encode()
 class Refused(Exception):pass
 def require(ok,reason):
  if not ok:raise Refused(reason)
-def https_connect(parsed,timeout):return http.client.HTTPSConnection(parsed.hostname,443,timeout=timeout,context=ssl.create_default_context(cafile='/etc/ssl/cert.pem'))
+def https_connect(parsed,timeout):
+ cafile=os.environ.get('SSL_CERT_FILE')
+ if not cafile and sys.platform=='darwin' and Path('/etc/ssl/cert.pem').is_file():cafile='/etc/ssl/cert.pem'
+ return http.client.HTTPSConnection(parsed.hostname,443,timeout=timeout,context=ssl.create_default_context(cafile=cafile))
 
 def storage_redirect(url,previous=None):
  require(isinstance(url,str) and 0<len(url)<=8192 and url.isascii() and not re.search(r'[\x00-\x20\x7f\\]',url),'unsafe-redirect-url')

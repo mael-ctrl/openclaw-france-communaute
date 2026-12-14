@@ -50,8 +50,8 @@
         "actions": "read"
       },
       "env": {
-        "TOOL_ROOT": "${{ runner.temp }}/p9-bootstrap-producer",
-        "WORK_ROOT": "${{ runner.temp }}/p9-producer"
+        "TOOL_ROOT": "${{ github.workspace }}/p9-bootstrap-producer",
+        "WORK_ROOT": "${{ github.workspace }}/p9-producer"
       },
       "steps": [
         {
@@ -142,8 +142,8 @@
         "actions": "read"
       },
       "env": {
-        "TOOL_ROOT": "${{ runner.temp }}/p9-bootstrap-consumer",
-        "WORK_ROOT": "${{ runner.temp }}/p9-consumer"
+        "TOOL_ROOT": "${{ github.workspace }}/p9-bootstrap-consumer",
+        "WORK_ROOT": "${{ github.workspace }}/p9-consumer"
       },
       "steps": [
         {

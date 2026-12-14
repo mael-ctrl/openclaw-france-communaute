@@ -22,7 +22,8 @@ def validate(path):
  checked=[]
  for role,job in w['jobs'].items():
   assert job['permissions']=={'actions':'read'} and job['runs-on']=='ubuntu-24.04' and job['timeout-minutes']==10
-  assert not job.get('container') and job['env']['WORK_ROOT'].endswith('/p9-'+role)
+  assert not job.get('container')
+  assert job['env']=={'TOOL_ROOT':'${{ github.workspace }}/p9-bootstrap-'+role,'WORK_ROOT':'${{ github.workspace }}/p9-'+role},'unavailable-job-env-context-or-path'
   ids=[s['id'] for s in job['steps']];assert len(ids)==len(set(ids))
   for step in job['steps']:
    assert not step.get('continue-on-error',False)

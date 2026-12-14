@@ -42,6 +42,14 @@ Le premier push est **refusé non-fast-forward**, sans écriture distante. Trois
 
 Suite complète rejouée : **694 tests, 305,964 s, OK**. Deux nouveaux builds avant/après à horloge **14/12 08:11:24.361414 UTC** : **6 239 fichiers identiques**, **292 552 231 octets**, mêmes **864 sources préservées**. Les premiers logs et inventaires restent conservés ; la légère variation du volume entre les deux bases n’est pas attribuée au banc P9.
 
+## Refus serveur conservé et correction de contexte
+
+Le push **`67cecc9`** a bien publié les 27 fichiers relus, mais GitHub a rejeté le workflow avant création des jobs : **`49242109190`, événement `push`, conclusion `failure`**. Ce contrôle d’enregistrement n’est **pas** un dispatch de qualification. Annotation exacte : `Unrecognized named-value: 'runner'` aux quatre valeurs `jobs.<job_id>.env`. Les tests Bash/JSON locaux n’exerçaient pas cette règle du service.
+
+La [documentation officielle des contextes](https://docs.github.com/en/actions/reference/workflows-and-actions/contexts#context-availability) autorise `github` mais pas `runner` à cet emplacement. Correction bornée : quatre chemins passent de `runner.temp` à **`github.workspace`**, toujours propres au job, sans checkout ni donnée réelle. Sources embarquées, permissions, actions et paramètres restent inchangés ; empreinte et validateur adaptés, sans réécrire le patch historique.
+
+Nouveau contrat reproduit rouge les deux jobs, puis vert : **58 tests P9**. Suite complète après correction : **695 tests, 323,705 s, OK**. Build réel corrigé exact au même build de base : **6 239 fichiers, 864 sources préservées**. Les premiers échecs et les recettes précédentes sont conservés. Le code final diffère donc explicitement du lot préparatoire sur le workflow, son empreinte, le validateur et la notice, avec un test supplémentaire.
+
 ## Publication et limites
 
 **Au commit initial : intégration testée ; push, enregistrement distant, pipeline média et recette HTTPS encore à confirmer.** Seul `maj.yml` sera dispatché dans cette mission, comme contrôle ordinaire demandé. Le nouveau workflow de qualification **ne sera pas dispatché**.

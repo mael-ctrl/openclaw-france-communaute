@@ -1,5 +1,15 @@
 # 🗺️ Roadmap — La Communauté 🦀 (média + monétisation)
 
+## Chantier site du 14 décembre — P9, identité du lecteur
+
+**Relais n° 1 du rapport du 14 : un seul correctif, dans le prolongement du banc déjà intégré.** Le lecteur hors réseau refuse désormais tout autre workflow avant restauration ; cinq tests ajoutés. Aucun réimport des 25 additions, aucune activation de production ni intégration des autres lots.
+
+**704 tests Python réussis**, quatre rouges attendus reproduits puis **67 contrats P9 verts**. Deux builds isolés : **6 253 fichiers identiques**, **866 sources préservées** ; patch préparé et postimages exacts. [Périmètre et preuves](p9-identite-lecteur.md). Pull partagé toujours refusé, conflits préservés ; pull réussi seulement dans le worktree sur `091bd75`. **Au commit initial : push, cloud et recette HTTPS finale à vérifier.**
+
+**Continuité :** le précédent run `49249700798` est maintenant **annulé pendant pipeline**, consignation ignorée ; les contrats ont réussi. L'ancien état « en cours » n'est plus courant. Aucun dispatch du banc manuel : upload/download réel, rétention et reprise Git restent ouverts, sans promesse de sauvegarde acquise.
+
+---
+
 ## Chantier site du 13 décembre — intégration vérifiée le 14 : banc P9
 
 **Une seule intégration : relais n° 1 du rapport du 11**, 25 additions du patch unifié corrigé, workflow exclusivement manuel et outils/tests synthétiques autonomes. Aucun doublon des chantiers SEO déjà livrés ; aucun changement de `maj.yml`, du moteur média, du wrapper local ou des données. Clone partagé conflictuel préservé ; pull réussi seulement dans le worktree isolé sur `1d5f9a6`.

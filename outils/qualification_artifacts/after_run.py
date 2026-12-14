@@ -10,6 +10,7 @@ import portable_phase as portable
 
 def verify(anchor,artifact,run,archive,out,identity,observed):
  need(run['status']=='completed' and run['conclusion']=='success','run-not-completed-successfully')
+ need(run.get('path')=='.github/workflows/qualification-artifacts.yml','qualification-workflow-required')
  need(timestamp(run['updated_at'])<=timestamp(observed),'capture-before-completion')
  need(anchor['identity']==identity,'external-channel-identity')
  declared=anchor['github_artifact']

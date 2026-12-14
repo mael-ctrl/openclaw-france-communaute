@@ -61,3 +61,44 @@ Preuves privées : `crabe-chantiers/croissance/2026-12-13/` — `evidence/`,
 La recette locale ne prouve pas la publication. Vérifier séparément les blobs
 Git distants, le workflow et les projections HTTPS ; ne pas devancer un ancien
 run encore susceptible de republier le catalogue à 58 sources.
+
+## Livraison ciblée vérifiée le 14 à 08:39 UTC
+
+Commit d'ajout **`27697a9e324333055b1a6fd0459bdad56bde6b81`**, trois blobs
+relus sur `origin/main`. Le premier push a été refusé après une mise à jour
+voisine de `data/trafic.json` : seul notre commit a été rebasé, sans fusion
+forcée ni reprise des conflits du clone partagé.
+
+**637 tests Python réussis** après intégration du podcast et du diagnostic de
+port du kit voisins ; **1 337 fichiers suivis préservés** avant/après suite.
+Après l'avancée trafic seule, six contrats source/OPML rejoués avec succès.
+Les résultats initiaux 633 et leur base restent conservés séparément.
+
+Dispatch unique **`49240860731`**, annulé en attente **sans job**. Le successeur
+**`49243695151`** utilise `55f1b1884db5e2d9235e579edd94e4548a61c4fa` :
+ascendance du commit d'ajout et identité des trois fichiers vérifiées.
+Aucun run annulé par cette mission, aucun second dispatch. L'ancien run
+**`49239178061`**, au catalogue de 58 sources, a terminé **avec succès à
+08:38:39 UTC**, pipeline et sauvegarde compris ; les expirations des watchers
+locaux ne constituaient pas des échecs du workflow.
+
+Après cette clôture : inventaire paginé des cinq statuts actifs, catalogues
+vérifiés, aucun producteur local détecté. Ce contrôle n'est pas un verrou
+transactionnel. Clé hôte épinglée avant secret, préimages SFTP/HTTPS conformes
+au parent et sauvegardées ; publication par `.part` puis renommage de **deux
+cibles seulement**, sans données de recette :
+
+- `/veille/sources.opml` : **59 couples nom-URL exacts**, SHA256
+  `dd50b70833ea93ecde70f4dfecfd25bf2d68c7b055a91912dfca30d9db5fadb1` ;
+- `/transparence/` : **seul compteur passé de 58 à 59**, SHA256
+  `a6a55000aced563e6b78fae4cbf79e8776e76d991acb68845a93f45a14a9c7c8`.
+
+Première comparaison HTTPS discordante après relecture SFTP exacte : refus et
+corps conservés, aucune réécriture pour le masquer, cause non établie.
+Recontrôle neuf : **deux paires SFTP/HTTPS canoniques exactes**, statuts 200,
+terminées à **08:39:58 UTC**. Témoins `.htaccess` racine, veille et CORS Skool
+inchangés. Pièces : `livraison/preflight.json`, `sftp-result.json` et
+`recontrole-https-01/result.json` avec les corps.
+
+Le successeur cloud est encore dans les contrats au dernier relevé : publication
+ciblée vérifiée, **pas** clôture de son pipeline ni de sa sauvegarde.

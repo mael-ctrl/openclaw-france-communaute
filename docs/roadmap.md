@@ -1,5 +1,15 @@
 # 🗺️ Roadmap — La Communauté 🦀 (média + monétisation)
 
+## Chantier site du 13 décembre — intégration vérifiée le 14 : banc P9
+
+**Une seule intégration : relais n° 1 du rapport du 11**, 25 additions du patch unifié corrigé, workflow exclusivement manuel et outils/tests synthétiques autonomes. Aucun doublon des chantiers SEO déjà livrés ; aucun changement de `maj.yml`, du moteur média, du wrapper local ou des données. Clone partagé conflictuel préservé ; pull réussi seulement dans le worktree isolé sur `1d5f9a6`.
+
+**694 tests Python réussis après rebase sur `27697a9`**, replay confiné de **57 contrats** avec rouge de redirection attendu ; deux builds isolés sur cette nouvelle base, à horloge commune : **6 239 fichiers identiques**, **864 sources préservées**. Premier push refusé non-fast-forward conservé, livraisons voisines préservées. [Périmètre, réemploi et preuves](p9-qualification-integration.md). **Au commit initial : push, enregistrement GitHub, pipeline média et HTTPS à confirmer.** Seul le workflow média sera déclenché ; aucun essai du nouveau workflow de qualification.
+
+**P9 n’est pas clôturé :** l’intégration technique du banc ne qualifie ni transfert GitHub réel, ni rétention, ni reprise Git ou coordination des écrivains. Prochaine étape séparée : essai manuel autorisé et acquisition indépendante après run ; activation en production toujours fermée. Mission commencée le 13 et poursuivie le 14, sans antidatation des contrôles.
+
+---
+
 ## Chantier site du 11 décembre — image de partage générique versionnée
 
 **Une seule intégration : reliquat SEO #7**, URL du PNG générique liée au SHA-256 de ses octets et cache annuel ciblé. Couvertures éditoriales et fonctionnalités déjà livrées non refaites ; illustration, originaux, textes, dates et podcast préservés. Ni spéculation/prérendu, ni nouvelle dépendance, ni activation P9.

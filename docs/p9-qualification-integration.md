@@ -1,0 +1,49 @@
+# P9 — banc de qualification intégré, activation séparée
+
+## Périmètre du chantier quotidien
+
+Mission commencée le 13 décembre 2026, reprise et vérifiée le **14 décembre** ; aucune sonde antidatée. Une seule intégration : **relais n° 1 du rapport du 11 décembre**, le lot unifié de qualification des artefacts. Les images, dates HTML/JSON-LD, fermetures d’autoindex, archives et optimisations déjà livrées ne sont pas réintégrées.
+
+Le clone d’exploitation refuse encore `git pull --ff-only` pour fichiers non fusionnés. Son HEAD `71d6f76b475ad1dbc032ad9cbe2cae5a6254ff1c`, ses conflits et ses données sont préservés. Intégration dans un **worktree propre distinct**, après pull réussi sur `1d5f9a6cc4876602f11995e8af7aa5e4aaad97a7`. Aucun reset, abandon de rebase, fusion de données ou réécriture de sceau.
+
+## Livré
+
+- `.github/workflows/qualification-artifacts.yml` : **déclenchement manuel uniquement**, sans cron, push, checkout ou appel du pipeline média ; pas de permission d’écriture du dépôt. Reconnaissance explicite et SHA exact requis pour un futur essai.
+- `outils/qualification_artifacts/` : producteur et consommateur de micro-site synthétique, acquisition après-run, lecture hors réseau, contrôles d’identité/empreinte, refus des redirections API avant transmission d’Authorization à une autre origine.
+- Trois modules `tests/test_p9_*.py`, **57 contrats** découvrables par la suite ordinaire.
+- **25 additions exactes** au patch unifié `008c584fc6ce59e147b82e82380daae707c10cd020886feae29bd814915ee218`. Les fichiers `candidate/` restent dans le banc : ils ne remplacent ni `engine/run.py` ni les outils opérationnels.
+
+Les 25 chemins étaient absents à la nouvelle base ; aucune intégration partielle concurrente n’a été écrasée. `maj.yml`, le vrai moteur, le wrapper local, les données, contenus et preuves ne changent pas. Deux espaces finaux présents dans un contrat amont déclenchent un avertissement Git ; ils sont conservés pour garder les octets upstream vérifiables.
+
+## Réemploi open source
+
+Métadonnées GitHub relues le **14 décembre à 05:02 UTC** ; HEAD et licences concordent avec les pièces épinglées du lot. Aucun nouveau paquet installé, aucun TypeScript upstream exécuté localement.
+
+| Dépôt | Licence | Révision | Dernier push observé |
+|---|---|---|---|
+| [actions/upload-artifact](https://github.com/actions/upload-artifact) | MIT | `cf430e030ddbb5b0abf93d22962f4752f3646cd9` | 07/10/2026 10:18:23 UTC |
+| [actions/download-artifact](https://github.com/actions/download-artifact) | MIT | `9000827ccba6bdab643e8b6fd33ac0654aef8333` | 07/10/2026 10:19:59 UTC |
+
+Licences et contrats `action.yml` conservés sous `contracts/`. Sources Python du projet réemployées ; ni nouveau moteur FTP ni dépendance à un ancien workspace privé.
+
+## Vérification réellement exécutée
+
+1. **71 pièces** du dernier manifeste parent relues et vérifiées avant intégration.
+2. Replay privé confiné : **57 tests réussis**, rouge de redirection reproduit avec credential fictif, codes de refus **20 / 21 / 30** et admission technique **0**. Équivalence exacte du patch unifié avec la version historique amendée. Réseau externe refusé ; serveurs loopback synthétiques seulement.
+3. Dans le nouveau worktree, `python3 -B -m unittest discover -s tests` : **689 tests, 317,600 s, OK**. Aucun skip/échec annoncé par la suite. Cette exécution locale n’est pas une exécution réelle des actions GitHub.
+4. Deux builds complets isolés via `construction.construire()`, avant/après, horloge commune **14/12/2026 08:02:16.833098 UTC** : **6 239 fichiers strictement identiques**, **292 552 061 octets** ; **864 fichiers de données/contenus inchangés**. Réseau interdit pendant les builds, aucun FTP/social. Aucun fichier du banc dans la sortie publique.
+5. Validateur workflow : scripts Bash, contrats/pins et sources embarquées conformes. Ce contrôle statique ne prouve pas l’acceptation ou l’exécution du service GitHub.
+
+Preuves privées : lot `site/2026-12-13-p9-integration/` et replay `replay-integration-20261214-01/` du lot unifié. Les anciennes preuves ne sont pas réécrites.
+
+## Requalification après avance voisine
+
+Le premier push est **refusé non-fast-forward**, sans écriture distante. Trois commits entrants ajoutent la veille Microsoft Agent Framework, des métriques et le diagnostic de port du kit. Le seul commit de ce chantier est rebasé sur **`27697a9e324333055b1a6fd0459bdad56bde6b81`**, sans conflit ni reprise des données de test.
+
+Suite complète rejouée : **694 tests, 305,964 s, OK**. Deux nouveaux builds avant/après à horloge **14/12 08:11:24.361414 UTC** : **6 239 fichiers identiques**, **292 552 231 octets**, mêmes **864 sources préservées**. Les premiers logs et inventaires restent conservés ; la légère variation du volume entre les deux bases n’est pas attribuée au banc P9.
+
+## Publication et limites
+
+**Au commit initial : intégration testée ; push, enregistrement distant, pipeline média et recette HTTPS encore à confirmer.** Seul `maj.yml` sera dispatché dans cette mission, comme contrôle ordinaire demandé. Le nouveau workflow de qualification **ne sera pas dispatché**.
+
+Même après publication du code : **activation de production fermée, transfert réel de qualification et rétention non qualifiés**. La suite ordinaire cloud peut exercer les tests synthétiques sur Linux, mais pas les actions upload/download du banc. Restent distincts : essai manuel autorisé, acquisition indépendante après sa terminaison, ancre conservée hors service, observation de l’expiration, volume réel, coordination des écrivains et reprise du rebase. Un site HTTP 200 ne valide aucun de ces points. Aucun gain de trafic, sauvegarde durable ou résolution globale de P9 annoncé.

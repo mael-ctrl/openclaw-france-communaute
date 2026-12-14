@@ -2040,6 +2040,39 @@ sécurité, sauvegardes. Aucun compte, aucune carte bancaire.
 - Preuves privées :
   `~/.hermes/workspaces/crabe-growth-evidence/2026-12-11/hub-node-depannage/`.
 
+
+## Port occupé : identifier avant de modifier — mission du 12/12, livraison vérifiée le 14/12/2026
+
+- **Une amélioration** : conseil « port 18789 occupé » et section 7.4 du GUIDE
+  OpenClaw. Identifier le service existant avant de changer un port ou d’arrêter
+  un processus ; distinguer installation classique, port publié Docker, port
+  interne et tunnel SSH. Mapping du kit, contexte distant, origines du navigateur,
+  sauvegarde et vérification après correction explicités. Aucun arrêt forcé ni
+  ouverture publique proposé ; les autres sections du guide sont conservées.
+- Sources officielles OpenClaw et Docker relues en HTTPS 200 ; options lsof
+  recoupées avec son aide locale. Trois manques documentaires reproduits, puis
+  quatre nouveaux tests réussis. **Suite complète : 636 tests Python réussis**.
+  Le test Node existant est borné à sa propre section, sans retirer de contrôle.
+  Les huit tests Node/port passent aussi sur les fichiers et le ZIP relus en
+  HTTPS. Syntaxe des quatre scripts Bash inchangés vérifiée ; **pas une résolution
+  de conflit réelle**, aucune installation, aucun port ni service actif modifié.
+- Bureau inaccessible (`Resource deadlock avoided`) et clone partagé en conflits
+  préservés. Clone dédié hors Bureau synchronisé, sauvegarde et comparaison avant
+  `python3 outils/deployer_openclaw.py` ; **36 fichiers relus via FTP**, identiques
+  après envoi. Seuls GUIDE, ZIP OpenClaw et sa somme SHA-256 changent. Seul le
+  contenu du membre GUIDE change dans le ZIP ; ZIP Hermes inchangé. Aucun HTML,
+  CSS, Compose, script de kit ou cron modifié.
+- **Six URL de santé HTTP 200** ; contrôle élargi de **20 URL en 200**, dont les
+  téléchargements avec `?v=2`. CRC, membres et SHA-256 conformes. **IndexNow HTTP
+  200** pour le Markdown : notification acceptée, pas preuve d’indexation ou de
+  croissance d’audience. Publication et relecture terminées le 14/12/2026.
+- **Aucune distribution ajoutée** : promotion Bluesky du 09/12 relue sur le PDS
+  en HTTPS strict, URI/CID/contenu conformes au journal. Aucun nouveau post,
+  contact ni relance pour répéter ce partage. Prochaine priorité : contrôler le
+  conseil « l’IA ne répond pas », en distinguant passerelle et fournisseur.
+- Preuves privées :
+  `~/.hermes/workspaces/crabe-growth-evidence/2026-12-12/hub-port-depannage/`.
+
 ## Retour arrière (si besoin)
 
 Le site payant d'origine existe encore dans le projet Cloudflare Pages : les

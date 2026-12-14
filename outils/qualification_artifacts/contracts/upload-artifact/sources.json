@@ -1,0 +1,35 @@
+{
+  "sha": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
+  "repo": "actions/upload-artifact",
+  "license": "MIT",
+  "sources": [
+    {
+      "path": "LICENSE",
+      "oid": "a67dca8b4f65d6bd351f6b1e333ce2cd84d843a5",
+      "sha256": "3e855ffa704114a51628ef8f0bf3aeb41728adf9d9070e263bf58aa5640b0eb5",
+      "bytes": 1097,
+      "url": "https://github.com/actions/upload-artifact/blob/cf430e030ddbb5b0abf93d22962f4752f3646cd9/LICENSE"
+    },
+    {
+      "path": "action.yml",
+      "oid": "7cb4d1e81db55320b41217e1a78a1a46e3d2baef",
+      "sha256": "c5979822866a72362e609844b6ebe77d4b7e759af68cc1c2c425dcf51481fab4",
+      "bytes": 3603,
+      "url": "https://github.com/actions/upload-artifact/blob/cf430e030ddbb5b0abf93d22962f4752f3646cd9/action.yml"
+    },
+    {
+      "path": "src/shared/upload-artifact.ts",
+      "oid": "379a39ef72275e61c20b42db8ba331d00a09d1c3",
+      "sha256": "bfab1f3c0e5ada3dd46e64addb583730dd84e17a47f06e24f9bda3cd50b9153b",
+      "bytes": 1000,
+      "url": "https://github.com/actions/upload-artifact/blob/cf430e030ddbb5b0abf93d22962f4752f3646cd9/src/shared/upload-artifact.ts"
+    },
+    {
+      "path": "src/upload/upload-artifact.ts",
+      "oid": "432ec11d70fd372bf97c21ce0434a32e70f087aa",
+      "sha256": "645c95f89c7fa74b171875f9a8855314c6daf8ec08c46f796fd16fc197a22c2e",
+      "bytes": 2917,
+      "url": "https://github.com/actions/upload-artifact/blob/cf430e030ddbb5b0abf93d22962f4752f3646cd9/src/upload/upload-artifact.ts"
+    }
+  ]
+}

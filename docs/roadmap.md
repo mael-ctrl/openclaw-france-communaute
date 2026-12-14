@@ -1,5 +1,15 @@
 # 🗺️ Roadmap — La Communauté 🦀 (média + monétisation)
 
+## Chantier site du 13 décembre — intégration vérifiée le 14 : banc P9
+
+**Une seule intégration : relais n° 1 du rapport du 11**, 25 additions du patch unifié corrigé, workflow exclusivement manuel et outils/tests synthétiques autonomes. Aucun doublon des chantiers SEO déjà livrés ; aucun changement de `maj.yml`, du moteur média, du wrapper local ou des données. Clone partagé conflictuel préservé ; pull réussi seulement dans le worktree isolé sur `1d5f9a6`.
+
+**695 tests Python réussis après rebase sur `27697a9` et correction serveur**, **58 contrats P9**, rouge/vert de contexte compris ; build corrigé exact aux **6 239 fichiers** du build de base, **864 sources préservées**. Premier push refusé non-fast-forward conservé. `67cecc9` a ensuite été publié, mais GitHub a rejeté `runner.temp` dans l’environnement de job : quatre chemins corrigés vers `github.workspace`, sans checkout ni activation. [Périmètre, refus et preuves](p9-qualification-integration.md). **Publication finale, enregistrement et clôture cloud encore à confirmer à ce stade.** Aucun dispatch du workflow de qualification.
+
+**P9 n’est pas clôturé :** l’intégration technique du banc ne qualifie ni transfert GitHub réel, ni rétention, ni reprise Git ou coordination des écrivains. Prochaine étape séparée : essai manuel autorisé et acquisition indépendante après run ; activation en production toujours fermée. Mission commencée le 13 et poursuivie le 14, sans antidatation des contrôles.
+
+---
+
 ## Chantier site du 11 décembre — image de partage générique versionnée
 
 **Une seule intégration : reliquat SEO #7**, URL du PNG générique liée au SHA-256 de ses octets et cache annuel ciblé. Couvertures éditoriales et fonctionnalités déjà livrées non refaites ; illustration, originaux, textes, dates et podcast préservés. Ni spéculation/prérendu, ni nouvelle dépendance, ni activation P9.

@@ -1,0 +1,176 @@
+{
+  "source_sha": "f3eb7f74e4d435195a8ac75b71eab84c9ca915a8",
+  "date_editoriale": "2026-12-13",
+  "observed_at": "2026-12-13T14:48:38.527624+01:00",
+  "breves_sha256": "bcd45a9e0c72d4131b13c5410df422dad89a3f734c1052597cc4519c954a6e48",
+  "breves": [
+    {
+      "id": "6cca071ba7276de4",
+      "slug": "langflow-publie-la-preversion-nightly-v1-15-0-dev4-6cca07",
+      "titre": "Langflow publie la préversion nightly v1.15.0.dev4",
+      "resume": "Langflow met en ligne la build nightly v1.15.0.dev4, datée du 13 décembre 2026, sur le dépôt GitHub du projet. Il s'agit d'une préversion estampillée dev4, donc d'une version de développement et non d'une release stable. L'extrait publié ne détaille pas les changements apportés : rien n'indique pour l'instant quelles fonctions de cette branche 1.15.0 seront conservées.",
+      "tags": [
+        "dev",
+        "open-source",
+        "agents"
+      ],
+      "importance": 1,
+      "source": "Langflow (releases, préversions incluses)",
+      "lien_source": "https://github.com/langflow-ai/langflow/releases/tag/v1.15.0.dev4",
+      "date_source": "2026-12-13T00:30:52+00:00",
+      "date_redac": "2026-12-13T05:08:01+00:00",
+      "gen": {
+        "modele": "deepseek-flash",
+        "entree": 600,
+        "sortie": 606
+      }
+    },
+    {
+      "id": "7cdeb4993328f2dc",
+      "slug": "gemini-cli-une-nightly-v0-75-0-publiee-dans-la-nuit-du-13-decembre-7cdeb4",
+      "titre": "Gemini CLI : une nightly v0.75.0 publiée dans la nuit du 13 décembre",
+      "resume": "Gemini CLI publie une nouvelle préversion nightly, estampillée v0.75.0-nightly.20261213.g2ecf9dce4. Elle succède à la compilation de la veille, v0.75.0-nightly.20261212.g2ecf9dce4, et le changelog complet accessible depuis la page de la release liste les changements entre les deux. L'extrait ne précise pas le contenu de ces modifications.",
+      "tags": [
+        "gemini",
+        "dev",
+        "open-source"
+      ],
+      "importance": 1,
+      "source": "Gemini CLI (releases, préversions incluses)",
+      "lien_source": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261213.g2ecf9dce4",
+      "date_source": "2026-12-13T01:28:47+00:00",
+      "date_redac": "2026-12-13T05:07:57+00:00",
+      "gen": {
+        "modele": "deepseek-flash",
+        "entree": 663,
+        "sortie": 940
+      }
+    },
+    {
+      "id": "71453712b6c09d83",
+      "slug": "llama-cpp-un-build-ggml-hexagon-stub-pour-tester-le-cote-hote-714537",
+      "titre": "llama.cpp : un build GGML_HEXAGON_STUB pour tester le côté hôte",
+      "resume": "La révision b13235 de llama.cpp ajoute la prise en charge d'un build GGML_HEXAGON_STUB. Cette variante de compilation est dédiée aux tests de la partie hôte (host-side) du backend Hexagon de ggml. Elle concerne donc le travail de développement et de validation mené autour de ce backend, plutôt que l'usage courant du projet.",
+      "tags": [
+        "open-source",
+        "dev",
+        "matériel"
+      ],
+      "importance": 1,
+      "source": "llama.cpp (releases, préversions incluses)",
+      "lien_source": "https://github.com/ggml-org/llama.cpp/releases/tag/b13235",
+      "date_source": "2026-12-13T02:39:20+00:00",
+      "date_redac": "2026-12-13T05:07:53+00:00",
+      "gen": {
+        "modele": "deepseek-flash",
+        "entree": 601,
+        "sortie": 786
+      }
+    },
+    {
+      "id": "478b0d730c4c89c6",
+      "slug": "litellm-1-108-31-lts-un-correctif-bedrock-et-des-images-signees-478b0d",
+      "titre": "LiteLLM 1.108.31 LTS : un correctif Bedrock et des images signées",
+      "resume": "LiteLLM sort la version 1.108.31 en LTS, avec deux pull requests dont un correctif. Il concerne AWS Bedrock : les modèles de chat OpenAI hébergés sur Bedrock perdaient leurs marqueurs prompt_cache_breakpoint quand drop_params était activé. Aucune action n'est requise pour la mise à jour. Le tag lts pointe toujours vers la dernière version LTS, et les images publiées sont vérifiables avec cosign.",
+      "tags": [
+        "dev",
+        "open-source",
+        "sécurité"
+      ],
+      "importance": 2,
+      "source": "LiteLLM (releases, préversions incluses)",
+      "lien_source": "https://github.com/BerriAI/litellm/releases/tag/v1.108.31",
+      "date_source": "2026-12-13T03:14:59+00:00",
+      "date_redac": "2026-12-13T05:07:48+00:00",
+      "gen": {
+        "modele": "deepseek-flash",
+        "entree": 789,
+        "sortie": 461
+      }
+    },
+    {
+      "id": "50ded79e4c01e052",
+      "slug": "litellm-v1-112-6-la-livraison-du-registre-de-depenses-passe-a-un-seul--50ded7",
+      "titre": "LiteLLM v1.112.6 : la livraison du registre de dépenses passe à un seul pod",
+      "resume": "La version 1.112.6 de LiteLLM paraît avec trois pull requests, dont une seule modifie le comportement : la livraison du registre de dépenses (spend ledger) s'exécute désormais sur un pod à la fois. Définir LITELLM_ACCOUNTING_DELIVERY_ENABLED=false permet d'exclure un pod de cette tâche. Aucune action n'est requise pour migrer. La note de version rappelle aussi la commande cosign permettant de vérifier la signature des images publiées sur ghcr.io et docker.io.",
+      "tags": [
+        "dev",
+        "open-source",
+        "sécurité"
+      ],
+      "importance": 2,
+      "source": "LiteLLM (releases, préversions incluses)",
+      "lien_source": "https://github.com/BerriAI/litellm/releases/tag/v1.112.6",
+      "date_source": "2026-12-13T03:37:07+00:00",
+      "date_redac": "2026-12-13T05:07:45+00:00",
+      "gen": {
+        "modele": "deepseek-flash",
+        "entree": 756,
+        "sortie": 418
+      }
+    },
+    {
+      "id": "379f9a2a7201d239",
+      "slug": "litellm-v1-113-4-registre-de-depenses-sur-un-pod-image-fips-durcie-379f9a",
+      "titre": "LiteLLM v1.113.4 : registre de dépenses sur un pod, image FIPS durcie",
+      "resume": "LiteLLM publie la 1.113.4 : six pull requests, sans action requise pour la mise à jour. La livraison du registre de dépenses tourne désormais sur un seul pod à la fois, et LITELLM_ACCOUNTING_DELIVERY_ENABLED=false permet d'en exclure un. Côté déploiement, fips_mode suit maintenant le build : l'image FIPS l'applique toujours, les réglages fips_mode sont ignorés, et les jetons de session et d'état MCP sont scellés dans le module FIPS.",
+      "tags": [
+        "dev",
+        "open-source",
+        "sécurité"
+      ],
+      "importance": 2,
+      "source": "LiteLLM (releases, préversions incluses)",
+      "lien_source": "https://github.com/BerriAI/litellm/releases/tag/v1.113.4",
+      "date_source": "2026-12-13T04:22:59+00:00",
+      "date_redac": "2026-12-13T05:07:43+00:00",
+      "gen": {
+        "modele": "deepseek-flash",
+        "entree": 824,
+        "sortie": 1463
+      }
+    },
+    {
+      "id": "da32f1a579313203",
+      "slug": "hermes-agent-v1-0-3-un-correctif-qui-cumule-372-pull-requests-da32f1",
+      "titre": "Hermes Agent v1.0.3 : un correctif qui cumule 372 pull requests",
+      "resume": "La version 1.0.3 de Hermes Agent, publiée le 12 décembre 2026, est une release de correction qui regroupe environ 372 pull requests fusionnées depuis la v1.0.2. Elle est déclinée en version stable pour tous les canaux : applications de bureau (macOS, Windows, Linux AppImage), application Microsoft Store, CLI, Docker et Hermes Cloud. Les notes détaillées de cette fenêtre accompagneront la v1.1.0. Sur Windows, la mise à jour intégrée échoue tant que le gateway tourne en arrière-plan (erreur 0x80073D02) ; à partir de cette version, elle arrête elle-même le gateway.",
+      "tags": [
+        "hermes",
+        "agents",
+        "dev",
+        "open-source"
+      ],
+      "importance": 2,
+      "source": "Hermes Agent (releases)",
+      "lien_source": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.3",
+      "date_source": "2026-12-12T20:35:40+00:00",
+      "date_redac": "2026-12-12T23:34:23+00:00",
+      "gen": {
+        "modele": "deepseek-flash",
+        "entree": 833,
+        "sortie": 447
+      }
+    },
+    {
+      "id": "51591ad9207fe0dc",
+      "slug": "google-aurait-suspendu-son-travail-avec-mercor-start-up-de-l-etiquetag-51591a",
+      "titre": "Google aurait suspendu son travail avec Mercor, start-up de l'étiquetage de données",
+      "resume": "TechCrunch rapporte que Google pourrait avoir mis en pause son travail avec Mercor, une start-up spécialisée dans l'étiquetage de données. Cette information serait, en apparence, sans lien avec les accusations portant sur les activités de Mercor en Chine.",
+      "tags": [
+        "business",
+        "société"
+      ],
+      "importance": 2,
+      "source": "TechCrunch IA",
+      "lien_source": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "date_source": "2026-12-12T20:50:56+00:00",
+      "date_redac": "2026-12-12T23:34:21+00:00",
+      "gen": {
+        "modele": "deepseek-flash",
+        "entree": 609,
+        "sortie": 1102
+      }
+    }
+  ]
+}

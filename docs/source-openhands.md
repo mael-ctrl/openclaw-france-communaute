@@ -58,3 +58,39 @@ Preuves privées : `crabe-chantiers/croissance/2026-12-14/` : `evidence/`,
 `vert.log`, `suite.log`, `essai.log` (interrompu), `essai-reprise.log`,
 `validation-reprise.json`, `liens.json`. La recette locale ne prouve pas une
 livraison ; vérifier séparément Git distant, workflow et projections HTTPS.
+
+## Publication ciblée vérifiée à 18:52 UTC
+
+Commit d'ajout **`8d16a3a308238c6329af66030ba47da3aba183e5`**, trois blobs
+relus sur `origin/main`. Dispatch unique **`49357228396`**, remplacé en attente
+(`completed/cancelled`, aucun job). Son successeur **`49358059639`** part de
+**`6295679269575fa45f21aae9dda07b74bd5f481d`** : ascendance du commit d'ajout
+et identité des trois fichiers vérifiées. Aucun second dispatch ni annulation
+par cette mission.
+
+L'ancien run **`49356002408`**, catalogue à 59 sources, a terminé à
+**18:51:39 UTC**, `cancelled` pendant le pipeline, sauvegarde sautée. Ce n'est
+pas une simple annulation en attente. Les contrats avaient réussi ; ce statut
+n'est pas une clôture de déploiement. Les timeouts des watchers locaux sont
+conservés séparément. La mission n'a pas changé timeout ou workflow.
+
+Après la fin de ce producteur ancien : inventaire paginé des cinq statuts
+actifs, catalogues vérifiés, aucun producteur local détecté. Ce préflight n'est
+pas un verrou transactionnel. Clé hôte épinglée avant secret ; préimages exactes
+SFTP/HTTPS sauvegardées ; publication `.part` puis renommage de **deux cibles** :
+
+- `/veille/sources.opml` : **60 couples nom-URL exacts**, SHA256
+  `2ec531f4cd98cba0b492d1dbc476c1073d82bfdb81c8dadd13d9207d60439f59` ;
+- `/transparence/` : **seul compteur passé de 59 à 60**, SHA256
+  `a9761cc48502af886a0d62c1cc7b791d68527788f750aec13f6c4931783c5dfa`.
+
+Première comparaison HTTPS discordante après relecture SFTP exacte : refus et
+corps conservés, aucune réécriture pour le masquer, cause non établie.
+Recontrôle neuf terminé à **18:52:56 UTC** : **deux passes SFTP/HTTPS canoniques
+exactes sur chacune des deux cibles**, statuts 200 ; témoins `.htaccess` racine,
+veille et CORS Skool inchangés. Pièces : `livraison/preflight.json`,
+`sftp-result.json`, `recontrole-https-01/result.json` et corps associés.
+
+Publication ciblée confirmée. Au dernier relevé, le successeur cloud vérifie
+encore les contrats : **pipeline et sauvegarde non clôturés**. Ni nouveau gain
+d'audience mesuré ni publication d'une brève OpenHands affirmée.

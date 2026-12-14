@@ -14,7 +14,7 @@ class NodeDepannageTest(unittest.TestCase):
 
     def section(self):
         self.assertIn("### 7.3 Node.js", self.guide)
-        return self.guide.split("### 7.3 Node.js", 1)[1].split("## 8.", 1)[0]
+        return self.guide.split("### 7.3 Node.js", 1)[1].split("### 7.4", 1)[0].split("## 8.", 1)[0]
 
     def test_tableau_ne_prescrit_pas_reinstallation(self):
         rows = [line for line in self.guide.splitlines() if line.startswith("| Node.js trop ancien |")]

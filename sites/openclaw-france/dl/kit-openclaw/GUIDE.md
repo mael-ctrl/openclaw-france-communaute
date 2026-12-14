@@ -787,7 +787,7 @@ ces modes et leurs effets. Vérification documentaire et syntaxique uniquement :
 | `openclaw: command not found` | Ouvrez un nouveau terminal ; vérifiez `node -v`, `npm prefix -g`, `echo $PATH` (doc officielle : « Node.js troubleshooting »). |
 | La passerelle ne tourne pas | **Diagnostiquez avant de réinstaller ou redémarrer.** Sur la bonne machine, avec le même compte et le même profil : installation classique, `openclaw gateway status` puis `openclaw logs --follow` (Ctrl+C pour quitter) ; Docker, depuis le dossier du kit avec les mêmes fichiers Compose et le même contexte, `docker compose ps --all` puis `docker compose logs --tail 50 openclaw-gateway`. Lisez l’état et l’erreur avant toute modification ; conservez les données et masquez les secrets avant de partager un extrait. |
 | Node.js trop ancien | Identifiez le runtime réellement utilisé avant de réinstaller : terminal, service et Docker peuvent différer. Suivez la section 7.3. |
-| Le port 18789 est occupé | Changez `OPENCLAW_GATEWAY_PORT` dans `.env` (Docker) ou `gateway.port` dans la configuration. |
+| Le port 18789 est occupé | Identifiez le service qui écoute avant de changer un port ou d’arrêter un processus. Distinguez port hôte, conteneur et tunnel SSH ; suivez la section 7.4. |
 | Docker : erreurs de permission (EACCES) | Identifiez le chemin, le montage et l’identité concernés ; suivez la section 7.2 avant de modifier des droits. |
 | Le tableau de bord refuse la connexion | Distinguez authentification et demande d’appairage ; suivez la section 7.1 avant toute approbation. |
 | L'IA ne répond pas | Vérifiez la clé du fournisseur dans `.env` / `openclaw configure`, puis `openclaw doctor`. |
@@ -1010,6 +1010,86 @@ Pour le support, **ne publiez pas** de chemins privés ni de journaux bruts.
 [parcours Docker](https://docs.openclaw.ai/install/docker).
 Relecture documentaire et syntaxe des commandes vérifiées : **pas une mise à
 niveau Node testée**, aucune installation active modifiée pour cette notice.
+
+---
+
+### 7.4 Port occupé : identifier le service avant de modifier
+
+Un port occupé peut être celui de votre **passerelle déjà démarrée**, pas un
+service indésirable. Notez la machine et le port cités par l’erreur : le port
+local d’un **tunnel SSH**, le port publié sur un serveur et le port interne
+d’un conteneur ne sont pas interchangeables. Ne lancez pas une seconde
+passerelle pour vérifier la première.
+
+**Installation classique**, sur la bonne machine, avec le **même compte** et
+le **même profil** que le service :
+
+```bash
+openclaw gateway status
+```
+
+Relisez le service, la cible et les chemins de configuration affichés. Un code
+0 signifie que le diagnostic a abouti, **pas nécessairement une connexion réussie**.
+Si la passerelle attendue fonctionne déjà, utilisez-la au lieu de libérer son
+port. Un réglage `gateway.port` peut être supplanté par une option `--port`
+ou l’environnement du service : modifier un fichier ne prouve pas que le
+processus en cours utilise cette valeur.
+
+**Pour identifier une écoute TCP**, sur la machine concernée, dans un terminal
+**macOS/Linux** disposant de `lsof` (pas dans PowerShell), pour le port par défaut :
+
+```bash
+lsof -nP -iTCP:18789 -sTCP:LISTEN
+```
+
+Adaptez le numéro au port réellement signalé. Comparez processus, PID et compte
+au service attendu ; un nom seul ne suffit pas. Une sortie vide ou un refus
+d’accès **ne prouve pas** que le port est libre : visibilité, droits et instant
+du contrôle comptent. N’ajoutez pas automatiquement `sudo` et n’arrêtez pas un
+processus inconnu. Avec Docker distant, contrôlez **l’hôte du moteur**, pas
+seulement l’ordinateur qui envoie les commandes.
+
+**Docker avec le kit**, depuis son dossier, avec les **mêmes fichiers Compose**,
+le même projet et le **même contexte** ; ces commandes inspectent les conteneurs
+existants, elles n’en créent pas :
+
+```bash
+docker compose ps --all
+docker compose port openclaw-gateway 18789
+```
+
+Une erreur ou aucune correspondance demande de relire l’état et les journaux,
+pas de créer une autre installation. Dans le Compose fourni sans surcharge,
+`OPENCLAW_GATEWAY_PORT` dans `.env` choisit le **port publié sur l’hôte** ; le
+**port interne reste 18789**. Le résultat attendu reste lié à **127.0.0.1**,
+pas à une interface publique. Vérifiez aussi les variables exportées et les
+surcharges avant d’attribuer la valeur effective à `.env` seul.
+
+**Si un changement est réellement nécessaire**, conservez une **sauvegarde**
+privée de la configuration et des données, puis préparez l’interruption du bon
+service. Pour Docker, adaptez ensemble le port hôte, les URL de contrôle, le
+tunnel éventuel et les origines exactes du navigateur (sections 3.4 et 4) ;
+ne changez pas le port interne pour résoudre un conflit sur l’hôte. Un simple
+`restart` ne recharge pas le mapping modifié : suivez la procédure de
+remplacement du conteneur, arrêt avant remplacement (section 6.2), sans mise à
+jour d’image non nécessaire. Ne copiez pas toute la recette de mise à jour pour
+un changement de port. Pour plusieurs passerelles classiques, un autre port
+ne suffit pas : profils et données doivent aussi être isolés selon la doc officielle.
+
+**Ne forcez pas la libération** avec `openclaw gateway --force` ou un arrêt brutal ; cette option
+peut tuer un processus qui écoute. Ne supprimez ni données ni verrous et
+n’ouvrez pas le port sur Internet pour contourner le conflit. Après correction,
+relisez l’écoute et la cible, puis retestez l’accès privé et l’usage initial :
+un port accessible ne prouve pas une réponse du modèle. Pour le support,
+**ne publiez pas** `.env`, secrets, chemins privés ou journaux bruts.
+
+**Sources et limites — mission du 2026-12-12 :**
+[diagnostic de passerelle](https://docs.openclaw.ai/cli/gateway/query),
+[options de lancement](https://docs.openclaw.ai/cli/gateway/running),
+[passerelles multiples](https://docs.openclaw.ai/gateway/multiple-gateways) et
+[mapping Compose](https://docs.docker.com/reference/cli/docker/compose/port/).
+Relecture documentaire, mapping du kit et syntaxe vérifiés : **pas une résolution
+de conflit testée**, aucun port ni service actif modifié pour cette notice.
 
 ---
 

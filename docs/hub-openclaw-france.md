@@ -2073,6 +2073,39 @@ sécurité, sauvegardes. Aucun compte, aucune carte bancaire.
 - Preuves privées :
   `~/.hermes/workspaces/crabe-growth-evidence/2026-12-12/hub-port-depannage/`.
 
+## Aucune réponse IA : isoler le modèle — livraison du 14/12/2026
+
+- **Une amélioration** : ligne « L’IA ne répond pas » et section 7.5 du GUIDE
+  OpenClaw. Distinguer passerelle, fournisseur et messagerie avant modification ;
+  inspecter le bon agent, en classique ou dans le conteneur déjà actif. État,
+  appel réel et livraison séparés ; profils, réglage de conversation, quotas,
+  facturation, erreurs amont et filtres du canal expliqués. Pas de sonde facturable
+  ou de réparation lancée ; aucun secret, accès, service ou cron modifié.
+- Cinq références officielles relues en HTTPS 200. Trois manques documentaires
+  reproduits, puis quatre nouveaux tests réussis. **708 tests Python réussis**
+  après fixation de `TMPDIR` au scratch Hermes : la première passe échouait dans
+  les tests P9 sur le chemin temporaire macOS symbolique, sans changement du code
+  P9. Le test du port est borné à sa section, tous ses contrôles conservés.
+  Les huit tests modèle/port passent aussi sur les fichiers et le ZIP téléchargés.
+  Syntaxe Bash des exemples et scripts vérifiée ; **pas une réparation réelle**.
+- Bureau inaccessible (`Resource deadlock avoided`) et clone partagé en conflits
+  préservés. Clone dédié hors Bureau synchronisé ; sauvegarde, comparaison Git
+  et production avant `python3 outils/deployer_openclaw.py`. **36 fichiers relus
+  via FTP**, identiques aux sources. Seuls GUIDE, ZIP OpenClaw et sa somme SHA-256
+  changent ; seul le membre GUIDE change dans le ZIP. ZIP Hermes inchangé,
+  autres sections du guide préservées. Aucun HTML/CSS ni script de kit modifié.
+- **Six URL de santé HTTP 200** ; contrôle élargi de **20 URL en 200**, dont
+  les ZIP avec `?v=2`. CRC, membres et SHA-256 conformes. **IndexNow HTTP 200**
+  pour le Markdown : notification acceptée, pas preuve d’indexation ou de trafic.
+- **Aucune distribution ajoutée** : la promotion Pack du 14/12 à 07:37 UTC,
+  déjà consignée dans le journal, occupe le quota du jour et de Bluesky cette
+  semaine. Record et CID relus sur le PDS en HTTPS strict :
+  `at://did:plc:huj2ftwzvmbleul52lf6wjny/app.bsky.feed.post/3n4mghvaqiuv2`.
+  Aucun nouveau post, contact ni relance. Prochaine priorité : vérifier le
+  conseil de connexion Telegram de la section 8, sans toucher au bot actif.
+- Preuves privées :
+  `~/.hermes/workspaces/crabe-growth-evidence/2026-12-14/hub-modele-depannage/`.
+
 ## Retour arrière (si besoin)
 
 Le site payant d'origine existe encore dans le projet Cloudflare Pages : les

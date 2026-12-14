@@ -14,7 +14,7 @@ class PortDepannageTest(unittest.TestCase):
 
     def section(self):
         self.assertIn("### 7.4 Port occupé", self.guide)
-        return self.guide.split("### 7.4 Port occupé", 1)[1].split("## 8.", 1)[0]
+        return self.guide.split("### 7.4 Port occupé", 1)[1].split("### 7.5", 1)[0].split("## 8.", 1)[0]
 
     def test_tableau_identifie_avant_de_changer(self):
         rows = [line for line in self.guide.splitlines() if line.startswith("| Le port 18789 est occupé |")]

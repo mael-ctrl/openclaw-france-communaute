@@ -790,7 +790,7 @@ ces modes et leurs effets. Vérification documentaire et syntaxique uniquement :
 | Le port 18789 est occupé | Identifiez le service qui écoute avant de changer un port ou d’arrêter un processus. Distinguez port hôte, conteneur et tunnel SSH ; suivez la section 7.4. |
 | Docker : erreurs de permission (EACCES) | Identifiez le chemin, le montage et l’identité concernés ; suivez la section 7.2 avant de modifier des droits. |
 | Le tableau de bord refuse la connexion | Distinguez authentification et demande d’appairage ; suivez la section 7.1 avant toute approbation. |
-| L'IA ne répond pas | Vérifiez la clé du fournisseur dans `.env` / `openclaw configure`, puis `openclaw doctor`. |
+| L’IA ne répond pas | Distinguez passerelle, fournisseur et messagerie avant de changer une clé ou de réinstaller ; suivez la section 7.5. |
 
 Toujours bloqué ? Décrivez l’étape, la version et l’erreur masquée à la communauté
 (section 9), après relecture de vos diagnostics. Ne forcez pas une réparation
@@ -1090,6 +1090,85 @@ un port accessible ne prouve pas une réponse du modèle. Pour le support,
 [mapping Compose](https://docs.docker.com/reference/cli/docker/compose/port/).
 Relecture documentaire, mapping du kit et syntaxe vérifiés : **pas une résolution
 de conflit testée**, aucun port ni service actif modifié pour cette notice.
+
+---
+
+### 7.5 Aucune réponse : isoler le modèle avant de changer les accès
+
+Une passerelle démarrée ou un tableau de bord accessible **ne prouve pas** que
+le modèle répond. Commencez par l’état et les journaux du tableau de dépannage,
+sur la bonne machine, avec le **même compte** et le **même profil**. Relevez
+l’heure, l’agent et l’erreur masquée ; si la passerelle est arrêtée, résolvez
+ce problème avant d’accuser la clé du fournisseur.
+
+**Inspectez l’agent concerné**, pas un autre modèle par défaut. Remplacez
+**ID_AGENT** par son identifiant exact dans votre configuration : **ne le copiez
+pas tel quel** et ne supposez pas que tout le monde utilise `main`. Choisissez
+une seule variante ; si l’identifiant ou l’option est inconnu, consultez la
+documentation de votre version au lieu de créer un agent pour réussir le contrôle.
+
+Installation classique :
+
+```bash
+openclaw models status --agent "ID_AGENT"
+```
+
+Docker avec le kit, depuis son dossier, avec les **mêmes fichiers Compose**,
+le **même projet**, le **même contexte** et la passerelle **déjà démarrée** :
+
+```bash
+docker compose exec -T openclaw-gateway node dist/index.js models status --agent "ID_AGENT"
+```
+
+La variante Docker utilise le conteneur existant ; n’installez pas OpenClaw sur
+l’hôte pour la remplacer. Le résultat décrit modèle par défaut, replis et état
+d’authentification ; **pas un test d’appel au modèle**. Sans `--probe`, la commande
+peut tout de même **résoudre des secrets** et inspecter l’état d’authentification :
+ce n’est pas une garantie d’absence d’accès à un service externe. Un profil
+présent ne prouve pas qu’il est utilisable ; `indeterminate` signifie que la
+validité n’a pas pu être confirmée, pas que le fournisseur a rejeté la clé.
+Un **réglage propre à la conversation** peut différer : consultez `/model status`
+dans la conversation concernée, pas dans le terminal système.
+
+**Lisez la cause avant de modifier :**
+
+- **Authentification ou route de modèle** : vérifiez le fournisseur, le modèle,
+  le compte et la source d’identifiants réellement sélectionnés. Une clé dans
+  `.env` ne garantit pas qu’elle est utilisée : un profil enregistré peut être
+  prioritaire. Ne copiez pas des secrets au hasard entre installations ; suivez
+  le parcours officiel du fournisseur après avoir identifié la source active.
+- **Quota, facturation ou HTTP 429** : lisez le détail et le délai éventuel.
+  Une limite de débit, un crédit insuffisant et un accès au contexte long ne se
+  corrigent pas de la même façon. Ne bouclez pas sur les essais et n’activez pas
+  de dépenses supplémentaires sans décision explicite.
+- **HTTP 403, délai dépassé ou modèle introuvable** : examinez la route, l’URL et
+  l’erreur du fournisseur. Un 403 peut venir d’un proxy ou d’un filtrage amont,
+  pas forcément d’une mauvaise clé. Un petit appel direct réussi ne prouve pas
+  la compatibilité avec une vraie requête d’agent ; ne désactivez pas les protections.
+- **Réponse dans le tableau de bord mais pas en messagerie** : vérifiez le
+  routage, la mention attendue, l’appairage et la **liste d’autorisation** du canal.
+  Ne rendez pas le bot public et n’approuvez pas un inconnu pour contourner ce filtre.
+
+**Pas de sonde automatique.** `models status --probe` effectue de vraies requêtes,
+potentiellement **facturables**, et peut rencontrer des limites de débit. La
+référence actuelle exige aussi un accès exclusif au dossier d’état pour cette
+sonde directe : n’arrêtez pas la passerelle et ne supprimez pas de **verrous**
+pour l’essayer à l’aveugle. Préparez séparément tout test réel, avec la méthode
+compatible avec votre version, la bonne cible et un budget accepté.
+
+Avant une correction, gardez une **sauvegarde** privée et limitez le changement
+à la cause confirmée. Après correction, un seul essai court sans données sensibles
+permet de vérifier la réponse, puis sa réception sur le canal voulu ; les accès
+aux outils doivent rester minimaux. Ne rejouez pas une ancienne demande qui
+pouvait déjà avoir produit des effets. Pour le support, **ne publiez pas** `.env`,
+clés, jetons, URL privées, sorties complètes ou journaux bruts.
+
+**Sources et limites — 2026-12-14 :**
+[état des modèles et authentification](https://docs.openclaw.ai/cli/models),
+[erreurs de fournisseurs](https://docs.openclaw.ai/gateway/troubleshooting/skills-and-model-providers)
+et [absence de réponse et canaux](https://docs.openclaw.ai/gateway/troubleshooting/agent-replies-and-control-ui).
+Relecture documentaire et syntaxe vérifiées : **pas une réparation testée**,
+aucun appel de modèle, secret, accès ou service actif modifié pour cette notice.
 
 ---
 

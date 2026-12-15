@@ -42,6 +42,6 @@ def main():
  a.out=portable.safe_absolute(a.out)
  need(a.out.parent.is_dir() and not a.out.is_relative_to(root) and not a.out.exists(),'fresh-output-outside-tool-required')
  i={'repository':REPO,'base_sha':a.expected_sha,'run_id':a.expected_run,'attempt':a.expected_attempt,'target':'disk-simulated-only'};portable.valid_identity(i)
- result=verify(*[json.loads(p.read_bytes()) for p in (a.anchor,a.artifact,a.run)],a.archive,a.out,i,datetime.now(timezone.utc).isoformat().replace('+00:00','Z'))
+ result=verify(*[portable.strict_json(p.read_bytes()) for p in (a.anchor,a.artifact,a.run)],a.archive,a.out,i,datetime.now(timezone.utc).isoformat().replace('+00:00','Z'))
  print(json.dumps(result,indent=2))
 if __name__=='__main__':main()

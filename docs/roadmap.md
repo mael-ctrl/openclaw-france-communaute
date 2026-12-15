@@ -1,5 +1,13 @@
 # 🗺️ Roadmap — La Communauté 🦀 (média + monétisation)
 
+## Chantier site du 15 décembre — P9, captures JSON sans ambiguïté
+
+**Une seule intégration : candidat n° 1 du relais du 15.** Le lecteur autonome refuse les clés JSON dupliquées dans les captures run/artefact/ancre, y compris imbriquées, avant restauration ; réemploi du parseur strict existant. Banc et contrôle d'identité déjà intégrés non réappliqués, aucun autre lot ni activation en production.
+
+**723 tests Python réussis**, quatre rouges attendus puis **81 contrats P9 verts**. Deux builds isolés : **6 254 fichiers identiques**, **869 sources données/contenus préservées** ; deux postimages exactes au patch préparé. [Périmètre et preuves](p9-captures-json.md). Pull partagé toujours refusé, conflits préservés ; pull réussi seulement dans le worktree sur `938d810`. **Au commit initial : code complet et recettes locales validés, push/cloud/HTTPS après déploiement à confirmer.** Reprise Git, durée de transfert, acquisition indépendante et rétention restent des dettes distinctes ; sauvegardes P9 non activées.
+
+---
+
 ## État courant — 14 décembre 2026, revue de 21 h CET
 
 **Cette synthèse prévaut sur les états intermédiaires conservés ci-dessous.** Fenêtre des commits/créations GitHub **[13/12 23:00, 14/12 20:00:57] UTC**, pas une journée complète ; sondes HTTPS **21:02–21:03 CET**, dernier état du run actif relu à **21:03**. Pull partagé `--ff-only` refusé **128**, six conflits et journal indexé sur `71d6f76`, préservés ; pull réussi seulement dans le worktree documentaire sparse sur **`2615c68`**. Aucun traitement du rebase d’exploitation.

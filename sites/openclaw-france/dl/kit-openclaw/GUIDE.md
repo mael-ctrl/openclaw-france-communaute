@@ -1174,12 +1174,85 @@ aucun appel de modèle, secret, accès ou service actif modifié pour cette noti
 
 ## 8. Et maintenant ?
 
-- **Branchez une messagerie.** Le plus simple : Telegram (un simple jeton de bot) —
-  voir [docs.openclaw.ai/channels](https://docs.openclaw.ai/channels).
+- **Branchez une messagerie après le premier essai du modèle.** Telegram demande
+  une configuration du canal et une autorisation d’accès, pas seulement un jeton.
+  Pour un premier échange privé, suivez la section 8.1.
 - **Renforcez la sécurité.** Parcourez `securite.md` (12 points, 5 minutes) et
   lancez `openclaw security audit`.
 - **Explorez.** Outils, tâches planifiées, navigateur, mémoire… la doc officielle
   est riche : [docs.openclaw.ai](https://docs.openclaw.ai).
+
+
+### 8.1 Telegram : autoriser un premier échange privé, pas ouvrir le bot à tous
+
+**1. Préparez la bonne installation.** Gardez le **même compte**, le **même profil**
+et le bon agent. Avec **Docker**, utilisez la configuration montée dans le
+conteneur du kit, pas une seconde installation sur l’hôte. Conservez une
+**sauvegarde** privée avant modification. Ne remplacez pas le jeton ou le routage
+d’un bot déjà utilisé ailleurs pour faire cet essai.
+
+Créez un bot avec le compte officiel **@BotFather** (vérifiez ce nom exact), puis
+suivez la [configuration officielle Telegram](https://docs.openclaw.ai/channels/telegram/setup).
+Le jeton est un secret : ne le placez pas dans une commande enregistrée dans
+l’historique, une capture, un dépôt ou une conversation d’aide. La source active
+compte : `tokenFile` est prioritaire sur `botToken`, lui-même prioritaire sur
+`TELEGRAM_BOT_TOKEN` ; cette variable ne concerne que le **compte par défaut**.
+Un chemin `tokenFile` en Docker doit exister dans le conteneur. Ne recopiez pas
+les secrets entre installations au hasard ; protégez aussi leur sauvegarde.
+
+**2. Limitez les accès avant le premier message.** Pour un nouveau canal de test,
+activez Telegram et choisissez explicitement `dmPolicy: "pairing"` et
+`groupPolicy: "disabled"` : le parcours ci-dessous concerne les messages privés,
+pas les groupes. Ne remplacez pas une liste d’autorisation restrictive déjà en
+place par cette recette. En multi-compte, vérifiez les réglages effectifs du
+compte visé et son agent ; ne supposez pas que tout utilise `default` ou `main`.
+
+Le **long polling** est le transport par défaut : il ne demande pas de **port
+public** ni de **webhook** entrant. Gardez l’accès privé à la passerelle. Vérifiez
+l’état du canal selon la documentation ; les changements de configuration et
+d’environnement ne se rechargent pas de la même façon. Ne lancez pas une autre
+passerelle et ne redémarrez pas un service sans avoir identifié son propriétaire.
+
+**3. Vérifiez la personne avant d’approuver.** Depuis votre propre compte Telegram,
+envoyez un message banal en privé au bon bot. En mode `pairing`, la réponse donne
+votre **identifiant numérique** et un code ; ce premier message n’est pas traité
+par l’agent avant autorisation. Le code expire après **une heure**. Répéter un
+message lorsqu’une demande attend déjà ne garantit pas une nouvelle réponse.
+
+Dans le tableau de bord privé de cette même passerelle, ouvrez
+**Settings → Channels → DM access requests**. Filtrez le canal et le compte,
+comparez l’identifiant numérique à celui reçu dans votre échange, puis choisissez
+**Approve** uniquement pour la demande reconnue. Un pseudonyme ne suffit pas.
+Laissez les options supplémentaires de notification, de **propriétaire** des
+commandes et de lien à une personne décochées pour ce seul essai. L’accès aux DM,
+les commandes d’administration, les **groupes** et l’**appairage des appareils**
+sont des autorisations distinctes ; cette approbation ne fournit pas une sandbox.
+Si la demande manque, expire ou reste ambiguë, arrêtez-vous plutôt que d’approuver
+un autre compte. Si cette interface manque dans votre version, consultez la
+[référence pairing](https://docs.openclaw.ai/cli/pairing), sans élargir les droits.
+
+**4. Relisez le résultat, puis vérifiez la réception.** Une approbation confirmée
+**ne prouve pas** une réponse du modèle ni sa livraison. Vérifiez l’état de la
+demande et la **liste d’autorisation** du compte ; après un résultat incertain,
+**ne réapprouvez pas** à l’aveugle et ne réutilisez pas un code consommé.
+Avec des **outils** limités au strict nécessaire, envoyez un seul essai court
+**sans données sensibles**, puis constatez la réponse dans le bon échange privé.
+Le message passe par **Telegram** et peut être transmis au **fournisseur** du
+modèle et aux outils configurés : installer l’agent chez soi ne rend pas cet
+échange local. L’appel au modèle peut être **facturable**.
+
+Si le canal paraît prêt mais reste muet, distinguez accès, routage, modèle et
+livraison (section 7.5). N’ouvrez pas le bot à tout le monde pour contourner un
+refus. Pour le support, **ne publiez pas** le jeton, le code, les identifiants
+privés, la configuration complète ou les journaux bruts.
+
+**Sources et limites — 2026-12-15 :**
+[installation Telegram](https://docs.openclaw.ai/channels/telegram/setup),
+[contrôle des accès](https://docs.openclaw.ai/channels/telegram/access-control),
+[appairage des messages privés](https://docs.openclaw.ai/channels/pairing)
+et [référence CLI pairing](https://docs.openclaw.ai/cli/pairing).
+Relecture documentaire et cohérence du kit vérifiées : **pas un test de connexion
+réel**, aucun bot, jeton, droit ou service actif modifié pour cette notice.
 
 ---
 

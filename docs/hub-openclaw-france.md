@@ -2106,6 +2106,38 @@ sécurité, sauvegardes. Aucun compte, aucune carte bancaire.
 - Preuves privées :
   `~/.hermes/workspaces/crabe-growth-evidence/2026-12-14/hub-modele-depannage/`.
 
+## Telegram : accès privé vérifié, pas un jeton seul — livraison du 15/12/2026
+
+- **Une amélioration** : conseil messagerie et section 8.1 du GUIDE OpenClaw.
+  Configuration du bon canal/agent, sources du jeton, long polling et accès
+  privés, demande reconnue par identifiant numérique, approbation sans promotion
+  en propriétaire, puis contrôle de réception. DM, appareils, groupes et droits
+  d’administration distingués ; confidentialité, outils et coût rappelés.
+- Cinq références Markdown officielles lues en HTTPS 200 ; quatre liens HTML
+  cités vérifiés en 200. Extraction web indisponible (403), lecture directe par
+  curl utilisée. **Aucun bot, jeton, accès ou service actif modifié** : il s’agit
+  d’une relecture documentaire, pas d’un test de connexion Telegram réel.
+- Trois défauts documentaires reproduits avant correction ; quatre nouveaux
+  tests réussis. **727 tests Python réussis**, TMPDIR fixé au scratch Hermes.
+  Les quatre tests Telegram et les quatre tests de distribution passent aussi
+  sur les fichiers et le ZIP réellement téléchargés. Syntaxe des quatre scripts
+  Bash inchangés vérifiée ; autres sections et membres du ZIP préservés.
+- Bureau inaccessible (`Resource deadlock avoided`) ; clone partagé en conflits
+  préservé. Clone dédié hors Bureau propre puis synchronisé, sauvegarde et
+  comparaison avant `python3 outils/deployer_openclaw.py`. **36 fichiers relus
+  via FTP**, identiques aux sources. Seuls GUIDE, ZIP OpenClaw et sa somme SHA-256
+  changent ; ZIP Hermes inchangé. Aucun HTML/CSS, Compose ou script de kit modifié.
+- **Six URL de santé HTTP 200** ; contrôle élargi de **20 URL en 200**, dont
+  les ZIP avec `?v=2`. CRC, membres et SHA-256 conformes. **IndexNow HTTP 200**
+  pour le Markdown : notification acceptée, pas preuve d’indexation ou de trafic.
+- **Aucune distribution ajoutée** : promotion Pack du 14/12 à 07:37 UTC relue
+  sur le PDS en HTTPS strict ; quota hebdomadaire Bluesky déjà occupé. URI
+  `at://did:plc:huj2ftwzvmbleul52lf6wjny/app.bsky.feed.post/3n4mghvaqiuv2`.
+  Aucun nouveau post, contact ni relance. Prochaine priorité : vérifier le
+  conseil d’audit de sécurité du kit, sans modifier une installation active.
+- Preuves privées :
+  `~/.hermes/workspaces/crabe-growth-evidence/2026-12-15/hub-telegram/`.
+
 ## Retour arrière (si besoin)
 
 Le site payant d'origine existe encore dans le projet Cloudflare Pages : les

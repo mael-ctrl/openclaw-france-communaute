@@ -2,7 +2,7 @@
 
 ## Édition du 15 décembre — revue produite, publication à vérifier
 
-Quatre sujets repris des brèves des **13–14 décembre**, explicitement datées ; **130,152 secondes**, Denise `+8%`, **16 contrats podcast locaux réussis** et build réel : **45 GUID uniques avec le pilote**, anciens épisodes conservés. Le clone partagé reste en conflit, contourné sans réparation ; l'ancien run `49580893957` a expiré à **45 minutes**, pipeline annulé et consignation ignorée. La recette ne prouve pas la publication HTTPS du nouvel épisode. [Sources, audio, contrôles et relais exploitation](podcast-2026-12-15.md).
+Quatre sujets repris des brèves des **13–14 décembre**, explicitement datées ; **130,152 secondes**, Denise `+8%`, **16 contrats podcast locaux réussis** et build réel : **45 GUID uniques avec le pilote**, anciens épisodes conservés. Le clone partagé reste en conflit, contourné sans réparation ; l'ancien run `49580893957` a expiré à **45 minutes**, pipeline annulé et consignation ignorée. La recette ne prouve pas la publication HTTPS du nouvel épisode. **Commit `f91b4c2` poussé, sept blobs relus exactement ; run `49605464198` en attente à 17:41 UTC, MP3 404 et épisode absent de page/RSS.** [Sources, audio, contrôles et relais exploitation](podcast-2026-12-15.md).
 
 ## Édition du 8 décembre — contenu et recette terminés
 

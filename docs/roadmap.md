@@ -1,5 +1,11 @@
 # 🗺️ Roadmap — La Communauté 🦀 (média + monétisation)
 
+## Podcast du 15 décembre — contenu vérifié, clôture cloud distincte
+
+Revue explicite des brèves des **13–14 décembre**, quatre sujets, **130,152 s**, voix Denise ; **16 contrats ciblés réussis**, build réel, **45 GUID avec le pilote**, anciens épisodes préservés. [Preuves et relais](podcast-2026-12-15.md). Clone partagé conflictuel laissé intact ; pull réussi seulement dans le worktree isolé. **Incident antérieur confirmé : run `49580893957`, job `152671691751`, annulé pendant pipeline à la limite des 45 minutes, contrats réussis, consignation `skipped`** (annotation GitHub relue). Ne pas attribuer cet échec à l'épisode non encore poussé lors de ce run. Prochaine étape : vérifier commit distant, run descendant, MP3/page/RSS et sauvegarde ; aucune publication ni réparation d'exploitation déduite des tests locaux.
+
+---
+
 ## Chantier site du 15 décembre — P9, captures JSON sans ambiguïté
 
 **Une seule intégration : candidat n° 1 du relais du 15.** Le lecteur autonome refuse les clés JSON dupliquées dans les captures run/artefact/ancre, y compris imbriquées, avant restauration ; réemploi du parseur strict existant. Banc et contrôle d'identité déjà intégrés non réappliqués, aucun autre lot ni activation en production.

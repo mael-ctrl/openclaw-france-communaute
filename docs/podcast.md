@@ -1,5 +1,9 @@
 # Podcast : rendre les audios existants découvrables et abonnables
 
+## Édition du 15 décembre — revue produite, publication à vérifier
+
+Quatre sujets repris des brèves des **13–14 décembre**, explicitement datées ; **130,152 secondes**, Denise `+8%`, **16 contrats podcast locaux réussis** et build réel : **45 GUID uniques avec le pilote**, anciens épisodes conservés. Le clone partagé reste en conflit, contourné sans réparation ; l'ancien run `49580893957` a expiré à **45 minutes**, pipeline annulé et consignation ignorée. La recette ne prouve pas la publication HTTPS du nouvel épisode. [Sources, audio, contrôles et relais exploitation](podcast-2026-12-15.md).
+
 ## Édition du 8 décembre — contenu et recette terminés
 
 Quatre sujets (OpenClaw, llama.cpp, robots de laboratoire et LLM), **136,968 secondes**, Denise `+8%` ; **579 tests locaux réussis**, build réel, **40 GUID uniques**. Script et sources conservés ; 38 anciens épisodes intacts. Première borne locale de tests trop courte (200 s), relance réussie en 213,954 s. Clone partagé toujours en conflit, contourné sans réparation ; publication cloud/HTTPS distincte de cette recette. [Sources, contrôles et relais exploitation](podcast-2026-12-08.md).

@@ -43,4 +43,16 @@ Restent à qualifier séparément : exclusivité des écrivains, stabilité des 
 
 Dossier privé : `crabe-chantiers/fiabilite-deploiement/2026-12-16-integration-reprise/` ; pièces : `manifest-preflight.json`, `red-unwired.log`, `green-targeted.log`, `suite-complete.log`, `builds-result.json`, `build-*-hashes.json`, `essai-result.json` et `essai-sans-cle.log`. Replay indépendant : `2026-12-16-vague-0934-transfert/replay-integration-01/result.json`.
 
-**Au commit initial : code intégré et testé localement ; push, contrats Linux, issue cloud et contrôle HTTPS encore à vérifier.** Le composant reste non activé ; une sonde HTTPS 200 ne validera pas ce chemin opt-in ni un déploiement complet. La clôture sera ajoutée avec les résultats réellement observés, sans effacer les incidents antérieurs.
+**Au commit initial : code intégré et testé localement ; push, contrats Linux, issue cloud et contrôle HTTPS encore à vérifier.** Cet état intermédiaire est conservé ; le contrôle suivant établit son issue.
+
+### Contrôle de production du 16 décembre, 11:37 UTC
+
+Code poussé **`db86867ee310cabe4be00fc09ed3193d113092eb`**, sept blobs GitHub décodés et comparés exactement, présence sur `main` vérifiée. Un seul dispatch déclenché par cette mission : **[`49771107695`](https://github.com/mael-ctrl/openclaw-france-communaute/actions/runs/49771107695)**. Il a attendu le run précédent déjà actif ; aucun run annulé par la mission, aucun changement de concurrence.
+
+**746 tests réussis sous Linux en 351,762 s**, fin des contrats **10:57:22 UTC**. Le banc synthétique de reprise est donc aussi exercé sur le runner Linux ; cela ne qualifie ni OVH/TLS ni la durabilité du checkpoint. Job commencé **10:51:21 UTC**, terminé **11:36:37 UTC**, globalement **annulé**, pipeline **annulé**, consignation **ignorée**. Annotation GitHub explicite : « The job has exceeded the maximum execution time of 45m0s ». Les logs du seul groupe pipeline contiennent **1 802 lignes de transfert**, hors fixtures ; aucun succès de déploiement complet ni sauvegarde de ce run. L'avertissement de migration automatique des actions Node 20 vers Node 24 reste consigné sans lui attribuer le timeout.
+
+**HTTPS après interruption, 11:37 UTC : douze réponses 200**, robots, OPML et page podcast exactement identiques au build isolé ; **60 flux OPML, 45 GUID podcast uniques**, ordre des GUID identique au build. Version stable aux deux bornes, toujours **16/12 à 02:17:56 UTC** (2 439 brèves / 632 articles selon le marqueur public) : ce marqueur ne démontre ni l'atomicité du catalogue ni son identité à un commit. Capture antérieure de 10:12 conservée séparément.
+
+**Clôture opérationnelle bloquée.** Le successeur déjà présent **`49782339426`**, même SHA, est en cours au contrôle ; pas de redispatch de secours, ni de succès futur déduit. La reprise reste explicitement **non activée**. Les corps HTTPS vérifient seulement les cibles sondées et ne testent pas ce chemin dormant. Le clone partagé reste à réconcilier sans perte, et durée de transfert, exclusivité d'écriture, conservation/rétention du checkpoint restent des dépendances distinctes.
+
+Pièces complémentaires : `code-verified.json`, `watch-14-summary.json`, `cloud-log.log`, `cloud-annotations.log`, `cloud-result.json`, `runs-final.log`, `https-before/result.json`, `https-after/result.json`. Aucun autre chantier intégré, aucun cron modifié, aucun message externe ou Discord envoyé.

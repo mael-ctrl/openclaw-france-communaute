@@ -1,5 +1,11 @@
 # 🗺️ Roadmap — La Communauté 🦀 (média + monétisation)
 
+## Complément podcast du 16 décembre — recette à 21:34 CET
+
+Édition du 16 produite : **trois sujets, 120,320 secondes, 16 contrats podcast verts**, build réel, 46 GUID uniques pilote compris. Revue des brèves du 14 explicitement datée ; repli Amélie après timeout Edge TTS. Le statut « épisode non attesté » du relevé de 21 h reste son observation historique, pas le résultat de cette recette ultérieure. [Sources, audio et relais](podcast-2026-12-16.md).
+
+**P9 reste ouvert :** run antérieur `49870727992`, job `153679925457`, annulé au plafond officiel de **45 min** le 16 à **19:06:44 UTC** ; contrats réussis, pipeline annulé, consignation **skipped**. Annotation GitHub relue, aucune sauvegarde réussie déduite. Clone partagé toujours conflictuel, contourné sans réparation par un worktree propre. Publication publique et sauvegarde du nouvel épisode à vérifier après push ; ne pas régénérer son audio sous le même GUID, ni activer la reprise FTP préparatoire pour forcer un résultat.
+
 ## État courant — 16 décembre 2026, revue de 21 h CET
 
 **Cette synthèse prévaut sur les états intermédiaires ci-dessous.** Fenêtre commits/créations GitHub **[15/12 23:00, 16/12 20:07:20] UTC**, pas une journée complète ; HTTPS **21:07–21:09 CET**, derniers états relus à **21:10**. Pull partagé `--ff-only` refusé **128**, six conflits et journal indexé sur **`71d6f76`**, laissés intacts. Pull réussi seulement dans le worktree documentaire sparse sur **`9fe1740`** ; le rebase d’exploitation n’est pas réparé.

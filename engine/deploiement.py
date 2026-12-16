@@ -31,8 +31,14 @@ def _mot_de_passe():
     raise RuntimeError("mot de passe FTP introuvable (ni variable d'environnement ni Trousseau)")
 
 
-def deployer(verbeux=True):
-    """Pousse _site/ vers le serveur. Renvoie (fichiers envoyés, octets)."""
+def deployer(verbeux=True, *, checkpoint=None, max_files=None, max_bytes=None,
+             limite_lecture_distante=None):
+    """Pousse _site/ ; reprise vérifiée explicite, défaut historique inchangé."""
+    if any(v is not None for v in (checkpoint, max_files, max_bytes, limite_lecture_distante)):
+        from deploiement_reprise import deployer as reprendre
+        return reprendre(verbeux, checkpoint=checkpoint, max_files=max_files,
+                         max_bytes=max_bytes, limite_lecture_distante=limite_lecture_distante,
+                         mot_de_passe=_mot_de_passe)
     base = config.FTP_DOSSIER.strip("/")
     etat = {}
     if config.FICHIER_DEPLOY_ETAT.exists():

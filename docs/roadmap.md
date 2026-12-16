@@ -1,5 +1,15 @@
 # 🗺️ Roadmap — La Communauté 🦀 (média + monétisation)
 
+## Chantier site du 16 décembre — P9, reprise FTP opt-in
+
+**Une seule intégration : candidat n° 1 du relais du 16.** Reprise explicite avec checkpoint invalidé avant écriture et lecture distante complète avant chaque fichier évité ; appel historique sans options conservé. Aucun autre lot, donnée, workflow, timeout ou wrapper modifié. **Activation opérationnelle toujours fermée.**
+
+**746 tests Python réussis**, rouge de raccord reproduit puis 19 nouveaux contrats verts ; replay confiné de 41 contrats, inclus dans ce total. Deux builds froids isolés : **6 255 fichiers identiques**, **871 sources préservées**, cinq postimages exactes. Essai sans rédaction/transfert terminé code 0, collecte partielle et solde non contrôlé consignés. [Périmètre, réemploi et preuves](p9-reprise-opt-in.md).
+
+**Au commit initial : push, contrats Linux, issue cloud et HTTPS à vérifier.** Le gain loopback porte sur les réémissions évitées, pas sur la durée globale ni une sauvegarde inter-runners. Prochaine étape distincte : quotas/volume, exclusivité d’écriture, transport et conservation récupérable du checkpoint avant toute activation. Pull partagé refusé, conflits préservés ; pull réussi seulement dans le worktree isolé sur `9c2615f`. Les timeouts de production et le rebase partagé restent ouverts.
+
+---
+
 ## État courant — bilan du 15 décembre 2026, contrôlé le 16
 
 **Cette synthèse prévaut sur les états intermédiaires conservés ci-dessous.** Revue prévue le **15 à 21 h CET**, dispatch enregistré à **22:04:31** ; premier pull le **16 à 03:16**, collecte GitHub et HTTPS à **08:08 CET**, sans antidatation. Journée principale **[14/12 23:00, 15/12 23:00) UTC** ; complément du 16 borné à **07:08:07 UTC**. Pull partagé `--ff-only` refusé **128**, six conflits et journal indexé sur **`71d6f76`**, préservés ; pull réussi seulement dans le worktree documentaire sparse sur **`6ec5494`**. Aucun traitement du rebase d’exploitation.

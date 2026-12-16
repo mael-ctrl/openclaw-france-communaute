@@ -6,6 +6,8 @@
 
 **P9 reste ouvert :** run antérieur `49870727992`, job `153679925457`, annulé au plafond officiel de **45 min** le 16 à **19:06:44 UTC** ; contrats réussis, pipeline annulé, consignation **skipped**. Annotation GitHub relue, aucune sauvegarde réussie déduite. Clone partagé toujours conflictuel, contourné sans réparation par un worktree propre. Publication publique et sauvegarde du nouvel épisode à vérifier après push ; ne pas régénérer son audio sous le même GUID, ni activer la reprise FTP préparatoire pour forcer un résultat.
 
+**Complément à 21:36:40 CET :** contenu poussé **`25c2f16`**, huit fichiers distants relus à l'identique. Dispatch unique **`49898801474` pending**, aucun job encore lancé ; page/flux 200 sans l'épisode du 16, 45 GUID, MP3 **404**. Publication publique non confirmée ; ce constat intermédiaire n'est pas un échec du nouveau pipeline. Aucun second dispatch pour ce complément documentaire.
+
 ## État courant — 16 décembre 2026, revue de 21 h CET
 
 **Cette synthèse prévaut sur les états intermédiaires ci-dessous.** Fenêtre commits/créations GitHub **[15/12 23:00, 16/12 20:07:20] UTC**, pas une journée complète ; HTTPS **21:07–21:09 CET**, derniers états relus à **21:10**. Pull partagé `--ff-only` refusé **128**, six conflits et journal indexé sur **`71d6f76`**, laissés intacts. Pull réussi seulement dans le worktree documentaire sparse sur **`9fe1740`** ; le rebase d’exploitation n’est pas réparé.

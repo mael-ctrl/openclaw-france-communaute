@@ -2138,6 +2138,37 @@ sécurité, sauvegardes. Aucun compte, aucune carte bancaire.
 - Preuves privées :
   `~/.hermes/workspaces/crabe-growth-evidence/2026-12-15/hub-telegram/`.
 
+## Audit de sécurité : cible, sondes et corrections distinctes — livraison du 16/12/2026
+
+- **Une amélioration** : point 11 de `securite.md` et renvoi du GUIDE OpenClaw.
+  Même compte/profil/configuration, audit initial sans correction et commande dans
+  le conteneur déjà actif. Lecture seule, sondes `--deep` (passerelle/plugins) et
+  modifications `--fix` séparées ; sauvegarde, limites des corrections, constats
+  masqués en JSON, secrets et recontrôle explicités. Autres points conservés.
+- Trois références officielles relues et accessibles en HTTPS 200 (Security CLI,
+  Running the security audit, Compose exec). **Pas un audit réel utilisateur** :
+  aucune installation, aucun droit, service, bot ou secret actif modifié.
+- Trois défauts documentaires reproduits, puis quatre nouveaux tests réussis.
+  **750 tests Python réussis**, TMPDIR sur le scratch Hermes. Les quatre tests
+  d’audit et les quatre tests de distribution passent aussi sur les fichiers et
+  le ZIP téléchargés en HTTPS. Syntaxe Bash des exemples et quatre scripts du kit
+  vérifiée, sans exécuter Docker ni OpenClaw.
+- Bureau inaccessible (`Resource deadlock avoided`) et clone partagé en conflits
+  préservés. Clone dédié hors Bureau propre puis synchronisé ; sauvegarde et
+  comparaison avant `python3 outils/deployer_openclaw.py`. **36 fichiers relus
+  via FTP**, identiques aux sources. Seuls GUIDE, securite, ZIP OpenClaw et sa somme
+  SHA-256 changent ; seuls ces deux membres changent de contenu dans le ZIP.
+  ZIP Hermes inchangé. Aucun HTML/CSS, Compose ou script de kit modifié.
+- **Six URL de santé HTTP 200** ; contrôle élargi de **20 URL en 200**, dont
+  les ZIP avec `?v=2`. CRC, membres et SHA-256 conformes. **IndexNow HTTP 200**
+  pour les deux Markdown : notification acceptée, pas preuve d’indexation.
+- **Aucune distribution ajoutée** : promotion Pack du 14/12 à 07:37 UTC relue
+  sur le PDS en HTTPS strict, URI/CID conformes ; quota Bluesky hebdomadaire occupé.
+  Aucun post, contact ni relance. Prochaine priorité : aligner le point 12 de la
+  checklist sur les limites et vérifications réelles du script de sauvegarde.
+- Preuves privées :
+  `~/.hermes/workspaces/crabe-growth-evidence/2026-12-16/hub-audit-securite/`.
+
 ## Retour arrière (si besoin)
 
 Le site payant d'origine existe encore dans le projet Cloudflare Pages : les

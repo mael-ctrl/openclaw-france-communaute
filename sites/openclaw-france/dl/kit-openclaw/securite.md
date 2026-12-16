@@ -151,18 +151,71 @@ Chaque messagerie branchée (Telegram, Discord…) est une porte d'entrée.
 - si plusieurs personnes écrivent au bot, activer `session.dmScope: "per-channel-peer"`
   (chaque conversation reste isolée des autres).
 
-### 11. ☐ Lancer l'audit de sécurité officiel
+### 11. ☐ Auditer la bonne installation avant de corriger
 
-OpenClaw embarque un contrôle automatique — faites-le parler :
+**Choisissez la cible.** Utilisez le **même compte**, le **même profil** et les
+mêmes chemins de configuration que la passerelle concernée. Un contrôle lancé
+sur votre ordinateur ne décrit pas automatiquement celle du VPS. Ne le lancez
+pas en administrateur pour contourner un refus d’accès.
+
+Pour une installation classique, commencez sans sonde active ni correction :
 
 ```bash
-openclaw security audit            # bilan complet
-openclaw security audit --deep     # encore plus détaillé
-# En Docker : docker compose run --rm openclaw-cli security audit --deep
+openclaw security audit
+# Variante structurée, à examiner en privé :
+openclaw security audit --json
 ```
 
-Corrigez d'abord les points **critiques**. Les avertissements restants : soit vous
-les corrigez, soit vous notez pourquoi ils sont volontaires.
+Avec le **Docker du kit**, depuis le **dossier du kit** et dans le **conteneur
+déjà démarré** de la bonne passerelle :
+
+```bash
+docker compose exec -T openclaw-gateway node dist/index.js security audit
+```
+
+Cette commande utilise la configuration montée et le runtime du conteneur ; elle
+ne démarre pas la passerelle. Si le service est arrêté, identifiez la cause avec
+le GUIDE (section 7) plutôt que de lancer un autre conteneur pour ce contrôle.
+Le résultat porte sur cet environnement : il ne valide pas le pare-feu de l’hôte
+ni l’exposition réelle des ports depuis Internet.
+
+**Distinguez les trois modes :**
+
+- Sans option, l’audit inspecte configuration et fichiers en **lecture seule**,
+  sans charger les collecteurs de sécurité des runtimes de plugins. Il peut
+  résoudre les références de secrets prises en charge ; une référence inaccessible
+  peut produire `secretDiagnostics`. Ce n’est pas une garantie de fonctionnement
+  du modèle ni un inventaire exhaustif du serveur.
+- `--deep` ajoute une tentative de contrôle de la **passerelle active** et les
+  collecteurs de sécurité des **plugins** : ce n’est pas seulement plus de texte.
+  Réservez-le à une cible identifiée et à des plugins de confiance, après lecture
+  de la référence officielle. Un contrôle distant incomplet n’est pas une validation.
+- `--fix` **modifie** certains réglages et **permissions**, notamment des
+  `groupPolicy` ouvertes vers une liste d’autorisation. Avant de l’envisager,
+  faites une **sauvegarde** privée et examinez les changements pris en charge.
+  Il **ne renouvelle pas** les secrets, **ne désactive pas** les outils et
+  **ne change pas** les choix d’exposition réseau. Ce n’est pas une réparation
+  générale ; ne l’ajoutez pas automatiquement pour faire disparaître une alerte.
+
+**Lisez, corrigez de façon ciblée, puis recontrôlez.** Traitez les accès ouverts
+avec outils puissants et l’exposition réseau en priorité, puis les permissions
+et les plugins. Lisez le `checkId`, le détail et la recommandation de chaque
+constat, pas seulement le compteur. Les constats **masqués** par une suppression
+restent dans `suppressedFindings` en JSON : zéro alerte active **ne prouve pas**
+que tous les risques sont corrigés. Après une modification volontaire, relancez
+l’audit sur la même cible et vérifiez séparément le service et l’usage attendu.
+
+Gardez le rapport privé : **ne publiez pas** de secrets, chemins personnels,
+identifiants, configuration complète ou journaux bruts. N’insérez pas de jeton
+ou de mot de passe dans une commande enregistrée dans l’historique pour obtenir
+un résultat plus rassurant ; suivez le mode d’authentification documenté.
+
+**Sources et limites — 2026-12-16 :**
+[référence security](https://docs.openclaw.ai/cli/security),
+[périmètre et priorité des constats](https://docs.openclaw.ai/gateway/security/running-the-audit)
+et [Compose exec](https://docs.docker.com/reference/cli/docker/compose/exec/).
+Relecture documentaire et cohérence du kit vérifiées : **pas un audit réel**
+d’une installation utilisateur, aucun réglage ni service actif modifié.
 
 ### 12. ☐ Tester les sauvegardes et préparer le retour arrière
 

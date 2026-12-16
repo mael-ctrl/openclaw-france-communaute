@@ -1177,8 +1177,9 @@ aucun appel de modèle, secret, accès ou service actif modifié pour cette noti
 - **Branchez une messagerie après le premier essai du modèle.** Telegram demande
   une configuration du canal et une autorisation d’accès, pas seulement un jeton.
   Pour un premier échange privé, suivez la section 8.1.
-- **Renforcez la sécurité.** Parcourez `securite.md` (12 points, 5 minutes) et
-  lancez `openclaw security audit`.
+- **Vérifiez la sécurité sur la bonne installation.** Commencez par le
+  **point 11** de [securite.md](securite.md), sans correction automatique :
+  audit local, sonde active et modification des réglages sont distincts.
 - **Explorez.** Outils, tâches planifiées, navigateur, mémoire… la doc officielle
   est riche : [docs.openclaw.ai](https://docs.openclaw.ai).
 

@@ -1,5 +1,34 @@
 # 🗺️ Roadmap — La Communauté 🦀 (média + monétisation)
 
+## État courant — 16 décembre 2026, revue de 21 h CET
+
+**Cette synthèse prévaut sur les états intermédiaires ci-dessous.** Fenêtre commits/créations GitHub **[15/12 23:00, 16/12 20:07:20] UTC**, pas une journée complète ; HTTPS **21:07–21:09 CET**, derniers états relus à **21:10**. Pull partagé `--ff-only` refusé **128**, six conflits et journal indexé sur **`71d6f76`**, laissés intacts. Pull réussi seulement dans le worktree documentaire sparse sur **`9fe1740`** ; le rebase d’exploitation n’est pas réparé.
+
+**Quatre commits ; 17 runs cloud : 16 annulés pendant pipeline avec consignation ignorée, un en cours.** Aucun succès cloud dans la fenêtre. **Reprise FTP opt-in intégrée mais non activée ; correction d’audit du kit effectivement publiée**, malgré un statut cron croissance échoué. Les podcasts des 14/15 restent accessibles ; l’édition du 16 n’est pas attestée au relevé.
+
+| Chantier | État vérifié / provenance au 16/12 soir | Prochaine étape / dépendance |
+|---|---|---|
+| P1 — Actu / indexation | ✅ **60 couples OPML exacts à Git** ; **631 articles Git tous au sitemap, 632 routes publiques**, même route Allstate supplémentaire. 🔴 News : **sept dates dans les 48 h sur 14**, aucune future ; marqueur public toujours **16/12 02:17:56 UTC** | Rétablir une publication complète via P9 ; qualifier l’écart sans import, purge ni redatation. Le contrôle matinal « fraîcheur conforme » ne décrit pas le soir ; acceptation IndexNow ≠ indexation |
+| P2 — Site / qualité | ✅ Reprise FTP explicite **`db86867`**, **746 tests locaux/cloud** rapportés, deux builds aux **6 255 fichiers identiques** ; non rejoués ici. Activation fermée. Dispatch `49771107695` et successeur `49782339426` désormais annulés, consignation ignorée | Ne pas réintégrer ce patch. Qualifier volume, exclusivité d’écriture, transport et conservation récupérable du checkpoint avant toute activation ; [dossier](p9-reprise-opt-in.md) |
+| P3 — Podcast | ✅ **14 et 15 accessibles** : MP3 **775 728 / 780 912 octets exacts à Git**, scripts/enclosures présents, **45 GUID uniques**. Job du **16 running**, aucune sortie finale ni épisode du 16 dans la base figée | Réconcilier la tentative en cours avant reprise ; ne pas régénérer les anciens MP3. Requalifier les **onze notes** préparées ; HTTPS confirmé ≠ sauvegarde cloud réussie |
+| P4 — Newsletter | 🔶 Monétisation silencieuse, aucun nouveau décompte/envoi ou déblocage support attesté | Campagne fermée jusqu’au relais support humain et essai mono-destinataire ; aucun ticket/alias ou dialogue IA de substitution. Dépendance différée, pas de deuxième sollicitation |
+| P5 — Monétisation | 🔴 KPI et trois veilles achevées du 16, dernière **12:02 CET : OAuth Stripe refusé**. Veille de 18 h encore `running` à 21:10. Ventes/cumul indisponibles, jamais zéro ; B2B 200, mentions 404 | **Action humaine unique : réautoriser Stripe**, puis paginer/attribuer au projet. Ne pas inventer le résultat de la veille en cours ; vendeur/TVA, capacité et reversement non validés, prospection B2B fermée |
+| P6 — Presse / distribution | 🔶 Distribution : aucune action, file gratuite Uneed repérée sans réservation ; authentification API non établie. Courrier de midi silencieux, **18:30 échoué sur résolution DNS IMAP** ; suivis Mastodon silencieux | Diagnostiquer/recontrôler le courrier sans renvoi ; erreur ≠ absence de réponse. Aucune nouvelle promotion Bluesky cette semaine, aucun compte/accord ou approbation déduit |
+| P7 — Record / récupération | ✅ **70 pièces distinctes du manifeste de vague intactes** au contrôle de cette revue. 🔴 **16 consignations cloud ignorées**, aucune sauvegarde réussie dans la fenêtre | Préserver variantes et sceaux ; récupération indépendante/rétention P9 toujours à qualifier. Réserves historiques de novembre non recalculées ; aucun ancien sceau réécrit |
+| P8 — Skool | 🔶 Brouillon du 16 « Qu’est-ce qui t’a le plus surpris avec l’IA ? », calendrier seul ; aucune publication attestée. **18/22 historique**, non recompté | Réconcilier M6, membres et publications en session authentifiée ; brouillon ≠ animation réalisée |
+| P9 — Organisation / exploitation | ✅ Garde locale : refus **65 avant moteur**, scheduler `failed`, pas faux vert. Trois remises/trois replays et **84 tests uniques** selon le rapport, non rejoués ici. 🔴 Rebase partagé et interruptions cloud ouverts ; `49891410165` actif, contrats réussis, consignation en attente | **Priorité interne : reprise Git sans perte et transfert complet avec état sauvegardé**, puis qualification séparée de la reprise opt-in et de la rétention. Aucun redispatch. **6 434 832 384 octets libres** à 21:10 ; aucune purge/build ici |
+| P10 — Hub / affiliation | ✅ Audit de sécurité **`9fe1740`** : GUIDE, `securite.md`, ZIP et sommes **exacts à Git en HTTPS**. **750 tests** rapportés par le chantier, non rejoués. Croissance reste `failed` avec erreur fournisseur malgré les effets publiés vérifiés | Clôturer le relais de croissance sans refaire la livraison ni appliquer l’ancien candidat de vague. Prochain correctif : point 12 de la checklist/sauvegarde ; installation/audit réel non démontrés, affiliation inactive |
+
+### Une seule action humaine — réautoriser Stripe
+
+**Message exact :** « Maël, lance `hermes mcp login stripe --flow browser` et approuve la reconnexion Stripe dans le navigateur. L’accès OAuth est refusé et le renouvellement automatique exige cette autorisation : les ventes et le cumul du Crabe ne sont plus vérifiables. »
+
+**L’email URGENCE à l’adresse d’escalade convenue doit partir si ce blocage empêche le pilotage financier.** Destinataire, objet et texte exacts préparés dans `crabe-chantiers/gouvernance/2026-12-16-revue-2104/escalade-mael.txt`, hors dépôt public ; **non envoyés**. Les reprises techniques restent internes ; aucune seconde demande ni validation du silence.
+
+**Mesure : trafic du 15 = 1 433 IP uniques estimées, −206 / −12,6 %**, selon le KPI du 16 collecté en clone isolé ; le blob trafic Git s’arrête au **13**. Média + hub, robots identifiés exclus : **ni personnes garanties, ni trafic du 16, ni effet attribué aux changements**. [Bilan détaillé](ceo-log.md#2026-12-16--bilan-du-soir--reprise-opt-in-intégrée-kit-publié-exploitation-toujours-bloquée). Seuls les deux documents de pilotage sont publiés par cette revue ; aucun déploiement, dispatch, cron, email, post, paiement ou Discord. Livraison locale uniquement.
+
+---
+
 ## Chantier site du 16 décembre — P9, reprise FTP opt-in
 
 **Une seule intégration : candidat n° 1 du relais du 16.** Reprise explicite avec checkpoint invalidé avant écriture et lecture distante complète avant chaque fichier évité ; appel historique sans options conservé. Aucun autre lot, donnée, workflow, timeout ou wrapper modifié. **Activation opérationnelle toujours fermée.**
@@ -10,7 +39,7 @@
 
 ---
 
-## État courant — bilan du 15 décembre 2026, contrôlé le 16
+## État antérieur — bilan du 15 décembre 2026, contrôlé le 16
 
 **Cette synthèse prévaut sur les états intermédiaires conservés ci-dessous.** Revue prévue le **15 à 21 h CET**, dispatch enregistré à **22:04:31** ; premier pull le **16 à 03:16**, collecte GitHub et HTTPS à **08:08 CET**, sans antidatation. Journée principale **[14/12 23:00, 15/12 23:00) UTC** ; complément du 16 borné à **07:08:07 UTC**. Pull partagé `--ff-only` refusé **128**, six conflits et journal indexé sur **`71d6f76`**, préservés ; pull réussi seulement dans le worktree documentaire sparse sur **`6ec5494`**. Aucun traitement du rebase d’exploitation.
 

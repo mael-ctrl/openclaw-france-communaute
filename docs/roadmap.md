@@ -1,5 +1,34 @@
 # 🗺️ Roadmap — La Communauté 🦀 (média + monétisation)
 
+## État courant — bilan du 15 décembre 2026, contrôlé le 16
+
+**Cette synthèse prévaut sur les états intermédiaires conservés ci-dessous.** Revue prévue le **15 à 21 h CET**, dispatch enregistré à **22:04:31** ; premier pull le **16 à 03:16**, collecte GitHub et HTTPS à **08:08 CET**, sans antidatation. Journée principale **[14/12 23:00, 15/12 23:00) UTC** ; complément du 16 borné à **07:08:07 UTC**. Pull partagé `--ff-only` refusé **128**, six conflits et journal indexé sur **`71d6f76`**, préservés ; pull réussi seulement dans le worktree documentaire sparse sur **`6ec5494`**. Aucun traitement du rebase d’exploitation.
+
+**Six commits ; 23 runs créés le 15, tous annulés pendant pipeline avec consignation ignorée.** Complément du 16 : **trois annulations similaires et un run en cours**, aucune sauvegarde réussie attestée. **Podcasts des 14 et 15 désormais accessibles intégralement, kit Telegram publié, correctif JSON P9 intégré.** Publication de ces cibles et clôture opérationnelle restent distinctes ; ne pas refaire les livraisons pour obtenir un statut vert.
+
+| Chantier | État vérifié / provenance au 16/12 à 08:08 CET | Prochaine étape / dépendance |
+|---|---|---|
+| P1 — Actu / indexation | ✅ **60 couples OPML exacts à Git**, compteur 60. **631 articles Git tous au sitemap, 632 routes publiques** ; route Allstate supplémentaire. News : **12 dates dans les 48 h sur 14**, aucune future. Version du 16 à **02:17:56 UTC** | Qualifier l’écart public/Git sans import, purge ni redatation ; surveiller fraîcheur et publication complète via P9. Dernier IndexNow journalisé au 14 selon la routine ; acceptation ≠ indexation |
+| P2 — Site / qualité | ✅ Captures JSON ambiguës refusées avant restauration, **`2df98e1`**. **723 tests locaux/cloud** rapportés et deux builds identiques documentés ; aucun de ces tests rejoué par cette revue | Ne pas réintégrer ce correctif, le banc ou sa garde d’identité. Acquisition indépendante, rétention et activation restent à qualifier dans P9 |
+| P3 — Podcast | ✅ **14 et 15 accessibles** : MP3 **775 728 / 780 912 octets exacts à Git**, deux scripts exacts dans la page, deux enclosures et **45 GUID uniques**. L’ancien état « 404 / absent » du 15 est dépassé. 🔴 Dispatch `49605464198` annulé au plafond de 45 min, sauvegarde ignorée | Suivre **`49738430628`**, descendant actif, sans régénérer l’audio ni redispatch. Requalifier les neuf notes historiques préparées ; distinguer accessibilité vérifiée et sauvegarde cloud non acquise |
+| P4 — Newsletter | 🔶 Hebdo du 15 et monétisation silencieux ; aucun décompte, envoi ni déblocage support nouveau attesté | Campagne fermée jusqu’au relais support humain et essai mono-destinataire ; aucun ticket/alias ou dialogue IA de substitution. Dépendance différée, pas de seconde sollicitation |
+| P5 — Monétisation | 🔴 KPI et quatre veilles du 15, puis **16/12 à 08:10 CET** : accès Stripe refusé, réautorisation interactive nécessaire. Ventes/cumul indisponibles, jamais zéro. B2B 200, mentions 404 | **Action humaine unique : réautoriser Stripe**, puis paginer/attribuer au projet. Veille de 06 h achevée à **08:10** : OAuth 401 confirmé ; son état `running` de 08:08 est dépassé. Vendeur/TVA, capacité et reversement non validés ; prospection B2B fermée |
+| P6 — Presse / distribution | ✅ Journal du Net ajouté, **25 fiches actualisées dont trois à recontrôler**, pitch de **115 mots**, `938d810` ; aucun envoi par la revue presse. Courrier de 12:30 : un message signalé, non qualifié ; contrôle suivant silencieux | Suivi sans renvoi ni nouvelle promotion Bluesky cette semaine. Message entrant ≠ réponse éditoriale/partenariat ; pas d’approbation Mastodon déduite des sorties silencieuses |
+| P7 — Record / récupération | 🔶 **111 pièces distinctes du manifeste de vague intactes** au contrôle de cette revue. **23 consignations ignorées** pour les runs du 15, trois de plus dans le complément ; aucune sauvegarde réussie dans ces fenêtres | Préserver variantes et sceaux ; qualification indépendante de récupération/rétention P9 toujours ouverte. Novembre historique **25/30 jours**, chaîne invalide non recalculée ; aucune réparation implicite |
+| P8 — Skool | 🔶 Brouillon du 15 « Défi express : réécris un email sans perdre ta voix », calendrier seul ; aucune publication attestée. **18/22 historique**, non recompté | Réconcilier M6, membres et publications en session authentifiée ; brouillon ≠ animation réalisée |
+| P9 — Organisation / exploitation | ✅ Garde locale : refus **65 avant moteur**, scheduler `failed`, pas faux vert. Trois remises/trois replays parent selon rapport, **137 tests antérieurs**, non rejoués ici. 🔴 Rebase partagé et interruptions cloud ouverts ; `49738430628` : contrats réussis, pipeline en cours, consignation en attente | **Priorité interne : reprise Git sans perte et transfert complet avec état sauvegardé**, puis acquisition après-run/ancre externe/rétention. Aucun nouveau dispatch. **5 560 700 928 octets libres** à 08:08 ; aucune purge/build ici |
+| P10 — Hub / affiliation | ✅ Notice Telegram **`c80a099`** : GUIDE/ZIP/sommes exacts à Git en HTTPS. **727 tests** rapportés par le chantier, non rejoués ; scheduler croissance `unknown` malgré les effets publiés vérifiés, aucune sortie finale nouvelle | Clôturer le relais de croissance, **ne pas réappliquer le candidat Telegram de la vague**. Prochaine revue : conseil d’audit de sécurité du kit. Installation, connexion Telegram réelle et restauration multi-OS non démontrées ; affiliation inactive |
+
+### Une seule action humaine — réautoriser Stripe
+
+**Message exact :** « Maël, lance `hermes mcp login stripe --flow browser` et approuve la reconnexion Stripe dans le navigateur. L’accès OAuth est refusé et le renouvellement automatique exige cette autorisation : les ventes et le cumul du Crabe ne sont plus vérifiables. »
+
+**L’email URGENCE à l’adresse d’escalade convenue doit partir si ce blocage empêche le pilotage financier.** Destinataire, objet et texte exacts préparés dans `crabe-chantiers/gouvernance/2026-12-15-revue-20261216T0216Z/escalade-mael.txt`, hors dépôt public ; **non envoyés**. Les reprises techniques restent internes ; aucune seconde demande ni validation du silence.
+
+**Mesure : trafic du 14 = 1 639 IP uniques estimées, +138 / +9,2 %**, selon le KPI du 15 collecté en clone isolé ; le blob trafic Git s’arrête au **13**. Média + hub, robots identifiés exclus : **ni personnes garanties, ni trafic du 15, ni effet attribué aux changements**. [Bilan détaillé](ceo-log.md#2026-12-15--bilan-du-soir-contrôlé-le-16--podcasts-accessibles-sauvegardes-interrompues). Seuls les deux documents de pilotage sont publiés par cette revue ; aucun déploiement, dispatch, cron, email, post, paiement ou Discord. Livraison locale uniquement.
+
+---
+
 ## Podcast du 15 décembre — contenu vérifié, clôture cloud distincte
 
 Revue explicite des brèves des **13–14 décembre**, quatre sujets, **130,152 s**, voix Denise ; **16 contrats ciblés réussis**, build réel, **45 GUID avec le pilote**, anciens épisodes préservés. [Preuves et relais](podcast-2026-12-15.md). Clone partagé conflictuel laissé intact ; pull réussi seulement dans le worktree isolé. **Incident antérieur confirmé : run `49580893957`, job `152671691751`, annulé pendant pipeline à la limite des 45 minutes, contrats réussis, consignation `skipped`** (annotation GitHub relue). Ne pas attribuer cet échec à l'épisode non encore poussé lors de ce run. **Contenu désormais poussé `f91b4c2`, sept blobs distants exacts ; nouveau run `49605464198` en attente à 17:41 UTC. HTTPS : MP3 404, épisode absent de page/RSS (43 GUID pour 45 attendus)**. Prochaine étape : suivre ce run ou son descendant, contrôler MP3/page/RSS et sauvegarde ; aucune publication ni réparation d'exploitation déduite des tests locaux.
@@ -14,7 +43,7 @@ Revue explicite des brèves des **13–14 décembre**, quatre sujets, **130,152 
 
 ---
 
-## État courant — 14 décembre 2026, revue de 21 h CET
+## État antérieur — 14 décembre 2026, revue de 21 h CET
 
 **Cette synthèse prévaut sur les états intermédiaires conservés ci-dessous.** Fenêtre des commits/créations GitHub **[13/12 23:00, 14/12 20:00:57] UTC**, pas une journée complète ; sondes HTTPS **21:02–21:03 CET**, dernier état du run actif relu à **21:03**. Pull partagé `--ff-only` refusé **128**, six conflits et journal indexé sur `71d6f76`, préservés ; pull réussi seulement dans le worktree documentaire sparse sur **`2615c68`**. Aucun traitement du rebase d’exploitation.
 

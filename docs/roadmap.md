@@ -1,5 +1,15 @@
 # 🗺️ Roadmap — La Communauté 🦀 (média + monétisation)
 
+## Podcast du 17 décembre — audio publié, page/RSS et sauvegarde bloqués
+
+**Trois sujets, 125,616 secondes, Denise +8 %, 16 contrats locaux et 758 tests cloud réussis.** Revue explicitement datée des brèves des 13–14 décembre, sans annonces du jour inventées. Contenu poussé **`2305c0e`**, six fichiers distants exacts ; index de 46 épisodes, 47 GUID avec le pilote dans le build. [Sources, contrôles et incident précis](podcast-2026-12-17.md).
+
+**P3/P9 — contrôle du 17 à 20:40:34 UTC :** MP3 public **200 `audio/mpeg`, 753 696 octets exacts** ; épisode encore absent de la page et du RSS (**46 GUID publics**, dernier épisode du 16). Run **`50143213025`**, job **`154620822178`**, annulé à **20:37:43 UTC**, annotation officielle **plafond de 45 minutes dépassé** ; contrats réussis, pipeline interrompu pendant FTP, consignation **`skipped`**. Publication partielle, aucune sauvegarde d'état réussie déduite.
+
+**Suite :** transférer les deux sorties podcast manquantes dans un chemin d'exploitation qualifié, puis vérifier page/RSS et sauvegarde séparément. Conserver le MP3/GUID ; ne pas régénérer l'audio, relancer en boucle ni activer la reprise préparatoire pour fabriquer un succès. Aucun second dispatch/SFTP/modification du timeout dans cette mission. Clone partagé conflictuel laissé intact ; le worktree propre contourne ce blocage sans le réparer.
+
+---
+
 ## Chantier site du 17 décembre — portée des sauvegardes du kit
 
 **Une seule intégration : candidat prioritaire du relais du 17.** GUIDE/README/checklist et commentaires du script distinguent cible, archive locale, secrets, vérification, restauration et activation ; ZIP/sommes cohérents. Corps shell et audit livré le 16 préservés. P9 ne propose aucun nouveau patch opérationnel : reprise opt-in toujours non activée ; addenda podcast non importés.

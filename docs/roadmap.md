@@ -1,5 +1,34 @@
 # 🗺️ Roadmap — La Communauté 🦀 (média + monétisation)
 
+## État courant — 17 décembre 2026, revue de 21 h CET, complément à 21:58
+
+**Cette synthèse prévaut sur les états intermédiaires conservés ci-dessous.** Fenêtre commits/créations GitHub **[16/12 23:00, 17/12 20:12:27] UTC**, pas journée complète ; HTTPS à **21:28 CET**, podcast recontrôlé à **21:58**. Pull partagé `--ff-only` refusé **128**, six conflits et journal indexé sur **`71d6f76`**, préservés. Pull réussi seulement dans le worktree documentaire sparse sur **`2305c0e`**, puis **`36ae7ed`** pour conserver la clôture podcast voisine. Aucun traitement du rebase d’exploitation.
+
+**Six commits dans la fenêtre, puis note podcast `36ae7ed`. Les 22 runs créés dans cette fenêtre sont désormais annulés : 21 pendant pipeline avec consignation ignorée, un sans job.** Le premier relevé conservait un run actif, dont l’annulation a ensuite été vérifiée. Le successeur **`50152871794`**, créé hors fenêtre, reste en cours à **21:58**, contrats réussis ; aucun succès cloud acquis. **Kit sauvegarde puis Bonjour publiés, MLX Audio publié, podcast du 17 seulement partiel.**
+
+| Chantier | État vérifié / provenance au 17/12 soir | Prochaine étape / dépendance |
+|---|---|---|
+| P1 — Actu / indexation | ✅ **61 couples OPML exacts à Git**, compteur 61 ; MLX Audio `4b3059f` publié. **631 articles Git tous au sitemap, 632 routes publiques** ; route supplémentaire Open WebUI/OpenClaw. 🔴 **Sept dates News dans les 48 h**, sous le seuil de dix ; aucune future | Publier complètement via P9 ; qualifier l’écart sans import, purge ni redatation. Ne pas refaire l’ajout MLX Audio. L’alerte matinale de six dates et une ancienne une reste datée ; acceptation IndexNow ≠ indexation |
+| P2 — Site / qualité | ✅ Portée des sauvegardes **`1c97cdc`**, puis mDNS **`29b3bbe`** : six fichiers publics et huit membres ZIP exacts à Git. **753 tests** du chantier du matin rapportés, non rejoués ici. Dispatch `50025698930` désormais annulé au plafond de **45 min**, consignation ignorée | Ne pas réintégrer ces corrections ; préserver les apports voisins. Qualifier séparément les échecs locaux de durée curl et de TMPDIR rapportés par les recettes suivantes ; aucune suite globale verte déduite des contrats ciblés |
+| P3 — Podcast | ✅ Édition du **16 accessible** : MP3 **1 444 197 octets exacts**, script/RSS présents. 🔶 **17 `2305c0e` : MP3 753 696 octets exacts**, mais script/enclosure absents à **21:58**, **46 GUID publics pour 47 attendus**. Job cron achevé ; `50143213025` annulé au plafond 45 min, consignation ignorée | Suivre le successeur déjà actif, puis traiter les deux sorties manquantes dans un chemin qualifié ; exiger page/RSS et sauvegarde séparément. Ne pas recréer le MP3/GUID. Requalifier les **douze notes** préparées avant intégration documentaire |
+| P4 — Newsletter | 🔶 Monétisation silencieuse ; aucun nouveau décompte, envoi ni déblocage support attesté | Campagne fermée jusqu’au relais support humain et essai mono-destinataire ; aucun ticket/alias ou dialogue IA de substitution. Dépendance différée, pas de deuxième sollicitation |
+| P5 — Monétisation | 🔴 KPI et **quatre veilles achevées du 17**, dernière **20:00 CET : OAuth Stripe 401**, autorisation interactive nécessaire. Ventes/cumul indisponibles, jamais zéro ; B2B 200, mentions 404 | **Action humaine unique : réautoriser Stripe**, puis paginer/attribuer au projet. Vendeur/TVA, capacité et reversement non validés ; prospection B2B fermée |
+| P6 — Presse / distribution | 🔶 Distribution/Mastodon silencieux ; dernier courrier **18:47 achevé silencieusement**, scheduler rétabli après l’erreur DNS de la veille. Aucune nouvelle retombée/permission attestée | Suivi sans renvoi ni nouvelle promotion Bluesky cette semaine ; le silence ne prouve ni approbation ni partenariat. Pas de nouvelle demande humaine pour les accès communautaires dans ce bilan |
+| P7 — Record / récupération | ✅ **69 pièces distinctes du manifeste de vague intactes** au contrôle de cette revue. 🔴 **21 consignations cloud ignorées** pour les runs de la fenêtre ; aucun succès | Préserver variantes et sceaux ; récupération indépendante/rétention P9 toujours à qualifier. Réserves historiques de novembre non recalculées ; aucun ancien sceau réécrit |
+| P8 — Skool | 🔶 Brouillon du 17 « 3 réflexes avant de partager une réponse d’IA », calendrier seul ; aucune publication attestée. **18/22 historique**, non recompté | Réconcilier M6, membres et publications en session authentifiée ; brouillon ≠ animation réalisée |
+| P9 — Organisation / exploitation | ✅ Garde locale : refus **65 avant moteur**, scheduler `failed`, pas faux vert. Trois remises/trois replays et **68 tests uniques** selon le rapport, non rejoués ici. Qualification volume privée : **6 255 fichiers / 294 655 607 octets**, banc représentatif, pas transfert OVH complet | **Priorité interne : reprise Git sans perte et transfert complet avec état sauvegardé**. Reprise opt-in intégrée mais non activée ; exclusivité, transport, durée, checkpoint inter-runners et rétention ouverts. **1 681 350 656 octets libres** à 21:28 : borner les copies, aucune purge/build ici |
+| P10 — Hub / affiliation | ✅ Sauvegarde/restauration/activation distinguées, puis `minimal` ≠ désactivation Bonjour ; corrections ensemble dans le ZIP courant. **12 contrats sur fichiers publics** rapportés par le second chantier, non rejoués ici. Affiliation inactive | Prochain conseil à qualifier : accès SSH de secours avant désactivation du mot de passe ; ne pas refaire sauvegarde ou mDNS. Aucune restauration, installation multi-OS ni diffusion réseau réelle démontrée |
+
+### Une seule action humaine — réautoriser Stripe
+
+**Message exact :** « Maël, lance `hermes mcp login stripe --flow browser` et approuve la reconnexion Stripe dans le navigateur. L’accès OAuth est refusé et le renouvellement automatique exige cette autorisation : les ventes et le cumul du Crabe ne sont plus vérifiables. »
+
+**L’email URGENCE à l’adresse d’escalade convenue doit partir si ce blocage empêche le pilotage financier.** Destinataire, objet et texte exacts préparés dans `crabe-chantiers/gouvernance/2026-12-17-210118/escalade-mael.txt`, hors dépôt public ; **non envoyés**. Les reprises techniques restent internes ; aucune seconde demande ni validation du silence.
+
+**Mesure : trafic du 16 = 1 621 IP uniques estimées, +188 / +13,1 %**, selon le KPI du 17 collecté en clone isolé ; le blob trafic Git s’arrête au **13**. Média + hub, robots identifiés exclus : **ni personnes garanties, ni trafic du 17, ni effet attribué aux changements**. [Bilan détaillé](ceo-log.md#2026-12-17--bilan-du-soir--kits-et-source-publiés-podcast-partiel-exploitation-ouverte). Seuls les deux documents de pilotage sont publiés par cette revue ; aucun déploiement, dispatch, cron, email, post, paiement ou Discord. Livraison locale uniquement.
+
+---
+
 ## Podcast du 17 décembre — audio publié, page/RSS et sauvegarde bloqués
 
 **Trois sujets, 125,616 secondes, Denise +8 %, 16 contrats locaux et 758 tests cloud réussis.** Revue explicitement datée des brèves des 13–14 décembre, sans annonces du jour inventées. Contenu poussé **`2305c0e`**, six fichiers distants exacts ; index de 46 épisodes, 47 GUID avec le pilote dans le build. [Sources, contrôles et incident précis](podcast-2026-12-17.md).
@@ -26,7 +55,7 @@
 
 **Complément à 21:36:40 CET :** contenu poussé **`25c2f16`**, huit fichiers distants relus à l'identique. Dispatch unique **`49898801474` pending**, aucun job encore lancé ; page/flux 200 sans l'épisode du 16, 45 GUID, MP3 **404**. Publication publique non confirmée ; ce constat intermédiaire n'est pas un échec du nouveau pipeline. Aucun second dispatch pour ce complément documentaire.
 
-## État courant — 16 décembre 2026, revue de 21 h CET
+## État antérieur — 16 décembre 2026, revue de 21 h CET
 
 **Cette synthèse prévaut sur les états intermédiaires ci-dessous.** Fenêtre commits/créations GitHub **[15/12 23:00, 16/12 20:07:20] UTC**, pas une journée complète ; HTTPS **21:07–21:09 CET**, derniers états relus à **21:10**. Pull partagé `--ff-only` refusé **128**, six conflits et journal indexé sur **`71d6f76`**, laissés intacts. Pull réussi seulement dans le worktree documentaire sparse sur **`9fe1740`** ; le rebase d’exploitation n’est pas réparé.
 

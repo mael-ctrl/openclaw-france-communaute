@@ -2169,6 +2169,45 @@ sécurité, sauvegardes. Aucun compte, aucune carte bancaire.
 - Preuves privées :
   `~/.hermes/workspaces/crabe-growth-evidence/2026-12-16/hub-audit-securite/`.
 
+## Bonjour : désactivation locale, pas fermeture réseau — livraison du 17/12/2026
+
+- **Une amélioration** : point 8 de `securite.md`. Correction de la fausse
+  équivalence entre `minimal` et désactivation de Bonjour/mDNS : fragment JSON
+  `off`, configuration du bon compte/profil, variable du processus distincte du
+  JSON, application à chaud et recréation Docker distinguées. Limites explicites :
+  wide-area DNS-SD, bind, ports, pare-feu et authentification restent séparés.
+- Trois sources officielles relues en HTTPS 200 (Bonjour, exposition réseau,
+  Compose restart). **Aucune installation ni diffusion réseau réelle testée**,
+  aucun réglage, bot, service ou cron actif modifié. Les autres points, dont la
+  sauvegarde livrée séparément ce matin, sont préservés.
+- Trois défauts documentaires reproduits, puis **15 tests ciblés réussis**
+  (mDNS, audit, sauvegarde et distribution). **12 tests réussis sur les fichiers
+  et le ZIP réellement téléchargés**, sans reconstruction. Syntaxe des quatre
+  scripts Bash inchangés vérifiée ; seul le membre `securite.md` change de contenu.
+- **Suite globale non verte, sans masquer les échecs** : première passe de
+  757 tests, un échec de durée curl (3,526 s au lieu du minimum attendu de 4 s).
+  Les six tests timeout passent ensuite isolément. La seconde passe reproduit
+  un autre échec de durée (1,127 s) et des erreurs P9 : `TMPDIR` n’avait pas été
+  conservé entre appels et pointait sur le chemin macOS symbolique `/var/folders`.
+  Résultat de cette seconde passe : 17 échecs et 62 erreurs. Aucun test supprimé
+  ni assoupli ; cette livraison documentaire ne vaut pas validation globale.
+- Bureau inaccessible (`Resource deadlock avoided`) ; clone partagé en conflits
+  préservé. Clone dédié hors Bureau synchronisé, sauvegarde et comparaison avant
+  `python3 outils/deployer_openclaw.py`. **36 fichiers relus via FTP**, identiques
+  après envoi. Seuls checklist, ZIP OpenClaw et sa somme SHA-256 changent ; le
+  déployeur recompresse le ZIP. ZIP Hermes inchangé, aucun HTML/CSS ni script modifié.
+- **Six URL de santé HTTP 200** ; contrôle élargi de **20 URL en 200**, dont
+  les ZIP avec `?v=2`. CRC, membres et SHA-256 conformes. **IndexNow HTTP 200**
+  pour la checklist Markdown : notification acceptée, pas preuve d’indexation.
+- **Aucune distribution ajoutée** : promotion Pack du 14/12 à 07:37 UTC relue
+  sur le PDS en HTTPS strict, URI/CID conformes au journal ; quota hebdomadaire
+  Bluesky déjà occupé. Aucun nouveau post, contact ni relance.
+- Prochaine priorité technique : isoler les variations de durée et garantir le
+  scratch explicite dans chaque recette globale ; prochain conseil à relire :
+  SSH, vérification de l’accès de secours avant désactivation du mot de passe.
+- Preuves privées :
+  `~/.hermes/workspaces/crabe-growth-evidence/2026-12-17/hub-mdns/`.
+
 ## Retour arrière (si besoin)
 
 Le site payant d'origine existe encore dans le projet Cloudflare Pages : les

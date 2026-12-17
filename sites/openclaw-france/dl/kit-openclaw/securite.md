@@ -124,15 +124,62 @@ quand même le tableau de bord derrière un domaine HTTPS (voir GUIDE.md) :
 - Jamais d'exposition sur `0.0.0.0` sans authentification. Si un avertissement de
   sécurité apparaît au démarrage ou dans les journaux, lisez-le avant de continuer.
 
-### 8. ☐ Couper la découverte Bonjour/mDNS sur un serveur
+### 8. ☐ Désactiver la découverte locale si elle est inutile
 
-Sur un VPS, la découverte locale diffuse des informations sur votre installation.
+**Le mode `minimal` ne désactive pas Bonjour/mDNS.** Quand le plugin `bonjour`
+est actif, il réduit les informations annoncées, mais peut encore diffuser la
+présence de la passerelle sur le réseau local. La documentation actuelle indique
+un démarrage automatique sur macOS ; Linux et les autres hôtes demandent une
+activation explicite. En conteneur détecté, le multicast est désactivé par défaut
+si aucune variable ne le force : ne présumez pas du réglage réellement appliqué.
 
-```bash
-# Dans l'environnement d'OpenClaw (ou ~/.openclaw/openclaw.json) :
-OPENCLAW_DISABLE_BONJOUR=1
-# Équivalent en configuration :  discovery: { mdns: { mode: "minimal" } }
+Pour supprimer le **multicast local**, identifiez le **même compte**, le **même
+profil** et le fichier de configuration de la passerelle. Sauvegardez ce fichier,
+puis fusionnez ce fragment **sans remplacer** les autres réglages :
+
+```json
+{
+  "discovery": {
+    "mdns": { "mode": "off" }
+  }
+}
 ```
+
+Il va dans la configuration OpenClaw (habituellement
+`~/.openclaw/openclaw.json` en installation classique ;
+`donnees/etat/openclaw.json` dans le Docker du kit, sur son hôte).
+`off` conserve le plugin, mais coupe ses annonces locales. La documentation
+actuelle prévoit une application à chaud du changement de mode ; contrôlez
+sa prise en compte sur votre version, sans redémarrage réflexe.
+
+**Alternative liée au déploiement :** placez la variable suivante dans
+l’environnement du **processus** de la passerelle, **pas dans le JSON** :
+
+```dotenv
+OPENCLAW_DISABLE_BONJOUR=1
+```
+
+Une affectation dans un autre terminal ne modifie pas un service déjà lancé.
+Le Compose du kit transmet cette variable depuis son `.env` ; changer ce fichier
+nécessite une **recréation** contrôlée du conteneur avec le bon projet et ses
+volumes, pas un simple `docker compose restart`. Préparez cette opération selon
+le GUIDE, sans effacer les données ni activer la découverte pour la tester.
+
+**Vérifier sans confondre découverte et sécurité réseau :** contrôlez la
+configuration effective et les journaux `bonjour:` ; si nécessaire, observez
+les annonces depuis le **même réseau local** (outils décrits dans la source).
+Une absence de résultat **ne prouve pas** l’arrêt de la passerelle : le multicast
+peut être filtré. Vérifiez séparément que votre accès privé habituel fonctionne.
+Désactiver mDNS ne désactive pas un éventuel **wide-area DNS-SD**, ne change pas
+`gateway.bind`, ne ferme aucun port et ne remplace ni **pare-feu** ni
+**authentification**. Gardez ces protections et votre accès SSH/Tailnet.
+
+**Sources et limites — 2026-12-17 :**
+[Bonjour et modes de découverte](https://docs.openclaw.ai/gateway/bonjour),
+[exposition réseau](https://docs.openclaw.ai/gateway/security/network-exposure)
+et [limites de Compose restart](https://docs.docker.com/reference/cli/docker/compose/restart/).
+Relecture documentaire et cohérence du kit uniquement : **aucun réglage actif
+modifié**, aucune diffusion réseau ni installation utilisateur testée.
 
 ### 9. ☐ Protéger vos secrets
 

@@ -25,7 +25,7 @@ pilotez depuis un tableau de bord ou vos messageries. Prévoyez environ
 | **docker-compose.yml** | Démarrage d'OpenClaw en Docker (option containers), adapté du fichier officiel. |
 | **.env.example** | Modèle de configuration à copier en `.env` (jeton, réglages, clés IA). |
 | **scripts/install.sh** | Installation en une commande via l'installateur **officiel** (Linux/macOS). |
-| **scripts/sauvegarde.sh** | Sauvegarde vérifiée + purge automatique (prêt pour cron). |
+| **scripts/sauvegarde.sh** | Création/vérification d’archive, pas restauration ; rétention locale. Choisir la cible et préparer cron : GUIDE, section 5. |
 | **scripts/mise-a-jour.sh** | Mise à jour en sécurité : sauvegarde → mise à jour → vérifications. |
 | **securite.md** | La checklist sécurité en 12 points (pare-feu, HTTPS, secrets…). |
 | **README.md** | Ce fichier : vue d'ensemble et démarrage express. |
@@ -120,8 +120,8 @@ prévaut ; ce résumé ne valide pas toutes les autres instructions du guide.
 ### 4. Après l'installation
 
 ```bash
-bash scripts/sauvegarde.sh        # une première sauvegarde tout de suite
-# puis programmez-la tous les jours (voir GUIDE.md, section « Sauvegardes »)
+# Sauvegarde : suivez d’abord GUIDE.md, section 5 (cible, mode, destination,
+# secrets, vérification d’archive et essai de restauration séparé).
 bash scripts/mise-a-jour.sh       # pour mettre à jour en toute sécurité
 ```
 

@@ -2,22 +2,17 @@
 # =============================================================================
 #  Kit OpenClaw France — scripts/sauvegarde.sh                  (version 1.0)
 # -----------------------------------------------------------------------------
-#  Rôle : sauvegarder l'état complet d'OpenClaw (état, configuration,
-#  identifiants, agents, espaces de travail) avec la commande OFFICIELLE
-#  « openclaw backup create », puis supprimer les sauvegardes trop
-#  anciennes selon la rétention choisie.
-#
-#  Pourquoi c'est important : une sauvegarde permet de tout restaurer après
-#  une erreur de manipulation, une mise à jour ratée ou un serveur perdu.
+#  Rôle : demander une archive locale à « openclaw backup create --verify »,
+#  puis supprimer les archives trop anciennes selon la rétention choisie.
+#  Le périmètre dépend de la configuration, des options et de la version.
+#  Vérification d'archive : pas une restauration testée ni une copie distante.
+#  Les archives peuvent contenir des secrets ; ce script ne les chiffre pas.
 #  La documentation officielle insiste : ne recopiez JAMAIS les fichiers
 #  .sqlite à chaud — utilisez « openclaw backup » (c'est ce que fait ce script).
 #
-#  Utilisation manuelle :
-#      bash scripts/sauvegarde.sh
-#
-#  Automatisation — ajoutez cette ligne avec « crontab -e » (tous les jours
-#  à 3h30 du matin) :
-#      30 3 * * * /chemin/vers/kit-openclaw/scripts/sauvegarde.sh >> /chemin/vers/kit-openclaw/sauvegardes/journal.log 2>&1
+#  Avant utilisation ou automatisation : GUIDE.md, section 5.
+#  Choisir MODE=classique ou MODE=docker, vérifier compte/profil/montages,
+#  destination et rétention ; préparer un journal distinct avant cron.
 #
 #  Doc officielle : https://docs.openclaw.ai/install/backups
 #  Support communauté : https://communaute-ia.fr

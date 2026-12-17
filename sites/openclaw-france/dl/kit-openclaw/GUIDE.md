@@ -4,8 +4,8 @@
 Support communautaire : [communaute-ia.fr](https://communaute-ia.fr) · Code source du kit :
 [GitHub — mael-ctrl/openclaw-france-communaute](https://github.com/mael-ctrl/openclaw-france-communaute)
 
-Ce guide vous emmène de « je n'ai rien installé » à « mon assistant tourne, il est
-sécurisé, sauvegardé, et je sais le mettre à jour ». Comptez environ **30 minutes**.
+Ce guide décrit l’installation et l’entretien d’OpenClaw, dont les sauvegardes.
+Le suivre ne prouve ni la sécurité de l’installation ni sa capacité de restauration.
 
 Deux principes avant de commencer :
 
@@ -473,7 +473,11 @@ vérifiée n'est **pas un essai de restauration**, ni une garantie de tout récu
 ### 5.1 Essai manuel : choisissez la méthode et le bon dossier
 
 Depuis le dossier du kit, lancez **une seule** des commandes suivantes, selon
-l'installation que vous voulez protéger.
+l'installation que vous voulez protéger. Utilisez le **même compte**, le bon
+**profil** et les chemins de la passerelle (`OPENCLAW_STATE_DIR`,
+`OPENCLAW_CONFIG_PATH`). Le script ne transmet pas d’option CLI `--profile` :
+si votre cible en dépend, suivez la procédure officielle adaptée plutôt que
+sauvegarder le profil par défaut. Ne contournez pas un refus avec `sudo`.
 
 **Installation classique :**
 
@@ -487,7 +491,10 @@ dossier pour cette méthode : reprenez alors le même réglage lors de la
 planification. La destination ne doit pas se trouver dans les données à sauvegarder.
 
 **Installation Docker :** moteur et passerelle du kit démarrés, avec les
-montages et droits préparés à l'étape 3 :
+montages et droits préparés à l'étape 3. Gardez le **même contexte Docker**, le
+même projet et les **mêmes fichiers Compose** ; les options `-f` d’une autre
+commande ne sont pas transmises au script. Vérifiez la configuration montée,
+pas celle d’une seconde installation sur l’hôte :
 
 ```bash
 MODE=docker bash scripts/sauvegarde.sh
@@ -498,8 +505,8 @@ L'archive se trouve dans **`sauvegardes/` à la racine du kit**, monté en
 à partir du Compose ; `DOSSIER_BACKUPS` ne la déplace pas en mode Docker.
 
 Sans réglage, `MODE=auto` privilégie la commande locale `openclaw` si elle
-existe, même si Docker est aussi installé. **Fixer le mode évite de sauvegarder
-la mauvaise installation.** Vérifiez le message de destination, la présence
+existe, même si Docker est aussi installé. **Fixer le mode ne suffit pas à
+identifier le profil et les données.** Vérifiez le message de destination, la présence
 d'une nouvelle archive `.tar.gz`, sa taille et l'absence d'erreur de vérification
 avant de passer à la planification.
 
@@ -557,15 +564,35 @@ Choisissez une méthode adaptée ; ne cumulez pas les planifications par défaut
 
 ### 5.3 Conserver une copie et préparer la restauration
 
-- Les archives peuvent contenir des secrets et des conversations. Restreignez
-  leur accès ; le script du kit ne les chiffre pas.
+- Le script demande une **capture locale**, sans envoi distant ni chiffrement
+  par le kit. L’archive `.tar.gz` est **sans chiffrement** : elle peut conserver
+  les connexions enregistrées, secrets et conversations. Restreignez aussi
+  l’accès aux copies restaurées ; `--only-config` n’est pas un export sans secret.
+  « Locale » ne garantit pas « hors réseau » : une base PostgreSQL configurée
+  peut être consultée pendant la capture.
+- Relisez le périmètre et le `manifest.json` de l’archive : état, configuration,
+  identifiants, agents et espaces de travail selon les options et exclusions.
+  Ce n’est pas une image complète du serveur. Des références de secrets peuvent
+  subsister sans leurs valeurs externes. Préparez séparément les accès de
+  récupération, la version/image, les fichiers Compose/surcharges et le `.env`
+  du projet ; leur présence sur l’hôte ne garantit pas leur inclusion.
+- `--verify` contrôle le manifeste, les éléments déclarés et les bases prises en
+  charge ; les autres fichiers restent opaques. Ce contrôle ne teste ni la
+  reconnexion aux services ni le fonctionnement de l’assistant après restauration.
 - Copiez le **dossier de destination de votre méthode**, pas un dossier vide
   choisi par habitude, vers un autre support privé. Chiffrez la copie avant
   un transfert externe ; ne publiez jamais une archive.
-- Préparez un essai de restauration vers un **dossier neuf dans un environnement
-  isolé**, sans écraser votre installation active. La restauration extrait les
-  fichiers ; l'activation est une opération séparée. Suivez la procédure
-  officielle et vérifiez le contenu avant toute remise en service.
+- Préparez un essai de restauration avec une version compatible, vers un
+  **dossier neuf dans un environnement isolé**, hors des chemins actifs.
+  `openclaw backup restore` vérifie puis prépare les fichiers ; avec PostgreSQL,
+  il peut aussi importer des données dans de nouveaux espaces de noms. Un simple
+  dossier neuf ne suffit donc pas à isoler les services externes : préparez une
+  cible de récupération dédiée selon la procédure officielle.
+- L’**activation** reste une étape séparée, hors ligne et volontaire. Relisez
+  chemins, liens symboliques, secrets, approbations et état des messageries avant
+  toute remise en service ; ne lancez pas deux instances avec les mêmes accès.
+  Notez ce que l’essai a effectivement récupéré et vérifié : un succès de commande
+  ne garantit pas « tout restauré » ni le fonctionnement sur un autre OS.
 
 **Sources et limites — 2026-10-28 :** comportement de `scripts/sauvegarde.sh`,
 [commande backup officielle](https://docs.openclaw.ai/cli/backup) et
@@ -573,6 +600,13 @@ Choisissez une méthode adaptée ; ne cumulez pas les planifications par défaut
 Les exemples de lancement et de journal ont été testés dans des dossiers
 isolés avec des commandes OpenClaw/Docker simulées. **Ce contrôle ne valide
 ni une sauvegarde réelle, ni une restauration, ni le déclenchement par cron.**
+
+**Portée relue le 2026-12-17 :**
+[référence backup épinglée](https://github.com/openclaw/openclaw/blob/b7cde01daec27707ee93eec2055cefa3fbb985bd/docs/cli/backup.md#notes),
+[secrets des archives](https://github.com/openclaw/openclaw/blob/b7cde01daec27707ee93eec2055cefa3fbb985bd/docs/cli/backup.md#secrets-in-full-archives)
+et [restauration officielle](https://github.com/openclaw/openclaw/blob/b7cde01daec27707ee93eec2055cefa3fbb985bd/docs/cli/backup.md#restore-a-full-archive).
+Relecture des sources et contrats statiques seulement : aucune sauvegarde,
+restauration, installation multi-OS ou sécurité réelle testée par cette correction.
 
 ---
 

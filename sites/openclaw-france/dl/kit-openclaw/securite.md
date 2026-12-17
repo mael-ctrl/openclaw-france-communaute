@@ -219,16 +219,32 @@ d’une installation utilisateur, aucun réglage ni service actif modifié.
 
 ### 12. ☐ Tester les sauvegardes et préparer le retour arrière
 
-Une sauvegarde jamais testée n'est pas une sauvegarde.
+Une archive vérifiée n’est **pas une restauration testée**. Avant de cocher ce
+point, suivez la **section 5 du [GUIDE.md](GUIDE.md)** pour identifier compte,
+profil, configuration et installation, puis choisissez **une seule** méthode :
 
-```bash
-bash scripts/sauvegarde.sh         # sauvegarde vérifiée (script du kit)
-# puis copiez le dossier « sauvegardes/ » ailleurs (disque, cloud privé).
-```
+- `MODE=classique bash scripts/sauvegarde.sh` : destination par défaut
+  `~/Backups/openclaw` (ou votre `DOSSIER_BACKUPS`).
+- `MODE=docker bash scripts/sauvegarde.sh` : `sauvegardes/` du kit, avec le bon
+  contexte/projet Compose, les montages et la passerelle déjà démarrée.
 
-Restaurer après un incident est une procédure volontairement manuelle et documentée :
-[docs.openclaw.ai/install/backups](https://docs.openclaw.ai/install/backups)
-(section « Restore »).
+Le script crée une archive locale avec `--verify`, puis applique sa rétention :
+ce n’est ni une copie distante ni un chiffrement. Contrôlez le résultat et le
+périmètre du manifeste. Les archives peuvent contenir des **secrets** et des
+connexions enregistrées : protégez-les, chiffrez toute copie externe et vérifiez
+que cette copie reste récupérable. Ne copiez pas systématiquement `sauvegardes/`
+si votre installation classique écrit ailleurs.
+
+Préparez un essai avec une **version** compatible dans un **environnement isolé**,
+sans écraser ni activer l’installation courante. La commande officielle
+`openclaw backup restore` prépare une récupération ; son activation et les
+contrôles de fonctionnement restent distincts. Avec PostgreSQL, préparez aussi
+la cible de base de données dédiée (GUIDE, section 5.3).
+
+**Sources et limites — 2026-12-17 :**
+[restauration officielle](https://docs.openclaw.ai/cli/backup#restore-a-full-archive)
+et sources épinglées en section 5 du GUIDE. Relecture documentaire uniquement :
+aucune sauvegarde ou restauration utilisateur, ni compatibilité multi-OS éprouvée.
 
 **En cas de doute (compte peut-être exposé) :** repassez la passerelle en `loopback`,
 coupez les canaux, arrêtez le proxy, changez le jeton, puis relancez l'audit (point 11).

@@ -1,5 +1,13 @@
 # 🗺️ Roadmap — La Communauté 🦀 (média + monétisation)
 
+## Chantier site du 17 décembre — portée des sauvegardes du kit
+
+**Une seule intégration : candidat prioritaire du relais du 17.** GUIDE/README/checklist et commentaires du script distinguent cible, archive locale, secrets, vérification, restauration et activation ; ZIP/sommes cohérents. Corps shell et audit livré le 16 préservés. P9 ne propose aucun nouveau patch opérationnel : reprise opt-in toujours non activée ; addenda podcast non importés.
+
+**753 tests Python réussis**, rouges documentaires puis ZIP reproduits ; replay de 21 contrats statiques et 27 contrôles d'intégrité. Deux builds isolés : **6 256 fichiers média identiques**, **874 sources préservées**. Six cibles SFTP exactes à la base, 15 témoins sauvegardés. [Périmètre, sources et preuves](kit-sauvegarde-portee.md). **Au commit initial : intégration testée, livraison hub/HTTPS et issue cloud encore à vérifier.** `maj.yml` ne déploie pas le hub. Aucune sauvegarde/restauration utilisateur ni installation multi-OS démontrée ; clone partagé conflictuel préservé, pull réussi seulement dans le worktree isolé. P9 reste ouvert.
+
+---
+
 ## Complément podcast du 16 décembre — recette à 21:34 CET
 
 Édition du 16 produite : **trois sujets, 120,320 secondes, 16 contrats podcast verts**, build réel, 46 GUID uniques pilote compris. Revue des brèves du 14 explicitement datée ; repli Amélie après timeout Edge TTS. Le statut « épisode non attesté » du relevé de 21 h reste son observation historique, pas le résultat de cette recette ultérieure. [Sources, audio et relais](podcast-2026-12-16.md).

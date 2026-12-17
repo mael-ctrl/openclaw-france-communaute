@@ -63,3 +63,37 @@ Preuves privées : `crabe-chantiers/croissance/2026-12-17/` (`evidence/`,
 `baseline-timeout.log`, `baseline-timeout-artifacts/`, `essai.log`,
 `essai-result.json`). La recette locale ne prouve pas une publication : Git,
 cloud et corps HTTPS sont à vérifier séparément après admission.
+
+## Publication ciblée confirmée à 19:01 UTC
+
+Commit d'ajout **`4b3059ff8018a4228afdc262f4dea4c73fb9d0fc`**, trois blobs
+relus sur `main` distant. Rebase sur **`29b3bbe`** : livraison voisine du kit
+(mDNS, sans changement du média) préservée ; contrat MLX Audio rejoué vert.
+Garde sur le vrai build : **115 426 références contrôlées, zéro erreur**.
+
+Dispatch unique **`50105655861`** annulé en attente, sans job. Le successeur
+**`50119200618`**, au même SHA, a passé les contrats, puis son pipeline a été
+annulé et la sauvegarde sautée. Au dernier relevé, **`50132862632`**, toujours
+au même SHA, a passé les contrats et exécute le pipeline ; sa sauvegarde reste
+**non clôturée**. Aucun redispatch ni changement de timeout par cette mission.
+
+Après arrêt des producteurs de l'ancien catalogue : lecture paginée des cinq
+statuts actifs et contrôle de leurs catalogues. Premier listing incomplet refusé,
+puis erreur réseau conservée ; nouveaux relevés complets avant toute écriture.
+Aucun producteur local détecté. Ce préflight n'est pas un verrou transactionnel.
+
+Clé hôte épinglée avant secret, préimages SFTP/HTTPS exactes sauvegardées ;
+publication `.part` puis renommage de **deux cibles seulement** :
+
+- `/veille/sources.opml` : **61 couples nom-URL exacts**, SHA256
+  `465fdf0a6a71280e812cad10054003efe4316f7a786983dbb314583bda08b9e9` ;
+- `/transparence/` : **seul compteur passé de 60 à 61**, SHA256
+  `25ad5403d766bd0efc2ce0534d29cdc8bf94fcae1059a3f019efa51e93c3ed69`.
+
+Relectures SFTP exactes puis **deux passes HTTPS canoniques exactes**, HTTP 200,
+terminées à **2026-12-17T19:01:18Z**. Témoins `.htaccess` racine, veille et CORS
+Skool inchangés. Preuves : `livraison/preflight.json`, `sftp-result.json`,
+`https-result.json`, corps sauvegardés et `cloud-final/`.
+
+L'ajout et ses projections publiques sont livrés ; cela ne clôt ni l'échec
+chronométrique local hérité ni la sauvegarde cloud. Aucun gain d'audience mesuré.

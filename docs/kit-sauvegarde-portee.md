@@ -36,6 +36,14 @@ Le pull partagé `--ff-only` a refusé les fichiers non fusionnés. Aucun reset,
 
 Préflight SFTP : clé hôte épinglée avant lecture du secret, **six cibles exactes à la base Git** et **15 témoins présents sauvegardés**. `maj.yml` ne déploie pas le hub : sa CI et le transfert ciblé SFTP/HTTPS doivent être suivis séparément.
 
-**Au commit initial : correction complète testée localement ; push, livraison des six fichiers, relectures SFTP/HTTPS et issue cloud encore à vérifier.** Ne pas assimiler cette étape à une publication.
+**Au commit initial : correction complète testée localement ; push, livraison des six fichiers, relectures SFTP/HTTPS et issue cloud encore à vérifier.** Cet état intermédiaire est conservé ; la publication suivante est désormais constatée.
+
+### Publication du hub — 17 décembre à 09:56 UTC
+
+Code poussé **`1c97cdc9ea7eb8cbdf88b44634d8f4f7b759f91c`**, neuf blobs distants relus exactement. **Six cibles publiées par SFTP**, upload temporaire et renommage après contrôle de base ; relecture exacte de chaque cible et **15 témoins préservés**, puis deuxième session SFTP de contrôle.
+
+**Deux recettes HTTPS complètes, à 09:56:49 et 09:56:51 UTC : 13 réponses 200 chacune, 12 fichiers exacts au commit, huit membres ZIP identiques aux sources publiques.** Le lien réel `/dl/kit-openclaw.zip?v=2` et l'URL canonique ont tous deux été téléchargés et comparés ; les trois nouveaux contrats passent contre les corps HTTPS, sans reconstruction locale. La première recette a refusé une hypothèse incorrecte du vérificateur : elle attendait le lien sans query. Son relevé est conservé (`https-01`) ; correction de la recette seulement, aucune réécriture de production pour masquer ce refus.
+
+Dispatch unique **[`50025698930`](https://github.com/mael-ctrl/openclaw-france-communaute/actions/runs/50025698930)**, créé **09:55:37 UTC**, au SHA de la correction. **Encore `pending`, aucun job à 10:14:09 UTC**, derrière le pipeline déjà actif : ni succès ni échec déduit de cette attente, aucun redispatch. **Publication du kit confirmée ; issue cloud média encore ouverte**, les deux périmètres ne se confondent pas.
 
 Dossier privé : `crabe-chantiers/hub-hermes/2026-12-17-integration-sauvegarde/` : `preflight.json`, `red-docs.log`, `red-zip.log`, `green-targeted.log`, `suite-complete.log`, `postimages-checked.json`, `builds-result.json`, empreintes des deux builds, `upstream-refetched.json`, `sftp-preflight/snapshot.json`. Replay indépendant : `2026-12-17-vague-0933-sauvegarde/replay-integration-01/result.json`. Aucun autre chantier intégré, aucun message externe ni Discord.

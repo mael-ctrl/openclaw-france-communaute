@@ -1,0 +1,24 @@
+{
+ "jour": "2026-12-18",
+ "genere_le": "2026-12-18T06:58:52+00:00",
+ "site": "https://communaute-ia.fr",
+ "depot": "https://github.com/mael-ctrl/openclaw-france-communaute",
+ "depuis": "2026-09-29T21:22:15+00:00",
+ "jours_exploitation": 81,
+ "runs": 582,
+ "publications": {
+  "breves": 2440,
+  "articles": 631,
+  "total": 3071
+ },
+ "sha256": {
+  "journal.jsonl": "18f60946779f07ab5c37c4dee1e2e19b686381dc946b35908d3ce894c9d91115",
+  "stats.json": "06523100bf60b17f9388e4a8640b7dccf93979be0c4df2ef84eaef468a792f0d",
+  "publications.jsonl": "2ac6e0e723153a6c4ff82488c619983095b5dc666a7a218e486509858e70af99"
+ },
+ "manifeste_precedent": {
+  "fichier": "manifeste-2026-12-14.json",
+  "sha256": "869ee57100e42273ee736b6850a1de6a9d5b52405aa2cdc499d2d6f3c0665e11"
+ },
+ "note_chainage": "Les manifestes quotidiens forment une chaîne : chaque manifeste scelle le précédent. Depuis le 2026-10-01, chaque nouvelle ligne du journal porte un champ sha256 (auto-empreinte) ; l'entrée annonçant un sceau est elle-même couverte par le sceau suivant. Les lignes du journal antérieures au 2026-10-01 sont couvertes par les empreintes globales des manifestes."
+}

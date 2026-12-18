@@ -1,22 +1,18 @@
 {
- "runs": 581,
- "items_collectes": 6655,
- "breves_publiees": 2413,
+ "runs": 582,
+ "items_collectes": 6695,
+ "breves_publiees": 2418,
  "articles_publies": 448,
- "tokens_entree": 2427980,
- "tokens_sortie": 3261494,
+ "tokens_entree": 2431679,
+ "tokens_sortie": 3264876,
  "premier_run": "2026-09-29T21:22:15+00:00",
- "dernier_run": "2026-12-14T07:59:41+00:00",
+ "dernier_run": "2026-12-18T06:20:10+00:00",
  "solde": {
-  "total": "77.42",
+  "total": "76.77",
   "devise": "USD",
   "disponible": true
  },
  "dernieres_erreurs": [
-  {
-   "ts": "2026-12-05T03:59:31+00:00",
-   "message": "brève impossible (openclaw 2026.12.6-beta.1) : réponse non-JSON"
-  },
   {
    "ts": "2026-12-05T12:15:55+00:00",
    "message": "article impossible : Expecting ':' delimiter: line 14 column 21 (char 2088)"
@@ -32,15 +28,15 @@
   {
    "ts": "2026-12-09T05:09:10+00:00",
    "message": "brève impossible (v2.80.0 (2026-12-08)) : réponse non-JSON"
+  },
+  {
+   "ts": "2026-12-18T06:19:57+00:00",
+   "message": "brève impossible (Mistral vient de lancer Mistral 5 Flash : numéro 1 mondial e) : réponse non-JSON"
   }
  ],
  "solde_initial": "91.66",
- "depense_usd": 14.24,
+ "depense_usd": 14.89,
  "historique_solde": [
-  [
-   "2026-10-04T06:53:47+00:00",
-   "87.75"
-  ],
   [
    "2026-10-04T07:11:08+00:00",
    "87.74"
@@ -2036,13 +2032,17 @@
   [
    "2026-12-14T07:59:04+00:00",
    "77.42"
+  ],
+  [
+   "2026-12-18T06:18:55+00:00",
+   "76.77"
   ]
  ],
  "mode_budget": "normal",
- "depense_mois_usd": 1.94,
+ "depense_mois_usd": 2.59,
  "archive_tentatives": {
-  "jour": "2026-12-14",
+  "jour": "2026-12-18",
   "n": 1
  },
- "derniere_archive": "2026-12-14"
+ "derniere_archive": "2026-12-18"
 }

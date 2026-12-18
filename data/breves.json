@@ -1,5 +1,109 @@
 [
  {
+  "id": "84191c8acbfbf8f2",
+  "slug": "le-samsung-65s99h-meilleur-tv-oled-de-2026-selon-frandroid-a-2-299-99-84191c",
+  "titre": "Le Samsung 65S99H, meilleur TV OLED de 2026 selon Frandroid, à 2 299,99 €",
+  "resume": "Lors des Frandroid Awards, le TV Samsung 55S99H a été sacré meilleur TV OLED de 2026, avec une note de 10/10. Le modèle de 65 pouces, le 65S99H, est affiché par Joybuy à 2 299,99 euros au lieu de 3 600 euros, soit 1 300 euros de moins. La remise porte donc sur un téléviseur OLED distingué cette année.",
+  "tags": [
+   "matériel",
+   "business"
+  ],
+  "importance": 1,
+  "source": "Frandroid",
+  "lien_source": "https://www.frandroid.com/bons-plans/3368863_le-meilleur-tv-oled-de-lannee-cest-lui-note-10-10-le-samsung-65s99h-est-1-300-e-moins-cher",
+  "date_source": "2026-12-18T06:12:00+00:00",
+  "date_redac": "2026-12-18T06:19:06+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 717,
+   "sortie": 515
+  }
+ },
+ {
+  "id": "5eee7a5b85329bea",
+  "slug": "llama-cpp-le-backend-opencl-gagne-le-support-generique-de-conv-3d-5eee7a",
+  "titre": "llama.cpp : le backend OpenCL gagne le support générique de CONV_3D",
+  "resume": "La release b13451 de llama.cpp ajoute au backend ggml-opencl un support générique de CONV_3D. Les indices passent en 64 bits et les casts deviennent explicites pour l'analyse statique, sans changement fonctionnel. Le backend respecte aussi les strides des tenseurs et le padding signé. Contribution assistée par OpenCode et Codex, co-signée par Li He (Qualcomm).",
+  "tags": [
+   "open-source",
+   "dev",
+   "matériel"
+  ],
+  "importance": 2,
+  "source": "llama.cpp (releases, préversions incluses)",
+  "lien_source": "https://github.com/ggml-org/llama.cpp/releases/tag/b13451",
+  "date_source": "2026-12-18T06:00:03+00:00",
+  "date_redac": "2026-12-18T06:19:14+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 705,
+   "sortie": 715
+  }
+ },
+ {
+  "id": "ec3bf114255ce4e4",
+  "slug": "litellm-v1-114-1-5-correctifs-et-8-actions-requises-cote-mcp-ec3bf1",
+  "titre": "LiteLLM v1.114.1 : 5 correctifs et 8 actions requises côté MCP",
+  "resume": "LiteLLM publie la version 1.114.1, avec 5 PRs : 5 correctifs et 5 changements. Huit actions sont requises, notamment pour MCP : ajouter l'hôte du fournisseur d'identité à user_url_allowed_hosts, désactiver user_url_validation derrière un proxy HTTP ou mettre à jour token_url et registration_url en cas de redirection. La release fournit aussi la commande cosign pour vérifier les images.",
+  "tags": [
+   "dev",
+   "open-source"
+  ],
+  "importance": 2,
+  "source": "LiteLLM (releases, préversions incluses)",
+  "lien_source": "https://github.com/BerriAI/litellm/releases/tag/v1.114.1",
+  "date_source": "2026-12-18T05:47:07+00:00",
+  "date_redac": "2026-12-18T06:19:21+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 833,
+   "sortie": 706
+  }
+ },
+ {
+  "id": "38ab5de22b3e0a2c",
+  "slug": "litellm-1-113-7-4-correctifs-et-8-changements-a-appliquer-cote-mcp-38ab5d",
+  "titre": "LiteLLM 1.113.7 : 4 correctifs et 8 changements à appliquer côté MCP",
+  "resume": "LiteLLM publie la version 1.113.7 : 4 pull requests, dont 4 correctifs et 5 changements, mais surtout 8 points nécessitant une action des opérateurs. Ces changements touchent MCP et OAuth : ajout de l'hôte du fournisseur d'identité à user_url_allowed_hosts, désactivation de user_url_validation derrière un proxy HTTP, ou encore URL finales pour token_url et registration_url.",
+  "tags": [
+   "open-source",
+   "dev",
+   "sécurité"
+  ],
+  "importance": 2,
+  "source": "LiteLLM (releases, préversions incluses)",
+  "lien_source": "https://github.com/BerriAI/litellm/releases/tag/v1.113.7",
+  "date_source": "2026-12-18T05:46:29+00:00",
+  "date_redac": "2026-12-18T06:19:35+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 833,
+   "sortie": 790
+  }
+ },
+ {
+  "id": "1ab0774737c9192f",
+  "slug": "hermes-agent-la-version-candidate-rc-1-v1-0-7-publiee-sur-github-1ab077",
+  "titre": "Hermes Agent : la version candidate rc.1-v1.0.7 publiée sur GitHub",
+  "resume": "Hermes Agent, le projet d'agents de NousResearch, publie sur GitHub la version candidate rc.1-v1.0.7. La note de version se limite à des métadonnées techniques : tentative 1, publication automatique désactivée, horodatage claimEpoch et identifiant de commit tronqué. Aucun détail des changements n'est fourni dans l'extrait.",
+  "tags": [
+   "hermes",
+   "agents",
+   "open-source",
+   "dev"
+  ],
+  "importance": 2,
+  "source": "Hermes Agent (releases)",
+  "lien_source": "https://github.com/NousResearch/hermes-agent/releases/tag/rc.1-v1.0.7",
+  "date_source": "2026-12-18T05:17:31+00:00",
+  "date_redac": "2026-12-18T06:20:09+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 611,
+   "sortie": 656
+  }
+ },
+ {
   "id": "2cc5af48d4041abe",
   "slug": "openclaw-publie-la-version-2026-12-11-de-son-logiciel-2cc5af",
   "titre": "OpenClaw publie la version 2026.12.11 de son logiciel",

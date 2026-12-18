@@ -50,20 +50,66 @@ tunnel SSH ou Tailscale (voir le GUIDE.md, « Accéder au tableau de bord »).
 - ⚠️ Si vous devez écouter sur le réseau (`lan`/`tailnet`) : jeton obligatoire **et**
   pare-feu strict (points 4 et 5).
 
-### 4. ☐ Activer le pare-feu du serveur (ufw)
+### 4. ☐ Pare-feu UFW : préparer les accès avant activation
 
-Sur un VPS, n'ouvrez que le strict nécessaire — jamais le port d'OpenClaw :
+Ce point vise **UFW sur un hôte Ubuntu compatible**, pas une commande universelle
+pour tous les systèmes. Si un autre gestionnaire pilote le pare-feu, suivez sa
+documentation : ne superposez pas UFW à une politique inconnue.
+
+1. **Vérifier le secours.** Comme au **point 6**, gardez une **session ouverte**
+   et testez la **console du fournisseur**, avec un accès administrateur
+   **indépendant de SSH**. Activer UFW peut **couper** une connexion existante ;
+   conserver une fenêtre SSH ne garantit donc pas un retour arrière. Sans secours
+   utilisable, arrêtez-vous avant toute modification.
+2. **Inventorier la cible.** Identifiez le **port SSH réel** (**pas forcément 22**),
+   le protocole, les adresses et interfaces utilisés pour administrer ce serveur.
+   Vérifiez les besoins du VPN/Tailnet éventuel et le **pare-feu du fournisseur**.
+   Sur un hôte où UFW est installé, commencez par ces lectures :
 
 ```bash
-sudo apt install -y ufw
-sudo ufw default deny incoming
-sudo ufw default allow outgoing
-sudo ufw allow 22/tcp     # SSH (indispensable pour administrer)
-sudo ufw allow 80/tcp     # HTTP  (redirection vers HTTPS / certificats)
-sudo ufw allow 443/tcp    # HTTPS (si vous exposez un reverse proxy)
-sudo ufw enable
-sudo ufw status verbose   # vérifiez : que 22, 80 et 443 (ouvertes)
+sudo ufw status verbose
+sudo ufw status numbered
 ```
+
+   Si UFW est **déjà actif**, examinez sa politique et ses règles avant de changer
+   quoi que ce soit ; **ne réinitialisez pas** les règles ni les politiques par
+   défaut pour reproduire un tutoriel. Conservez la configuration actuelle et une
+   procédure de retour arrière accessible depuis la console. Un état « inactive »
+   ne prouve pas l’absence d’un autre filtrage réseau.
+3. **Préparer uniquement les exceptions nécessaires.** Autorisez le bon accès
+   SSH **avant** l’activation ; UFW permet de préparer des règles lorsqu’il est
+   inactif. Utilisez le port réellement vérifié, pas aveuglément le service nommé
+   `ssh` ou un profil applicatif dont les ports peuvent différer. Une restriction
+   à votre adresse source doit tenir compte de ses changements et du chemin VPN.
+   N’ouvrez **80/443** que pour un service web public volontairement déployé,
+   **uniquement** sur les ports dont il a besoin. Un accès privé au tableau de bord
+   ne justifie pas ces ouvertures. Gardez **18789** inaccessible depuis Internet.
+   Examinez séparément **IPv4** et **IPv6**, les interfaces et l’ordre des règles.
+   L’option **`--dry-run`** affiche les modifications prévues mais **ne les applique
+   pas** : une simulation réussie **ne prouve pas** que SSH restera accessible.
+4. **Activer seulement après ces vérifications.** Suivez la procédure UFW de votre
+   distribution, avec le secours prêt ; ne forcez pas la confirmation de sécurité
+   d’une session distante. Après application, ouvrez une **seconde connexion** SSH
+   réellement nouvelle, **sans multiplexage**, sur le bon port ; vérifiez les droits
+   d’administration et l’accès privé habituel avant de fermer les sessions conservées.
+   En cas de perte d’accès, utilisez la console et la procédure de retour arrière,
+   plutôt qu’une désactivation générale improvisée.
+
+**Contrôler le résultat, pas seulement « active ».** Relisez les règles puis
+vérifiez les services autorisés et l’absence d’accès public à la passerelle
+**depuis un autre réseau**, sur les adresses IPv4 et IPv6 utilisées, uniquement
+sur vos propres serveurs. `ufw status` ne décrit pas tout le filtrage de l’hôte
+ni celui du fournisseur. **Docker** peut détourner le trafic des ports publiés
+avant les chaînes utilisées par UFW : « active » ne prouve pas leur protection.
+Consultez la documentation Docker correspondant au backend réellement employé ;
+ne considérez pas le bloc du point 5 comme universel.
+
+**Sources et limites — 2026-12-18 :**
+[pare-feu Ubuntu](https://documentation.ubuntu.com/server/how-to/security/firewalls/),
+[manuel UFW — administration distante, rapports et IPv6](https://manpages.ubuntu.com/manpages/noble/en/man8/ufw.8.html),
+[interaction Docker/UFW](https://docs.docker.com/engine/network/packet-filtering-firewalls/).
+Relecture documentaire uniquement : **aucun pare-feu réel modifié**, aucun accès
+SSH ni filtrage réseau utilisateur éprouvé. Ne cochez ce point qu’après vos essais.
 
 ### 5. ☐ Docker : ajouter la protection « DOCKER-USER »
 

@@ -2208,6 +2208,38 @@ sécurité, sauvegardes. Aucun compte, aucune carte bancaire.
 - Preuves privées :
   `~/.hermes/workspaces/crabe-growth-evidence/2026-12-17/hub-mdns/`.
 
+## UFW : préserver l’accès avant activation — livraison du 18/12/2026
+
+- **Une amélioration** : point 4 de `securite.md`. Retrait du bloc qui activait
+  UFW et ouvrait systématiquement 22/80/443. Secours indépendant, port SSH réel,
+  politique existante, simulation, IPv4/IPv6, pare-feu fournisseur et nouvelle
+  connexion avant clôture expliqués. Les ports web restent conditionnels ; les
+  limites Docker/UFW sont signalées sans présenter le bloc du point 5 comme universel.
+  Le point SSH livré séparément ce matin et toutes les autres sections sont préservés.
+- Trois références officielles Ubuntu/UFW/Docker relues en HTTPS 200 via curl
+  après échec 403 de l’extracteur web. **Aucun pare-feu, port ou accès SSH actif
+  modifié** : relecture documentaire, pas un test de filtrage utilisateur.
+- Trois défauts reproduits avant correction ; quatre nouveaux tests réussis.
+  **765 tests Python réussis**, `TMPDIR` explicitement fixé au scratch Hermes.
+  **11 tests réussis sur les fichiers et le ZIP réellement téléchargés** ;
+  CRC, membres, sommes SHA-256 et syntaxe des quatre scripts Bash vérifiés.
+  Seul le membre `securite.md` change de contenu dans le ZIP OpenClaw.
+- Bureau inaccessible (`Resource deadlock avoided`) ; clone partagé en conflits
+  préservé. Clone dédié hors Bureau propre puis synchronisé ; sauvegarde et
+  comparaison avant `python3 outils/deployer_openclaw.py`. **36 fichiers relus
+  via FTP**, identiques aux sources. Seuls checklist, ZIP OpenClaw et sa somme
+  SHA-256 changent ; ZIP Hermes inchangé. Aucun HTML/CSS ni script de kit modifié.
+- **Six URL de santé HTTP 200** ; contrôle élargi de **20 URL en 200**, dont
+  les ZIP avec `?v=2`. **IndexNow HTTP 200** pour la checklist Markdown :
+  notification acceptée, pas preuve d’indexation ni de croissance d’audience.
+- **Aucune distribution ajoutée** : promotion Pack du 14/12 relue sur le PDS
+  via urllib avec `/etc/ssl/cert.pem`, URI/CID conformes au journal ; quota
+  hebdomadaire Bluesky déjà occupé. Aucun nouveau post, contact ni relance.
+  Prochaine priorité : vérifier le bloc Docker/DOCKER-USER du point 5, notamment
+  son applicabilité au backend réseau, sans toucher à une installation active.
+- Preuves privées :
+  `~/.hermes/workspaces/crabe-growth-evidence/2026-12-18/hub-ufw/`.
+
 ## Retour arrière (si besoin)
 
 Le site payant d'origine existe encore dans le projet Cloudflare Pages : les

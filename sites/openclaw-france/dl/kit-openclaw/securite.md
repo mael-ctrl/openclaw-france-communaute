@@ -5,12 +5,14 @@
 ---
 
 OpenClaw est un assistant qui a accès à votre machine et à vos comptes : la sécurité
-n'est pas un extra, c'est le mode d'emploi. Bonne nouvelle : quelques réglages
-suffisent, et tout ce qui suit vient de la **documentation officielle de sécurité
-d'OpenClaw** ([docs.openclaw.ai/gateway/security](https://docs.openclaw.ai/gateway/security)).
+n'est pas un extra, c'est le mode d'emploi. Les sources et limites sont précisées
+aux points concernés : la [documentation de sécurité OpenClaw](https://docs.openclaw.ai/gateway/security)
+ne remplace pas celles d’**OpenSSH**, de votre distribution ou de votre fournisseur
+pour l’administration de l’hôte (point 6).
 
 **Comment l'utiliser :** parcourez les 12 points à votre installation, puis refaites
-un tour une fois par mois (5 minutes). Chaque point est une case à cocher.
+un tour régulièrement. Cochez chaque point après ses vérifications réelles ; la
+lecture seule de cette liste ne valide pas la sécurité de votre installation.
 
 ---
 
@@ -92,14 +94,66 @@ nmap -sT -p 1-65535 <votre-ip-publique> --open
 # Attendu : uniquement SSH + les ports de votre reverse proxy (80/443).
 ```
 
-### 6. ☐ SSH : clés uniquement, mot de passe désactivé
+### 6. ☐ SSH : vérifier le secours avant de restreindre les accès
 
-*Bonne pratique générale (pas spécifique à OpenClaw) mais indispensable sur un VPS.*
+Ce point concerne **OpenSSH sur l’hôte du VPS**, pas la passerelle OpenClaw ni
+son conteneur. **Avant toute désactivation** du mot de passe, suivez cet ordre :
 
-- Connectez-vous par **clé SSH**, pas par mot de passe.
-- Dans `/etc/ssh/sshd_config` : `PasswordAuthentication no` puis
-  `sudo systemctl restart ssh`.
-- Optionnel : `fail2ban` pour bloquer les tentatives répétées.
+1. **Préparer le secours.** Gardez la **session actuelle ouverte**. Vérifiez que
+   vous pouvez réellement ouvrir la **console du fournisseur**, vous authentifier
+   sur le serveur et y administrer sa configuration : ce chemin doit être
+   **indépendant de SSH**. Un bouton « console » visible ou une autre fenêtre SSH
+   ne suffit pas. Si ce secours manque ou si vous ne savez pas l’utiliser,
+   **ne poursuivez pas** la désactivation ; consultez la procédure de votre fournisseur.
+2. **Tester la clé.** Depuis votre ordinateur, ouvrez une **seconde connexion**
+   vers le même serveur, le bon **compte** et le bon **port**, sans fermer la
+   première. Exigez une **nouvelle connexion réseau**, sans réutiliser une session
+   par **multiplexage** : pour le client OpenSSH, `ControlPath none` désactive ce
+   partage. Vérifiez que l’authentification par **clé publique** aboutit, sans repli
+   sur le mot de passe du serveur, et que les droits nécessaires à l’administration
+   fonctionnent. La **phrase secrète** qui déverrouille localement votre clé privée
+   n’est pas le mot de passe du compte distant. Ne copiez ni ne publiez la clé privée.
+3. **Préparer et valider.** Conservez une copie privée de la configuration SSH
+   actuelle et le moyen de la rétablir depuis la console. Identifiez le binaire,
+   le fichier et les options réellement utilisés par le service ; le défaut
+   `/etc/ssh/sshd_config` n’est pas une garantie. Lisez aussi les fichiers `Include`
+   et les blocs `Match` applicables au compte et à l’adresse de connexion.
+   `PasswordAuthentication no` désactive la méthode « password », **pas à lui seul
+   tous les accès par mot de passe** : `KbdInteractiveAuthentication` et **PAM**
+   peuvent encore en demander un. Examinez aussi `AuthenticationMethods` ; ne
+   supprimez pas à l’aveugle un second facteur requis. Adaptez la politique à votre
+   cible, plutôt que d’ajouter une ligne en fin de fichier en supposant qu’elle gagne.
+   **Avant application**, utilisez le mode de validation `sshd -t` avec le bon
+   fichier (option `-f` si nécessaire), les options du service et les droits
+   requis selon votre distribution. `sshd -T`, avec le contexte de connexion
+   fourni par `-C` pour les règles `Match`, permet de lire la configuration
+   effective. Ces contrôles ne démarrent pas le serveur ; un succès **ne prouve pas**
+   qu’une nouvelle connexion sera autorisée. En cas d’erreur, corrigez d’abord,
+   sans rechargement ni redémarrage.
+4. **Appliquer et retester.** Suivez la procédure de votre **distribution** et de
+   son gestionnaire de services. Un **rechargement** (`reload`) demande la relecture
+   de la configuration ; OpenSSH traite `SIGHUP` en réexécutant le démon avec ses
+   options initiales. Un **redémarrage** (`restart`) arrête puis relance le service :
+   ce n’est pas un synonyme, ni un repli automatique si le rechargement échoue.
+   Le nom du service, la disponibilité de `reload` et le sort des sessions ouvertes
+   dépendent du système : aucune commande universelle ni maintien garanti de la
+   session. Gardez donc le secours indépendant prêt. Après application, refaites
+   une nouvelle connexion par clé, sans multiplexage, et vérifiez les droits et
+   l’accès privé habituel avant de fermer les sessions conservées. En cas d’échec,
+   utilisez la session encore disponible ou la console pour rétablir la configuration
+   conservée, la valider, puis suivre la procédure d’application du système.
+
+**Sources et limites — 2026-12-18 :** OpenSSH portable, révision
+`f4fd1fd49680566003e4411484bd15620e7c9b35` :
+[validation et SIGHUP](https://github.com/openssh/openssh-portable/blob/f4fd1fd49680566003e4411484bd15620e7c9b35/sshd.8#L64-L121),
+[modes de test](https://github.com/openssh/openssh-portable/blob/f4fd1fd49680566003e4411484bd15620e7c9b35/sshd.8#L217-L236),
+[configuration et authentification](https://github.com/openssh/openssh-portable/blob/f4fd1fd49680566003e4411484bd15620e7c9b35/sshd_config.5),
+[multiplexage client](https://github.com/openssh/openssh-portable/blob/f4fd1fd49680566003e4411484bd15620e7c9b35/ssh_config.5#L715-L768),
+[traitement du signal dans le code](https://github.com/openssh/openssh-portable/blob/f4fd1fd49680566003e4411484bd15620e7c9b35/sshd.c#L535-L564).
+Le secours par console est une précaution à qualifier chez votre fournisseur,
+pas une fonction OpenSSH garantie. Relecture documentaire uniquement : **aucun
+accès SSH réel testé**, aucune console fournisseur, configuration active ou
+installation multi-distribution éprouvée. Ne cochez ce point qu’après vos contrôles.
 
 ### 7. ☐ HTTPS via reverse proxy : uniquement avec les précautions officielles
 

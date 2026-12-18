@@ -1,5 +1,13 @@
 # 🗺️ Roadmap — La Communauté 🦀 (média + monétisation)
 
+## Chantier site du 18 décembre — secours SSH du kit OpenClaw
+
+**Une seule intégration : candidat prioritaire du relais du 18.** Point 6 réécrit : console fournisseur indépendante, session conservée, nouvelle authentification par clé sans multiplexage, validation avant application, rechargement/redémarrage distingués et nouvel essai. GUIDE/README/ZIP/sommes alignés ; scripts, sauvegarde, mDNS et autres corrections voisines préservés. Ni échéance FTP préparatoire ni diagnostic curl ajoutés.
+
+**761 tests Python réussis**, rouges documentaires puis ZIP reproduits ; replay de 28 contrats statiques et 29 contrôles d'intégrité. Deux builds isolés : **6 267 fichiers média identiques**, **878 sources préservées**. Préflight SFTP : cinq cibles exactes à la base, 16 témoins sauvegardés. [Périmètre, sources et preuves](kit-ssh-secours.md). **Au commit initial : livraison hub/HTTPS et issue cloud encore à constater.** `maj.yml` ne déploie pas le hub. Aucun accès SSH réel, secours fournisseur ou installation multi-distribution prouvés. Pull partagé refusé, conflits préservés ; pull réussi seulement dans le worktree isolé. L'annulation cloud de la veille figure déjà dans la revue du 17 ; P9 reste ouvert.
+
+---
+
 ## État courant — 17 décembre 2026, revue de 21 h CET, complément à 21:58
 
 **Cette synthèse prévaut sur les états intermédiaires conservés ci-dessous.** Fenêtre commits/créations GitHub **[16/12 23:00, 17/12 20:12:27] UTC**, pas journée complète ; HTTPS à **21:28 CET**, podcast recontrôlé à **21:58**. Pull partagé `--ff-only` refusé **128**, six conflits et journal indexé sur **`71d6f76`**, préservés. Pull réussi seulement dans le worktree documentaire sparse sur **`2305c0e`**, puis **`36ae7ed`** pour conserver la clôture podcast voisine. Aucun traitement du rebase d’exploitation.

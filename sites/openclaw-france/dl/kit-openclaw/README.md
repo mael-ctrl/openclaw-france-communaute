@@ -125,7 +125,13 @@ prévaut ; ce résumé ne valide pas toutes les autres instructions du guide.
 bash scripts/mise-a-jour.sh       # pour mettre à jour en toute sécurité
 ```
 
-Et parcourez **securite.md** : 12 points, 5 minutes, et vous dormez tranquille.
+Et parcourez **securite.md** : ses 12 points demandent des vérifications, pas
+seulement une lecture. Sur un VPS, **avant de désactiver le mot de passe SSH**,
+suivez le **[point 6](securite.md)** : **session actuelle** conservée, accès par clé
+testé dans une **seconde connexion** sans multiplexage et **console du fournisseur**
+indépendante de SSH. Validez la configuration et la procédure d’application
+adaptée au système avant de modifier le service. Ce résumé est documentaire,
+**pas un accès SSH testé** ni une garantie de sécurité.
 
 ---
 

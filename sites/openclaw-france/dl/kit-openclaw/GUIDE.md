@@ -397,6 +397,14 @@ risqué ; voici les trois options, dans cet ordre.
 
 ### Option A — Tunnel SSH (recommandé, le plus simple)
 
+**Sur un VPS, avant de désactiver le mot de passe SSH :** suivez le
+[point 6 de securite.md](securite.md). Gardez la **session actuelle** ouverte,
+testez l’accès par clé dans une **seconde connexion** réseau sans multiplexage
+et vérifiez la **console du fournisseur**, indépendante de SSH. Préparez le
+retour arrière, validez la configuration du service, puis distinguez rechargement
+et redémarrage selon votre distribution. Un tunnel déjà ouvert ne remplace pas
+ces contrôles. Cette notice est documentaire, **pas un accès SSH testé**.
+
 Gardez la passerelle en local, et faites passer votre navigateur « à l'intérieur »
 du serveur :
 

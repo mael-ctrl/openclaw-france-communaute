@@ -24,4 +24,17 @@ Base **`473a78d3cc280650d68f18a8b45b95de2df15f0b`**. Bureau inaccessible comme G
 - **1 409 fichiers déjà suivis** du worktree préservés pendant l'essai ; seuls état, statistiques et journal de la copie ont changé. Préfixe du journal et manifestes intacts ; aucune donnée de recette reprise.
 - Premier scan de liens incomplet : la commande privée avait laissé le plafond CLI de 100 000 références. Rapport conservé (`liens.json`), sans assimiler ses cibles dérivées absentes à des liens cassés. Nouveau scan avec les **cinq budgets exacts du pipeline**, sans changement de production : **115 608 références contrôlées, zéro erreur**, rapport complet (`liens-pipeline.json`).
 
-Preuves privées : `crabe-chantiers/croissance/2026-12-18/` (captures `evidence/`, rouge/vert/suite, essai et rapports de liens). Git, transfert ciblé et HTTPS sont à vérifier séparément après admission ; les recettes locales seules ne prouvent pas la publication.
+Preuves privées : `crabe-chantiers/croissance/2026-12-18/` (captures `evidence/`, rouge/vert/suite, essai et rapports de liens). Git, transfert ciblé et HTTPS sont vérifiés séparément ci-dessous ; les recettes locales seules ne prouvent pas la publication.
+
+## Publication ciblée confirmée à 14:20 UTC
+
+Commit d'ajout **`39f00c4e25ddee3d1aca43374547168918297f72`**, trois blobs relus sur `main` distant. Rebase sur **`7ad674c`** : livraison voisine du kit UFW préservée, aucun changement des moteurs/données/assets/contenus/workflow du média ; contrat Sentence Transformers rejoué vert. Les 762 tests de la suite globale précèdent ce rebase, ils ne sont pas présentés comme une nouvelle suite complète du kit voisin.
+
+Lecture paginée des cinq statuts actifs de `maj.yml`, totaux contrôlés : aucun run actif aux deux préflights. Aucun producteur local détecté. Ce contrôle n'est pas un verrou transactionnel. Clé hôte épinglée avant secret, préimages sauvegardées et comparées à SFTP/HTTPS ; deux cibles seulement installées par `.part` puis renommage :
+
+- `/veille/sources.opml` : **62 couples nom-URL exacts**, SHA256 `41e0f235dc8e373f5b2740608d401a3d02de4c78296dcadb857fb8238c07b154` ;
+- `/transparence/` : **seul compteur passé de 61 à 62**, SHA256 `2ba924162fbbb2675fbfcdde7e988231f4ca5ed174c6a397ee09d0c14fc8e20a`.
+
+Relectures SFTP exactes dès le transfert. La première lecture HTTPS de l'OPML a encore renvoyé la préimage : échec conservé, sans en attribuer la cause au cache et sans réécriture. Recontrôle en lecture seule : **deux passes SFTP/HTTPS exactes**, terminées à **2026-12-18T14:20:56Z**. Témoins `.htaccess` racine, veille et CORS Skool inchangés.
+
+Preuves : `publication-git.json`, `livraison/preflight.json`, `livraison/sftp-result.json`, corps initiaux et `recontrole-20261218T142054Z/result.json`. Export et compteur publics livrés ; cela ne prouve pas une brève nouvelle, une hausse d'audience ou la clôture du prochain pipeline cloud. Le relais cloud est contrôlé séparément dans les pièces privées du run.

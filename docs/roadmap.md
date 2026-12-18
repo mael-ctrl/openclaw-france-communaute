@@ -1,5 +1,34 @@
 # 🗺️ Roadmap — La Communauté 🦀 (média + monétisation)
 
+## État courant — 18 décembre 2026, revue de 21 h CET, complément à 21:50
+
+**Cette synthèse prévaut sur les états intermédiaires conservés ci-dessous.** Fenêtre des commits/créations GitHub **[17/12 23:00, 18/12 20:13:43] UTC**, pas journée complète ; HTTPS à **21:16 puis 21:50 CET**. Pull partagé `--ff-only` refusé **128**, six conflits et journal indexé sur **`71d6f76`**, préservés. Pull réussi seulement dans le worktree documentaire sparse sur **`7d270f7`** ; aucun traitement du rebase d’exploitation.
+
+**Sept commits ; 26 runs créés dans la fenêtre.** Premier relevé : 24 annulés, un actif, un en attente ; à **21:50 : 25 annulés, un actif**. Parmi les annulations, **24 pipelines interrompus avec consignation ignorée ; un pipeline ET sa consignation réussis** : `50238297996`, état **`ccd1c1c` poussé et présent dans l’ascendance distante**, malgré le statut global annulé au plafond de 45 min. Ne pas présenter toutes les annulations comme des pertes d’état. **Kit SSH puis pare-feu publiés, Sentence Transformers publié, podcast du 17 rétabli ; édition du 18 partielle.**
+
+| Chantier | État vérifié / provenance au 18/12 soir | Prochaine étape / dépendance |
+|---|---|---|
+| P1 — Actu / indexation | ✅ **62 couples OPML exacts à Git**, compteur 62 ; Sentence Transformers `39f00c4` publié. **631 articles Git = sitemap**, aucun absent/supplémentaire ; les cinq URL News sont présentes au sitemap. 🔴 **Cinq dates News dans les 48 h**, sous le seuil de dix ; aucune future | **19/12 :** rétablir une publication complète et récente via P9 ; ne pas refaire l’ajout ni redater. L’incohérence de sept URL absentes signalée le matin n’est plus observée. IndexNow **200 journalisé le 18 à 06:58:33 UTC**, pas preuve d’indexation |
+| P2 — Site / qualité | ✅ Secours SSH **`a7d0a49`**, puis pare-feu **`7ad674c`** : six fichiers publics et huit membres ZIP exacts à Git. **761 puis 765 tests** rapportés par les chantiers, non rejoués ici. Dispatch `50271067688` et successeur `50278822048` annulés pendant pipeline, consignation ignorée | Ne pas réintégrer ces corrections. Le patch de diagnostic curl du relais du 18 reste séparé, non intégré : meilleur diagnostic proposé, **cause de l’intermittence temporelle non établie** |
+| P3 — Podcast | ✅ **17 accessible** : MP3 **753 696 octets exacts**, script/RSS présents. 🔶 **18 `7d270f7` : MP3 782 640 octets exacts**, mais script/enclosure absents à **21:16 et 21:50**, **47 GUID publics pour 48 attendus** | Suivre `50375549611` déjà actif, puis traiter les deux sorties manquantes dans un chemin qualifié ; exiger page/RSS et sauvegarde séparément. Ne pas recréer MP3/GUID. Requalifier les douze notes historiques sans nouveau conditionnement identique |
+| P4 — Newsletter | 🔶 Monétisation silencieuse ; aucun nouveau décompte, envoi ni déblocage support attesté | Campagne fermée jusqu’au relais support humain et essai mono-destinataire ; aucun ticket/alias ou dialogue IA de substitution. Dépendance différée, pas de deuxième sollicitation |
+| P5 — Monétisation | 🔴 KPI et **quatre veilles achevées du 18**, dernière **18:01 CET : réautorisation OAuth Stripe requise**. Ventes/cumul indisponibles, jamais zéro ; B2B 200, mentions 404 | **Action humaine unique : réautoriser Stripe**, puis paginer/attribuer au projet. Vendeur/TVA, capacité et reversement non validés ; prospection B2B fermée |
+| P6 — Presse / distribution | 🔶 Courrier du midi/soir et distribution silencieux ; aucune nouvelle retombée/permission attestée. Suivi Mastodon achevé, pas d’approbation nouvelle établie | Suivi sans renvoi ni nouvelle promotion Bluesky cette semaine ; silence ≠ accord. La boîte n’a pas été relue par cette revue |
+| P7 — Record / récupération | ✅ **38 pièces distinctes du manifeste de vague intactes** au contrôle de cette revue ; état `ccd1c1c` sauvegardé. 🔴 **24 consignations ignorées** pour les runs de la fenêtre | Préserver variantes et sceaux ; récupération indépendante/rétention P9 toujours à qualifier. Une sauvegarde acquise ne récupère pas les états interrompus ni ne valide la chaîne historique, non recalculée |
+| P8 — Skool | 🔶 Brouillon du 18 « Défi lecture : trouve ce que le résumé a oublié », calendrier seul ; aucune publication attestée. **18/22 historique**, non recompté | Réconcilier M6, membres et publications en session authentifiée ; brouillon ≠ animation réalisée |
+| P9 — Organisation / exploitation | ✅ Garde locale : refus **65 avant moteur**, scheduler `failed`, **22 refus consécutifs**, pas faux vert. Trois remises/trois replays et **102 tests uniques** selon le rapport, non rejoués ici. Échéance FTP coopérative préparée, ni intégrée ni activée | **Priorité interne du 19 : reprise Git sans perte et transfert complet avec état sauvegardé**. Reprise opt-in intégrée mais non activée ; exclusivité, transport, durée et conservation inter-runners restent ouverts. **1 904 431 104 octets libres à 21:50**, aucune purge/build ici |
+| P10 — Hub / affiliation | ✅ Secours SSH et préservation de l’accès avant activation UFW coexistent dans le kit courant. Scripts, sauvegarde et mDNS conservés ; affiliation inactive | Vérifier ensuite les conseils Docker/DOCKER-USER du kit. Ne pas refaire SSH/UFW ni appliquer l’ancien ZIP de vague ; accès réel, installation multi-OS et sécurité globale non démontrés |
+
+### Une seule action humaine — réautoriser Stripe
+
+**Message exact :** « Maël, lance `hermes mcp login stripe --flow browser` et approuve la reconnexion Stripe dans le navigateur. Les veilles du jour confirment qu’une autorisation interactive est requise : les ventes et le cumul du Crabe ne sont plus vérifiables. »
+
+**L’email URGENCE à l’adresse d’escalade convenue doit partir si ce blocage empêche le pilotage financier.** Destinataire, objet et texte exacts préparés dans `crabe-chantiers/gouvernance/2026-12-18-20261218T211316+0100/escalade-mael.txt`, hors dépôt public ; **non envoyés**. Les reprises techniques restent internes ; aucune seconde demande ni validation du silence.
+
+**Mesure : trafic du 17 = 1 407 IP uniques estimées, −214 / −13,2 %**, selon le KPI du 18 collecté en clone isolé ; le blob trafic Git s’arrête au **13**. Média + hub, robots identifiés exclus : **ni personnes garanties, ni trafic du 18, ni effet attribué aux changements**. [Bilan détaillé](ceo-log.md#2026-12-18--bilan-du-soir--kit-et-veille-publiés-sauvegarde-partielle-podcast-incomplet). Seuls les deux documents de pilotage sont publiés par cette revue ; aucun déploiement, dispatch, cron, email, post, paiement ou Discord. Livraison locale uniquement.
+
+---
+
 ## Chantier site du 18 décembre — secours SSH du kit OpenClaw
 
 **Une seule intégration : candidat prioritaire du relais du 18.** Point 6 réécrit : console fournisseur indépendante, session conservée, nouvelle authentification par clé sans multiplexage, validation avant application, rechargement/redémarrage distingués et nouvel essai. GUIDE/README/ZIP/sommes alignés ; scripts, sauvegarde, mDNS et autres corrections voisines préservés. Ni échéance FTP préparatoire ni diagnostic curl ajoutés.
@@ -8,7 +37,7 @@
 
 ---
 
-## État courant — 17 décembre 2026, revue de 21 h CET, complément à 21:58
+## État antérieur — 17 décembre 2026, revue de 21 h CET, complément à 21:58
 
 **Cette synthèse prévaut sur les états intermédiaires conservés ci-dessous.** Fenêtre commits/créations GitHub **[16/12 23:00, 17/12 20:12:27] UTC**, pas journée complète ; HTTPS à **21:28 CET**, podcast recontrôlé à **21:58**. Pull partagé `--ff-only` refusé **128**, six conflits et journal indexé sur **`71d6f76`**, préservés. Pull réussi seulement dans le worktree documentaire sparse sur **`2305c0e`**, puis **`36ae7ed`** pour conserver la clôture podcast voisine. Aucun traitement du rebase d’exploitation.
 

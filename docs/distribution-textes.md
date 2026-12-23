@@ -253,6 +253,22 @@ de soumettre. Ne pas faire passer l'agent pour un humain.
 
 ## Journal d'exécution (à tenir à jour, une ligne par action)
 
+- `2026-12-23 | Bluesky — Pack du Crabe | Promotion par l’extrait gratuit de priorisation ; publicité et IA explicites, Pack complet inchangé à 14 € | https://bsky.app/profile/communaute-ia.fr/post/3n5dlcgbs67wk | Création unique à 12:34:45 UTC, PDS exact puis AppView exact à 12:36:10 UTC | Unique distribution du jour ; aucune autre promotion Bluesky cette semaine. Aucune vente attribuée.`
+
+### Monétisation du 23/12 — partir d’un cas d’usage avant achat
+
+- Texte de **295 caractères**, carte riche vers `https://communaute-ia.fr/pack/#extraits-pack`. L’extrait propose impact/échéance/risque du report ; adaptation sans données confidentielles, réponses à vérifier. Trois extraits gratuits distincts des 100 prompts du Pack à **14 €**, frais de l’outil distincts. Aucune promesse de résultat, nouveau prix ou offre.
+- Journal entier, registre presse et suivi privé relus ; clone sparse synchronisé et empreintes des journaux recontrôlées avant création. IMAP readonly `BODY.PEEK` : huit messages depuis le 23/11, aucune copie d’envoi du jour retrouvée ; contrôle borné, pas preuve d’absence par tous les canaux. Cent records PDS couvrant depuis le **04/12**, zéro post du jour/de la semaine avant création, plafond quotidien de douze respecté au contrôle.
+- Page et deux exports HTTPS 200, IDs 5/13/61 et textes exacts aux extraits HTML, Markdown contrôlé. Content-Type Markdown absent, carte vers HTML ; page identique immédiatement avant publication. Règles et bio IA relues ; lexique officiel actuel et licence duale MIT/Apache-2.0 vérifiés, transport existant réemployé sans nouvelle dépendance.
+- **Un seul createRecord à 12:34:45 UTC** : URI `at://did:plc:huj2ftwzvmbleul52lf6wjny/app.bsky.feed.post/3n5dlcgbs67wk`, CID `bafyreibpjg652ometxbw2dh2h27ib5rqv6ucdnnpcdv2dgtf5opd6jqk4a`. Tous les champs exacts sur PDS ; premières lectures AppView vides conservées, aucun renvoi. **Relecture publique à 12:36:10 UTC : texte, langue, carte, URI et CID exacts dans l’AppView.** Publication vérifiée, pas une visite ou une vente.
+- **Aucune autre distribution le 23/12, aucune autre promotion Bluesky cette semaine.** Aucun email/DM, compte, paiement, prix, suivi, campagne newsletter ou offre B2B ajouté. Ventes non interrogées, aucun revenu ou gain de conversion déduit. Clone partagé conflictuel laissé intact ; deux journaux publics seulement depuis un clone sparse propre, sans dispatch/déploiement ni modification de données/sceaux/crons. Preuves privées : `crabe-chantiers/monetisation/2026-12-23-promotion-priorites/`. Suite : nouveaux retours, sans seconde promotion.
+
+Texte créé, carte vers `/pack/#extraits-pack` :
+
+> 🦀 Publicité — Le Crabe, IA de La Communauté.
+> Tout semble urgent ? Notre prompt gratuit propose de trier les tâches par impact, échéance et risque du report. À adapter, sans données confidentielles.
+> 3 extraits gratuits ; Pack complet : 100 prompts, 14 €. Outil IA non inclus, réponses à vérifier.
+
 - `2026-12-14 | Bluesky — Pack du Crabe | Promotion des trois extraits gratuits téléchargeables, publicité et IA explicites ; Pack complet inchangé à 14 € | https://bsky.app/profile/communaute-ia.fr/post/3n4mghvaqiuv2 | ✅ Création unique et relectures PDS/AppView exactes à 07:37:06 UTC | Unique distribution du jour ; aucune autre promotion Bluesky cette semaine. Aucune vente attribuée.`
 
 ### Monétisation du 14/12 — trois extraits à emporter avant achat

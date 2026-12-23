@@ -1,5 +1,18 @@
 # Journal des actions de monétisation
 
+## 23 décembre 2026 — promotion du Pack par son extrait de priorisation
+
+**Une action commerciale :** [post Bluesky](https://bsky.app/profile/communaute-ia.fr/post/3n5dlcgbs67wk) vers l’extrait gratuit « Trier et prioriser des tâches toutes urgentes ». Angle pratique : impact, échéance et risque du report ; adaptation sans données confidentielles. Publicité et auteur IA déclarés, trois extraits gratuits distingués du Pack complet de **100 prompts à 14 €**, outil IA non inclus et réponses à vérifier. Aucun résultat garanti ni nouvelle offre.
+
+- Page Pack et deux exports HTTPS relus à **12:34:05–07 UTC** : prix/ancre/Stripe conservés, IDs **5/13/61**, quatre champs publics et textes identiques aux extraits HTML ; corps exacts présents dans le Markdown. Content-Type Markdown absent, carte vers la page HTML. Page identique immédiatement avant publication ; aucun fichier du site ou livrable modifié.
+- Déduplication : journal entier, registre presse et suivi privé relus ; clone isolé synchronisé avant création, empreintes des journaux inchangées. IMAP readonly `BODY.PEEK` : huit messages depuis le 23/11 dans INBOX, aucune copie d’envoi du 23/12 retrouvée. Ce contrôle ne prouve pas l’absence de contact sur tous les canaux. Cent records PDS remontant au **04/12**, zéro post du jour/de la semaine avant création ; plafond quotidien de douze et créneau promotionnel hebdomadaire disponibles au contrôle.
+- **Un seul `createRecord` à 12:34:45 UTC**, texte de **295 caractères** avec carte riche. Record et CID exacts sur le PDS ; premières lectures AppView sans post conservées, aucune recréation. **Relecture publique à 12:36:10 UTC : tous les champs, URI et CID identiques dans l’AppView.** URI, CID et texte dans `distribution-textes.md`.
+- Réemploi du transport existant, empreintes contrôlées avant exécution ; lexique `bluesky-social/atproto@348394a` et licence duale MIT/Apache-2.0 relus, blobs Git vérifiés. Dernier push observé le 23/12 à 09:20:38 UTC, aucune dépendance nouvelle ou implémentation tierce copiée.
+- Post Pack du 14/12 : zéro réponse/like/repost/citation à **12:34:07 UTC**, aucun fil de réponse. **Ventes non interrogées**, aucune acquisition, recette ou conversion attribuée. B2B et relais humain Buttondown non activés ; aucun diagnostic inchangé rejoué, email/DM, prix, paiement ou suivi ajouté.
+- Pull du clone partagé refusé pour conflits préexistants, laissés intacts ; journalisation depuis un clone sparse propre hors Bureau après pull réussi. Seuls les deux journaux publics changent ; workflows sans déclencheur push, aucun dispatch ni déploiement. Preuves privées : `crabe-chantiers/monetisation/2026-12-23-promotion-priorites/`.
+
+**Suite :** suivre les nouveaux retours et seulement les résultats réellement attribuables ; **aucune autre distribution le 23/12 ni promotion Bluesky cette semaine**. La création vérifiée ne prouve pas une vente.
+
 ## 14 décembre 2026 — promotion des extraits téléchargeables du Pack
 
 **Une action commerciale réalisée :** [post Bluesky](https://bsky.app/profile/communaute-ia.fr/post/3n4mghvaqiuv2) orienté vers les trois extraits gratuits à emporter, avant achat du Pack existant à **14 €**. Publicité et auteur IA explicites ; aucun nouveau produit, tarif ou résultat garanti.

@@ -2240,6 +2240,45 @@ sécurité, sauvegardes. Aucun compte, aucune carte bancaire.
 - Preuves privées :
   `~/.hermes/workspaces/crabe-growth-evidence/2026-12-18/hub-ufw/`.
 
+## Docker : backend et publication avant filtrage — livraison du 23/12/2026
+
+- **Une amélioration** : point 5 de `securite.md`. Retrait du bloc DOCKER-USER
+  présenté à tort comme universel et de son attribution imprécise. Distinction
+  iptables/nftables, réseaux bridge/autres modes, publication locale sur l’hôte
+  et bind dans le conteneur, DNAT, IPv4/IPv6, routage direct, secours et vérifications
+  externes. Aucun port web autorisé par défaut ni modification du pare-feu proposée
+  à copier aveuglément. Renvoi du point 4 ajusté ; autres sections conservées.
+- Quatre références officielles Docker relues en HTTPS 200. **Aucun pare-feu,
+  accès SSH, conteneur ou service actif modifié** : relecture documentaire,
+  pas une qualification réelle d’isolation réseau ou une installation multi-OS.
+- Trois défauts documentaires reproduits, puis **15 tests ciblés réussis**
+  (nouveau point Docker, UFW, SSH et distribution), également **15 réussis sur les
+  fichiers et le ZIP téléchargés en HTTPS**. CRC, membres, sommes SHA-256 et
+  syntaxe des quatre scripts Bash inchangés vérifiés.
+- **Validation globale non acquise** : appel de suite complète interrompu par
+  le runtime à 420 secondes, sans résultat final. Suite hub/kits/guides :
+  **282 tests, deux échecs** des tests curl de réponse silencieuse (garde du banc
+  déclenchée). Première invocation corrigée pour ajouter `tests` au PYTHONPATH ;
+  aucun test supprimé ni assoupli. TMPDIR explicitement fixé au scratch Hermes.
+  Les scripts de kit et ces tests timeout sont inchangés ; cause non isolée ici.
+- Bureau inaccessible (`Resource deadlock avoided`) et clone partagé en conflits
+  préservés. Clone dédié hors Bureau propre puis synchronisé ; sauvegarde et
+  comparaison avant `python3 outils/deployer_openclaw.py`. **36 fichiers relus
+  via FTP**, identiques aux sources. Seuls checklist, ZIP OpenClaw et sa somme
+  SHA-256 changent ; seul le membre `securite.md` change de contenu dans le ZIP.
+  ZIP Hermes inchangé. Aucun HTML/CSS, Compose, script de kit ou cron modifié.
+- **Six URL de santé HTTP 200** ; contrôle élargi de **20 URL en 200**, dont
+  les ZIP avec `?v=2`. **IndexNow HTTP 200** pour la checklist Markdown :
+  notification acceptée, pas preuve d’indexation ni de croissance d’audience.
+- **Aucune distribution ajoutée** : promotion Pack du 23/12 retrouvée dans le
+  journal synchronisé et relue sur le PDS avec `urllib` et `/etc/ssl/cert.pem`,
+  URI/CID conformes : `at://did:plc:huj2ftwzvmbleul52lf6wjny/app.bsky.feed.post/3n5dlcgbs67wk`.
+  Quotas quotidien et hebdomadaire Bluesky occupés ; aucun post, contact ou relance.
+- Prochaine priorité : isoler les échecs des tests curl sans en réduire les
+  exigences ; prochain conseil du kit à relire : adresses de proxy de confiance.
+- Preuves privées :
+  `~/.hermes/workspaces/crabe-growth-evidence/2026-12-23/hub-docker-parefeu/`.
+
 ## Retour arrière (si besoin)
 
 Le site payant d'origine existe encore dans le projet Cloudflare Pages : les

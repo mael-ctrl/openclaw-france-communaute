@@ -102,7 +102,7 @@ sur vos propres serveurs. `ufw status` ne décrit pas tout le filtrage de l’h�
 ni celui du fournisseur. **Docker** peut détourner le trafic des ports publiés
 avant les chaînes utilisées par UFW : « active » ne prouve pas leur protection.
 Consultez la documentation Docker correspondant au backend réellement employé ;
-ne considérez pas le bloc du point 5 comme universel.
+ne considérez pas les conseils du point 5 comme universels.
 
 **Sources et limites — 2026-12-18 :**
 [pare-feu Ubuntu](https://documentation.ubuntu.com/server/how-to/security/firewalls/),
@@ -111,34 +111,67 @@ ne considérez pas le bloc du point 5 comme universel.
 Relecture documentaire uniquement : **aucun pare-feu réel modifié**, aucun accès
 SSH ni filtrage réseau utilisateur éprouvé. Ne cochez ce point qu’après vos essais.
 
-### 5. ☐ Docker : ajouter la protection « DOCKER-USER »
+### 5. ☐ Docker : vérifier le backend et les ports réellement publiés
 
-Si vous utilisez Docker, les ports publiés contournent les règles ufw classiques.
-La doc officielle fournit le bloc à ajouter dans `/etc/ufw/after.rules` :
+**UFW actif ne suffit pas.** Avec **Docker Engine sur Linux**, le trafic des
+ports publiés peut être détourné avant les chaînes utilisées par UFW. Ce point
+concerne les réseaux **bridge** ; les modes `host`, `macvlan` et `ipvlan`, Docker
+Desktop et les autres déploiements demandent une vérification adaptée. Ne copiez
+pas un bloc dans `/etc/ufw/after.rules` en le supposant universel.
 
-```bash
-# /etc/ufw/after.rules  (à ajouter tel quel, puis : sudo ufw reload)
-*filter
-:DOCKER-USER - [0:0]
--A DOCKER-USER -m conntrack --ctstate ESTABLISHED,RELATED -j RETURN
--A DOCKER-USER -s 127.0.0.0/8 -j RETURN
--A DOCKER-USER -s 10.0.0.0/8 -j RETURN
--A DOCKER-USER -s 172.16.0.0/12 -j RETURN
--A DOCKER-USER -s 192.168.0.0/16 -j RETURN
--A DOCKER-USER -s 100.64.0.0/10 -j RETURN
--A DOCKER-USER -p tcp --dport 80 -j RETURN
--A DOCKER-USER -p tcp --dport 443 -j RETURN
--A DOCKER-USER -m conntrack --ctstate NEW -j DROP
--A DOCKER-USER -j RETURN
-COMMIT
-```
+1. **Identifier le moteur et le réseau.** Sur le bon hôte et le bon contexte
+   Docker, relevez version, réseau, ports publiés et configuration effective du
+   démon, notamment **`firewall-backend`**. Avec le backend **iptables**, les
+   règles de **`DOCKER-USER`** précèdent celles de Docker dans le filtrage des
+   paquets transférés. Avec le backend **nftables** natif, il **n’y a pas de
+   chaîne DOCKER-USER** créée par Docker : les règles personnalisées vont dans
+   des tables séparées, avec les hooks et priorités adaptés. Une ancienne chaîne
+   peut subsister après migration ; sa présence seule ne prouve pas son usage.
+   La documentation consultée qualifie encore ce backend nftables d’expérimental.
+   Ne migrez pas le backend simplement pour appliquer cette checklist.
+2. **Contrôler la publication avant de changer le pare-feu.** Le Compose du kit
+   utilise `127.0.0.1:${OPENCLAW_GATEWAY_PORT:-18789}:18789` : adresse de
+   publication sur l’**hôte**, port hôte configurable, puis **port interne**
+   du conteneur. Le `--bind lan` de la passerelle concerne le **conteneur** ;
+   ce n’est pas une publication sur toutes les interfaces de l’hôte. Vérifiez
+   les paramètres du conteneur réellement lancé, pas seulement le fichier.
+   Gardez cette publication locale et le tunnel privé ; ne remplacez pas
+   `127.0.0.1` par `0.0.0.0` pour résoudre un problème d’accès. Examinez aussi
+   **IPv4**, **IPv6**, le **routage direct** et les modes du réseau : le mapping
+   seul ne décrit pas tous les chemins. Docker signale une limite pour les
+   versions **antérieures à 28.0.0** : des voisins du même segment réseau peuvent
+   atteindre des ports publiés sur localhost. Utilisez une version maintenue.
+3. **Adapter une politique, sans recette aveugle.** Préparez le secours par
+   **console du fournisseur**, la sauvegarde et le **retour arrière** des points
+   4 et 6. Avec iptables, les paquets ont déjà subi le **DNAT** lorsqu’ils
+   atteignent `DOCKER-USER` : un filtre de destination simple vise le port interne,
+   pas nécessairement le **port publié** sur l’hôte. La source Docker explique
+   le suivi de connexion nécessaire pour retrouver la destination initiale.
+   Tenez compte des interfaces, des connexions établies et des **connexions
+   sortantes** utiles au modèle, au DNS et aux messageries. Ne faites pas confiance
+   à tous les réseaux privés ni aux ports **80/443** par principe ; n’autorisez
+   que les services et sources nécessaires. **Ne modifiez pas** directement les
+   tables gérées par Docker et ne désactivez pas sa gestion du pare-feu pour
+   faire fonctionner UFW : cela peut casser le réseau ou exposer des services.
+   Suivez la documentation du backend et de la distribution pour la persistance.
+4. **Vérifier après application volontaire.** Depuis un **autre réseau**, sur
+   **vos propres serveurs** uniquement, contrôlez les adresses IPv4 et IPv6,
+   les ports et protocoles réellement concernés, y compris **UDP** si utilisé.
+   Testez aussi la nouvelle connexion SSH, l’accès privé à la passerelle et les
+   services nécessaires. Un scan TCP depuis un seul endroit ne prouve pas
+   l’absence de toute exposition ; aucun résultat universel « SSH + 80/443 »
+   n’est attendu. Recontrôlez lors d’un redémarrage planifié : une règle présente
+   maintenant n’est pas forcément persistante. Un port fermé ne remplace pas
+   l’authentification ni la vérification des droits OpenClaw.
 
-Vérifiez ensuite de l'extérieur que rien d'autre n'est visible :
-
-```bash
-nmap -sT -p 1-65535 <votre-ip-publique> --open
-# Attendu : uniquement SSH + les ports de votre reverse proxy (80/443).
-```
+**Sources et limites — 2026-12-23 :**
+[Docker, pare-feu et UFW](https://docs.docker.com/engine/network/packet-filtering-firewalls/),
+[backend iptables et DNAT](https://docs.docker.com/engine/network/firewall-iptables/),
+[backend nftables et migration](https://docs.docker.com/engine/network/firewall-nftables/),
+[publication des ports et routage](https://docs.docker.com/engine/network/port-publishing/).
+Relecture documentaire et cohérence du kit uniquement : **aucun pare-feu réel
+modifié**, aucune installation Docker ni isolation réseau utilisateur éprouvée.
+Ne cochez ce point qu’après vos vérifications.
 
 ### 6. ☐ SSH : vérifier le secours avant de restreindre les accès
 

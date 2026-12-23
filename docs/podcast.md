@@ -1,5 +1,9 @@
 # Podcast : rendre les audios existants découvrables et abonnables
 
+## Édition du 23 décembre — revue produite
+
+Trois sujets issus des dernières brèves disponibles, datées du **18 décembre** : Hermes candidat, LiteLLM et OpenCL. **119,736 secondes**, voix Denise `+8%` ; **16 contrats podcast locaux réussis**, build réel, **49 GUID uniques avec le pilote**, 47 anciens épisodes conservés. Sources primaires relues ; revue annoncée comme telle, pas comme trois annonces du jour. Clone partagé toujours en conflit, contourné sans réparation ; publication cloud/HTTPS distincte de cette recette. [Sources, contrôles et relais exploitation](podcast-2026-12-23.md).
+
 ## Édition du 16 décembre — revue produite
 
 Trois sujets issus des dernières brèves disponibles, datées du 14 : Data Act, Hermes canary et reprise OpenClaw. **120,320 secondes**, voix Amélie après timeout Denise ; **16 contrats podcast locaux réussis**, build réel et **46 GUID uniques**. Publication publique à contrôler après push ; incident cloud antérieur au plafond de 45 minutes documenté séparément. [Sources, recette et relais exploitation](podcast-2026-12-16.md).

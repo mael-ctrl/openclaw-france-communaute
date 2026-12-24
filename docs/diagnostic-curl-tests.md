@@ -68,10 +68,31 @@ Réemploi du patch interne, sans code upstream ajouté au produit. Sources
 
 ## Publication et limites
 
-Au commit initial : intégration localement vérifiée ; push, contrats Linux,
-issue du pipeline et contrôle HTTPS encore à consigner. Le patch ne change
-aucun octet destiné au site ni au kit : un HTTP 200 ne peut pas démontrer
-l'exécution de ce nouveau contrat. Celle-ci exige les logs CI au bon SHA.
+**Intégration publiée `056c0d496044a971c6719d3c00fa861d74f27f5c`** :
+les quatre blobs ont été relus exactement sur GitHub après le push.
+[Run demandé `51561194559`](https://github.com/mael-ctrl/openclaw-france-communaute/actions/runs/51561194559) :
+**772 tests Linux réussis en 337,677 s**, fin des contrats à 10:24:05 UTC.
+
+**Clôture du déploiement bloquée** : annulation du pipeline à **11:03:33 UTC**,
+limite officielle de **45 min** confirmée par l'annotation GitHub ;
+**1 877 lignes de transfert réel** après l'entrée dans le pipeline,
+consignation d'état **ignorée**. Les faux transferts des fixtures unitaires
+sont exclus du décompte. Aucun succès global, transfert complet ou sauvegarde
+d'état attribué à cette exécution. Le successeur externe `51571664060`, créé
+à 11:05:07 UTC sur le même SHA, est en attente au relevé ; aucun second
+dispatch par cette mission, aucune annulation du successeur.
+
+**HTTPS strict à 11:05 UTC après l'arrêt : 12 réponses conformes**, dont
+les pages principales en 200, XML parsables, OPML exact au build, `/breves/`
+en 301 vers `/actus/` et `/veille/` en 403 sans listing. Les corps, statuts
+et empreintes sont conservés dans `https-after/`, distincts de `https-before/`.
+Le marqueur reste au **24/12 03:27:20 UTC** alors que `/actus/` a changé entre
+les captures : ce contrôle ne prouve pas une publication atomique ou complète.
+
+Le patch ne change aucun octet destiné au site ni au kit. Son exécution est
+prouvée par les logs CI au bon SHA, **pas** par les réponses HTTP.
+Aucun repli SFTP n'est justifié pour un patch de tests sans sortie publique.
+La cause de l'intermittence locale reste ouverte malgré ces deux suites vertes.
 
 La récupération Git opérationnelle, la durée de transfert, la consignation
 d'état et les prototypes P9 restent des chantiers séparés. Aucun cron,

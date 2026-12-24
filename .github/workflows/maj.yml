@@ -1,8 +1,7 @@
 name: Mise à jour du site 🦀
 
 on:
-  schedule:
-    - cron: "*/30 * * * *"   # toutes les 30 minutes (UTC) — cadence maximale utile
+  # Mode sobre : pas de génération périodique ni de rattrapage depuis le Mac.
   workflow_dispatch: {}
 
 permissions:
@@ -16,7 +15,7 @@ jobs:
   maj:
     runs-on: ubuntu-latest
     # Premier envoi des couvertures et pages d'archives : >25 min observées.
-    # Borne conservée ; aucune modification de cadence ni de concurrence.
+    # Borne conservée uniquement pour une intervention manuelle.
     timeout-minutes: 45
     steps:
       - name: Récupérer le dépôt

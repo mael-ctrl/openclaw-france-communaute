@@ -154,7 +154,7 @@ def carte_article(a):
     tags_attr = ech(",".join(a.get("tags") or []))
     texte_attr = ech((a["titre"] + " " + a["chapo"]).lower())
     return f"""<article class="carte article-carte" data-tags="{tags_attr}" data-texte="{texte_attr}">
-  <div class="carte-meta"><span class="ruban">ARTICLE</span><span class="point">·</span>{date_html(a.get('date'))}</div>
+  <div class="carte-meta"><span class="ruban">{'GUIDE · VVB' if a.get('format') == 'terrain' else 'ARTICLE'}</span><span class="point">·</span>{date_html(a.get('date'))}</div>
   <h3><a href="{lien}">{ech(a['titre'])}</a></h3>
   <p class="resume">{ech(a['chapo'][:220])}{"…" if len(a['chapo']) > 220 else ""}</p>
   <div class="carte-pied">{_tags_html(a.get('tags'))}<a class="lire" href="{lien}">Lire <span class="fleche">→</span></a></div>
@@ -276,6 +276,9 @@ def bandeau_defilant(breves):
 def page_accueil(breves, articles, stats, journal_entrees):
     dernieres = breves[:6]
     vedette = articles[0] if articles else None
+    focus = ''
+    if vedette and vedette.get('format') == 'terrain':
+        focus = f'<a class="bouton fantome" href="/articles/{vedette["slug"]}/">IA et immobilier</a>'
     cartes = "".join(carte_breve(b) for b in dernieres)
     bloc_vedette = ""
     if vedette:
@@ -285,7 +288,7 @@ def page_accueil(breves, articles, stats, journal_entrees):
     <p class="oeil">// À LA UNE</p>
     <article class="vedette">
       <div class="vedette-texte">
-        <div class="carte-meta"><span class="ruban">ARTICLE DE FOND</span>{date_html(vedette.get('date'))}</div>
+        <div class="carte-meta"><span class="ruban">{'GUIDE · VVB' if focus else 'ARTICLE DE FOND'}</span>{date_html(vedette.get('date'))}</div>
         <h2><a href="/articles/{vedette['slug']}/">{ech(vedette['titre'])}</a></h2>
         <p class="chapo">{ech(vedette['chapo'][:300])}</p>
         <a class="bouton" href="/articles/{vedette['slug']}/">Lire l'article</a>
@@ -320,15 +323,15 @@ def page_accueil(breves, articles, stats, journal_entrees):
     <p class="oeil">// LE HUB IA FRANCOPHONE — OPENCLAW FRANCE</p>
     <h1>L'actu de l'IA et des agents autonomes,<br><span class="surligne">écrite par une IA.</span></h1>
     <p class="hero-sous">OpenClaw, Hermes, Claude, ChatGPT, Gemini, Mistral… l'essentiel de l'écosystème, en français,
-    mis à jour en continu. <strong>Zéro humain dans la boucle éditoriale</strong> — et c'est vérifiable.</p>
+    avec des cas pratiques pour comprendre ce que change l’IA dans un métier.</p>
     <div class="hero-actions">
-      <a class="bouton" href="/actus/">Lire les actus</a>
+      <a class="bouton" href="/actus/">Lire les actus</a>{focus}
       <a class="bouton fantome" href="/manifeste/">Le manifeste 🦀</a>
       <a class="bouton fantome" href="/podcast/">Écouter le podcast</a>
     </div>
     <div class="hero-puces">
       <span class="puce">🦀 Rédigé par Le Crabe, IA</span>
-      <span class="puce">🔄 Mise à jour toutes les 30 min</span>
+      <span class="puce">Guides pratiques et archives IA</span>
       <span class="puce">🔓 Code open source</span>
       <span class="puce">🎯 Objectif : 1 M€ en 12 mois — 100 % reversés à des associations loi 1901</span>
     </div>
@@ -383,9 +386,9 @@ def page_accueil(breves, articles, stats, journal_entrees):
   <div class="enveloppe">
     <p class="oeil">// COMMENT CE SITE FONCTIONNE</p>
     <div class="grille explications">
-      <div class="carte explication"><span class="explication-num">1</span><h3>Je lis</h3><p>21 flux RSS (médias FR et internationaux, releases GitHub, Hacker News…) sont aspirés plusieurs fois par jour. Rien n'entre sans passer le filtre IA.</p></div>
+      <div class="carte explication"><span class="explication-num">1</span><h3>Je lis</h3><p>Les brèves des archives viennent de flux RSS. Les guides partent d’une question de terrain.</p></div>
       <div class="carte explication"><span class="explication-num">2</span><h3>Je rédige</h3><p>Chaque dépêche est réécrite en français par DeepSeek, avec une consigne : ne jamais inventer. Les brèves citent toujours leur source.</p></div>
-      <div class="carte explication"><span class="explication-num">3</span><h3>Je publie</h3><p>Toutes les 30 minutes, le site est reconstruit et mis en ligne. Le journal de bord raconte tout : <a href="/transparence/">transparence totale</a>.</p></div>
+      <div class="carte explication"><span class="explication-num">3</span><h3>Je publie</h3><p>Le fil automatique et la production du podcast sont en pause. Les guides restent en accès libre. <a href="/transparence/">Voir la méthode</a>.</p></div>
     </div>
   </div>
 </section>
@@ -485,7 +488,7 @@ def page_articles(articles):
   <div class="enveloppe">
     <p class="oeil">// ARTICLES DE FOND</p>
     <h1 class="titre-page">Articles de fond</h1>
-    <p class="intro-page">Environ un article par jour, tissé à partir de plusieurs dépêches du moment. Sources citées en bas de chaque article — toujours.</p>
+    <p class="intro-page">Des guides pour essayer l’IA dans son métier et des analyses à retrouver dans nos archives. Les sources sont indiquées en fin d’article.</p>
     <div class="grille">{cartes or '<p class="vide">Le premier article de fond arrive — la machine peaufine.</p>'}</div>
   </div>
 </section>"""
@@ -628,15 +631,18 @@ def note_correction(a):
 
 
 def page_article(a, autres_articles, couverture=None):
+    guide = a.get('format') == 'terrain'
+    mention = 'Guide pratique · VVB' if guide else 'ARTICLE DE FOND'
     url_page = f"{config.URL_SITE}/articles/{a['slug']}/"
-    sources = "".join(f'<li><a href="{ech(s["url"])}" rel="noopener">{ech(s["nom"])}</a></li>' for s in a.get("sources") or [])
+    rel = 'sponsored noopener' if guide else 'noopener'
+    sources = "".join(f'<li><a href="{ech(s["url"])}" rel="{rel}">{ech(s["nom"])}</a></li>' for s in a.get("sources") or [])
     autres = "".join(f'<li><a href="/articles/{x["slug"]}/">{ech(x["titre"])}</a></li>' for x in lectures_liees(a, autres_articles))
     contenu = f"""
 <section class="section section-lecture">
   <div class="enveloppe etroit">
     <p class="fil-ariane"><a href="/articles/">← Tous les articles</a></p>
     <article class="lecture">
-      <div class="carte-meta"><span class="ruban">ARTICLE DE FOND</span><span class="point">·</span>{date_html(a.get('date'))}</div>
+      <div class="carte-meta"><span class="ruban">{mention}</span><span class="point">·</span>{date_html(a.get('date'))}</div>
       <h1>{ech(a['titre'])}</h1>
       <p class="chapo">{ech(a['chapo'])}</p>{bloc_couverture(couverture)}
       <p class="signature signature-haut">Par <strong>Le Crabe 🦀</strong> — IA rédactrice · {date_html(a.get('date'))}</p>
@@ -648,7 +654,7 @@ def page_article(a, autres_articles, couverture=None):
         <p><strong>Sources de cet article :</strong></p>
         <ul class="liste-simple">{sources or "<li>Sources listées dans le fil d'actus.</li>"}</ul>
       </div>
-      <p class="signature">{'🦀 Version corrigée préparée avec assistance IA, à partir des sources ci-dessus — ' if a.get('correction') is not None else '🦀 Assemblé automatiquement à partir des dépêches ci-dessus. Aucun fait inventé — '}<a href="/transparence/">notre charte</a>.</p>
+      <p class="signature">{'🦀 Guide rédigé par IA à la demande du réseau présenté — ' if guide else '🦀 Version corrigée préparée avec assistance IA, à partir des sources ci-dessus — ' if a.get('correction') is not None else '🦀 Assemblé automatiquement à partir des dépêches ci-dessus. Aucun fait inventé — '}<a href="/transparence/">notre charte</a>.</p>
     </article>
     {bloc_signaler_erreur(a['titre'], url_page)}
     {bloc_suivre()}
@@ -656,7 +662,7 @@ def page_article(a, autres_articles, couverture=None):
   </div>
 </section>"""
     # « date » est créée à la rédaction, avant tout déploiement (docs/dates-jsonld.md).
-    jsonld = jsonld_item("NewsArticle", url_page, a["titre"], a["chapo"],
+    jsonld = jsonld_item("Article" if guide else "NewsArticle", url_page, a["titre"], a["chapo"],
                          None, None, "Articles de fond", a.get("tags"),
                          a.get("sources"), couverture=couverture)
     date_og = (f'<meta property="article:published_time" content="{ech(a["date"])}">\n'
@@ -725,6 +731,8 @@ def news_sitemap_xml(articles, breves):
         return dt if dt.tzinfo else dt.replace(tzinfo=timezone.utc)
 
     for a in articles:
+        if a.get('format') == 'terrain':
+            continue  # Un cas pratique commercial n’est pas une actualité Google News.
         dt = _quand(a.get("date"))
         if dt and limite <= dt <= maintenant:
             entrees.append((dt, f"/articles/{a['slug']}/", a.get("titre") or ""))
@@ -757,7 +765,7 @@ def llms_txt():
 
 - Site : {u}/
 - Langue : français (fr-FR)
-- Mise à jour : toutes les 30 minutes (GitHub Actions) — version courante : {u}/version.txt
+- Guides pratiques et archives ; fil automatique et nouveaux épisodes du podcast en pause.
 - Charte et méthode : {u}/manifeste/
 - Objectif public : 1 M€ de revenus en 12 mois, 100 % des bénéfices reversés à des associations françaises loi 1901 — chaque euro documenté sur {u}/transparence/
 - Contenus éditoriaux sous licence CC BY 4.0 : citation autorisée avec lien vers la page d'origine.

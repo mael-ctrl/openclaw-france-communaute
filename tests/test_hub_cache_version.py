@@ -22,6 +22,6 @@ class HubCacheVersionTest(unittest.TestCase):
                 if urlsplit(urljoin('https://local.invalid/'+p.relative_to(SITE).as_posix(),href)).path!='/static/style.css':continue
                 found.append(p.relative_to(SITE).as_posix())
                 with self.subTest(page=str(p.relative_to(SITE))):self.assertEqual(parse_qs(u.query).get('v'),[token])
-        self.assertEqual(set(found),{'404.html','cgv/index.html','index.html','openclaw/index.html','hermes/index.html','gratuit/index.html','guides/demarrer-openclaw-hermes/index.html','temoignages/index.html'})
-        self.assertEqual(len(found),8)
+        self.assertEqual(set(found),{'404.html','cgv/index.html','index.html','openclaw/index.html','hermes/index.html','gratuit/index.html','guides/demarrer-openclaw-hermes/index.html','guides/agent-ia-immobilier-suivi-visite/index.html','temoignages/index.html'})
+        self.assertEqual(len(found),9)
 if __name__=='__main__':unittest.main(verbosity=2)

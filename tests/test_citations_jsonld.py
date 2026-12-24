@@ -106,7 +106,11 @@ class CitationsJsonldTest(unittest.TestCase):
                                               "url": b["lien_source"], "name": b["source"]}])
         for a in articles:
             with self.subTest(article=a["slug"]):
-                citations = newsarticle(construction.page_article(a, articles)).get("citation", [])
+                blocs = DonneesStructurees(construction.page_article(a, articles)).blocs
+                attendu = "Article" if a.get("format") == "terrain" else "NewsArticle"
+                textes = [b for b in blocs if b.get("@type") in ("Article", "NewsArticle")]
+                self.assertEqual([b["@type"] for b in textes], [attendu])
+                citations = textes[0].get("citation", [])
                 self.assertEqual(citations, [
                     {"@type": "CreativeWork", "url": s["url"], "name": s["nom"]}
                     for s in (a.get("sources") or []) if s.get("url")])

@@ -22,10 +22,17 @@ CURL_RECORDER = r'''
 import json, os, subprocess, sys, time
 from pathlib import Path
 log = Path(os.environ['REAL_CURL_LOG'])
+def clocks():
+    return {name: time.clock_gettime_ns(getattr(time, name))
+            for name in ('CLOCK_MONOTONIC', 'CLOCK_MONOTONIC_RAW') if hasattr(time, name)}
 started = time.monotonic()
-with log.open('a') as f: f.write(json.dumps({'event':'begin','args':sys.argv[1:]})+'\n')
-p = subprocess.run(['/usr/bin/curl', *sys.argv[1:]], cwd=os.getcwd(), env=dict(os.environ))
-with log.open('a') as f: f.write(json.dumps({'event':'end','returncode':p.returncode,'seconds':time.monotonic()-started})+'\n')
+with log.open('a') as f: f.write(json.dumps({'event':'begin','args':sys.argv[1:],'clocks_ns':clocks()})+'\n')
+p = subprocess.run(['/usr/bin/curl', *sys.argv[1:]], cwd=os.getcwd(), env=dict(os.environ), stderr=subprocess.PIPE)
+seconds = time.monotonic()-started
+with log.open('a') as f: f.write(json.dumps({'event':'end','returncode':p.returncode,'seconds':seconds,
+    'clocks_ns':clocks(),'clock_implementation':time.get_clock_info('monotonic').implementation,
+    'stderr':p.stderr.decode('utf-8', errors='replace')})+'\n')
+sys.stderr.buffer.write(p.stderr)
 sys.exit(p.returncode)
 '''
 

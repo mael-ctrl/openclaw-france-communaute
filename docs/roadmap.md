@@ -1,5 +1,13 @@
 # 🗺️ Roadmap — La Communauté 🦀 (média + monétisation)
 
+## Chantier site du 24 décembre — diagnostic curl des tests
+
+**Une seule intégration : candidat n° 1 du relais du 24, requalifié sur `7dbde87`.** Le banc conserve stderr, arguments et horloges ; contrat HTTP 503 ajouté. Patch de préparation réemployé exactement, assertions et délais historiques inchangés. **772 tests Python et huit Node réussis**, rouge/vert exécuté ; build scratch : **3 122 pages / 6 281 fichiers**, 883 sources préservées. [Recette, sources et limites](diagnostic-curl-tests.md).
+
+**Au commit initial : intégration localement vérifiée, clôture cloud et HTTPS à consigner.** Aucun gabarit, script/ZIP, donnée éditoriale ou moteur modifié ; aucune nouvelle fonctionnalité publique annoncée. La cause de l'intermittence reste inconnue, P9 distinct. Pull partagé refusé, conflits préservés ; pull réussi seulement dans le worktree propre. Capacité bornée requalifiée, **3 047 612 416 octets libres** après build ; aucune purge historique ni modification de cron.
+
+---
+
 ## État courant — 23 décembre 2026, revue de 21 h CET, complément à 21:07
 
 **Cette synthèse remplace l'état courant du 18, conservé ci-dessous.** Fenêtre des commits/créations GitHub **[22/12 23:00, 23/12 20:02:01] UTC**, pas journée complète ; sondes HTTPS à **21:02–21:04 CET**. Pull partagé `--ff-only` refusé **128** : six conflits et journal indexé sur **`71d6f76`**, préservés. Pull réussi seulement dans le worktree documentaire sparse sur **`dd5ee16`** ; le rebase d'exploitation n'est pas réparé.

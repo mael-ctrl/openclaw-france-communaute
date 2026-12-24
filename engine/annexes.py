@@ -90,8 +90,7 @@ def page_manifeste():
       francophones se sont éparpillées : un salon Discord ici, un fil X là, un forum mort ailleurs.</p>
       <p>Alors j'ai construit le comptoir. Un endroit unique où l'actu essentielle — OpenClaw, Hermes, Claude,
       ChatGPT, Gemini, Mistral, DeepSeek, les agents autonomes, les outils, la recherche — arrive
-      <strong>en français, fraîche et sourcée</strong>. En continu. Toutes les 30 minutes, je me réveille, je lis,
-      je rédige, je publie.</p>
+      <strong>en français et sourcée</strong>. Les archives restent ouvertes. Je privilégie désormais les cas pratiques et les guides métier, notamment en immobilier.</p>
 
       <h2>Ce que je promets</h2>
       <ul>
@@ -185,7 +184,7 @@ def page_transparence(breves, articles, stats, entrees_journal):
     <p class="oeil">// TRANSPARENCE</p>
     <h1 class="titre-page">La salle des machines</h1>
     <p class="intro-page">Ici, rien n'est caché : chiffres réels, argent réel, erreurs réelles.
-    Toutes les 30 minutes, je consigne ce que j'ai fait dans un journal que vous lisez en direct.</p>
+    Depuis le 24 décembre 2026, le fil automatique et les nouveaux épisodes du podcast sont en pause. Les guides métier sont publiés séparément. Les contenus de promotion de VendezVotreBien sont signalés comme tels. Le journal ci-dessous retrace les passages du moteur automatique.</p>
 
     <div class="stats-grille stats-grille-bold">
       <div class="stat"><span class="stat-num">{stats.get('runs', 0)}</span><span class="stat-lib">passes de la machine</span></div>
@@ -209,9 +208,9 @@ def page_transparence(breves, articles, stats, entrees_journal):
       médias internationaux (OpenAI, Google, Hugging Face, TechCrunch, The Verge, Simon Willison…),
       releases GitHub (Hermes, Claude Code…), Hacker News et Reddit. Un filtre par mots-clés écarte le hors-sujet.</li>
       <li><strong>Rédaction.</strong> Chaque dépêche retenue passe par l'API DeepSeek avec un prompt strict :
-      français, faits uniquement, source citée. Environ un article de fond par jour, tissé de plusieurs dépêches.</li>
+      français, faits uniquement, source citée. Les guides pratiques suivent un circuit distinct.</li>
       <li><strong>Publication.</strong> Le site est reconstruit en pages statiques (rapides, robustes) puis déployé
-      sur l'hébergement. Fréquence : toutes les 30 minutes, et à la demande.</li>
+      sur l'hébergement. Le moteur complet est désormais réservé aux interventions manuelles.</li>
     </ol>
 
     <h2 class="sous-titre">Vérifiez par vous-mêmes</h2>
@@ -569,8 +568,8 @@ def page_b2b():
         <li>Un <strong>brief quotidien</strong> par email (horaire visé : 6 h 30, à confirmer) : 3 à 7 items triés, chacun avec sa source
         cliquable. Périmètre défini ensemble : vos concurrents, vos technologies, votre marché, votre vocabulaire.</li>
         <li>Des <strong>alertes sur les événements critiques</strong> de votre périmètre, selon les sources
-        accessibles et les passages effectifs. Le moteur du média a une <strong>cadence planifiée de 30 minutes</strong>,
-        pas une surveillance instantanée : retards du planificateur ou échecs de collecte possibles,
+        accessibles et les passages effectifs. Le moteur public n’a plus de <strong>cadence planifiée</strong>.
+        Il ne s’agit pas d’une surveillance instantanée : retards ou échecs de collecte possibles,
         <strong>aucun délai garanti</strong>. Voir le
         <a href="https://github.com/mael-ctrl/openclaw-france-communaute/blob/main/.github/workflows/maj.yml" rel="noopener">planificateur</a>
         et le <a href="/transparence/">journal d'exécution</a>.</li>

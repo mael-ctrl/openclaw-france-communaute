@@ -1,5 +1,132 @@
 [
  {
+  "id": "fa1418cad3a71201",
+  "slug": "openclaw-2026-12-19-295-commits-273-pull-requests-98-contributeurs-fa1418",
+  "titre": "OpenClaw 2026.12.19 : 295 commits, 273 pull requests, 98 contributeurs",
+  "resume": "OpenClaw publie la version 2026.12.19 de son projet, avec 295 commits, 273 pull requests et 98 contributeurs sur ce cycle. Les notes de version et le changelog contiennent le même contenu, décliné en deux formats : les notes pour les humains, et le changelog en Markdown brut, pensé pour les agents IA et les outils. La liste complète des contributeurs est publiée dans la note de version.",
+  "tags": [
+   "openclaw",
+   "open-source",
+   "agents",
+   "dev"
+  ],
+  "importance": 2,
+  "source": "OpenClaw (releases)",
+  "lien_source": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.19",
+  "date_source": "2026-12-24T03:14:14+00:00",
+  "date_redac": "2026-12-24T03:26:30+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 892,
+   "sortie": 321
+  }
+ },
+ {
+  "id": "2803580a696c3233",
+  "slug": "llama-cpp-b13681-collecte-des-features-dflash-sur-l-appareil-cible-280358",
+  "titre": "llama.cpp b13681 : collecte des features DFlash sur l'appareil cible",
+  "resume": "llama.cpp publie le build b13681, dont la modification principale (#35642) consiste à rassembler les features cibles de DFlash directement sur l'appareil cible. Les attestations de compilation couvrent macOS Apple Silicon, iOS, Linux (CPU, Vulkan, CUDA 12 et 13, OpenVINO, SYCL), Android et Windows. KleidiAI reste désactivé sur macOS arm64, et le build ROCm 10.0 est lui aussi désactivé.",
+  "tags": [
+   "open-source",
+   "dev",
+   "matériel"
+  ],
+  "importance": 2,
+  "source": "llama.cpp (releases, préversions incluses)",
+  "lien_source": "https://github.com/ggml-org/llama.cpp/releases/tag/b13681",
+  "date_source": "2026-12-24T02:41:05+00:00",
+  "date_redac": "2026-12-24T03:26:33+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 884,
+   "sortie": 562
+  }
+ },
+ {
+  "id": "badc06c5e22a8c0f",
+  "slug": "codex-openai-publie-la-preversion-0-181-0-alpha-15-badc06",
+  "titre": "Codex : OpenAI publie la préversion 0.181.0-alpha.15",
+  "resume": "OpenAI met en ligne la version 0.181.0-alpha.15 de Codex, publiée sous l'étiquette rust-v0.181.0-alpha.15. Il s'agit d'une préversion, datée du 24 décembre 2026 et hébergée sur le dépôt GitHub du projet. Aucune note de version détaillée n'accompagne cette publication.",
+  "tags": [
+   "openai",
+   "dev",
+   "agents"
+  ],
+  "importance": 1,
+  "source": "Codex (releases, préversions incluses)",
+  "lien_source": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.15",
+  "date_source": "2026-12-24T02:22:30+00:00",
+  "date_redac": "2026-12-24T03:26:38+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 603,
+   "sortie": 468
+  }
+ },
+ {
+  "id": "4609012e31bea4a6",
+  "slug": "llama-cpp-b13680-multiplication-elargie-pour-la-sortie-f16-sur-hex-gdn-460901",
+  "titre": "llama.cpp b13680 : multiplication élargie pour la sortie f16 sur hex-gdn",
+  "resume": "La build b13680 de llama.cpp, publiée le 24 décembre 2026, modifie le chemin hex-gdn : la multiplication élargie s'applique désormais au résultat de l'addition qf16 dans le chemin de sortie f16 (PR #34902). La release conserve ses attestations et ses compilations multi-plateformes, de macOS Apple Silicon à Linux (CPU, Vulkan, CUDA 12 et 13, OpenVINO, SYCL, s390x) en passant par Android et Windows, avec quelques cibles désactivées comme KleidiAI sur macOS ou ROCm 10.0.",
+  "tags": [
+   "open-source",
+   "dev",
+   "matériel"
+  ],
+  "importance": 1,
+  "source": "llama.cpp (releases, préversions incluses)",
+  "lien_source": "https://github.com/ggml-org/llama.cpp/releases/tag/b13680",
+  "date_source": "2026-12-24T02:19:40+00:00",
+  "date_redac": "2026-12-24T03:26:43+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 890,
+   "sortie": 514
+  }
+ },
+ {
+  "id": "e021906eedde17f8",
+  "slug": "llama-cpp-allege-ses-compilations-cuda-en-coupant-les-variantes-flash--e02190",
+  "titre": "llama.cpp allège ses compilations CUDA en coupant les variantes flash-attention inutilisées",
+  "resume": "La révision b13679 de llama.cpp réduit le nombre d'instanciations fattn-mma-f16 générées de 48, en arrêtant de compiler les variantes ncols2 inutilisées pour certaines tailles de tête (DKQ=40, 72, 112, 80, 96). Les variantes conservées sont limitées à ncols2=1 pour les tailles rares, et à des jeux plus larges pour DKQ=80 et 96. Le commutateur ggml_cuda_flash_attn_ext_mma_f16_switch_ncols2 est sécurisé par if constexpr, avec gestion de ncols2_max et d'un repli dans get_ncols2.",
+  "tags": [
+   "dev",
+   "open-source",
+   "matériel"
+  ],
+  "importance": 2,
+  "source": "llama.cpp (releases, préversions incluses)",
+  "lien_source": "https://github.com/ggml-org/llama.cpp/releases/tag/b13679",
+  "date_source": "2026-12-24T02:02:03+00:00",
+  "date_redac": "2026-12-24T03:26:46+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 904,
+   "sortie": 388
+  }
+ },
+ {
+  "id": "ebe4387a18aeb3cb",
+  "slug": "codex-la-preversion-0-181-0-alpha-14-publiee-sur-github-ebe438",
+  "titre": "Codex : la préversion 0.181.0-alpha.14 publiée sur GitHub",
+  "resume": "L'équipe Codex d'OpenAI publie la version 0.181.0-alpha.14, une préversion alpha de son outil. La note de publication, datée du 24 décembre 2026 sur GitHub, ne détaille aucun changement dans l'extrait disponible. La version est accessible dans les releases du dépôt.",
+  "tags": [
+   "openai",
+   "dev",
+   "agents"
+  ],
+  "importance": 1,
+  "source": "Codex (releases, préversions incluses)",
+  "lien_source": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.14",
+  "date_source": "2026-12-24T01:44:05+00:00",
+  "date_redac": "2026-12-24T03:26:53+00:00",
+  "gen": {
+   "modele": "deepseek-flash",
+   "entree": 602,
+   "sortie": 697
+  }
+ },
+ {
   "id": "84191c8acbfbf8f2",
   "slug": "le-samsung-65s99h-meilleur-tv-oled-de-2026-selon-frandroid-a-2-299-99-84191c",
   "titre": "Le Samsung 65S99H, meilleur TV OLED de 2026 selon Frandroid, à 2 299,99 €",
